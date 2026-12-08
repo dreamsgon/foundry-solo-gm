@@ -12,6 +12,16 @@ In Foundry's setup screen: Add-on Modules → Install Module → paste this mani
 https://github.com/dreamsgon/foundry-solo-gm/releases/latest/download/module.json
 ```
 
+## D&D 5E version
+
+This repository also holds **Solo DM Helpers 5E** (module id `solo-dm-5e`), the same helpers for the dnd5e system, in the [`dnd5e`](dnd5e/) folder. The two modules install side by side. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dnd5e/module.json
+```
+
+See [dnd5e/README.md](dnd5e/README.md) for what it does and how it is released.
+
 ## Releasing a new version
 
 Bump `version` and the `download` URL in `module.json`, then create a GitHub release tagged `v<version>` with two assets: `module.json` and `solo-gm.zip` (the module's files at the zip's root).
