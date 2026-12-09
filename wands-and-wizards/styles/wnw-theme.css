@@ -1,0 +1,162 @@
+/* ================================================================== */
+/*  Wands & Wizards theme for the other dnd5e sheets                   */
+/*  (items, NPCs, vehicles, groups, encounters). The class wnw-themed  */
+/*  is added by the module script when the theme setting is on.        */
+/* ================================================================== */
+
+.dnd5e2.sheet.wnw-themed {
+  --wnw-house-primary: #3b2a1a;
+  --wnw-house-secondary: #c9a45c;
+  --wnw-house-ink: #f5e9cf;
+  --wnw-house-text: #3b2a1a;
+  --wnw-accent: var(--wnw-house-text);
+  --wnw-paper-rgb: 255 250 236;
+  --wnw-shade-rgb: 70 45 15;
+  --wnw-card-top: #f8efd9;
+  --wnw-card-bottom: #eadbb6;
+  --wnw-alt: #f6ecd2;
+  --wnw-ink: #2b1d10;
+  --wnw-ink-soft: #5a4630;
+  --wnw-brass: #a8843f;
+  --wnw-parchment: #efe0bd;
+  --wnw-parchment-deep: #dcc597;
+  --wnw-font-display: "WNW Cinzel Decorative", "Cinzel", "Palatino Linotype", serif;
+  --wnw-font-book: "WNW Fell", "IM Fell English", "Palatino Linotype", Georgia, serif;
+  --wnw-font-caps: "WNW Fell SC", "IM Fell English SC", "Palatino Linotype", Georgia, serif;
+  --wnw-noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .1  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --wnw-header:
+    var(--wnw-noise),
+    radial-gradient(ellipse at 30% 0%, rgb(var(--wnw-paper-rgb) / 18%), transparent 60%),
+    repeating-linear-gradient(135deg, rgb(var(--wnw-paper-rgb) / 3%) 0 6px, transparent 6px 14px),
+    linear-gradient(160deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 55%, black));
+  --wnw-body: var(--wnw-noise),
+    radial-gradient(ellipse at 20% 10%, rgb(var(--wnw-paper-rgb) / 70%), transparent 60%),
+    radial-gradient(ellipse at 85% 90%, rgb(var(--wnw-shade-rgb) / 25%), transparent 55%),
+    linear-gradient(180deg, var(--wnw-parchment), var(--wnw-parchment-deep));
+
+  --dnd5e-color-gold: var(--wnw-brass);
+  --dnd5e-color-parchment: var(--wnw-parchment);
+  --dnd5e-background-parchment: var(--wnw-parchment);
+  --dnd5e-background-card: rgb(var(--wnw-paper-rgb) / 55%);
+  --dnd5e-background-alt-2: var(--wnw-alt);
+  --dnd5e-border-gold: 1px solid var(--wnw-brass);
+  --dnd5e-application-background: var(--wnw-body);
+  --dnd5e-item-header-image: var(--wnw-header);
+  --dnd5e-npc-header-image: var(--wnw-header);
+  --dnd5e-vehicle-header-image: var(--wnw-header);
+  --dnd5e-group-header-image: var(--wnw-header);
+  --dnd5e-encounter-header-image: var(--wnw-header);
+  --dnd5e-faction-header-image: var(--wnw-header);
+  --dnd5e-item-header-content: "";
+  --dnd5e-npc-header-content: "";
+  --dnd5e-vehicle-header-content: "";
+  --dnd5e-group-header-content: "";
+  --dnd5e-encounter-header-content: "";
+  color: var(--wnw-ink);
+}
+
+.dnd5e2.sheet.wnw-themed .window-content {
+  background: var(--wnw-body);
+  font-family: var(--wnw-font-book);
+}
+
+/* The window bar floats over the house banner, as on the stock dnd5e sheets: no bar of its own and no
+   second copy of the name. Minimised windows get the house bar back, with the title. */
+.dnd5e2.sheet.wnw-themed .window-header {
+  color: var(--wnw-house-ink);
+  --color-text-primary: var(--wnw-house-ink);
+}
+.dnd5e2.sheet.wnw-themed:not(.minimized) .window-header {
+  background: transparent;
+  border-bottom: none;
+}
+.dnd5e2.sheet.wnw-themed:not(.minimized, .titlebar) .window-header .window-title { visibility: hidden; }
+.dnd5e2.sheet.wnw-themed.minimized .window-header,
+.dnd5e2.sheet.wnw-themed.titlebar .window-header {
+  background: linear-gradient(90deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 70%, black));
+  border-bottom: 1px solid var(--wnw-house-secondary);
+}
+
+.dnd5e2.sheet.wnw-themed .sheet-header {
+  background: var(--wnw-header);
+  background-size: auto;
+  border-bottom: 3px double var(--wnw-house-secondary);
+}
+
+.dnd5e2.sheet.wnw-themed .sheet-header .document-name {
+  font-family: var(--wnw-font-display);
+  color: var(--wnw-house-ink);
+  text-shadow: 0 2px 3px rgb(0 0 0 / 60%);
+  letter-spacing: .5px;
+}
+.dnd5e2.sheet.wnw-themed .sheet-header input.document-name { background: transparent; }
+
+.dnd5e2.sheet.wnw-themed .roboto-upper,
+.dnd5e2.sheet.wnw-themed .roboto-condensed-upper,
+.dnd5e2.sheet.wnw-themed filigree-box h3,
+.dnd5e2.sheet.wnw-themed .items-section .items-header h3,
+.dnd5e2.sheet.wnw-themed legend {
+  font-family: var(--wnw-font-caps);
+  font-weight: normal;
+  letter-spacing: .04em;
+}
+.dnd5e2.sheet.wnw-themed filigree-box h3,
+.dnd5e2.sheet.wnw-themed .items-section .items-header h3,
+.dnd5e2.sheet.wnw-themed legend { color: var(--wnw-accent); }
+
+.dnd5e2.sheet.wnw-themed .sheet-header .roboto-upper,
+.dnd5e2.sheet.wnw-themed .sheet-header .subtitle,
+.dnd5e2.sheet.wnw-themed .sheet-header .item-subtitle { color: var(--wnw-house-secondary); }
+
+/* Tabs: a quiet strip of small capitals; the open tab gets a house-colour underline. */
+.dnd5e2.sheet.wnw-themed nav.tabs {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--wnw-house-primary) 92%, black), color-mix(in srgb, var(--wnw-house-primary) 70%, black));
+  border-color: color-mix(in srgb, var(--wnw-house-secondary) 60%, transparent);
+  box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--wnw-house-secondary) 40%, transparent);
+}
+.dnd5e2.sheet.wnw-themed nav.tabs > .item {
+  font-family: var(--wnw-font-numbers, var(--wnw-font-caps));
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding-inline: 10px;
+  color: color-mix(in srgb, var(--wnw-house-ink) 70%, transparent);
+  --icon-fill: currentColor;
+  border-bottom: 2px solid transparent;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+.dnd5e2.sheet.wnw-themed nav.tabs > .item:hover { color: var(--wnw-house-ink); background: none; }
+.dnd5e2.sheet.wnw-themed nav.tabs > .item.active {
+  background: none;
+  color: var(--wnw-house-ink);
+  border-bottom-color: var(--wnw-house-secondary);
+}
+
+.dnd5e2.sheet.wnw-themed fieldset {
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 45%, transparent);
+  border-radius: 3px;
+  background: rgb(var(--wnw-paper-rgb) / 30%);
+}
+
+.dnd5e2.sheet.wnw-themed.vertical-tabs::after,
+.dnd5e2.sheet.wnw-themed::after {
+  border-color: var(--wnw-house-secondary);
+}
+
+.dnd5e2.sheet.wnw-themed .card,
+.dnd5e2.sheet.wnw-themed .sidebar .card {
+  box-shadow: 0 0 0 1px var(--wnw-brass), 0 3px 10px rgb(var(--wnw-shade-rgb) / 25%);
+}
+
+.dnd5e2.sheet.wnw-themed .editor-content,
+.dnd5e2.sheet.wnw-themed .description {
+  font-family: var(--wnw-font-book);
+}
+.dnd5e2.sheet.wnw-themed .editor-content h1,
+.dnd5e2.sheet.wnw-themed .editor-content h2,
+.dnd5e2.sheet.wnw-themed .editor-content h3 {
+  font-family: var(--wnw-font-caps);
+  color: var(--wnw-accent);
+  border-color: var(--wnw-brass);
+}
