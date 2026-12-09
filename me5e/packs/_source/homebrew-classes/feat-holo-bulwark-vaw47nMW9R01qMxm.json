@@ -1,0 +1,46 @@
+{
+  "_id": "vaw47nMW9R01qMxm",
+  "name": "Holo Bulwark",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 10th level, your hologram can take blows that were aimed at other people. Before an attack roll against a creature\nthat is not you within 25 ft. of your hologram is made, you can spend your reaction to have the\nhologram teleport in front of that creature and take the blow. The hologram appears within 5 ft.\nof the creature you chose, and the attack roll is resolved against the hologram as normal.</p>\n<p>You can use this feature once, and regain it's use when you finish a short or long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "holo-bulwark",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Holo-Operative 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!vaw47nMW9R01qMxm"
+}

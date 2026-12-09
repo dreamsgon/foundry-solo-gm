@@ -1,0 +1,205 @@
+/* ==========================================================================
+   Mission Computer: Galaxy Map page
+   ========================================================================== */
+
+.me5e-mc .mc-page-galaxy { --gx-base: var(--mc-line-hot); }
+
+/* ---- map frame ---- */
+.me5e-mc .mc-page-galaxy .gx-map {
+  position: absolute; left: 40px; top: 140px; width: 1080px; height: 650px;
+  overflow: hidden;
+  background:
+    radial-gradient(70% 70% at 50% 50%, color-mix(in srgb, var(--mc-panel) 14%, transparent), transparent 80%),
+    color-mix(in srgb, color-mix(in srgb, var(--mc-panel), black 88%) 82%, transparent);
+  border: 1px solid var(--mc-line);
+  box-shadow: inset 0 0 60px rgba(0, 8, 24, .55);
+}
+.me5e-mc .mc-page-galaxy .gx-map::before {
+  /* thin inner frame */
+  content: ""; position: absolute; inset: 6px; pointer-events: none;
+  border: 1px solid var(--mc-line-soft);
+  z-index: 2;
+}
+.me5e-mc .mc-page-galaxy .gx-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: hidden; }
+.me5e-mc .mc-page-galaxy.is-edit .gx-svg { cursor: crosshair; }
+.me5e-mc .mc-page-galaxy.is-linking .gx-svg { cursor: alias; }
+
+/* ---- backdrop ---- */
+.me5e-mc .mc-page-galaxy .gx-map { --gx-tint-eff: var(--gx-tint, var(--mc-panel)); }
+.me5e-mc .mc-page-galaxy .gx-core-a { stop-color: color-mix(in srgb, var(--gx-tint-eff), white 55%); stop-opacity: .5; }
+.me5e-mc .mc-page-galaxy .gx-core-b { stop-color: var(--gx-tint-eff); stop-opacity: .2; }
+.me5e-mc .mc-page-galaxy .gx-core-c { stop-color: var(--gx-tint-eff); stop-opacity: 0; }
+.me5e-mc .mc-page-galaxy .gx-rings { fill: none; stroke: var(--mc-line-soft); stroke-width: 1; opacity: .35; }
+.me5e-mc .mc-page-galaxy .gx-rings ellipse:nth-child(even) { stroke-dasharray: 2 7; }
+.me5e-mc .mc-page-galaxy .gx-stars { fill: none; stroke: color-mix(in srgb, var(--mc-text), var(--mc-panel) 25%); stroke-linecap: round; }
+.me5e-mc .mc-page-galaxy .gx-bg-dim { fill: #02060d; opacity: .55; }
+.me5e-mc .mc-page-galaxy .gx-bg-image { opacity: .92; }
+
+/* ---- lanes ---- */
+.me5e-mc .mc-page-galaxy .gx-link {
+  stroke: var(--mc-line); stroke-width: 1; stroke-dasharray: 5 5; opacity: .55;
+  pointer-events: none; transition: stroke .25s, opacity .25s;
+}
+.me5e-mc .mc-page-galaxy .gx-lanes-solid .gx-link { stroke-dasharray: none; opacity: .5; }
+.me5e-mc .mc-page-galaxy .gx-lanes-hidden .gx-link:not(.is-active) { display: none; }
+.me5e-mc .mc-page-galaxy.is-edit .gx-lanes-hidden .gx-link:not(.is-active) { display: inline; opacity: .22; }
+.me5e-mc .mc-page-galaxy .gx-link.is-active { stroke: var(--mc-hover); opacity: .95; stroke-width: 1.4; }
+
+/* ---- nodes ---- */
+.me5e-mc .mc-page-galaxy .gx-node {
+  --gx-c: var(--gx-base);
+  cursor: pointer; outline: none; color: var(--gx-c);
+}
+.me5e-mc .mc-page-galaxy.is-edit .gx-node { cursor: grab; }
+.me5e-mc .mc-page-galaxy .gx-node.is-dragging { cursor: grabbing; }
+.me5e-mc .mc-page-galaxy .gx-hit { fill: transparent; }
+.me5e-mc .mc-page-galaxy .gx-core { fill: var(--gx-c); stroke: color-mix(in srgb, var(--gx-c), white 60%); stroke-width: 1; transition: fill .2s, stroke .2s; filter: drop-shadow(0 0 3px var(--gx-c)); }
+.me5e-mc .mc-page-galaxy .gx-disc { fill: var(--gx-c); opacity: .2; filter: blur(2.5px); transition: opacity .25s; }
+.me5e-mc .mc-page-galaxy .gx-disc-in { opacity: .22; }
+.me5e-mc .mc-page-galaxy .gx-ring { fill: color-mix(in srgb, var(--mc-fill-deep) 80%, transparent); stroke: var(--gx-c); stroke-width: 1.4; transition: stroke .2s; filter: drop-shadow(0 0 3px var(--gx-c)); }
+.me5e-mc .mc-page-galaxy .gx-relay-mark { fill: var(--gx-c); transition: fill .2s; }
+.me5e-mc .mc-page-galaxy .gx-orbit { fill: none; stroke: var(--gx-c); stroke-width: .8; opacity: .45; }
+.me5e-mc .mc-page-galaxy .gx-diamond { stroke-width: 1; }
+
+.me5e-mc .mc-page-galaxy .gx-svg { --gx-fs: 10.5px; --gx-fs-here: 8.5px; }
+.me5e-mc .mc-page-galaxy .gx-ls-small { --gx-fs: 9px; --gx-fs-here: 7.5px; }
+.me5e-mc .mc-page-galaxy .gx-ls-large { --gx-fs: 13px; --gx-fs-here: 10px; }
+.me5e-mc .mc-page-galaxy .gx-name {
+  font-family: var(--mc-display); font-size: var(--gx-fs); font-weight: 600; letter-spacing: .11em; text-transform: uppercase;
+  fill: var(--mc-text); paint-order: stroke; stroke: rgba(2, 8, 20, .85); stroke-width: 3px; stroke-linejoin: round;
+  dominant-baseline: middle; pointer-events: none; transition: fill .2s;
+}
+.me5e-mc .mc-page-galaxy .gx-label.is-end text { text-anchor: end; }
+.me5e-mc .mc-page-galaxy .gx-label.is-middle text { text-anchor: middle; }
+.me5e-mc .mc-page-galaxy .gx-label { transition: opacity .18s; }
+.me5e-mc .mc-page-galaxy .gx-labels-off :is(.gx-label, .gx-region-name, .gx-region .gx-here) { display: none; }
+.me5e-mc .mc-page-galaxy .gx-labels-hover .gx-node:not(:hover, :focus-visible, .is-hot, .is-selected, .is-current, .is-linkfrom) .gx-label { opacity: 0; }
+
+/* ---- markers with an image icon ---- */
+.me5e-mc .mc-page-galaxy .gx-img-back { fill: var(--mc-fill-deep); }
+.me5e-mc .mc-page-galaxy .gx-img { pointer-events: none; }
+.me5e-mc .mc-page-galaxy .gx-img-ring { fill: none; }
+
+/* ---- regions ---- */
+.me5e-mc .mc-page-galaxy .gx-region { --gx-rc: var(--mc-panel); cursor: pointer; outline: none; }
+.me5e-mc .mc-page-galaxy.is-edit .gx-region { cursor: grab; }
+.me5e-mc .mc-page-galaxy .gx-region.is-dragging { cursor: grabbing; }
+.me5e-mc .mc-page-galaxy .gx-region-fill, .me5e-mc .mc-page-galaxy .gx-legend-icon .gx-region-fill {
+  fill: color-mix(in srgb, var(--gx-rc, var(--mc-panel)) 26%, transparent);
+  stroke: color-mix(in srgb, var(--gx-rc, var(--mc-panel)), white 25%); stroke-opacity: .35; stroke-width: 1; stroke-dasharray: 3 6;
+  pointer-events: none; transition: fill .25s, stroke .25s;
+}
+.me5e-mc .mc-page-galaxy .gx-region-hit { fill: none; stroke: transparent; stroke-width: 16; pointer-events: stroke; }
+.me5e-mc .mc-page-galaxy .gx-region-name {
+  font-family: var(--mc-display); font-size: calc(var(--gx-fs) * 1.35); font-weight: 700; letter-spacing: .3em; text-transform: uppercase;
+  fill: var(--mc-text); opacity: .4; dominant-baseline: middle; pointer-events: all; transition: opacity .2s, fill .2s;
+}
+.me5e-mc .mc-page-galaxy .gx-region:is(:hover, :focus-visible, .is-hot) .gx-region-name { opacity: .75; }
+.me5e-mc .mc-page-galaxy .gx-region:is(:hover, :focus-visible, .is-selected) .gx-region-fill { fill: color-mix(in srgb, var(--mc-hover) 14%, transparent); stroke: var(--mc-hover); stroke-opacity: .8; }
+.me5e-mc .mc-page-galaxy .gx-region.is-selected .gx-region-name { fill: var(--mc-hover-hi); opacity: .9; }
+.me5e-mc .mc-page-galaxy .gx-region.is-hidden { opacity: .55; }
+.me5e-mc .mc-page-galaxy .gx-region .gx-here { opacity: .9; }
+.me5e-mc .mc-page-galaxy .gx-legend-icon .gx-region-fill { stroke-dasharray: none; stroke-opacity: .7; fill: color-mix(in srgb, var(--gx-base) 28%, transparent); }
+.me5e-mc .mc-page-galaxy .gx-here {
+  font-family: var(--mc-display); font-size: var(--gx-fs-here); font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+  fill: var(--mc-hover); paint-order: stroke; stroke: rgba(2, 8, 20, .85); stroke-width: 3px; stroke-linejoin: round;
+  dominant-baseline: middle; pointer-events: none;
+}
+
+/* hover / focus / selected: orange */
+.me5e-mc .mc-page-galaxy .gx-node:is(:hover, :focus-visible, .is-hot, .is-selected, .is-linkfrom, .is-drop) { --gx-c: var(--mc-hover); }
+.me5e-mc .mc-page-galaxy .gx-node:is(:hover, :focus-visible, .is-selected, .is-linkfrom) .gx-name { fill: var(--mc-hover-hi); }
+.me5e-mc .mc-page-galaxy .gx-node:is(:hover, :focus-visible, .is-selected) .gx-disc { opacity: .3; }
+.me5e-mc .mc-page-galaxy .gx-node:focus-visible .gx-hit { stroke: var(--mc-hover); stroke-width: 1; stroke-dasharray: 3 3; }
+.me5e-mc .mc-page-galaxy .gx-node.is-selected .gx-hit { stroke: var(--mc-hover); stroke-width: 1; fill: color-mix(in srgb, var(--mc-hover) 10%, transparent); }
+.me5e-mc .mc-page-galaxy .gx-node.is-hidden { opacity: .55; }
+.me5e-mc .mc-page-galaxy .gx-node.is-hidden .gx-core { stroke-dasharray: 2 2; }
+.me5e-mc .mc-page-galaxy .gx-node.is-drop .gx-hit { stroke: var(--mc-hover); fill: color-mix(in srgb, var(--mc-hover) 18%, transparent); }
+
+/* party location */
+.me5e-mc .mc-page-galaxy .gx-node.is-current { --gx-c: var(--mc-hover); }
+.me5e-mc .mc-page-galaxy .gx-node.is-current .gx-name { fill: var(--mc-hover-hi); }
+.me5e-mc .mc-page-galaxy .gx-pulse {
+  fill: none; stroke: var(--mc-hover); stroke-width: 1.4; opacity: 0;
+  transform-box: fill-box; transform-origin: center;
+  animation: gx-pulse 2.6s ease-out infinite;
+}
+.me5e-mc .mc-page-galaxy .gx-pulse-2 { animation-delay: 1.3s; }
+@keyframes gx-pulse { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(3.6); opacity: 0; } }
+
+/* ---- map overlays ---- */
+.me5e-mc .mc-page-galaxy .gx-toolbar {
+  position: absolute; left: 20px; bottom: 18px; z-index: 3;
+  display: flex; flex-direction: column; gap: 8px; align-items: flex-start;
+}
+.me5e-mc .mc-page-galaxy .gx-toolbar-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.me5e-mc .mc-page-galaxy .gx-toolbar .mc-action.is-danger:is(:hover, :focus-visible) { background: #c0392b; color: #fff; }
+.me5e-mc .mc-page-galaxy .gx-toolbar .mc-action.is-on {
+  background: linear-gradient(180deg, var(--mc-hover-hi), var(--mc-hover-lo)); color: var(--mc-hover-text);
+}
+.me5e-mc .mc-page-galaxy .gx-banner {
+  position: absolute; left: 50%; top: 18px; transform: translateX(-50%); z-index: 3;
+  padding: 7px 22px; font: 700 11px/1.2 var(--mc-display); letter-spacing: .14em; text-transform: uppercase;
+  color: var(--mc-hover-text);
+  background: linear-gradient(180deg, var(--mc-hover-hi), var(--mc-hover-lo));
+  clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 100%, 0 100%);
+}
+
+/* ---- info panel ---- */
+.me5e-mc .mc-page-galaxy .gx-info {
+  position: absolute; left: 1140px; top: 140px; width: 420px; height: 650px; box-sizing: border-box;
+  display: flex; flex-direction: column; gap: 14px; padding: 22px 24px 20px;
+}
+.me5e-mc .mc-page-galaxy .gx-info-head { padding-bottom: 14px; border-bottom: 1px solid var(--mc-line-soft); }
+.me5e-mc .mc-page-galaxy .gx-kind {
+  font: 600 10.5px/1 var(--mc-display); letter-spacing: .22em; text-transform: uppercase; color: var(--mc-text-dim);
+  display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+}
+.me5e-mc .mc-page-galaxy .gx-title {
+  margin: 10px 0 0; font: 700 22px/1.15 var(--mc-display); letter-spacing: .06em; text-transform: uppercase;
+  color: var(--mc-text-hot, #fff); text-shadow: 0 0 14px var(--mc-title-glow, transparent); border: 0;
+}
+.me5e-mc .mc-page-galaxy .gx-badge {
+  padding: 2px 7px; font: 700 8.5px/1.2 var(--mc-display); letter-spacing: .14em; color: var(--mc-text);
+  border: 1px solid var(--mc-line); background: var(--mc-fill-deep);
+}
+.me5e-mc .mc-page-galaxy .gx-badge.is-here { color: var(--mc-hover-text); background: var(--mc-hover); border-color: var(--mc-hover-rim); }
+.me5e-mc .mc-page-galaxy .gx-body { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 14px; padding-right: 4px; scrollbar-width: thin; scrollbar-color: var(--mc-line) transparent; }
+.me5e-mc .mc-page-galaxy .gx-desc { margin: 0; font: 400 14px/1.6 var(--mc-body); color: var(--mc-text); }
+.me5e-mc .mc-page-galaxy .gx-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: -6px; }
+.me5e-mc .mc-page-galaxy .gx-chip {
+  all: unset; box-sizing: border-box; cursor: pointer; padding: 4px 10px;
+  font: 600 10px/1.2 var(--mc-display); letter-spacing: .1em; text-transform: uppercase; color: var(--mc-text);
+  border: 1px solid var(--mc-line-soft); background: var(--mc-fill-deep); transition: all .18s;
+}
+.me5e-mc .mc-page-galaxy .gx-chip:is(:hover, :focus-visible) { background: var(--mc-hover); color: var(--mc-hover-text); border-color: var(--mc-hover-rim); }
+
+.me5e-mc .mc-page-galaxy .gx-actions { display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 1px solid var(--mc-line-soft); }
+.me5e-mc .mc-page-galaxy .gx-actions-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.me5e-mc .mc-page-galaxy .gx-actions .mc-action.is-danger:is(:hover, :focus-visible) { background: #c0392b; color: #fff; }
+
+/* legend + list */
+.me5e-mc .mc-page-galaxy .gx-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.me5e-mc .mc-page-galaxy .gx-legend-item { display: inline-flex; align-items: center; gap: 6px; font: 600 10px/1 var(--mc-display); letter-spacing: .12em; text-transform: uppercase; color: var(--mc-text-dim); }
+.me5e-mc .mc-page-galaxy .gx-legend-icon { --gx-c: var(--gx-base); color: var(--gx-c); overflow: visible; }
+.me5e-mc .mc-page-galaxy .gx-legend-icon .gx-core { filter: none; }
+.me5e-mc .mc-page-galaxy .gx-legend-icon .gx-disc { filter: none; }
+.me5e-mc .mc-page-galaxy .gx-list { display: flex; flex-direction: column; gap: 3px; margin-top: -6px; }
+.me5e-mc .mc-page-galaxy .gx-list-item {
+  all: unset; box-sizing: border-box; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  padding: 7px 10px; border-left: 2px solid var(--mc-line-soft); background: color-mix(in srgb, var(--mc-fill-deep) 60%, transparent);
+  transition: background .18s, border-color .18s, color .18s;
+}
+.me5e-mc .mc-page-galaxy .gx-list-name { font: 600 11px/1.2 var(--mc-display); letter-spacing: .1em; text-transform: uppercase; }
+.me5e-mc .mc-page-galaxy .gx-list-kind { font: 400 10px/1 var(--mc-body); letter-spacing: .06em; color: var(--mc-text-dim); white-space: nowrap; }
+.me5e-mc .mc-page-galaxy .gx-list-item.is-current { border-left-color: var(--mc-hover); }
+.me5e-mc .mc-page-galaxy .gx-list-item.is-hidden { opacity: .6; }
+.me5e-mc .mc-page-galaxy .gx-list-item:is(:hover, :focus-visible) { background: var(--mc-hover); border-left-color: var(--mc-hover-rim); color: var(--mc-hover-text); }
+.me5e-mc .mc-page-galaxy .gx-list-item:is(:hover, :focus-visible) .gx-list-kind { color: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  .me5e-mc .mc-page-galaxy .gx-pulse { animation: none; opacity: .5; transform: scale(1.8); }
+  .me5e-mc .mc-page-galaxy * { transition: none !important; }
+}
+
+.me5e-mc .mc-page-galaxy .gx-legend-icon .gx-region-edge { fill: none; stroke: var(--gx-base); stroke-width: 1; opacity: .8; }

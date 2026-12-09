@@ -1,0 +1,121 @@
+{
+  "_id": "pL3WYURXRbpiOSwe",
+  "name": "Primal Processor",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "U9RsYymneHvvlqc8",
+  "system": {
+    "description": {
+      "value": "<p>You gain proficiency in Intelligence and Charisma Saving throws, and you become resistant to Psychic damage.\nAny creature who causes you Psychic damage takes Psychic damage equal to one roll of your Exploit die.</p>",
+      "chat": ""
+    },
+    "identifier": "PA_processor",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "x1k7b0MSb9WJfJBq": {
+        "_id": "x1k7b0MSb9WJfJBq",
+        "type": "Trait",
+        "name": "Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:int",
+            "saves:cha"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Primal Augment",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [
+    {
+      "_id": "oarHQWbcmHqQ37OK",
+      "name": "Resistances and Immunities",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "psychic",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!pL3WYURXRbpiOSwe.oarHQWbcmHqQ37OK"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "primal-augments"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!pL3WYURXRbpiOSwe"
+}

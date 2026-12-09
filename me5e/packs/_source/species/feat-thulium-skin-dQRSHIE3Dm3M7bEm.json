@@ -1,0 +1,98 @@
+{
+  "_id": "dQRSHIE3Dm3M7bEm",
+  "name": "Thulium Skin",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "2jtmmcdO0sJXfu8H",
+  "system": {
+    "description": {
+      "value": "<p>You have resistance to radiant damage and immunity to diseases caused by radiation.</p>",
+      "chat": ""
+    },
+    "identifier": "thulium-skin",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Turian, Non-Hierarchy",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [
+    {
+      "_id": "s7TPUV8fAkCXN690",
+      "name": "Resistances and Immunities",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "radiant",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!dQRSHIE3Dm3M7bEm.s7TPUV8fAkCXN690"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!dQRSHIE3Dm3M7bEm"
+}

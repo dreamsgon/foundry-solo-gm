@@ -1,0 +1,84 @@
+{
+  "_id": "Hw48P0x5eDu4YbTH",
+  "name": "Battlefield Awareness",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "2jtmmcdO0sJXfu8H",
+  "system": {
+    "description": {
+      "value": "<p>You gain proficiency in Perception or Insight skill (your choice).</p>",
+      "chat": ""
+    },
+    "identifier": "battlefield-awareness",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "gLtEVmejw1HeWCyM": {
+        "_id": "gLtEVmejw1HeWCyM",
+        "type": "Trait",
+        "name": "Skill Proficiency",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:prc",
+                "skills:ins"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Combat Officer",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Hw48P0x5eDu4YbTH"
+}

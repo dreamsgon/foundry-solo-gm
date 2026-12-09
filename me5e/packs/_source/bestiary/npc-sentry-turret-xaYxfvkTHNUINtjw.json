@@ -1,0 +1,665 @@
+{
+  "_id": "xaYxfvkTHNUINtjw",
+  "name": "Sentry Turret",
+  "type": "npc",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "VJ9eEw9HG5A37DHC",
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 10,
+        "proficient": 0
+      },
+      "dex": {
+        "value": 10,
+        "proficient": 0
+      },
+      "con": {
+        "value": 10,
+        "proficient": 0
+      },
+      "int": {
+        "value": 10,
+        "proficient": 0
+      },
+      "wis": {
+        "value": 10,
+        "proficient": 0
+      },
+      "cha": {
+        "value": 10,
+        "proficient": 0
+      }
+    },
+    "skills": {},
+    "attributes": {
+      "ac": {
+        "flat": 14,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 77,
+        "max": 77,
+        "temp": null,
+        "tempmax": null,
+        "formula": "22d6"
+      },
+      "movement": {
+        "speeds": {
+          "walk": 0
+        },
+        "units": "ft",
+        "hover": false
+      },
+      "senses": {
+        "ranges": {},
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": "int"
+    },
+    "details": {
+      "biography": {
+        "value": "",
+        "public": ""
+      },
+      "alignment": "Neutral",
+      "type": {
+        "value": "synthetic",
+        "subtype": "Mech",
+        "swarm": "",
+        "custom": ""
+      },
+      "cr": 1,
+      "environment": ""
+    },
+    "traits": {
+      "size": "sm",
+      "di": {
+        "value": [
+          "poison",
+          "psychic"
+        ],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [
+          "lightning"
+        ],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [
+          "poisoned"
+        ],
+        "custom": ""
+      },
+      "languages": {
+        "value": [],
+        "custom": ""
+      }
+    },
+    "resources": {
+      "legact": {
+        "value": 0,
+        "max": 0
+      },
+      "legres": {
+        "value": 0,
+        "max": 0
+      },
+      "lair": {
+        "value": false,
+        "initiative": null
+      }
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "9kNxt88hzZnsyq4Z",
+      "name": "Innate Powercasting",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The sentry turret's innate powercasting ability is Intelligence (power save DC 10, +2 to hit with power attacks). It can innately cast the following powers:</p>",
+          "chat": ""
+        },
+        "identifier": "innate-powercasting",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!xaYxfvkTHNUINtjw.9kNxt88hzZnsyq4Z"
+    },
+    {
+      "_id": "KXkTiJDR1jc3q30r",
+      "name": "Flamethrower",
+      "type": "spell",
+      "img": "modules/me5e-dnd5e/icons/powers/tec.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Overload your omni-tool's acetylene torch, spewing flames in front of you. Each creature within an 20-foot cone is\nprimed (fire) until the start of your next turn and must make a Dexterity saving throw. A creature\ntakes 6d10 fire damage on a failed save or half as much damage on a successful one.</p>\n<p>At the start of your turn, you may spend your action and 1 additional tech point to continue casting this power. Your\nmovement speed is 5 ft. while casting it in this manner. The power ends if you become incapacitated.</p>\n<p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the damage increases by 2d10\nfor each slot level above 3rd.</p><p><strong>Primes (fire)</strong></p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Concentrated Burn.</strong> Increase the damage to d12 and the distance to 30 ft., but the area-of-effect is now a 5-foot wide line instead of a cone.</li><li><strong>Exhaust.</strong> The flames create a thick smoke in an 20-foot cube that must encompass the cone. The area is considered heavily obscured until the end of your next turn.</li></ul><p><em>Classes: Engineer, Musician, Infiltrator, Sentinel, Explorer</em></p>",
+          "chat": ""
+        },
+        "identifier": "flamethrower",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "cone",
+            "size": "20",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": ""
+        },
+        "uses": {
+          "max": "3",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "level": 3,
+        "school": "tec",
+        "materials": {
+          "value": "",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "method": "innate",
+        "prepared": 1,
+        "properties": [],
+        "activities": {
+          "me5eactivity0000": {
+            "_id": "me5eactivity0000",
+            "sort": 0,
+            "name": "",
+            "img": "",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": false
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "type": "save",
+            "damage": {
+              "onSave": "half",
+              "parts": [
+                {
+                  "number": 6,
+                  "denomination": 10,
+                  "bonus": "",
+                  "types": [
+                    "fire"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "whole",
+                    "number": 2,
+                    "formula": ""
+                  }
+                }
+              ]
+            },
+            "save": {
+              "ability": [
+                "dex"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            }
+          }
+        },
+        "ability": "int"
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "powerType": "tech",
+          "classes": [
+            "engineer",
+            "musician",
+            "infiltrator",
+            "sentinel",
+            "explorer"
+          ],
+          "primes": "fire",
+          "detonates": false,
+          "tags": [
+            "damage"
+          ],
+          "author": null
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!xaYxfvkTHNUINtjw.KXkTiJDR1jc3q30r"
+    },
+    {
+      "_id": "eS2Km4G7tbWfIcTv",
+      "name": "Stationary",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The sentry turret automatically fails Strength and Dexterity saving throws and skill checks.</p>",
+          "chat": ""
+        },
+        "identifier": "stationary",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!xaYxfvkTHNUINtjw.eS2Km4G7tbWfIcTv"
+    },
+    {
+      "_id": "zJuIV5wrsFJ7zW9M",
+      "name": "Mass Accelerator Machinegun",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p><em>Hit:</em> The sentry turret can make a burst fire attack instead</p>",
+          "chat": ""
+        },
+        "identifier": "mass-accelerator-machinegun",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "quantity": 1,
+        "equipped": true,
+        "proficient": 1,
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 150,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 6,
+            "bonus": "@mod",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "TvWRihlYn265hDrh": {
+            "_id": "TvWRihlYn265hDrh",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "The sentry turret can make a burst fire attack instead"
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "dex",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": [
+                {
+                  "number": 2,
+                  "denomination": 6,
+                  "bonus": "@mod",
+                  "types": [
+                    "radiant"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!xaYxfvkTHNUINtjw.zJuIV5wrsFJ7zW9M"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "prototypeToken": {
+    "name": "Sentry Turret",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!xaYxfvkTHNUINtjw"
+}

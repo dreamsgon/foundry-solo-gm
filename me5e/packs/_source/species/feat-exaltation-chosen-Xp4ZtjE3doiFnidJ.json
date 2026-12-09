@@ -1,0 +1,86 @@
+{
+  "_id": "Xp4ZtjE3doiFnidJ",
+  "name": "Exaltation: Chosen",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>Chosen are the front-line soldiers of the kett, encountered on multiple worlds\nas support for other kett combatants.</p>\n<p><strong>Age.</strong> The Kett lifespan is currently undetermined. The only known datapoint is that the Archon of the Heleus contingent has been active in cluster affairs for over seven decades. Due to their unique reproduction process via exaltation, Kett are fully mature when the exaltation is complete.</p>\n<p><strong>Alignment.</strong> Kett view all other species as inferior, but follow a strict hierarchy, generally making them Lawful Evil.</p>\n<p><strong>Size.</strong> Kett have a similar height to humans with slightly bulkier builds due to the external bones. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Erratic Hop.</strong> Your genes and training are hard for most to understand, resulting in unpredictable\nfighting styles. When a creature you can see attacks you, you can use your reaction\nto impose disadvantage on the attack roll. Alternatively, whenever you make a\nDexterity saving throw, you may use your reaction to gain advantage on the saving throw.</p>\n<p>You can use this trait a number of times between long rests equal to your proficiency bonus.</p><p><strong>Undeterred.</strong> Self-preservation has been nearly eradicated from your genetic profile. You\nhave advantage on saving throws against being frightened.</p><p><strong>Weapon Training.</strong> You gain proficiency in one weapon type of your choice.</p>",
+      "chat": ""
+    },
+    "identifier": "exaltation-chosen",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "ntnzt9GaekoLqw8h": {
+        "_id": "ntnzt9GaekoLqw8h",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.pa1mjESPpeMVMBGB",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.oQj4PGy2TwsLIanV",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yRXorC1a4XqFV4n7",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Kett",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Xp4ZtjE3doiFnidJ"
+}

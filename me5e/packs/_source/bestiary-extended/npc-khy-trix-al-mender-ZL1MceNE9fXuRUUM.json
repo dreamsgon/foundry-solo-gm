@@ -1,0 +1,1559 @@
+{
+  "_id": "ZL1MceNE9fXuRUUM",
+  "name": "Khy'trix'al Mender",
+  "type": "npc",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "kAdsG0potkb6lh5t",
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 10,
+        "proficient": 0
+      },
+      "dex": {
+        "value": 16,
+        "proficient": 0
+      },
+      "con": {
+        "value": 14,
+        "proficient": 0
+      },
+      "int": {
+        "value": 17,
+        "proficient": 1
+      },
+      "wis": {
+        "value": 14,
+        "proficient": 1
+      },
+      "cha": {
+        "value": 14,
+        "proficient": 0
+      }
+    },
+    "skills": {
+      "med": {
+        "value": 1
+      },
+      "sci": {
+        "value": 1
+      },
+      "ins": {
+        "value": 1
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": 14,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 52,
+        "max": 52,
+        "temp": null,
+        "tempmax": null,
+        "formula": "8d8 + 16"
+      },
+      "movement": {
+        "speeds": {
+          "walk": 30
+        },
+        "units": "ft",
+        "hover": false
+      },
+      "senses": {
+        "ranges": {
+          "darkvision": 60
+        },
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": "wis"
+    },
+    "details": {
+      "biography": {
+        "value": "<p>A Khy'trix'al, or Mender of Paths: the healer and bio-engineer of a confluence. A mender patches wounds with grown tissue and stores its tools in compartments in its carapace.</p><p><strong>CR</strong> 3 (700 XP)</p><p><em>Headcanon/homebrew: this is not an official ME5e stat block. The statistics are original, built from the ME5e CR benchmark table.</em></p>",
+        "public": ""
+      },
+      "alignment": "Lawful Good",
+      "type": {
+        "value": "organic",
+        "subtype": "Amalgamates",
+        "swarm": "",
+        "custom": ""
+      },
+      "cr": 3,
+      "environment": ""
+    },
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [],
+        "custom": ""
+      }
+    },
+    "resources": {
+      "legact": {
+        "value": 0,
+        "max": 0
+      },
+      "legres": {
+        "value": 0,
+        "max": 0
+      },
+      "lair": {
+        "value": false,
+        "initiative": null
+      }
+    },
+    "source": {
+      "custom": "Expanded Bestiary (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "2xG8GFbkrGgAfASn",
+      "name": "Resonance Link",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Allied Amalgamates within 30 feet of this creature share its senses. None of them can be surprised while at least one of them is aware of the danger, and an ally gains advantage on Wisdom (Perception) checks while within 30 feet of another Amalgamate.</p>",
+          "chat": ""
+        },
+        "identifier": "resonance-link",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.2xG8GFbkrGgAfASn"
+    },
+    {
+      "_id": "arrxCoucjtmvakkg",
+      "name": "Panoramic Sight",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Its many tracking eyes give it advantage on Wisdom (Perception) checks that rely on sight, and attack rolls against it never gain advantage from flanking or from the attacker being hidden from it.</p>",
+          "chat": ""
+        },
+        "identifier": "panoramic-sight",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.arrxCoucjtmvakkg"
+    },
+    {
+      "_id": "DjZRdlz6IAiZnA1C",
+      "name": "Chitin Plating (Recharge 5–6)",
+      "type": "feat",
+      "img": "icons/svg/shield.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>When the creature is hit by an attack, it can secrete a layer of chitin to gain +2 AC against that attack, possibly turning a hit into a miss. Until the end of its next turn it also gains 5 temporary hit points.</p>",
+          "chat": ""
+        },
+        "identifier": "chitin-plating",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "kblBIWOMcNw1I59e": {
+            "_id": "kblBIWOMcNw1I59e",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "reaction",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "When the creature is hit by an attack, it can secrete a layer of chitin to gain +2 AC against that attack, possibly turning a hit into a miss. Until the end of its next turn it also gains 5 temporary hit points."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "recharge",
+              "type": "recoverAll",
+              "formula": "5"
+            }
+          ]
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.DjZRdlz6IAiZnA1C"
+    },
+    {
+      "_id": "SUrCA68vVYrIaGiC",
+      "name": "Innate Powercasting",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The mender's innate power ability is Wisdom.</p>",
+          "chat": ""
+        },
+        "identifier": "innate-powercasting",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.SUrCA68vVYrIaGiC"
+    },
+    {
+      "_id": "6JlU9ZYCQ8dcm98O",
+      "name": "Grafting Pulse (Recharge 5–6)",
+      "type": "feat",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The mender touches an ally or a willing creature within 5 feet, which regains 2d8 + 3 hit points and ends one condition affecting it (blinded, deafened, poisoned or stunned).</p>",
+          "chat": ""
+        },
+        "identifier": "grafting-pulse",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "3EidEdsDGHo1eXE7": {
+            "_id": "3EidEdsDGHo1eXE7",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "The mender touches an ally or a willing creature within 5 feet, which regains 2d8 + 3 hit points and ends one condition affecting it (blinded, deafened, poisoned or stunned)."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "recharge",
+              "type": "recoverAll",
+              "formula": "5"
+            }
+          ]
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.6JlU9ZYCQ8dcm98O"
+    },
+    {
+      "_id": "4KsCa4SeKwLQC8Kn",
+      "name": "Spore Cloud (3/Day)",
+      "type": "feat",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The mender releases a 15-foot radius cloud centred on itself. Allies within it regain 1d6 hit points and gain advantage on saving throws against being poisoned until the start of the mender's next turn.</p>",
+          "chat": ""
+        },
+        "identifier": "spore-cloud",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "4bHy1rGmPTDSdU5c": {
+            "_id": "4bHy1rGmPTDSdU5c",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "The mender releases a 15-foot radius cloud centred on itself. Allies within it regain 1d6 hit points and gain advantage on saving throws against being poisoned until the start of the mender's next turn."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "3",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.4KsCa4SeKwLQC8Kn"
+    },
+    {
+      "_id": "Zw0lKNByDTjTMGrI",
+      "name": "Spore Censer",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p><em>Ranged Weapon Attack:</em> Hit: 20 (5d6 + 3) poison damage. On a hit, the target must succeed on a DC 12 Constitution saving throw or be poisoned until the end of its next turn.</p>",
+          "chat": ""
+        },
+        "identifier": "spore-censer",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "quantity": 1,
+        "equipped": true,
+        "proficient": 1,
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 30,
+          "long": 90,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 5,
+            "denomination": 6,
+            "bonus": "@mod",
+            "types": [
+              "poison"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "sSLX1D2F1MKU0Rey": {
+            "_id": "sSLX1D2F1MKU0Rey",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "Hit: 20 (5d6 + 3) poison damage. On a hit, the target must succeed on a DC 12 Constitution saving throw or be poisoned until the end of its next turn."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "dex",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.Zw0lKNByDTjTMGrI"
+    },
+    {
+      "_id": "7IYBNouXJJjlrU5h",
+      "name": "Grafting Needle",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p><em>Melee Weapon Attack:</em> Hit: 10 (3d4 + 3) piercing damage.</p>",
+          "chat": ""
+        },
+        "identifier": "grafting-needle",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "quantity": 1,
+        "equipped": true,
+        "proficient": 1,
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 3,
+            "denomination": 4,
+            "bonus": "@mod",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "BWUdt7CRlNrveRsd": {
+            "_id": "BWUdt7CRlNrveRsd",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "Hit: 10 (3d4 + 3) piercing damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "dex",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.7IYBNouXJJjlrU5h"
+    },
+    {
+      "_id": "F8228epL1N73Gugt",
+      "name": "First Aid",
+      "type": "spell",
+      "img": "modules/me5e-dnd5e/icons/powers/tec.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Inject a friendly, organic creature with nanobots that reduce pain and heal internal injuries. The creature gains hit points\nequal to 1d8 + your powercasting ability modifier.</p>\n<p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the healing increases\nby 2d8 for each slot level above 1st.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Adaptive.</strong> The healed creature gains resistance to the last damage type it suffered. This effect lasts for 1 minute.</li><li><strong>Improved Healing.</strong> Increase the healing die type to d12</li></ul><p><em>Classes: Engineer, Musician, Infiltrator, Sentinel, Tracker, Explorer</em></p>",
+          "chat": ""
+        },
+        "identifier": "first-aid",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "",
+            "contiguous": false,
+            "type": ""
+          }
+        },
+        "range": {
+          "value": "",
+          "units": "touch",
+          "special": ""
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "level": 1,
+        "school": "tec",
+        "materials": {
+          "value": "",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "method": "atwill",
+        "prepared": 1,
+        "properties": [],
+        "activities": {
+          "me5eactivity0000": {
+            "_id": "me5eactivity0000",
+            "sort": 0,
+            "name": "",
+            "img": "",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "type": "damage",
+            "damage": {
+              "critical": {
+                "allow": false,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 8,
+                  "bonus": "@mod",
+                  "types": [],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "whole",
+                    "number": 2,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "ability": "wis"
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "powerType": "tech",
+          "classes": [
+            "engineer",
+            "musician",
+            "infiltrator",
+            "sentinel",
+            "tracker",
+            "explorer"
+          ],
+          "primes": null,
+          "detonates": false,
+          "tags": [
+            "heal"
+          ],
+          "author": null
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.F8228epL1N73Gugt"
+    },
+    {
+      "_id": "7vOZ33dRVYF5g7ag",
+      "name": "Guidance",
+      "type": "spell",
+      "img": "modules/me5e-dnd5e/icons/powers/tec.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Tap into the VI of a willing creature. Once within the next 10 minutes, the target can roll a d6 and add the number\nrolled to one ability check, saving throw, or attack roll of its choice. It can roll the die before or after making the roll.</p>\n<p>You may only have guidance active on a single target.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Multi-Tap.</strong> Guidance can be active on up to 3 different targets.</li><li><strong>Improved Tap.</strong> Increase the die type to d10</li></ul><p><em>Classes: Engineer, Musician, Infiltrator, Sentinel, Explorer</em></p>",
+          "chat": ""
+        },
+        "identifier": "guidance",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "",
+            "contiguous": false,
+            "type": ""
+          }
+        },
+        "range": {
+          "value": "90",
+          "units": "ft",
+          "special": ""
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "level": 1,
+        "school": "tec",
+        "materials": {
+          "value": "",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "method": "atwill",
+        "prepared": 1,
+        "properties": [],
+        "activities": {
+          "me5eactivity0000": {
+            "_id": "me5eactivity0000",
+            "sort": 0,
+            "name": "",
+            "img": "",
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "minute",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "type": "utility",
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        },
+        "ability": "wis"
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "powerType": "tech",
+          "classes": [
+            "engineer",
+            "musician",
+            "infiltrator",
+            "sentinel",
+            "explorer"
+          ],
+          "primes": null,
+          "detonates": false,
+          "tags": [
+            "buff"
+          ],
+          "author": null
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.7vOZ33dRVYF5g7ag"
+    },
+    {
+      "_id": "2ddnwarvXWbDmYN4",
+      "name": "Stimulant Pack",
+      "type": "spell",
+      "img": "modules/me5e-dnd5e/icons/powers/cmb.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Inject yourself with a stimulant pack. For the next minute, whenever you make an attack roll or saving throw,\nyou can roll a d4 and add the number rolled to the attack roll or saving throw.</p>\n<p>You must finish a long rest before you can use this feature again.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Friendly.</strong> You can inject a willing creature within melee range with the stimulant pack.</li><li><strong>High Tolerance.</strong> You can use stimulant pack twice per long rest.</li></ul><p><em>Classes: Infiltrator, Soldier, Vanguard, Explorer</em></p>",
+          "chat": ""
+        },
+        "identifier": "stimulant-pack",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "",
+            "contiguous": false,
+            "type": ""
+          }
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": ""
+        },
+        "uses": {
+          "max": "3",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "level": 0,
+        "school": "cmb",
+        "materials": {
+          "value": "",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "method": "innate",
+        "prepared": 1,
+        "properties": [],
+        "activities": {
+          "me5eactivity0000": {
+            "_id": "me5eactivity0000",
+            "sort": 0,
+            "name": "",
+            "img": "",
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": false
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "minute",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "type": "utility",
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        },
+        "ability": "wis"
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "powerType": "combat",
+          "classes": [
+            "infiltrator",
+            "soldier",
+            "vanguard",
+            "explorer"
+          ],
+          "primes": null,
+          "detonates": false,
+          "tags": [
+            "buff"
+          ],
+          "author": null
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZL1MceNE9fXuRUUM.2ddnwarvXWbDmYN4"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 15,
+        "regen": 10,
+        "value": 15
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Khy'trix'al Mender",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.shields"
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!ZL1MceNE9fXuRUUM"
+}

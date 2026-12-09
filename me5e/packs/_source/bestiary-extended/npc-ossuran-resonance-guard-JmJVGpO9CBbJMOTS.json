@@ -1,0 +1,675 @@
+{
+  "_id": "JmJVGpO9CBbJMOTS",
+  "name": "Ossuran Resonance Guard",
+  "type": "npc",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "YvO91ZHUKAQ4dEjS",
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 16,
+        "proficient": 0
+      },
+      "dex": {
+        "value": 16,
+        "proficient": 0
+      },
+      "con": {
+        "value": 18,
+        "proficient": 0
+      },
+      "int": {
+        "value": 12,
+        "proficient": 0
+      },
+      "wis": {
+        "value": 14,
+        "proficient": 0
+      },
+      "cha": {
+        "value": 10,
+        "proficient": 0
+      }
+    },
+    "skills": {
+      "prc": {
+        "value": 1
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": 15,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 59,
+        "max": 59,
+        "temp": null,
+        "tempmax": null,
+        "formula": "7d8 + 28"
+      },
+      "movement": {
+        "speeds": {
+          "walk": 25
+        },
+        "units": "ft",
+        "hover": false
+      },
+      "senses": {
+        "ranges": {
+          "darkvision": 60,
+          "tremorsense": 30
+        },
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": ""
+    },
+    "details": {
+      "biography": {
+        "value": "<p>A hall warden of the resonance-halls, slow-moving and ringing like a bell when struck. Guards hold a position well past the point where it makes sense, because they gave their tone to it.</p><p><strong>CR</strong> 3 (700 XP)</p><p><em>Headcanon/homebrew: this is not an official ME5e stat block. The statistics are original, built from the ME5e CR benchmark table.</em></p>",
+        "public": ""
+      },
+      "alignment": "Lawful Neutral",
+      "type": {
+        "value": "organic",
+        "subtype": "Ossurans",
+        "swarm": "",
+        "custom": ""
+      },
+      "cr": 3,
+      "environment": ""
+    },
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [
+          "piercing",
+          "slashing"
+        ],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [],
+        "custom": ""
+      }
+    },
+    "resources": {
+      "legact": {
+        "value": 0,
+        "max": 0
+      },
+      "legres": {
+        "value": 0,
+        "max": 0
+      },
+      "lair": {
+        "value": false,
+        "initiative": null
+      }
+    },
+    "source": {
+      "custom": "Expanded Bestiary (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "5NVLaFhQQTtX7f2E",
+      "name": "Crystalline Hide",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The guard has resistance to piercing and slashing damage from non-magical sources and from weapons without the Bypass Shields property. A thunder damage hit makes it ring: the next attack roll it makes before the end of its next turn deals an extra 1d4 thunder damage.</p>",
+          "chat": ""
+        },
+        "identifier": "crystalline-hide",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!JmJVGpO9CBbJMOTS.5NVLaFhQQTtX7f2E"
+    },
+    {
+      "_id": "D03HtI6hKZpN9ORX",
+      "name": "Multiattack",
+      "type": "feat",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The Ossuran guard makes two attacks, using Tuning-Fork Carbine or Sliver Caster.</p>",
+          "chat": ""
+        },
+        "identifier": "multiattack",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "pj2oi2BGNooKB9Fb": {
+            "_id": "pj2oi2BGNooKB9Fb",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "The Ossuran guard makes two attacks, using Tuning-Fork Carbine or Sliver Caster."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!JmJVGpO9CBbJMOTS.D03HtI6hKZpN9ORX"
+    },
+    {
+      "_id": "h3KvpiUuuXv0mUVq",
+      "name": "Tuning-Fork Carbine",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p><em>Ranged Weapon Attack:</em> Hit: 12 (2d8 + 3) thunder damage. Resonance Build: each consecutive hit on the same target this turn adds +1 damage (to a maximum of +3).</p>",
+          "chat": ""
+        },
+        "identifier": "tuning-fork-carbine",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "quantity": 1,
+        "equipped": true,
+        "proficient": 1,
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 60,
+          "long": 180,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 8,
+            "bonus": "@mod",
+            "types": [
+              "thunder"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "22ILb9Mlr8sUbjhn": {
+            "_id": "22ILb9Mlr8sUbjhn",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "Hit: 12 (2d8 + 3) thunder damage. Resonance Build: each consecutive hit on the same target this turn adds +1 damage (to a maximum of +3)."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "str",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!JmJVGpO9CBbJMOTS.h3KvpiUuuXv0mUVq"
+    },
+    {
+      "_id": "dJ616lezclt7AP93",
+      "name": "Sliver Caster",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p><em>Ranged Weapon Attack:</em> Hit: 10 (2d6 + 3) piercing damage. On a critical hit, the target takes an extra 1d6 piercing damage.</p>",
+          "chat": ""
+        },
+        "identifier": "sliver-caster",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "quantity": 1,
+        "equipped": true,
+        "proficient": 1,
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 15,
+          "long": 45,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 6,
+            "bonus": "@mod",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "4ZHN1k0NcJ0QuRGu": {
+            "_id": "4ZHN1k0NcJ0QuRGu",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "Hit: 10 (2d6 + 3) piercing damage. On a critical hit, the target takes an extra 1d6 piercing damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "dex",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!JmJVGpO9CBbJMOTS.dJ616lezclt7AP93"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 15,
+        "regen": 5,
+        "value": 15
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Ossuran Resonance Guard",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.shields"
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!JmJVGpO9CBbJMOTS"
+}

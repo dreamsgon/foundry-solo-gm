@@ -1,0 +1,46 @@
+{
+  "_id": "XeEMcPofvqIiSMpt",
+  "name": "Unstable Power",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>At 10th level, the energies within you are becoming harder and harder to contain as your power grows. Whenever you take\ndamage or fail a saving throw while your barrier is active, you may choose to roll on the Biotic Wrath table and\nimmediately produce the new effect, this will replace your current Biotic Wrath effect.</p>",
+      "chat": ""
+    },
+    "identifier": "unstable-power",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Ravager 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!XeEMcPofvqIiSMpt"
+}

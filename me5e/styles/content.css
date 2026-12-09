@@ -1,0 +1,184 @@
+/* ==========================================================================
+   Tab content: section boxes, skills, background pills, trait pills,
+   item lists (inventory, features, powers, effects), biography.
+   ========================================================================== */
+
+/* Section titles: small caps with a rule, like the mock's "WEAPONS ─────" */
+.dnd5e2.me5e-sheet :is(filigree-box, .pills-group, .favorites, .biography) > h3,
+.dnd5e2.me5e-sheet .tab > section > h3 {
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--me5e-primary-bright);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet :is(filigree-box, .pills-group) h3 :is(i, dnd5e-icon) { color: var(--me5e-secondary); --icon-fill: var(--me5e-secondary); }
+
+/* Skills & saves */
+.dnd5e2.me5e-sheet :is(.skills, .tools, .saves) li {
+  border-block-end: 1px solid color-mix(in srgb, var(--me5e-line) 60%, transparent);
+}
+.dnd5e2.me5e-sheet :is(.skills, .tools, .saves) li:hover {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 16%, transparent), transparent);
+}
+.dnd5e2.me5e-sheet :is(.skills, .tools) li .ability { color: var(--me5e-primary); letter-spacing: .08em; }
+.dnd5e2.me5e-sheet :is(.skills, .tools, .saves) li .name { color: var(--me5e-text); font-family: var(--me5e-font); }
+.dnd5e2.me5e-sheet :is(.skills, .tools, .saves) li .bonus { color: var(--me5e-text); font-weight: bold; font-family: var(--me5e-font); }
+.dnd5e2.me5e-sheet :is(.skills, .tools) li .passive { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet proficiency-cycle {
+  --proficiency-color: var(--me5e-accent-green);
+  color: var(--me5e-accent-green);
+}
+
+/* Background / species / type pills */
+.dnd5e2.me5e-sheet .pill-lg {
+  --me5e-frame-accent: var(--me5e-primary);
+  --me5e-frame-accent-w: 3px;
+  --me5e-frame-fill: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 14%, var(--me5e-bg-1)), var(--me5e-bg-0));
+}
+.dnd5e2.me5e-sheet .pill-lg:hover { --me5e-frame-line: var(--me5e-primary); }
+.dnd5e2.me5e-sheet .pill-lg .title { color: var(--me5e-text); font-family: var(--me5e-font); font-size: 14px; letter-spacing: .04em; }
+.dnd5e2.me5e-sheet .pill-lg .subtitle { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet .pill-lg .gold-icon { border-color: var(--me5e-line); border-radius: 0; background-color: rgb(0 0 0 / 35%); }
+.dnd5e2.me5e-sheet .pill-lg.empty { --me5e-frame-fill: rgb(0 0 0 / 30%); color: var(--me5e-muted); }
+
+/* Trait pills */
+.dnd5e2.me5e-sheet .pills-group h3 { color: var(--me5e-primary-bright); letter-spacing: .1em; }
+.dnd5e2.me5e-sheet .pill {
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background: rgb(0 0 0 / 30%);
+  color: var(--me5e-text);
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+  padding-inline: 10px;
+  font-family: var(--me5e-font);
+  letter-spacing: .06em;
+}
+.dnd5e2.me5e-sheet .pill.green { border-color: color-mix(in srgb, var(--me5e-accent-green) 50%, transparent); color: var(--me5e-accent-green-bright); }
+.dnd5e2.me5e-sheet .pill.maroon { border-color: color-mix(in srgb, var(--me5e-danger) 60%, transparent); color: #ff9c92; }
+.dnd5e2.me5e-sheet .pill .separator { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet .pill .value { color: var(--me5e-secondary-bright); }
+
+/* ---------- Item lists ---------- */
+.dnd5e2.me5e-sheet .items-section.card {
+  --me5e-frame-accent: var(--me5e-primary);
+  --me5e-frame-accent-w: 3px;
+}
+.dnd5e2.me5e-sheet .items-section .items-header {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 22%, transparent), transparent 70%);
+  border-block-end: 1px solid var(--me5e-line);
+  border-radius: 0;
+}
+.dnd5e2.me5e-sheet .items-section .items-header h3 {
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--me5e-primary-bright);
+}
+.dnd5e2.me5e-sheet .items-section .items-header .item-header {
+  font-family: var(--me5e-font);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet .item-list .item { border-block-start: 1px solid color-mix(in srgb, var(--me5e-line) 60%, transparent); }
+.dnd5e2.me5e-sheet .item-list .item:hover > .item-row,
+.dnd5e2.me5e-sheet .item-list .item .item-row:hover {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 16%, transparent), transparent);
+}
+.dnd5e2.me5e-sheet .item-list .item .item-name .title {
+  font-family: var(--me5e-font);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: .03em;
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet .item-list .item .item-name .subtitle { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet .item-list .item .item-image,
+.dnd5e2.me5e-sheet .gold-icon {
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background-color: rgb(0 0 0 / 35%);
+}
+.dnd5e2.me5e-sheet .item-list .item [data-column-id] { color: var(--me5e-text); font-family: var(--me5e-font); }
+.dnd5e2.me5e-sheet .item-list .item .item-detail.empty,
+.dnd5e2.me5e-sheet .item-list .item .empty { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet .item-list .item .item-controls :is(button, a) { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet .item-list .item .item-controls :is(button, a):hover { color: var(--me5e-primary-bright); text-shadow: var(--me5e-glow); }
+.dnd5e2.me5e-sheet .item-list .item .item-controls .active { color: var(--me5e-accent-green); }
+.dnd5e2.me5e-sheet .item-list .item .item-uses input { color: var(--me5e-secondary-bright); font-weight: bold; }
+.dnd5e2.me5e-sheet .item-list .item .item-description .wrapper {
+  border-block-start: 1px dashed var(--me5e-line);
+  background: rgb(0 0 0 / 25%);
+}
+.dnd5e2.me5e-sheet .item-list .activities .activity { border-color: var(--me5e-line); }
+/* Equipped weapons and armor get an orange edge */
+.dnd5e2.me5e-sheet .item-list .item[data-equipped="true"] > .item-row,
+.dnd5e2.me5e-sheet .item-list .item:has(.item-control[data-action="equip"].active) > .item-row {
+  box-shadow: inset 2px 0 0 var(--me5e-secondary);
+}
+
+/* Section headers that are buttons (powers, features) */
+.dnd5e2.me5e-sheet .items-section .items-header .item-header button { color: var(--me5e-muted); }
+
+/* Spell / power slot pips */
+.dnd5e2.me5e-sheet .tab[data-tab=spells] .pips .pip { --pip-size: 12px; }
+.dnd5e2.me5e-sheet .tab[data-tab=spells] .spellcasting.card,
+.dnd5e2.me5e-sheet .spellcasting.card {
+  --me5e-frame-accent: var(--me5e-secondary);
+  --me5e-frame-accent-w: 3px;
+  --me5e-frame-fill: linear-gradient(180deg, color-mix(in srgb, var(--me5e-secondary) 8%, var(--me5e-bg-1)), var(--me5e-bg-0));
+}
+.dnd5e2.me5e-sheet .spellcasting.card .header { background: none; border-block-end: 1px solid var(--me5e-line); }
+.dnd5e2.me5e-sheet .spellcasting.card .header h3 { color: var(--me5e-secondary-bright); font-family: var(--me5e-font); letter-spacing: .12em; text-transform: uppercase; }
+.dnd5e2.me5e-sheet .spellcasting.card .info .label { color: var(--me5e-muted); letter-spacing: .08em; }
+.dnd5e2.me5e-sheet .spellcasting.card .info .value { color: var(--me5e-text); font-family: var(--me5e-font); }
+
+/* Search / filter bar */
+.dnd5e2.me5e-sheet item-list-controls search,
+.dnd5e2.me5e-sheet item-list-controls .search {
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background: rgb(0 0 0 / 30%);
+}
+.dnd5e2.me5e-sheet item-list-controls :is(button, .filter-control) { color: var(--me5e-muted); border-radius: 0; }
+.dnd5e2.me5e-sheet item-list-controls :is(button, .filter-control):is(:hover, .active, [aria-pressed=true]) { color: var(--me5e-secondary); }
+
+/* Effects tab */
+.dnd5e2.me5e-sheet .effects-list .effect .name-stacked .title { color: var(--me5e-text); font-family: var(--me5e-font); }
+
+/* Biography */
+.dnd5e2.me5e-sheet .tab[data-tab=biography] :is(.characteristics, .left) .card,
+.dnd5e2.me5e-sheet .tab[data-tab=biography] .card {
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background: var(--me5e-bg-1);
+}
+.dnd5e2.me5e-sheet .tab[data-tab=biography] .editor,
+.dnd5e2.me5e-sheet .tab[data-tab=biography] prose-mirror {
+  background: rgb(0 0 0 / 25%);
+  border: 1px solid var(--me5e-line);
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet .tab[data-tab=biography] :is(label, .label) { color: var(--me5e-primary-bright); letter-spacing: .1em; text-transform: uppercase; font-size: 11px; }
+
+/* Scrollbars */
+.dnd5e2.me5e-sheet * { scrollbar-color: color-mix(in srgb, var(--me5e-primary) 60%, transparent) transparent; }
+
+/* Generic dnd5e cards, buttons and selects inside the sheet */
+.dnd5e2.me5e-sheet .card { border-radius: 0; border-color: var(--me5e-line); }
+.dnd5e2.me5e-sheet .gold-button {
+  border-radius: 0;
+  border: 1px solid var(--me5e-primary);
+  background: color-mix(in srgb, var(--me5e-primary) 14%, transparent);
+  color: var(--me5e-primary-bright);
+  box-shadow: none;
+}
+.dnd5e2.me5e-sheet .gold-button:hover { background: color-mix(in srgb, var(--me5e-primary) 30%, transparent); box-shadow: var(--me5e-glow); }
+.dnd5e2.me5e-sheet .config-button { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet .config-button:hover { color: var(--me5e-secondary); text-shadow: none; }
+.dnd5e2.me5e-sheet .rollable:hover { text-shadow: 0 0 8px var(--me5e-secondary); }

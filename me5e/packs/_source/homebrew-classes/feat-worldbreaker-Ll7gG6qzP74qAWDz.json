@@ -1,0 +1,46 @@
+{
+  "_id": "Ll7gG6qzP74qAWDz",
+  "name": "Worldbreaker",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, when you use a power slot to fuel a Power Slam, instead of disappearing when you strike someone, the\npower remains on your hammer until the end of your next turn. You can use the same power without spending a power slot\nagain next turn, after which the power is finally discharged.</p>",
+      "chat": ""
+    },
+    "identifier": "worldbreaker",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Warlord 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Ll7gG6qzP74qAWDz"
+}

@@ -1,0 +1,346 @@
+{
+  "_id": "1D7Ze4aZCzaQFen8",
+  "name": "Extranet News, 2185",
+  "folder": null,
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!1D7Ze4aZCzaQFen8",
+  "pages": [
+    {
+      "_id": "5SGr62JDpbQoOGaE",
+      "name": "Using the News",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>These are the stories running on galactic news feeds in 2185, the year of the Collector abductions. Read a headline at the start of a session, let NPCs argue about them in a bar, or turn one into a job. Each entry ends with a hook. Summaries are written for this module from the in-game Cerberus Daily News; details are adapted for play.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.5SGr62JDpbQoOGaE"
+    },
+    {
+      "_id": "FqvCieYljVaZWwAT",
+      "name": "The Garvug Occupation",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>After a failed coup on the colony of Garvug, three corporations moved in with private armies: Sonax Industries leads the occupation, Binary Helix handles logistics and environmental work, and Guanghui Solutions supplies gunships. Krogan and vorcha guerrillas fight back with ambushes and car bombs. Sonax is accused of using chemical weapons, and its stock price swings with every report.</p><p><strong>Hook:</strong> Binary Helix quietly pulls out and wants its research data recovered from a Sonax-held lab before anyone notices. The guerrillas want the same data for very different reasons.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.FqvCieYljVaZWwAT"
+    },
+    {
+      "_id": "MG3WD5muGOu14nI0",
+      "name": "The War on Taetrus",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Turian separatists on the colony of Taetrus started an insurgency after a terrible bombing in the city of Vallum. The Hierarchy answered with a hard campaign in the Diluvian Wildlands, including the thermobaric bombing of a separatist fortress the separatists said held hostages. A separatist group spreads propaganda videos that carry computer viruses.</p><p><strong>Hook:</strong> a turian squad wants an outside team to find out whether hostages really were inside the fortress before it was bombed. Someone in the Hierarchy wants the answer buried.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.MG3WD5muGOu14nI0"
+    },
+    {
+      "_id": "kXamDpcoYTn0qeo2",
+      "name": "Gang War on Omega",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Blue Suns, Eclipse and the Blood Pack are fighting over Omega's docks and markets. Bombings have killed hundreds, a passenger liner was forced to dock in the middle of it, and the station's ruler lets the fighting continue only as long as it suits her.</p><p><strong>Hook:</strong> each gang hires the party for a \"simple\" delivery on the same night. Only one of them can be paid.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.kXamDpcoYTn0qeo2"
+    },
+    {
+      "_id": "ExjybX02QiUz8j0x",
+      "name": "Medicine and Science",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul><li><strong>Reversal:</strong> a new gut treatment lets dextro and levo species eat each other's food. Diners and smugglers both love it.</li><li><strong>The Eupulmos device:</strong> a breathing treatment for turians sick from Vallum's bomb dust, now tangled in a patent fight after its volus inventor was murdered.</li><li><strong>Vorcha life extension:</strong> a controversial gene therapy funded by a Blood Pack commander. Nobody wants vorcha who live longer, except the vorcha.</li><li><strong>The Antilin ghost ship:</strong> a derelict run by an AI that holds a simulated alien civilization. The Council classified everything.</li><li><strong>Life on Europa:</strong> microbes found under the ice of Jupiter's moon, and a legal fight over who owns them.</li><li><strong>The Susskind supercollider:</strong> a giant particle accelerator, years behind schedule.</li></ul><p><strong>Hook:</strong> a salarian \"museum\" of exo-archeology turns out to be an intelligence front, and it has just lost a shipment.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.ExjybX02QiUz8j0x"
+    },
+    {
+      "_id": "SM88A51JklGvq4sm",
+      "name": "Crime and Terror",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul><li><strong>The Strata Pact:</strong> anti-technology terrorists hiding on the world of Kopanis. A grieving father has put a bounty of five million credits on the people who killed his son there.</li><li><strong>The identity thief of Nos Astra:</strong> a turian impostor lived as a company executive on Illium for months.</li><li><strong>Stolen military data:</strong> classified turian files turn up on a salvaged memory chip sold at a scrapyard.</li></ul><p><strong>Hook:</strong> the party buys a cheap chip in a salvage lot. Within an hour, three different groups want it back.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.SM88A51JklGvq4sm"
+    },
+    {
+      "_id": "7LRUxVJ8uY83M1ZC",
+      "name": "Disasters and Relief",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A comet struck the hanar colony of Belan. Refugee camps are still full, relief money is short and the turian aid fleet was pulled away for the Taetrus war. A huge lottery winner donated part of the jackpot to the camps.</p><p><strong>Hook:</strong> a relief convoy carrying medi-gel to Belan keeps getting raided by someone who knows its schedule.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.7LRUxVJ8uY83M1ZC"
+    },
+    {
+      "_id": "Dcr1Zx5u9I6QV2c6",
+      "name": "Entertainment",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul><li><strong>Nekyia Corridor:</strong> a record-breaking simulstim horror experience. Some fans claim it gives them nightmares for weeks.</li><li><strong>Blasto:</strong> action vids about a hanar Spectre who solves problems with many guns. Beloved across the galaxy, embarrassing to some hanar.</li><li><strong>The Lower Wards:</strong> a weekly drama about life on the Citadel.</li><li><strong>Illium Fashion Week:</strong> where the rich go to be seen, and where scandals are made.</li><li><strong>Lucky-88:</strong> a lottery with jackpots in the billions.</li></ul><p><strong>Hook:</strong> a vid star needs bodyguards for a premiere, and the threats are real.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.Dcr1Zx5u9I6QV2c6"
+    },
+    {
+      "_id": "M07FbD4K1lEH9uao",
+      "name": "Culture and Curiosities",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul><li><strong>Living History:</strong> a lecture tour where an asari matriarch and a krogan warlord debate the Krogan Rebellions. It keeps ending in shouting.</li><li><strong>Nyahir:</strong> a hanar holiday honoring the Protheans.</li><li><strong>A memorial on Eden Prime:</strong> the colony has been declared a culturally significant site after the geth attack.</li><li><strong>A sea monster:</strong> fishermen on a colony ocean world landed a predator over thirty meters long.</li></ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1D7Ze4aZCzaQFen8.M07FbD4K1lEH9uao"
+    }
+  ]
+}

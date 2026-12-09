@@ -1,0 +1,57 @@
+{
+  "_id": "Vrhx1IqMCWlF93CX",
+  "name": "Genophage Cure Data",
+  "type": "loot",
+  "img": "systems/dnd5e/icons/svg/items/renown.svg",
+  "folder": "1tLpfNkPTlzVAY9l",
+  "system": {
+    "description": {
+      "value": "<p>Research notes for curing the genophage. Every krogan clan, the salarian STG and Cerberus would kill for it. Price: whatever you dare ask.</p><p><em>Lore: Maelon's research and Mordin's cure (Mass Effect 2 and 3), and the STG genophage story in the Foundation comics.</em></p>",
+      "chat": ""
+    },
+    "identifier": "genophage-cure-data",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "treasure",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: Maelon's research and Mordin's cure (Mass Effect 2 and 3), and the STG genophage story in the Foundation comics."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Vrhx1IqMCWlF93CX"
+}

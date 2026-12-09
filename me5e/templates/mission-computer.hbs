@@ -1,0 +1,140 @@
+<div class="mc-root{{#if isMenu}} is-menu{{else}} is-page{{/if}} {{layoutClass}}" style="{{rootStyle}}" tabindex="-1" role="dialog" aria-label="{{title}}">
+  <div class="mc-bg" aria-hidden="true">
+    {{#if hasBackground}}<div class="mc-bg-image"></div>{{/if}}
+    <div class="mc-glow mc-glow-a"></div>
+    <div class="mc-glow mc-glow-b"></div>
+    <div class="mc-glow mc-glow-c"></div>
+    <div class="mc-grid"></div>
+  </div>
+
+  <div class="mc-stage">
+    <svg class="mc-rings" viewBox="0 0 1600 900" aria-hidden="true">
+      <defs>
+        <radialGradient id="mc-hub" cx="50%" cy="45%" r="60%">
+          <stop offset="0" style="stop-color: color-mix(in srgb, var(--mc-panel), black 55%)"/>
+          <stop offset=".75" style="stop-color: color-mix(in srgb, var(--mc-panel), black 78%)"/>
+          <stop offset="1" style="stop-color: color-mix(in srgb, var(--mc-panel), black 85%)"/>
+        </radialGradient>
+        <linearGradient id="mc-grad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#5a9fd6" stop-opacity=".42"/>
+          <stop offset="1" stop-color="#235c9c" stop-opacity=".38"/>
+        </linearGradient>
+        <linearGradient id="mc-grad-hot" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#bfe6fb" stop-opacity=".95"/>
+          <stop offset=".5" stop-color="#78bde9" stop-opacity=".92"/>
+          <stop offset="1" stop-color="#3f8fd0" stop-opacity=".92"/>
+        </linearGradient>
+        <linearGradient id="mc-grad-orange" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" style="stop-color: var(--mc-hover-hi)" stop-opacity=".97"/>
+          <stop offset=".5" style="stop-color: var(--mc-hover)" stop-opacity=".95"/>
+          <stop offset="1" style="stop-color: var(--mc-hover-lo)" stop-opacity=".95"/>
+        </linearGradient>
+        <radialGradient id="mc-core" cx="50%" cy="40%" r="60%">
+          <stop offset="0" style="stop-color: color-mix(in srgb, var(--mc-panel), black 82%)"/>
+          <stop offset="1" stop-color="#020812"/>
+        </radialGradient>
+      </defs>
+      <g class="mc-ring mc-ring-slow">
+        <circle cx="800" cy="450" r="372" class="mc-arc mc-arc-faint"/>
+        <circle cx="800" cy="450" r="372" class="mc-arc" stroke-dasharray="300 420 180 1440"/>
+      </g>
+      <g class="mc-ring mc-ring-rev">
+        <circle cx="800" cy="450" r="300" class="mc-arc mc-arc-faint"/>
+        <circle cx="800" cy="450" r="300" class="mc-arc" stroke-dasharray="160 520 260 945"/>
+      </g>
+      <g class="mc-ring mc-ring-mid">
+        <circle cx="800" cy="450" r="236" class="mc-arc mc-arc-thick" stroke-dasharray="120 620 90 653"/>
+      </g>
+    </svg>
+
+    {{#if isMenu}}
+    <header class="mc-header">
+      <h1 class="mc-title">{{title}}</h1>
+      <p class="mc-subtitle"><span class="mc-dot"></span>{{subtitle}}{{#if world}}<span class="mc-sep">//</span>{{world}}{{/if}}</p>
+    </header>
+
+    <nav class="mc-col mc-col-left" aria-label="{{title}}">
+      {{#each left}}
+      <button type="button" class="mc-btn mc-{{side}} mc-i{{index}} mc-b-{{id}}" data-action="press" data-slot="{{id}}"
+              style="--i:{{index}};left:{{x}}px;top:{{y}}px;width:{{w}}px;height:{{h}}px">
+        <svg class="mc-shape" viewBox="{{box}}" preserveAspectRatio="none" aria-hidden="true">
+          <path class="mc-fill" d="{{path}}"/><path class="mc-stroke" d="{{path}}"/>
+        </svg>
+        <span class="mc-label" style="{{padIn}}">{{label}}</span>
+      </button>
+      {{/each}}
+    </nav>
+
+    <nav class="mc-col mc-col-right" aria-label="{{title}}">
+      {{#each right}}
+      <button type="button" class="mc-btn mc-{{side}} mc-i{{index}} mc-b-{{id}}" data-action="press" data-slot="{{id}}"
+              style="--i:{{index}};left:{{x}}px;top:{{y}}px;width:{{w}}px;height:{{h}}px">
+        <svg class="mc-shape" viewBox="{{box}}" preserveAspectRatio="none" aria-hidden="true">
+          <path class="mc-fill" d="{{path}}"/><path class="mc-stroke" d="{{path}}"/>
+        </svg>
+        <span class="mc-label" style="{{padIn}}">{{label}}</span>
+      </button>
+      {{/each}}
+    </nav>
+
+    <svg class="mc-hub" viewBox="0 0 1600 900" aria-hidden="true">
+      <circle cx="800" cy="450" r="104" class="mc-hub-ring"/>
+      <circle cx="800" cy="450" r="96" fill="url(#mc-hub)" class="mc-hub-disc"/>
+      <circle cx="800" cy="450" r="62" class="mc-hub-groove"/>
+      <circle cx="800" cy="450" r="48" fill="url(#mc-core)" class="mc-hub-core"/>
+      <g class="mc-hub-ticks">
+        <path d="M800 365 l-7 -9 h14z"/><path d="M800 535 l-7 9 h14z"/>
+        <path d="M715 450 l-9 -7 v14z"/><path d="M885 450 l9 -7 v14z"/>
+        <path d="M740 390 l-3 -11 l11 3z"/><path d="M860 390 l3 -11 l-11 3z"/>
+        <path d="M740 510 l-3 11 l11 -3z"/><path d="M860 510 l3 11 l-11 -3z"/>
+      </g>
+      <path class="mc-hub-mark" d="M769 478 A44 44 0 0 0 790 492 L793 478 A30 30 0 0 1 779 469 Z"/>
+    </svg>
+
+    <nav class="mc-lower">
+      {{#each lower}}
+      <button type="button" class="mc-btn mc-{{side}} mc-l{{index}} mc-b-{{id}}" data-action="press" data-slot="{{id}}"
+              style="--i:{{index}};left:{{x}}px;top:{{y}}px;width:{{w}}px;height:{{h}}px">
+        <svg class="mc-shape" viewBox="{{box}}" preserveAspectRatio="none" aria-hidden="true">
+          <path class="mc-fill" d="{{path}}"/><path class="mc-stroke" d="{{path}}"/>
+        </svg>
+        <span class="mc-label" style="{{padIn}}">{{label}}</span>
+      </button>
+      {{/each}}
+    </nav>
+
+    <div class="mc-hint" role="status">
+      <svg class="mc-shape" viewBox="360 790 880 80" preserveAspectRatio="none" aria-hidden="true">
+        <path class="mc-fill" d="M400 792 L1200 792 L1238 868 L362 868 Z"/>
+        <path class="mc-stroke" d="M400 792 L1200 792 L1238 868 L362 868 Z"/>
+      </svg>
+      <span class="mc-tip-text">{{tip}}</span>
+    </div>
+
+    {{else}}
+    <header class="mc-page-head">
+      <h1 class="mc-page-title">{{pageTitle}}</h1>
+      {{#if pageSub}}<p class="mc-page-sub">{{pageSub}}</p>{{/if}}
+    </header>
+    {{#if isCharacter}}{{> "modules/me5e-dnd5e/templates/mc/character.hbs" character}}{{/if}}
+    {{#if isShip}}{{> "modules/me5e-dnd5e/templates/mc/ship.hbs" ship}}{{/if}}
+    {{#if isGalaxy}}{{> "modules/me5e-dnd5e/templates/mc/galaxy.hbs" galaxy}}{{/if}}
+    {{/if}}
+
+    {{#if isGM}}
+    {{#if isMenu}}
+    <button type="button" class="mc-action mc-customize" data-action="customize" data-tab="look" data-tooltip="{{localize "ME5E.MC.Config.Title"}}" aria-label="{{localize "ME5E.MC.Config.Title"}}"><i class="fa-solid fa-sliders"></i></button>
+    {{else if customizeTab}}
+    <button type="button" class="mc-action mc-customize" data-action="customize" data-tab="{{customizeTab}}"><i class="fa-solid fa-sliders"></i> {{localize "ME5E.MC.Customize"}}</button>
+    {{/if}}
+    {{/if}}
+
+    <button type="button" class="mc-btn mc-back" data-action="back" aria-label="{{back.label}}" data-tooltip="{{back.label}}"
+            style="left:{{back.x}}px;top:{{back.y}}px;width:{{back.w}}px;height:{{back.h}}px">
+      <svg class="mc-shape" viewBox="{{back.box}}" preserveAspectRatio="none" aria-hidden="true">
+        <path class="mc-fill" d="{{back.path}}"/><path class="mc-stroke" d="{{back.path}}"/>
+      </svg>
+      <svg class="mc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="{{back.icon}}"/></svg>
+    </button>
+  </div>
+</div>

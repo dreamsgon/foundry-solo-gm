@@ -1,0 +1,514 @@
+{
+  "_id": "c0hxheSkMWzSNHyR",
+  "name": "M29 Grizzly",
+  "type": "vehicle",
+  "img": "systems/dnd5e/icons/svg/actors/vehicle.svg",
+  "folder": "evge4TgrNFR9T9IZ",
+  "system": {
+    "attributes": {
+      "ac": {
+        "flat": 25,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 350,
+        "max": 350,
+        "temp": 0,
+        "tempmax": 0,
+        "dt": null
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true
+      },
+      "capacity": {
+        "cargo": {
+          "value": 3,
+          "units": "tn"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": null,
+        "denomination": "cr"
+      },
+      "movement": {
+        "speeds": {
+          "walk": 20
+        },
+        "units": "ft",
+        "hover": false
+      },
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {
+          "land": "12"
+        },
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "max": 2,
+      "value": []
+    },
+    "passengers": {
+      "max": 4,
+      "value": []
+    },
+    "details": {
+      "type": "land",
+      "biography": {
+        "value": "<p>The M29 &quot;Grizzly&quot; Infantry Fighting Vehicle (IFV) was the standard &quot;battle taxi&quot; of Systems Alliance Marines for nearly thirty years.</p><h3>Statistics</h3><ul><li><strong>Armor Class:</strong> 25</li><li><strong>Hit Points:</strong> 350</li><li><strong>Shield Points:</strong> None</li><li><strong>Speed:</strong> 2</li><li><strong>Range:</strong> 350 km</li><li><strong>Crew:</strong> 2 minimum, 6 maximum</li><li><strong>Cargo:</strong> 3</li><li><strong>Challenge:</strong> 14</li><li><strong>Cost:</strong> Military issue</li></ul><h3>Systems</h3><ul><li>Helm / Drive / SSC (1 crew)</li><li>Weapons (1 crew)</li></ul><h3>Weapons</h3><ul><li><strong>Main Cannon</strong>: 70 (2d6 × 10) thunder damage.</li></ul>",
+        "public": ""
+      }
+    },
+    "traits": {
+      "size": "huge",
+      "dimensions": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "uaiOY9Fir7qZvqqG",
+      "name": "Helm / Drive / SSC Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-0",
+        "description": {
+          "value": "<p>Handles the ship's Helm, Drive, SSC systems. Staffed by 1 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 1,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Helm",
+              "Drive",
+              "SSC"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!c0hxheSkMWzSNHyR.uaiOY9Fir7qZvqqG"
+    },
+    {
+      "_id": "6Y3wpRGVusQFIuvr",
+      "name": "Weapons Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-1",
+        "description": {
+          "value": "<p>Handles the ship's Weapons system. Staffed by 1 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 1,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Weapons"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!c0hxheSkMWzSNHyR.6Y3wpRGVusQFIuvr"
+    },
+    {
+      "_id": "d4oW7zlgwqfcMtVe",
+      "name": "Main Cannon",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "main-cannon",
+        "description": {
+          "value": "<p>70 (2d6 × 10) thunder damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 600,
+          "long": 2400,
+          "reach": null,
+          "units": "ft"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "thunder"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(2d6) * 10"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "gYEkfgaCOgAzjnJ7": {
+            "_id": "gYEkfgaCOgAzjnJ7",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "70 (2d6 × 10) thunder damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!c0hxheSkMWzSNHyR.d4oW7zlgwqfcMtVe"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 0,
+        "regen": 0,
+        "value": 0
+      },
+      "vehicle": {
+        "class": "huge",
+        "kind": "transport",
+        "speed": 2,
+        "range": {
+          "distance": 350,
+          "units": "km"
+        },
+        "challenge": "14",
+        "crewMaxText": "6",
+        "cargoText": "3"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "M29 Grizzly",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 3,
+    "height": 3,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/vehicle.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!c0hxheSkMWzSNHyR"
+}

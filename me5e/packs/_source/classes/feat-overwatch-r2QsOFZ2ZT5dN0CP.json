@@ -1,0 +1,46 @@
+{
+  "_id": "r2QsOFZ2ZT5dN0CP",
+  "name": "Overwatch",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 13th level, you've become attuned to monitoring the movements of the battlefield, taking advantage of\nwhen enemies break cover.</p>\n<p>At the end of each of your turns, you may ready the following action. Choose up to 5 creatures you can see that are behind\nhalf or three-quarter cover. Until the start of your next turn, if any of those creatures move into an area providing\nno cover, you may use your reaction to make a ranged weapon attack targeting that creature. This attack can benefit from\nyour Sneak Attack even if you have already used it this turn, but you can't use your Sneak Attack against the same target\nmore than once in a turn.</p>",
+      "chat": ""
+    },
+    "identifier": "overwatch",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Sniper 13",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 13
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 13000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!r2QsOFZ2ZT5dN0CP"
+}

@@ -1,0 +1,120 @@
+{
+  "_id": "QuaZ3Ggearkm4pMk",
+  "name": "Path of War",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "ywVvTaT6LiwVzZzx",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>You are an expert in armed combat and the use of machines of war. Your Path is rife with violence, but not without\nits own beauties and discoveries.</p>",
+      "chat": ""
+    },
+    "identifier": "path-of-war",
+    "classIdentifier": "explorer",
+    "advancement": {
+      "ZwclQcbXoRHBFsDg": {
+        "_id": "ZwclQcbXoRHBFsDg",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.6dNIzAGJd9kUFDhl",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "VwK1MrXOZ2HueCil": {
+        "_id": "VwK1MrXOZ2HueCil",
+        "type": "ItemGrant",
+        "level": 5,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.IqQIV7NAaT6M5FTh",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "SAtxREWWwy6WIbld": {
+        "_id": "SAtxREWWwy6WIbld",
+        "type": "ItemGrant",
+        "level": 9,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.gTdM82Os6crpglin",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "7qCPmTxSb88P4eWC": {
+        "_id": "7qCPmTxSb88P4eWC",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.6td1nPcwKJwXDHWG",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!QuaZ3Ggearkm4pMk"
+}

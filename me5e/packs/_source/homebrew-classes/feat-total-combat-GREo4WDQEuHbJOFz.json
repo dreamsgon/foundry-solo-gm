@@ -1,0 +1,46 @@
+{
+  "_id": "GREo4WDQEuHbJOFz",
+  "name": "Total Combat",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>When you plant your feet and hold your ground, all those that stand against you can truly feel the wrath of the\nLegion at your side.</p>\n<p>At 18th level, whenever you use Hold Your Ground or attacking with an SMG, you may use a Grenade as a Bonus Action.</p>",
+      "chat": ""
+    },
+    "identifier": "total-combat",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Legionnaire 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GREo4WDQEuHbJOFz"
+}

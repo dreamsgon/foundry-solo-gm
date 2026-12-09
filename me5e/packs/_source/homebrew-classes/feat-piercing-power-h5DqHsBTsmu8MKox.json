@@ -1,0 +1,46 @@
+{
+  "_id": "h5DqHsBTsmu8MKox",
+  "name": "Piercing Power",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 10th level, your powers can pierce through organic matter and keep going. When you cast a power and chose to reduce\nit's damage die size to make it bypass shields, the power also targets another target behind your primary target.\nAlternatively, you can chose to instead make your power phase through solid non organic matter, allowing it to bypass all cover.</p>",
+      "chat": ""
+    },
+    "identifier": "piercing-power",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Phasic 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!h5DqHsBTsmu8MKox"
+}

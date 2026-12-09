@@ -1,0 +1,81 @@
+{
+  "_id": "M7tbez0MlMWLbJDg",
+  "name": "Biotic Mastery",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "rg5wtJXIEYShPSXU",
+  "system": {
+    "description": {
+      "value": "<p>At 15th level, you have achieved such mastery over certain biotics that you can cast them at will. Choose two 1st-level\nbiotic powers that you have learned. You can cast those powers at 1st level without\nexpending a power slot. If you want to cast either power at a higher level, you must expend a power slot as normal.</p>\n<p>By spending 8 hours training, you can exchange one or both of the powers you chose for different powers of the same levels.</p>",
+      "chat": ""
+    },
+    "identifier": "biotic-mastery",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Adept 15",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "Msl4D1cACRHqOe1L": {
+        "_id": "Msl4D1cACRHqOe1L",
+        "type": "ItemChoice",
+        "name": "Choose two powers",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "0": {
+              "count": 2,
+              "replacement": false
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "spell"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 15
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!M7tbez0MlMWLbJDg"
+}

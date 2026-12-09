@@ -1,0 +1,100 @@
+{
+  "_id": "OotvKtOZkLSONBYf",
+  "name": "Metabiotics",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>At 10th level, learn an additional metabiotic option.</p>",
+      "chat": ""
+    },
+    "identifier": "metabiotics-2",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Nemesis 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "Q1XgUWAjzBy0GGy3": {
+        "_id": "Q1XgUWAjzBy0GGy3",
+        "type": "ItemChoice",
+        "name": "Metabiotics",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.DZiL6FvlzSF7FPYo"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.sYXkopLzZGbQOVnA"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.Eg31AXvye54en2dV"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.B0S5fG397Vw7HFPM"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.5PCkl1l68c6LerZq"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.b1GDhCoKbpAoxiWK"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!OotvKtOZkLSONBYf"
+}

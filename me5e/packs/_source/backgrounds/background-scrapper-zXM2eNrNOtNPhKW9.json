@@ -1,0 +1,101 @@
+{
+  "_id": "zXM2eNrNOtNPhKW9",
+  "name": "Scrapper",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Engineering, Survival</p>\n<p><strong>Tool Proficiencies</strong>. Tinker's tools and your choice of either starship system (drive), starship system (SSC),\nor starship system (weapons)</p>\n<p><strong>Equipment</strong>. Tinker's tools, a set of common clothes, 2 omni-gel, a backpack of mechanical trinkets and scraps that can also carry\nup to 10 omni-gel, and 500 credits.</p>\n<p><strong>Feature: Another Alien's Trash...</strong>. You see value in mechanical junk, broken machines, and antiquated equipment. Sometimes\nyou can repair an item to working conditions and sell it to a collector for a profit. You have exonet connections and knowledge\nof what collectors want. You also have encyclopedic knowledge about what gear, weapons, and devices contain\nvaluable or rare materials and you know how to salvage those materials from the containing items.</p>\n<hr>\n<h3>Suggested Characteristics</h3>\n<p>Scrappers are hoarders, inventors, crafters, and tinkerers. To them, everything has value and can be reused or repurposed.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Personality Trait</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I prefer the company of VI and AI to organic beings.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I can't pass up the chance to root through someone's trash and look for &quot;valuables&quot;.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I often anthropomorphize machines and inanimate objects.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I'm constantly creating random objects out of junk.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I'm fairly naive about subjects other than electronics and engineering.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I'm a perfectionist and often destroy my creations if they're not perfect.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Organic beings are nothing more than more complex machines. I am constantly observing them.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Nothing is ever good enough. I can always give that gadget a bit more power.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Ideal</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Invention. I create for the sake of creation, not for money or fame. (Any)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Greed. You can break something that works perfectly and get paid to fix it. (Evil)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Perfection. There is a correct way to do everything. (Lawful)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Aspiration. I want to create something that changes the galaxy. (Neutral)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Protection. I must do everything possible to save perfectly good things from being discarded. (Good)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Indifferent. Everything breaks and everyone dies. There isn't much point in trying to save things. (Chaotic)</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Bond</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>My mentor left me a file with concepts, ideas, and techniques. Losing it would devastate me.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I have a unique creation that I treasure more than my life.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>A dear friend died because of a failed experiment. I will honor them.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I want to learn more about a particular type of technology that fascinates me.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Someone stole and profited from my invention. I want to see them brought to justice.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I don't want my life to be discarded like a piece of junk.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Flaw</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I constantly chide people for throwing things away and describe the numerous ways they could have reused the item.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I like to dismantle and reconstruct things that are in perfect working order (sometimes they break...)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I talk to myself, and I don’t make friends easily.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I hate to shower and give off quite a funky smell.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I don't really understand the concept of &quot;personal space.&quot;</td>\n</tr>\n<tr>\n<td>6</td>\n<td>It takes me hours to decide what I should take with me whenever I go out.</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "scrapper",
+    "advancement": {
+      "0yMVp0yoSNgRszOD": {
+        "_id": "0yMVp0yoSNgRszOD",
+        "type": "Trait",
+        "name": "Tool Choice",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:starship:shipDrive",
+                "tool:starship:shipSsc",
+                "tool:starship:shipWeapons"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "3gcr163wGP7LSXbJ": {
+        "_id": "3gcr163wGP7LSXbJ",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:eng",
+            "skills:sur",
+            "tool:art:tinker"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "4KA3oscJZgQTUyJ5",
+        "type": "currency",
+        "count": 500,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "scrapper"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zXM2eNrNOtNPhKW9"
+}

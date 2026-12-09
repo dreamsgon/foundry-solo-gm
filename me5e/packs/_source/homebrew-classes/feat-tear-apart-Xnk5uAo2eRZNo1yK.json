@@ -1,0 +1,46 @@
+{
+  "_id": "Xnk5uAo2eRZNo1yK",
+  "name": "Tear Apart",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>At 10th level, your Biotic Bullets are strong enough to rip against an organic's flesh and a synthetic's metal. When\nyou hit a creature out of cover with a Biotic Bullet, you deal an additional 1d4 force damage.</p>\n<p>This damage scales to 1d6 at 14th level, and 1d8 at 18th level.</p>",
+      "chat": ""
+    },
+    "identifier": "tear-apart",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Warp Gunner 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Xnk5uAo2eRZNo1yK"
+}

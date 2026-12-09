@@ -1,0 +1,46 @@
+{
+  "_id": "20OjlmNJUBSQ4I2O",
+  "name": "Reflective Bubble",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 10th level, while you're inside of the Biotic Bubble, you can expend Barrier ticks to prevent damage being dealt\nto your allies inside of the bubble. Whenever you or your allies reduce damage via Barrier while inside the Bubble,\nthe enemy that fired off the attack takes damage equal to double the roll of the Barrier die, bypassing shields.</p>",
+      "chat": ""
+    },
+    "identifier": "reflective-bubble",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Justicar 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!20OjlmNJUBSQ4I2O"
+}

@@ -1,0 +1,204 @@
+{
+  "_id": "2O677wHJnTPjREmv",
+  "name": "N7 Piranha",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "folder": "XoBVuWfx4BF0syOh",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Systems Alliance</em></p><p><strong>Heat:</strong> 6</p><p>When fired make a single attack roll against all creatures in a 10 feet cone.\nAll creatures with AC less than the attack are hit.</p>",
+      "chat": ""
+    },
+    "identifier": "n-7-piranha",
+    "quantity": 1,
+    "weight": {
+      "value": 11,
+      "units": "kg"
+    },
+    "price": {
+      "value": 15000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "range": {
+      "value": 10,
+      "long": 20,
+      "reach": null,
+      "units": "ft"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": 2,
+        "denomination": 4,
+        "bonus": "",
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      }
+    },
+    "armor": {
+      "value": null
+    },
+    "type": {
+      "value": "shotgun",
+      "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [
+      "two",
+      "hip",
+      "rcl"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "requireMagic": false,
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "attack",
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        }
+      }
+    },
+    "mastery": ""
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "heat": {
+        "max": 6,
+        "value": 6
+      },
+      "slots": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!2O677wHJnTPjREmv"
+}

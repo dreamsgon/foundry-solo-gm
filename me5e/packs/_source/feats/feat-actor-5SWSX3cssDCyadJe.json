@@ -1,0 +1,85 @@
+{
+  "_id": "5SWSX3cssDCyadJe",
+  "name": "Actor",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "cphmT9Y54BwS6RSL",
+  "system": {
+    "description": {
+      "value": "<p><em>+1 Charisma, skilled at mimicry and dramatics</em></p><p>See the Player's Handbook, p. 165.</p><p><strong>Notes:</strong> Advantage on deception, performance checks when trying to pass as a different person.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "actor",
+    "advancement": {
+      "YybFhWELMRnhzlCg": {
+        "_id": "YybFhWELMRnhzlCg",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 1
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "",
+    "enchant": {},
+    "cover": null,
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "actor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!5SWSX3cssDCyadJe"
+}

@@ -1,0 +1,133 @@
+{
+  "_id": "85EF5fHf9PovvQTq",
+  "name": "Volus",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The volus hail from Irune, which possesses a high-pressure greenhouse atmosphere able to support an ammonia-based biochemistry. As a result, the volus must wear pressure suits and breathers when dealing with other species.</em></p>\n<p>The volus are an associate species on the Citadel with their own embassy but are also a client species of the turians. They\nhail from Irune, which possesses a high-pressure greenhouse atmosphere able to support ammonia-based biochemistry.</p>\n<h3>Mysterious Biology</h3>\n<p>The volus are unable to survive unprotected in an atmosphere more suitable to humans and other carbon-based lifeforms,\nand as such require pressurized, protective suits capable of providing the proper atmosphere. Traditional nitrogen/oxygen\nair mixtures are poisonous to them, and in the low pressure atmospheres tolerable to most species, their flesh will actually\nsplit open. Unlike quarians, who can withstand brief periods outside their suit, volus choose never to take theirs off,\nespecially in the presence of other species. Therefore, little is known about their physiology. Despite individuals distinctly\nsounding like males or females to human listeners, volus genders are a mystery as well. The volus themselves consider\nthe question both intrusive and hilariously irrelevant.</p>\n<h3>Trade Warriors</h3>\n<p>The volus homeworld Irune is remarkable for having done away with warfare as an institution of the state. Instead,\nvolus romanticize a good bargain, haggling, and creative accounting. The fervent pursuit of economic wealth has\nmade volus a species of aggressive traders and industrialists with a keen grasp of exchange and finance.\nMany of the galaxy's largest banks, holding corporations, and manufacturing cartels, such as the\nElkoss Combine, are owned or managed by volus. They also regulate the Citadel's complex galactic economy and were\nresponsible for the Unified Banking Act, which established the &quot;credit&quot; as the standard currency of interstellar\ntrade.</p>\n<p>Unlike most other species, volus are more comfortable with delayed gratification, especially when it comes to spending\ntheir credits. Fugacious and materialistic purchases are rarely made. Instead, volus like to invest or save their money,\nsometimes to a fault. In fact, the volus economy is largely bolstered by the large estates of wealthy volus who never\nspent a cred.</p>\n<h3>Council Seat</h3>\n<p>Despite their important contributions to the Citadel and galactic society, they have never been offered a seat on the\nCouncil. This is a source of anger for some volus, particularly the volus ambassador Din Korlack. Council species need\nto have provided some extraordinary service to the Citadel, such as the turians' military support during the\nKrogan Rebellions. Council species also need to provide fleets, resources, and economic aid in case of disaster,\nnone of which the volus can currently supply. Therefore, the latest investment pursued by the volus is the construction\nof well-armed dreadnoughts.</p>\n<h3>Volus Names</h3>\n<p>Volus have two names but no family names. According to volus sensibilities, one cannot own a person, so using a family\nname would essentially be laying claim to their offspring.</p>\n<p><strong>Names</strong>: Ano Vot, Berla Mon, Bovan Set, Ceron, Cihaan, Din Mark, Dovan Hal, Eppo Wen, Han Olar, Jahleed,\nJahve Kormat, Kelan Vot, Kora Bos, Lona Osar, Levan Lih, Meeve Wen, Morten Sov, Olot For, Pitne Wit, Reema Po, Tahluud, Vaner Jok</p>\n<p><me-source-reference pages=\"Volus\" source=\"wiki\"></me-source-reference></p>\n<p><strong>Age.</strong> Most volus reach adulthood around their 50th year and live to be around 200 years old.</p>\n<p><strong>Alignment.</strong> Volus society tends towards lawful as a whole, with clans fighting over economic resources and aggressive negotiating. Even if they are chaotic individuals. They tend towards neutral morality.</p>\n<p><strong>Size.</strong> Volus are between 90 and 150 centimeters (3-5 feet). Your size is Small.</p>\n<h3>Traits</h3><p><strong>Fury of the Small.</strong> When you damage a creature with an attack or a power and the creature's size is larger than yours, you can cause the\nattack or power to deal extra damage to the creature. The extra damage equals your level. Once you use this trait, you\ncan't use it again until you finish a short or long rest.</p><p><strong>Lucky.</strong> When you roll a 1 on the d20 for an attack roll, ability check, or saving throw,\nyou can reroll the die and must use the new roll.</p><p><strong>Power Armor Training.</strong> Volus are trained to use power armor in combat, seamlessly integrating the armor with their hermetic suits and adding\nmechanisms to increase the weight and mobility. You have proficiency with light and medium armor and your speed is not\nreduced by wearing armor.</p><p><strong>Pressurized Suit.</strong> Your suit is your lifeblood and consists of a reinforced, pressurized bodysuit and helmet. It makes you immune to\ndisease and provides resistance to poison and necrotic damage.</p>\n<p>However, you are always at risk. If you are the victim of a critical hit that deals piercing or slashing damage, your\nsuit becomes breached. As an action, you may spend 1 omni-gel to seal your suit. You have 3 omni-gels as part of your\nstarting equipment.</p>\n<p>If you are not in an environment made for volus, for each minute in which you have a breach in your suit, you suffer\n2d6 poison and 1d6 slashing damage. If you do not repair your suit or get to a volus appropriate environment within\n10 minutes, you die.</p><p><strong>Savvy Dealings.</strong> You have proficiency in the Persuasion skill.</p>",
+      "chat": ""
+    },
+    "identifier": "volus",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "dgT4GKjPv3OAko7E": {
+        "_id": "dgT4GKjPv3OAko7E",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 1,
+            "wis": 2,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "HcJIUgl5kiKceFa7": {
+        "_id": "HcJIUgl5kiKceFa7",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Volus are between 90 and 150 centimeters (3-5 feet). Your size is Small.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "fcktOGOwtUyIPtBX": {
+        "_id": "fcktOGOwtUyIPtBX",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.QrN4ymwHkNU7LEBh",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.ggWaBt5bBrKOLoo7",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.sFqOdpEpk1Z82QOQ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.KObvRfNiygCjgdMw",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Fnk9tpuSwwVRShXb",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 25
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Volus",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "lesser_known",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!85EF5fHf9PovvQTq"
+}

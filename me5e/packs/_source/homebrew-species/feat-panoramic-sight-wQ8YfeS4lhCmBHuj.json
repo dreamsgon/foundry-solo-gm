@@ -1,0 +1,80 @@
+{
+  "_id": "wQ8YfeS4lhCmBHuj",
+  "name": "Panoramic Sight",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "7YK32PLrQgrLliCw",
+  "system": {
+    "description": {
+      "value": "<p>Your eyes sit around your head and move independently, giving you nearly all-around vision. You have proficiency in the Perception skill. Creatures can't gain advantage on attack rolls against you from flanking, and you have advantage on Wisdom (Perception) checks made to notice a creature approaching from behind you.</p>",
+      "chat": ""
+    },
+    "identifier": "panoramic-sight",
+    "source": {
+      "custom": "Homebrew species (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "UOZDh8Ur8FtGd0iD": {
+        "_id": "UOZDh8Ur8FtGd0iD",
+        "type": "Trait",
+        "name": "Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Amalgamate",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "homebrew": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wQ8YfeS4lhCmBHuj"
+}

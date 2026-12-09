@@ -1,0 +1,46 @@
+{
+  "_id": "dp2Q4K0E3dnj6W3L",
+  "name": "Nanite Combat",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>Also 3rd level, your hardening nanomachines let your bare handed attacks strike as hard as gunshots. Your unarmed\nstrikes deal 1d8 damage when you're unarmored and not using a Riot Shield. You can chose to use your Strength or your\nDexterity modifier for these attacks, but you must use the same modifier for both rolls.</p>\n<p>You can use your bonus action when making an attack roll with unarmed strikes to make another unarmed strike.</p>",
+      "chat": ""
+    },
+    "identifier": "nanite-combat",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Nanobreaker 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!dp2Q4K0E3dnj6W3L"
+}

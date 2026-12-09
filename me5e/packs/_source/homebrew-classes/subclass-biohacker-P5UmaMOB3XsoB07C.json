@@ -1,0 +1,143 @@
+{
+  "_id": "P5UmaMOB3XsoB07C",
+  "name": "Biohacker",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "M0nKtEEC7Wfg81qh",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Your experiments with machines have transcended beyond just electronics and weapons. To you, the ultimate expression of\ntechnology, and your love letter to what you do, comes from within. You learned how to improve your own body to be the\nultimate expression of your technological expertise.</p>",
+      "chat": ""
+    },
+    "identifier": "biohacker",
+    "classIdentifier": "engineer",
+    "advancement": {
+      "mhIP5RgKjbm1Gn9m": {
+        "_id": "mhIP5RgKjbm1Gn9m",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.NLSKHwstcM3J5mhf",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.wbF0PkZDHI3WfHxg",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "rUTsmJIfM9hTlZUO": {
+        "_id": "rUTsmJIfM9hTlZUO",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.wbY77IdUGyJ6ybkH",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "11wVcFaA9KaNcoZf": {
+        "_id": "11wVcFaA9KaNcoZf",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.7MA1pjPzFXF0QDMY",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "1oxUw9rUT4aQjEvi": {
+        "_id": "1oxUw9rUT4aQjEvi",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.y9JSMsy6F9ceTFfM",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "7zNDun06KO2Vbj8V": {
+        "_id": "7zNDun06KO2Vbj8V",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.mXuziIzX6P9qTTL4",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!P5UmaMOB3XsoB07C"
+}

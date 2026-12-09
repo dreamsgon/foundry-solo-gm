@@ -1,0 +1,168 @@
+{
+  "_id": "gj5SF7h6upVQ99nh",
+  "name": "Pheromone Spray",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/tec.svg",
+  "folder": "OKrmPjPzvevQiRJS",
+  "system": {
+    "description": {
+      "value": "<p>A spray of chemical pheromones lets you convince a beast that you mean it no harm. Choose an organic creature that you can see\nwithin range. It must see you and be capable of smelling. If the creature's Intelligence is 4 or higher, the power fails.\nOtherwise, the beast must succeed on a Wisdom saving throw or be charmed by you for the ability's duration.\nIf you or one of your companions harms the creature, the effect ends.</p>\n<p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 2nd level or higher, you can affect one additional\ncreature for each slot level above 1st.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Loyalty.</strong> If you successfully use this ability on a creature for 30 days in a row, the creature develops a fierce, chemically-induced sense of loyalty to you and remains charmed by you indefinitely.</li><li><strong>Aggression.</strong> You are able to modify the pheromone cocktail to send creatures into a frenzy. When you use this ability, you may choose to frenzy creatures instead of charming them. A creature that becomes frenzied must use its movement to move towards the nearest creature and attack them if able. A frenzied creature may repeat its save at the end of each of its turns.</li></ul><p><em>Classes: Engineer, Musician, Sentinel, Infiltrator, Tracker, Explorer</em></p>",
+      "chat": ""
+    },
+    "identifier": "pheromone-spray",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "value": "30",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "tec",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "hour",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "save",
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "tech",
+      "classes": [
+        "engineer",
+        "musician",
+        "sentinel",
+        "infiltrator",
+        "tracker",
+        "explorer"
+      ],
+      "primes": null,
+      "detonates": false,
+      "tags": [
+        "control"
+      ],
+      "author": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!gj5SF7h6upVQ99nh"
+}

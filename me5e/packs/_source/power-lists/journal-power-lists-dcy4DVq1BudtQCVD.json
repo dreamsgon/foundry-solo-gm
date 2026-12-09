@@ -1,0 +1,740 @@
+{
+  "_id": "dcy4DVq1BudtQCVD",
+  "name": "Power Lists",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "pages": [
+    {
+      "_id": "9eqoTTFJukMnn0U5",
+      "name": "About Power Lists",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Each Mass Effect class that can use powers has its own power list here. Foundry uses these lists to show which powers a class can learn, for example when you pick powers on the character sheet or browse powers for a class.</p><p>The lists come from the \"Classes\" line on each power. Powers from the Homebrew Powers compendium are included when they name a class.</p><p>Classes with no powers of their own do not have a list.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.9eqoTTFJukMnn0U5"
+    },
+    {
+      "_id": "5HHM1xtEc9QL5zbC",
+      "name": "Adept",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "adept",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Adept class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.powers.Item.11FYYxCgqH9wg1j8",
+          "Compendium.me5e-dnd5e.powers.Item.1zxm4awGZUh7bpjc",
+          "Compendium.me5e-dnd5e.powers.Item.311fsm7LDFjHsisb",
+          "Compendium.me5e-dnd5e.powers.Item.4rakKLuHrHQwUDJg",
+          "Compendium.me5e-dnd5e.powers.Item.7Rn9HLFHOFdJ8zxA",
+          "Compendium.me5e-dnd5e.powers.Item.EV5SCujAOf46eoJB",
+          "Compendium.me5e-dnd5e.powers.Item.EhUPQhYlQ2gHpyUn",
+          "Compendium.me5e-dnd5e.powers.Item.FNVvdL2DBS4ODQHg",
+          "Compendium.me5e-dnd5e.powers.Item.HLKjnFN0cKH0RM37",
+          "Compendium.me5e-dnd5e.powers.Item.My1RM4odk5Y2x37A",
+          "Compendium.me5e-dnd5e.powers.Item.OrNPC4fCEhxKflOC",
+          "Compendium.me5e-dnd5e.powers.Item.XiBHqKNSVXHUwNxY",
+          "Compendium.me5e-dnd5e.powers.Item.Xou6rtduRCA9yDh4",
+          "Compendium.me5e-dnd5e.powers.Item.YkAsiAqr8DmSIdTM",
+          "Compendium.me5e-dnd5e.powers.Item.Z3u1Mp8IzaDNOPSK",
+          "Compendium.me5e-dnd5e.powers.Item.ail0U1AspPDoEGG0",
+          "Compendium.me5e-dnd5e.powers.Item.alDyuUHGJOH1zbZi",
+          "Compendium.me5e-dnd5e.powers.Item.cQj1nCslPyiGcWMV",
+          "Compendium.me5e-dnd5e.powers.Item.e5BjvyHML8bG9tPb",
+          "Compendium.me5e-dnd5e.powers.Item.ihD6cfkZvX5UEunl",
+          "Compendium.me5e-dnd5e.powers.Item.jjr2AAwvqD8LZQIS",
+          "Compendium.me5e-dnd5e.powers.Item.k8fmyM1nKGbjZvRH",
+          "Compendium.me5e-dnd5e.powers.Item.kzaayhbWjeyC95zn",
+          "Compendium.me5e-dnd5e.powers.Item.sbQnRb7Jef9V0l9s",
+          "Compendium.me5e-dnd5e.powers.Item.t7vUerXa5jskyYMX",
+          "Compendium.me5e-dnd5e.powers.Item.tmiaOae7Tt4iVFc0",
+          "Compendium.me5e-dnd5e.powers.Item.uDB317ICEWm1qJP5",
+          "Compendium.me5e-dnd5e.powers.Item.uDxZeBHINn5hS0Fu",
+          "Compendium.me5e-dnd5e.powers.Item.vBtnfpDgEC3BWqiI",
+          "Compendium.me5e-dnd5e.powers.Item.wMcqRhgOp7JDnDce",
+          "Compendium.me5e-dnd5e.powers.Item.x0H0SjZiAlbTuPc8",
+          "Compendium.me5e-dnd5e.powers.Item.xGVnyMLwtsY6GbDm",
+          "Compendium.me5e-dnd5e.powers.Item.zeWJS8gRmiwGiFg0"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.5HHM1xtEc9QL5zbC"
+    },
+    {
+      "_id": "j5wOsXrbBQnf9ez2",
+      "name": "Engineer",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "engineer",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Engineer class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.2ZQtcQJqkQnzaJYG",
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.LeOTRKRDnHAOfoKT",
+          "Compendium.me5e-dnd5e.powers.Item.0KXWSAXebKVmec1k",
+          "Compendium.me5e-dnd5e.powers.Item.0t6THe1V2JrDKUp6",
+          "Compendium.me5e-dnd5e.powers.Item.2gGGpHfTok7jjM4d",
+          "Compendium.me5e-dnd5e.powers.Item.3b4c0tpNzkJtGizT",
+          "Compendium.me5e-dnd5e.powers.Item.4pU5pnSjej57Nm6E",
+          "Compendium.me5e-dnd5e.powers.Item.BFUuY2M3ia5RAl1f",
+          "Compendium.me5e-dnd5e.powers.Item.GH1VJ8Wlsq28fIWA",
+          "Compendium.me5e-dnd5e.powers.Item.JQvcNCZcpfhxfriY",
+          "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+          "Compendium.me5e-dnd5e.powers.Item.L0ow0W4LwoNJypXI",
+          "Compendium.me5e-dnd5e.powers.Item.NDesTEsRVoThUDw8",
+          "Compendium.me5e-dnd5e.powers.Item.OmGijfO62caA8tpq",
+          "Compendium.me5e-dnd5e.powers.Item.QTO8PyTkp2qs2Oe0",
+          "Compendium.me5e-dnd5e.powers.Item.RporBleBpCmbRs6q",
+          "Compendium.me5e-dnd5e.powers.Item.SEXrcR179o95oOek",
+          "Compendium.me5e-dnd5e.powers.Item.UZS2HSMjB67VVqN2",
+          "Compendium.me5e-dnd5e.powers.Item.Z1csmCQ9awiErYK3",
+          "Compendium.me5e-dnd5e.powers.Item.bPXt2h63dxRHNpjJ",
+          "Compendium.me5e-dnd5e.powers.Item.c8ddMbERn5aJr19O",
+          "Compendium.me5e-dnd5e.powers.Item.gj5SF7h6upVQ99nh",
+          "Compendium.me5e-dnd5e.powers.Item.hTOasKI1al4PxnMg",
+          "Compendium.me5e-dnd5e.powers.Item.o8tep41csFNYehno",
+          "Compendium.me5e-dnd5e.powers.Item.sSUbb6TbN9Lw0wXm",
+          "Compendium.me5e-dnd5e.powers.Item.sxyKByfraGic608L",
+          "Compendium.me5e-dnd5e.powers.Item.tHbry4OetExzHP2y",
+          "Compendium.me5e-dnd5e.powers.Item.wTY6vTvS6GtvOoAW",
+          "Compendium.me5e-dnd5e.powers.Item.zFmpSlQASo3yKhyT",
+          "Compendium.me5e-dnd5e.powers.Item.zdCjOtFzDcKyMrTi"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.j5wOsXrbBQnf9ez2"
+    },
+    {
+      "_id": "CTJDtjs4ZDMfkWl7",
+      "name": "Explorer",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "explorer",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Explorer class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.2ZQtcQJqkQnzaJYG",
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.LeOTRKRDnHAOfoKT",
+          "Compendium.me5e-dnd5e.powers.Item.0KXWSAXebKVmec1k",
+          "Compendium.me5e-dnd5e.powers.Item.0t6THe1V2JrDKUp6",
+          "Compendium.me5e-dnd5e.powers.Item.11FYYxCgqH9wg1j8",
+          "Compendium.me5e-dnd5e.powers.Item.1zxm4awGZUh7bpjc",
+          "Compendium.me5e-dnd5e.powers.Item.2gGGpHfTok7jjM4d",
+          "Compendium.me5e-dnd5e.powers.Item.311fsm7LDFjHsisb",
+          "Compendium.me5e-dnd5e.powers.Item.3b4c0tpNzkJtGizT",
+          "Compendium.me5e-dnd5e.powers.Item.4pU5pnSjej57Nm6E",
+          "Compendium.me5e-dnd5e.powers.Item.C7imliWoJ1hKpJ9b",
+          "Compendium.me5e-dnd5e.powers.Item.EhUPQhYlQ2gHpyUn",
+          "Compendium.me5e-dnd5e.powers.Item.FNVvdL2DBS4ODQHg",
+          "Compendium.me5e-dnd5e.powers.Item.Gl0cQCLaSouZctXH",
+          "Compendium.me5e-dnd5e.powers.Item.HLKjnFN0cKH0RM37",
+          "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+          "Compendium.me5e-dnd5e.powers.Item.Kz5EJVMmQnaWn1gF",
+          "Compendium.me5e-dnd5e.powers.Item.L0ow0W4LwoNJypXI",
+          "Compendium.me5e-dnd5e.powers.Item.My1RM4odk5Y2x37A",
+          "Compendium.me5e-dnd5e.powers.Item.NDesTEsRVoThUDw8",
+          "Compendium.me5e-dnd5e.powers.Item.OmGijfO62caA8tpq",
+          "Compendium.me5e-dnd5e.powers.Item.RporBleBpCmbRs6q",
+          "Compendium.me5e-dnd5e.powers.Item.SEXrcR179o95oOek",
+          "Compendium.me5e-dnd5e.powers.Item.XiBHqKNSVXHUwNxY",
+          "Compendium.me5e-dnd5e.powers.Item.Xou6rtduRCA9yDh4",
+          "Compendium.me5e-dnd5e.powers.Item.YkAsiAqr8DmSIdTM",
+          "Compendium.me5e-dnd5e.powers.Item.Z1csmCQ9awiErYK3",
+          "Compendium.me5e-dnd5e.powers.Item.Z3u1Mp8IzaDNOPSK",
+          "Compendium.me5e-dnd5e.powers.Item.ail0U1AspPDoEGG0",
+          "Compendium.me5e-dnd5e.powers.Item.gShEBSd8L5H1mWKV",
+          "Compendium.me5e-dnd5e.powers.Item.gj5SF7h6upVQ99nh",
+          "Compendium.me5e-dnd5e.powers.Item.hTOasKI1al4PxnMg",
+          "Compendium.me5e-dnd5e.powers.Item.iAPXfMNDSejSWOd3",
+          "Compendium.me5e-dnd5e.powers.Item.ihD6cfkZvX5UEunl",
+          "Compendium.me5e-dnd5e.powers.Item.jNC3Y5oCpecTJiO2",
+          "Compendium.me5e-dnd5e.powers.Item.o8tep41csFNYehno",
+          "Compendium.me5e-dnd5e.powers.Item.sSUbb6TbN9Lw0wXm",
+          "Compendium.me5e-dnd5e.powers.Item.sxyKByfraGic608L",
+          "Compendium.me5e-dnd5e.powers.Item.t7vUerXa5jskyYMX",
+          "Compendium.me5e-dnd5e.powers.Item.tHbry4OetExzHP2y",
+          "Compendium.me5e-dnd5e.powers.Item.uDB317ICEWm1qJP5",
+          "Compendium.me5e-dnd5e.powers.Item.uDxZeBHINn5hS0Fu",
+          "Compendium.me5e-dnd5e.powers.Item.v9MhIhyA4hdUPbkQ",
+          "Compendium.me5e-dnd5e.powers.Item.wTY6vTvS6GtvOoAW",
+          "Compendium.me5e-dnd5e.powers.Item.xGVnyMLwtsY6GbDm",
+          "Compendium.me5e-dnd5e.powers.Item.zeWJS8gRmiwGiFg0"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.CTJDtjs4ZDMfkWl7"
+    },
+    {
+      "_id": "pxnpLYu89KlH0HBo",
+      "name": "Infiltrator",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "infiltrator",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Infiltrator class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.2ZQtcQJqkQnzaJYG",
+          "Compendium.me5e-dnd5e.powers.Item.0KXWSAXebKVmec1k",
+          "Compendium.me5e-dnd5e.powers.Item.0t6THe1V2JrDKUp6",
+          "Compendium.me5e-dnd5e.powers.Item.4pU5pnSjej57Nm6E",
+          "Compendium.me5e-dnd5e.powers.Item.BFUuY2M3ia5RAl1f",
+          "Compendium.me5e-dnd5e.powers.Item.Gl0cQCLaSouZctXH",
+          "Compendium.me5e-dnd5e.powers.Item.JQvcNCZcpfhxfriY",
+          "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+          "Compendium.me5e-dnd5e.powers.Item.Kz5EJVMmQnaWn1gF",
+          "Compendium.me5e-dnd5e.powers.Item.L0ow0W4LwoNJypXI",
+          "Compendium.me5e-dnd5e.powers.Item.NDesTEsRVoThUDw8",
+          "Compendium.me5e-dnd5e.powers.Item.OmGijfO62caA8tpq",
+          "Compendium.me5e-dnd5e.powers.Item.QTO8PyTkp2qs2Oe0",
+          "Compendium.me5e-dnd5e.powers.Item.RporBleBpCmbRs6q",
+          "Compendium.me5e-dnd5e.powers.Item.UZS2HSMjB67VVqN2",
+          "Compendium.me5e-dnd5e.powers.Item.Z1csmCQ9awiErYK3",
+          "Compendium.me5e-dnd5e.powers.Item.bPXt2h63dxRHNpjJ",
+          "Compendium.me5e-dnd5e.powers.Item.c8ddMbERn5aJr19O",
+          "Compendium.me5e-dnd5e.powers.Item.gShEBSd8L5H1mWKV",
+          "Compendium.me5e-dnd5e.powers.Item.gj5SF7h6upVQ99nh",
+          "Compendium.me5e-dnd5e.powers.Item.hTOasKI1al4PxnMg",
+          "Compendium.me5e-dnd5e.powers.Item.iAPXfMNDSejSWOd3",
+          "Compendium.me5e-dnd5e.powers.Item.jNC3Y5oCpecTJiO2",
+          "Compendium.me5e-dnd5e.powers.Item.o8tep41csFNYehno",
+          "Compendium.me5e-dnd5e.powers.Item.sSUbb6TbN9Lw0wXm",
+          "Compendium.me5e-dnd5e.powers.Item.sxyKByfraGic608L",
+          "Compendium.me5e-dnd5e.powers.Item.tHbry4OetExzHP2y",
+          "Compendium.me5e-dnd5e.powers.Item.v9MhIhyA4hdUPbkQ",
+          "Compendium.me5e-dnd5e.powers.Item.wTY6vTvS6GtvOoAW",
+          "Compendium.me5e-dnd5e.powers.Item.zFmpSlQASo3yKhyT",
+          "Compendium.me5e-dnd5e.powers.Item.zdCjOtFzDcKyMrTi"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.pxnpLYu89KlH0HBo"
+    },
+    {
+      "_id": "fpZYvotfjlNviDep",
+      "name": "Musician",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "musician",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Musician class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.LeOTRKRDnHAOfoKT",
+          "Compendium.me5e-dnd5e.powers.Item.0KXWSAXebKVmec1k",
+          "Compendium.me5e-dnd5e.powers.Item.0t6THe1V2JrDKUp6",
+          "Compendium.me5e-dnd5e.powers.Item.2gGGpHfTok7jjM4d",
+          "Compendium.me5e-dnd5e.powers.Item.3b4c0tpNzkJtGizT",
+          "Compendium.me5e-dnd5e.powers.Item.4pU5pnSjej57Nm6E",
+          "Compendium.me5e-dnd5e.powers.Item.BFUuY2M3ia5RAl1f",
+          "Compendium.me5e-dnd5e.powers.Item.GH1VJ8Wlsq28fIWA",
+          "Compendium.me5e-dnd5e.powers.Item.JQvcNCZcpfhxfriY",
+          "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+          "Compendium.me5e-dnd5e.powers.Item.L0ow0W4LwoNJypXI",
+          "Compendium.me5e-dnd5e.powers.Item.NDesTEsRVoThUDw8",
+          "Compendium.me5e-dnd5e.powers.Item.OmGijfO62caA8tpq",
+          "Compendium.me5e-dnd5e.powers.Item.QTO8PyTkp2qs2Oe0",
+          "Compendium.me5e-dnd5e.powers.Item.RporBleBpCmbRs6q",
+          "Compendium.me5e-dnd5e.powers.Item.SEXrcR179o95oOek",
+          "Compendium.me5e-dnd5e.powers.Item.UZS2HSMjB67VVqN2",
+          "Compendium.me5e-dnd5e.powers.Item.Z1csmCQ9awiErYK3",
+          "Compendium.me5e-dnd5e.powers.Item.bPXt2h63dxRHNpjJ",
+          "Compendium.me5e-dnd5e.powers.Item.c8ddMbERn5aJr19O",
+          "Compendium.me5e-dnd5e.powers.Item.gj5SF7h6upVQ99nh",
+          "Compendium.me5e-dnd5e.powers.Item.hTOasKI1al4PxnMg",
+          "Compendium.me5e-dnd5e.powers.Item.o8tep41csFNYehno",
+          "Compendium.me5e-dnd5e.powers.Item.sSUbb6TbN9Lw0wXm",
+          "Compendium.me5e-dnd5e.powers.Item.sxyKByfraGic608L",
+          "Compendium.me5e-dnd5e.powers.Item.tHbry4OetExzHP2y",
+          "Compendium.me5e-dnd5e.powers.Item.wTY6vTvS6GtvOoAW",
+          "Compendium.me5e-dnd5e.powers.Item.zFmpSlQASo3yKhyT",
+          "Compendium.me5e-dnd5e.powers.Item.zdCjOtFzDcKyMrTi"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.fpZYvotfjlNviDep"
+    },
+    {
+      "_id": "tf5Q46Ss0ke6wDBE",
+      "name": "Sentinel",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "sentinel",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Sentinel class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.2ZQtcQJqkQnzaJYG",
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.LeOTRKRDnHAOfoKT",
+          "Compendium.me5e-dnd5e.powers.Item.0KXWSAXebKVmec1k",
+          "Compendium.me5e-dnd5e.powers.Item.0t6THe1V2JrDKUp6",
+          "Compendium.me5e-dnd5e.powers.Item.11FYYxCgqH9wg1j8",
+          "Compendium.me5e-dnd5e.powers.Item.1zxm4awGZUh7bpjc",
+          "Compendium.me5e-dnd5e.powers.Item.2gGGpHfTok7jjM4d",
+          "Compendium.me5e-dnd5e.powers.Item.311fsm7LDFjHsisb",
+          "Compendium.me5e-dnd5e.powers.Item.3b4c0tpNzkJtGizT",
+          "Compendium.me5e-dnd5e.powers.Item.4pU5pnSjej57Nm6E",
+          "Compendium.me5e-dnd5e.powers.Item.C7imliWoJ1hKpJ9b",
+          "Compendium.me5e-dnd5e.powers.Item.EhUPQhYlQ2gHpyUn",
+          "Compendium.me5e-dnd5e.powers.Item.FNVvdL2DBS4ODQHg",
+          "Compendium.me5e-dnd5e.powers.Item.HLKjnFN0cKH0RM37",
+          "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+          "Compendium.me5e-dnd5e.powers.Item.L0ow0W4LwoNJypXI",
+          "Compendium.me5e-dnd5e.powers.Item.My1RM4odk5Y2x37A",
+          "Compendium.me5e-dnd5e.powers.Item.NDesTEsRVoThUDw8",
+          "Compendium.me5e-dnd5e.powers.Item.OmGijfO62caA8tpq",
+          "Compendium.me5e-dnd5e.powers.Item.RporBleBpCmbRs6q",
+          "Compendium.me5e-dnd5e.powers.Item.SEXrcR179o95oOek",
+          "Compendium.me5e-dnd5e.powers.Item.XiBHqKNSVXHUwNxY",
+          "Compendium.me5e-dnd5e.powers.Item.Xou6rtduRCA9yDh4",
+          "Compendium.me5e-dnd5e.powers.Item.YkAsiAqr8DmSIdTM",
+          "Compendium.me5e-dnd5e.powers.Item.Z1csmCQ9awiErYK3",
+          "Compendium.me5e-dnd5e.powers.Item.Z3u1Mp8IzaDNOPSK",
+          "Compendium.me5e-dnd5e.powers.Item.ail0U1AspPDoEGG0",
+          "Compendium.me5e-dnd5e.powers.Item.gj5SF7h6upVQ99nh",
+          "Compendium.me5e-dnd5e.powers.Item.hTOasKI1al4PxnMg",
+          "Compendium.me5e-dnd5e.powers.Item.ihD6cfkZvX5UEunl",
+          "Compendium.me5e-dnd5e.powers.Item.o8tep41csFNYehno",
+          "Compendium.me5e-dnd5e.powers.Item.sSUbb6TbN9Lw0wXm",
+          "Compendium.me5e-dnd5e.powers.Item.sxyKByfraGic608L",
+          "Compendium.me5e-dnd5e.powers.Item.t7vUerXa5jskyYMX",
+          "Compendium.me5e-dnd5e.powers.Item.tHbry4OetExzHP2y",
+          "Compendium.me5e-dnd5e.powers.Item.uDB317ICEWm1qJP5",
+          "Compendium.me5e-dnd5e.powers.Item.uDxZeBHINn5hS0Fu",
+          "Compendium.me5e-dnd5e.powers.Item.wTY6vTvS6GtvOoAW",
+          "Compendium.me5e-dnd5e.powers.Item.xGVnyMLwtsY6GbDm",
+          "Compendium.me5e-dnd5e.powers.Item.zeWJS8gRmiwGiFg0"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.tf5Q46Ss0ke6wDBE"
+    },
+    {
+      "_id": "3LGadu2ESJP482DM",
+      "name": "Soldier",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "soldier",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Soldier class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.powers.Item.2EOQmAl42MbCAjul",
+          "Compendium.me5e-dnd5e.powers.Item.4ndTZJv7XQfOjtvv",
+          "Compendium.me5e-dnd5e.powers.Item.EQGyWZOSwvQlHhNk",
+          "Compendium.me5e-dnd5e.powers.Item.Gl0cQCLaSouZctXH",
+          "Compendium.me5e-dnd5e.powers.Item.IzaYKPAzUv4wxqhd",
+          "Compendium.me5e-dnd5e.powers.Item.Kz5EJVMmQnaWn1gF",
+          "Compendium.me5e-dnd5e.powers.Item.LxSkQIjUjQyZyaTV",
+          "Compendium.me5e-dnd5e.powers.Item.PKPo3FIAR956Nv6T",
+          "Compendium.me5e-dnd5e.powers.Item.UZ6QbrRqry4lrIC3",
+          "Compendium.me5e-dnd5e.powers.Item.Z3ij1WMzISxyogDi",
+          "Compendium.me5e-dnd5e.powers.Item.cnqPslmf6CJTHpex",
+          "Compendium.me5e-dnd5e.powers.Item.gShEBSd8L5H1mWKV",
+          "Compendium.me5e-dnd5e.powers.Item.iAPXfMNDSejSWOd3",
+          "Compendium.me5e-dnd5e.powers.Item.jNC3Y5oCpecTJiO2",
+          "Compendium.me5e-dnd5e.powers.Item.mBtkNT227UPV30Sg",
+          "Compendium.me5e-dnd5e.powers.Item.v9MhIhyA4hdUPbkQ"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.3LGadu2ESJP482DM"
+    },
+    {
+      "_id": "IxFhtrjloXCkAAZB",
+      "name": "Tracker",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "tracker",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Tracker class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.2ZQtcQJqkQnzaJYG",
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.LeOTRKRDnHAOfoKT",
+          "Compendium.me5e-dnd5e.homebrew-powers.Item.Vv53FL1qJpzBo7Kt",
+          "Compendium.me5e-dnd5e.powers.Item.0KXWSAXebKVmec1k",
+          "Compendium.me5e-dnd5e.powers.Item.2EOQmAl42MbCAjul",
+          "Compendium.me5e-dnd5e.powers.Item.4pU5pnSjej57Nm6E",
+          "Compendium.me5e-dnd5e.powers.Item.BFUuY2M3ia5RAl1f",
+          "Compendium.me5e-dnd5e.powers.Item.GH1VJ8Wlsq28fIWA",
+          "Compendium.me5e-dnd5e.powers.Item.Gl0cQCLaSouZctXH",
+          "Compendium.me5e-dnd5e.powers.Item.IzaYKPAzUv4wxqhd",
+          "Compendium.me5e-dnd5e.powers.Item.Kz5EJVMmQnaWn1gF",
+          "Compendium.me5e-dnd5e.powers.Item.LxSkQIjUjQyZyaTV",
+          "Compendium.me5e-dnd5e.powers.Item.QTO8PyTkp2qs2Oe0",
+          "Compendium.me5e-dnd5e.powers.Item.SEXrcR179o95oOek",
+          "Compendium.me5e-dnd5e.powers.Item.UZ6QbrRqry4lrIC3",
+          "Compendium.me5e-dnd5e.powers.Item.UZS2HSMjB67VVqN2",
+          "Compendium.me5e-dnd5e.powers.Item.Z1csmCQ9awiErYK3",
+          "Compendium.me5e-dnd5e.powers.Item.Z3ij1WMzISxyogDi",
+          "Compendium.me5e-dnd5e.powers.Item.bPXt2h63dxRHNpjJ",
+          "Compendium.me5e-dnd5e.powers.Item.gj5SF7h6upVQ99nh",
+          "Compendium.me5e-dnd5e.powers.Item.iAPXfMNDSejSWOd3",
+          "Compendium.me5e-dnd5e.powers.Item.mBtkNT227UPV30Sg",
+          "Compendium.me5e-dnd5e.powers.Item.o8tep41csFNYehno",
+          "Compendium.me5e-dnd5e.powers.Item.sSUbb6TbN9Lw0wXm",
+          "Compendium.me5e-dnd5e.powers.Item.sxyKByfraGic608L",
+          "Compendium.me5e-dnd5e.powers.Item.v9MhIhyA4hdUPbkQ",
+          "Compendium.me5e-dnd5e.powers.Item.zFmpSlQASo3yKhyT",
+          "Compendium.me5e-dnd5e.powers.Item.zdCjOtFzDcKyMrTi"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.IxFhtrjloXCkAAZB"
+    },
+    {
+      "_id": "mmrB5X8ayx6HhIxf",
+      "name": "Vanguard",
+      "type": "spells",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {
+        "type": "class",
+        "identifier": "vanguard",
+        "grouping": "level",
+        "description": {
+          "value": "<p>Powers available to the Vanguard class.</p>"
+        },
+        "spells": [
+          "Compendium.me5e-dnd5e.powers.Item.0g2A2LEq7J10gQr3",
+          "Compendium.me5e-dnd5e.powers.Item.11FYYxCgqH9wg1j8",
+          "Compendium.me5e-dnd5e.powers.Item.1zxm4awGZUh7bpjc",
+          "Compendium.me5e-dnd5e.powers.Item.311fsm7LDFjHsisb",
+          "Compendium.me5e-dnd5e.powers.Item.4ndTZJv7XQfOjtvv",
+          "Compendium.me5e-dnd5e.powers.Item.4rakKLuHrHQwUDJg",
+          "Compendium.me5e-dnd5e.powers.Item.C7imliWoJ1hKpJ9b",
+          "Compendium.me5e-dnd5e.powers.Item.EhUPQhYlQ2gHpyUn",
+          "Compendium.me5e-dnd5e.powers.Item.FNVvdL2DBS4ODQHg",
+          "Compendium.me5e-dnd5e.powers.Item.HLKjnFN0cKH0RM37",
+          "Compendium.me5e-dnd5e.powers.Item.My1RM4odk5Y2x37A",
+          "Compendium.me5e-dnd5e.powers.Item.OFa2oVgvnBTWaDtL",
+          "Compendium.me5e-dnd5e.powers.Item.OrNPC4fCEhxKflOC",
+          "Compendium.me5e-dnd5e.powers.Item.UZ6QbrRqry4lrIC3",
+          "Compendium.me5e-dnd5e.powers.Item.XiBHqKNSVXHUwNxY",
+          "Compendium.me5e-dnd5e.powers.Item.Xou6rtduRCA9yDh4",
+          "Compendium.me5e-dnd5e.powers.Item.YkAsiAqr8DmSIdTM",
+          "Compendium.me5e-dnd5e.powers.Item.Z3ij1WMzISxyogDi",
+          "Compendium.me5e-dnd5e.powers.Item.Z3u1Mp8IzaDNOPSK",
+          "Compendium.me5e-dnd5e.powers.Item.ail0U1AspPDoEGG0",
+          "Compendium.me5e-dnd5e.powers.Item.gShEBSd8L5H1mWKV",
+          "Compendium.me5e-dnd5e.powers.Item.iAPXfMNDSejSWOd3",
+          "Compendium.me5e-dnd5e.powers.Item.ihD6cfkZvX5UEunl",
+          "Compendium.me5e-dnd5e.powers.Item.ruK0HicCGNSyHOAI",
+          "Compendium.me5e-dnd5e.powers.Item.sbQnRb7Jef9V0l9s",
+          "Compendium.me5e-dnd5e.powers.Item.t7vUerXa5jskyYMX",
+          "Compendium.me5e-dnd5e.powers.Item.uDB317ICEWm1qJP5",
+          "Compendium.me5e-dnd5e.powers.Item.uDxZeBHINn5hS0Fu",
+          "Compendium.me5e-dnd5e.powers.Item.v9MhIhyA4hdUPbkQ",
+          "Compendium.me5e-dnd5e.powers.Item.wMcqRhgOp7JDnDce",
+          "Compendium.me5e-dnd5e.powers.Item.x0H0SjZiAlbTuPc8",
+          "Compendium.me5e-dnd5e.powers.Item.xGVnyMLwtsY6GbDm",
+          "Compendium.me5e-dnd5e.powers.Item.zeWJS8gRmiwGiFg0"
+        ],
+        "unlinkedSpells": []
+      },
+      "text": {
+        "format": 1
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!dcy4DVq1BudtQCVD.mmrB5X8ayx6HhIxf"
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!dcy4DVq1BudtQCVD"
+}

@@ -1,0 +1,160 @@
+{
+  "_id": "fAePnQzFintFcp5v",
+  "name": "Asari",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The asari, native to the planet Thessia, are often considered the most influential and respected sentient species in the galaxy and are known for their elegance, diplomacy, and biotic aptitude.</em></p>\n<p>Asari are a species of elegant, mono-gendered humanoids. The asari resemble female humans with blue or purple skin and a\ncrest of rigid tentacles in place of hair. Despite their feminine appearance, asari have little use for gender or\ngender roles, though they often use female pronouns and gendered language. They possess a unique method of reproduction\ninitiated by a &quot;mind meld&quot; which links the asari's nervous system with a partner-even one of a different species-to\nrandomize genes to create asari offspring. Asari have an innate biotic ability and don't require a biotic implant to\nmanipulate mass effect fields.</p>\n<h3>Unmatched Patience</h3>\n<p>Because of their long lifespan, asari tend to have a &quot;long view&quot; not common in other species. When they encounter a new\nspecies or situation, the asari are more comfortable with an extended period of passive observation and study than immediate action.\nThey invite new species of advanced development to join the galactic community, knowing that their ideals and beliefs will\ninevitably influence the existing culture.</p>\n<h3>Mothers of the Galaxy</h3>\n<p>Asari reproduction is very different from other forms of sexual reproduction. When a meld for reproduction is initiated, the\nasari accesses her partner's genes and subconsciously uses them as an algorithmic seed to remap genes into a unique set of DNA.\nThe offspring resulting from such interspecies pairings are always asari as no DNA is taken from the partner. Instead,\nthe asari uses the meld to explore her partner's genetic heritage and pass desirable traits on to any offspring and\nas a &quot;map&quot; to randomize the genes of the offspring.</p>\n<p>Asari believe that their offspring acquire the best qualities of the &quot;father&quot; from the melded genes. Therefore, they frown\nupon intraspecies conception, since genetic traits and cultural insight is gained from mating outside their species, so\nit's considered wasteful for asari to reproduce together. The results of such unions are occasionally referred to as\n&quot;purebloods&quot;, a great insult among contemporary asari. A rare genetic defect known as Ardat-Yakshi, which makes\nasari destroy the partner's mind during melding, occurs much more frequently among the daughters of purebloods.</p>\n<h3>Maiden, Matron, Matriarch</h3>\n<p>Asari pass through three climacteric life stages, marked by biochemical and physiological changes. The <strong>Maiden</strong> stage\nbegins at puberty and is marked by the drive to explore and experience. Most young asari are curious and restless, and\nit is not uncommon for many to try their hand at dancing in bars or working as mercenaries during this time. The <strong>Matron</strong>\nstage of life begins around the age of 350, though it can be triggered earlier if the individual melds frequently. This\nperiod is marked by a desire to settle in one area and raise children. The <strong>Matriarch</strong> stage begins around 700 years\nof age, or earlier if the individual melds rarely. Matriarchs become active in their community as sages and councilors,\ndispensing wisdom from centuries of experience. Their knowledge and guidance may be one reason why Matriarchs are rarely seen outside asari space.\nHowever, each stage can be started whenever an asari feels that she has reached the correct level of maturity.</p>\n<h3>Asari Names</h3>\n<p>Asari are given a personal name by their parents and take the surname of their mothers, even if the child has 2 asari\nparents. Outside of asari communities, they normally do not use their surnames and prefer to introduce themselves with\ntheir personal name only. Matriarchs are addressed as &quot;Matriarch&quot; but other titles may be used for matriarchs in prestigious positions.</p>\n<p><strong>Personal Names</strong>: Aeian, Aethyta, Aleena, Alestia, Aria, Batha, Benezia, Dahlia, Falere, Irissa, Jona, Liara, Lidanya,\nLiselle, Mallene, Morinth, Nassana, Nyxeris, Pelessaria, Rana, Rila, Samara, Sarissa, Shiala, Tela, Tevos, Treeya</p>\n<p><strong>Surnames</strong>: Ateyne, B'Sayle, Calis, D'Layne, D'Nava, D'Ysesan, Dantius, Iallis, Iasava, Janieri, Kelis, M'Loari, M'Taros,\nMakenus, Nuwani, Sedela, Sederis, T'Goni, T'Loak, T'Soni, Thanoptis, Theris, V'Lanis, V'Nato, V'Tizor, Vasir</p>\n<p><me-source-reference pages=\"2-3\" source=\"races\" :additional=\"[{source: 'wiki', pages: 'Asari'}]\"></me-source-reference></p>\n<p><strong>Age.</strong> Asari are very long-lived and can reach ages of over 1000 years.</p>\n<p><strong>Alignment.</strong> Asari are biased towards goodness, but exhibit a range of alignments not dissimilar to humans. Most Maiden stage asari are chaotic, Matrons level out to neutral, Matriarchs are heavily lawful.</p>\n<p><strong>Size.</strong> Asari have builds incredibly similar to female humans. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Innate Biotics.</strong> You learn two biotic cantrips of your choice. In addition, choose one 1st-level biotic power of your choice.\nYou learn that power and can cast it at 1st-level level. Once you cast it, you must finish a long rest before you can\ncast it again. Wisdom is your powercasting modifier for these powers.</p><p><strong>Mind Meld.</strong> As an action, you can attempt to transfer or receive thoughts from another organic creature within\n5 feet. If the creature is unwilling, it must make a Wisdom saving throw equal to\n8 + your proficiency bonus + your Wisdom modifier. If it fails, you can successfully begin the meld,\ninitially learning the surface thoughts of the creature -- what is most on its mind in that moment.\nIf you choose a creature that has an Intelligence of 3 or lower, the creature is unaffected.</p>\n<p>If you have an active mind meld, you can attempt to probe deeper into the creature's mind as an Action.\nIf you do, you gain insight into its reasoning (if any), its emotional state, and something that looms\nlarge in its mind (such as something it worries over, loves, or hates). Alternatively, you may use\nyour action to direct questions at the target creature to naturally shape the course of its thoughts.</p>\n<p>Mind meld lasts 1 minute. An unwilling creature makes another Wisdom saving throw at the start of\neach of its turns. On a successful save, the meld ends. Mind meld also ends if you attempt to mind\nmeld another creature or the creature is farther than 5 feet from you. You may also end the meld\nas a free action on your turn.</p>\n<p>You may use Mind Meld a number of times between long rests equal to your Wisdom modifier (minimum 1).</p><h3>Life Stage</h3><p>Asari pass through three climacteric life stages, marked by biochemical and physiological changes. As an asari, you\nchoose which life stage you are in, gaining additional traits based on the stage.</p>",
+      "chat": ""
+    },
+    "identifier": "asari",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "PK4agybRYHjZfZBP": {
+        "_id": "PK4agybRYHjZfZBP",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "hQlZ7q7rJjc6lWnL": {
+        "_id": "hQlZ7q7rJjc6lWnL",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Asari have builds incredibly similar to female humans. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "2aGzdTh5GqaNWTJs": {
+        "_id": "2aGzdTh5GqaNWTJs",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.jAkmuCfDWpapruUI",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.MOiVxI28x1HD5dQN",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "qln7tih0x60vSOuS": {
+        "_id": "qln7tih0x60vSOuS",
+        "type": "ItemChoice",
+        "name": "Life Stage",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.9YI2PhREKgn9goB1"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.5xOFkeHSw7HkSC9y"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.eBFL4BfzYmRYCAhk"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Asari",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!fAePnQzFintFcp5v"
+}

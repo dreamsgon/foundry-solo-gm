@@ -1,0 +1,82 @@
+{
+  "_id": "lBFl5tCyE2MxcqjP",
+  "name": "Exaltation: Destined",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>Destined act as battlefield commanders, rallying infantry into tightly cohesive\nunits, providing shield support and directing operations from the center. The\nmost interesting characteristic of the Destined is their ability to produce an\nobscuring &quot;smoke&quot; cloud without mechanical assistance.</p>\n<p><strong>Age.</strong> The Kett lifespan is currently undetermined. The only known datapoint is that the Archon of the Heleus contingent has been active in cluster affairs for over seven decades. Due to their unique reproduction process via exaltation, Kett are fully mature when the exaltation is complete.</p>\n<p><strong>Alignment.</strong> Kett view all other species as inferior, but follow a strict hierarchy, generally making them Lawful Evil.</p>\n<p><strong>Size.</strong> Kett have a similar height to humans with slightly bulkier builds due to the external bones. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Leadership.</strong> Whenever a friendly creature you can see makes an attack roll or saving throw,\nyou may use your reaction to issue a special warning or command. The creature can add a d4 to its roll,\nprovided it can hear you.</p>\n<p>You can use this trait between short or long rests a number of times equal to your Charisma modifier (minimum once).</p><p><strong>Smoke Screen.</strong> As an action, you can create an 20-foot-radius sphere of smoke centered on you.\nThe sphere spreads around corners, and its area is heavily obscured. It lasts\nfor 1 minute or until a wind of moderate or greater speed (at least\n per hour) disperses it.</p>\n<p>You may use this twice between short or long rests.</p>",
+      "chat": ""
+    },
+    "identifier": "exaltation-destined",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "NbTftU0KBg3Wz8Ds": {
+        "_id": "NbTftU0KBg3Wz8Ds",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.S9u1keQHS5O52MgP",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.FS8SW2HZNLGIAS26",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Kett",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lBFl5tCyE2MxcqjP"
+}

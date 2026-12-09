@@ -1,0 +1,348 @@
+{
+  "_id": "w8ZECmDLbGVyllxg",
+  "name": "Salvage Find",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Ok02Hp1Yiq8sxrmN",
+  "formula": "1d14",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!w8ZECmDLbGVyllxg",
+  "results": [
+    {
+      "_id": "ifTymWdUGKRoSObh",
+      "type": "text",
+      "name": "A crate of thermal clips (2d6)",
+      "description": "A crate of thermal clips (2d6)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.ifTymWdUGKRoSObh"
+    },
+    {
+      "_id": "IGOocuddKESEpEEb",
+      "type": "text",
+      "name": "1d4 medi-gel",
+      "description": "1d4 medi-gel",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.IGOocuddKESEpEEb"
+    },
+    {
+      "_id": "n51v65ag2vvjvEcI",
+      "type": "text",
+      "name": "A damaged omni-tool worth 200 credits for parts",
+      "description": "A damaged omni-tool worth 200 credits for parts",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.n51v65ag2vvjvEcI"
+    },
+    {
+      "_id": "vc5ZOf25p2Yk8ZQX",
+      "type": "text",
+      "name": "A weapon mod (roll on the Mods compendium)",
+      "description": "A weapon mod (roll on the Mods compendium)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.vc5ZOf25p2Yk8ZQX"
+    },
+    {
+      "_id": "2FUHgikQLcKNzy6m",
+      "type": "text",
+      "name": "An encrypted OSD (DC 15 Electronics)",
+      "description": "An encrypted OSD (DC 15 Electronics)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.2FUHgikQLcKNzy6m"
+    },
+    {
+      "_id": "oeQGHI0yQILLtqGu",
+      "type": "text",
+      "name": "Mineral samples worth 300 credits",
+      "description": "Mineral samples worth 300 credits",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.oeQGHI0yQILLtqGu"
+    },
+    {
+      "_id": "cTo32rBNzUSPW7VS",
+      "type": "text",
+      "name": "A sealed armor piece (roll on the Armor compendium)",
+      "description": "A sealed armor piece (roll on the Armor compendium)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.cTo32rBNzUSPW7VS"
+    },
+    {
+      "_id": "b0Joi3Qn5wRNvW4W",
+      "type": "text",
+      "name": "A credit chit worth 2d6 × 100 credits",
+      "description": "A credit chit worth 2d6 × 100 credits",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.b0Joi3Qn5wRNvW4W"
+    },
+    {
+      "_id": "9HyhRqDncBWn7JPf",
+      "type": "text",
+      "name": "A dead mercenary's holo-ID",
+      "description": "A dead mercenary's holo-ID",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.9HyhRqDncBWn7JPf"
+    },
+    {
+      "_id": "K6QrgKoqP4trNyO7",
+      "type": "text",
+      "name": "A grenade (random type)",
+      "description": "A grenade (random type)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.K6QrgKoqP4trNyO7"
+    },
+    {
+      "_id": "U9cpDe3lf3BWWjGt",
+      "type": "text",
+      "name": "An eezo shard worth 1,000 credits",
+      "description": "An eezo shard worth 1,000 credits",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.U9cpDe3lf3BWWjGt"
+    },
+    {
+      "_id": "TDt9LxQpXOtGr6rY",
+      "type": "text",
+      "name": "Nothing useful, but the scrap sells for 50 credits",
+      "description": "Nothing useful, but the scrap sells for 50 credits",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.TDt9LxQpXOtGr6rY"
+    },
+    {
+      "_id": "QR6MSNq6SxWizzKl",
+      "type": "text",
+      "name": "A Prothean artifact",
+      "description": "A Prothean artifact",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.QR6MSNq6SxWizzKl"
+    },
+    {
+      "_id": "sCg1xh3lgIovRCGC",
+      "type": "text",
+      "name": "A VI that wants to come with you",
+      "description": "A VI that wants to come with you",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!w8ZECmDLbGVyllxg.sCg1xh3lgIovRCGC"
+    }
+  ]
+}

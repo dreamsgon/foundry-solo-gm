@@ -1,0 +1,46 @@
+{
+  "_id": "MWNe877spopbCmzx",
+  "name": "Brutal Critical",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "PysnrELSUbP3XRX5",
+  "system": {
+    "description": {
+      "value": "<p>Beginning at 9th, you can roll one additional damage die when determining the extra damage for a critical hit with a melee attack.</p>",
+      "chat": ""
+    },
+    "identifier": "brutal-critical-1",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Vanguard 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!MWNe877spopbCmzx"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "2j4wd1hODkb88RqU",
+  "name": "Main Augment",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/experiment.svg",
+  "folder": "kjt4EN4OIM2i1T3b",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, you have gained enough control over your new biology that your Main Augment can manifest itself fully</p>\n<p>You can choose your Main Augment from the following list, each with their own advantages that cater to a specific\nstyle of play.</p>\n<p><strong>Integrated Weaponry</strong>: Your body has integrated weapons located somewhere.\nThis can vary from a bionic arm that you are now used to enough to swing, or blades that only now you've\ngrown used to. Choose a physical damage type: Bludgeoning, Slashing, or Piercing. This is the base damage of your\nweapon. Next, chose if it is a melee weapon or a ranged weapon. You make attack rolls with this weapon using your\nConstitution Modifier. If you chose a melee weapon, it deals 2d6 + your Constitution Modifier damage. If it is a\nranged weapon, it deals 1d8 + your Constitution Modifier damage, and has a range of /.</p>\n<p><strong>Integrated Processor</strong>: You have an integrated processor installed inside of your brain, that helps\nmodulate responses to your nervous system and parses information for you, allowing you to better focus on your\ntasks. You gain proficiency in Dexterity and Wisdom saving throws, and you gain Expertise in two skills you are already proficient in.</p>\n<p><strong>Integrated Plating</strong>: Your body has been implanted with experimental plating underneath the skin,\nthat help you stay alive. You gain a bonus to your AC equal to your Constitution modifier if you are wearing Light Armor.</p>",
+      "chat": ""
+    },
+    "identifier": "main-augment",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Experiment 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "oddkMzoy42CEBC4O": {
+        "_id": "oddkMzoy42CEBC4O",
+        "type": "ItemChoice",
+        "name": "Main Augments",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.rauSwOund7goPElj"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.k4F4Ntqa2np003yh"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.2uYKk14zUWNx5ACT"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.HMCuMTcNpyBAebgS"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!2j4wd1hODkb88RqU"
+}

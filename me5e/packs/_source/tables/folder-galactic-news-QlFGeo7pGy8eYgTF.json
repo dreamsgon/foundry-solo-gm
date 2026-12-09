@@ -1,0 +1,394 @@
+{
+  "_id": "QlFGeo7pGy8eYgTF",
+  "name": "Galactic News",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Zu4QCHvnxkWzHfFr",
+  "formula": "1d16",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!QlFGeo7pGy8eYgTF",
+  "results": [
+    {
+      "_id": "AwLSJcSzdmtUj8Zu",
+      "type": "text",
+      "name": "Council debates new limits on dreadnought construction.",
+      "description": "Council debates new limits on dreadnought construction.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.AwLSJcSzdmtUj8Zu"
+    },
+    {
+      "_id": "dncY83jAQMthROI2",
+      "type": "text",
+      "name": "Blue Suns accused of attacking a Traverse supply convoy.",
+      "description": "Blue Suns accused of attacking a Traverse supply convoy.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.dncY83jAQMthROI2"
+    },
+    {
+      "_id": "UShtwJPOAID1QAJF",
+      "type": "text",
+      "name": "Asari consort's new protégé causes a scandal on the Citadel.",
+      "description": "Asari consort's new protégé causes a scandal on the Citadel.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.UShtwJPOAID1QAJF"
+    },
+    {
+      "_id": "KWXgsnh39PPrZI0W",
+      "type": "text",
+      "name": "Salarian researchers announce a breakthrough nobody understands.",
+      "description": "Salarian researchers announce a breakthrough nobody understands.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.KWXgsnh39PPrZI0W"
+    },
+    {
+      "_id": "ewiJtUOvZAMjXOfU",
+      "type": "text",
+      "name": "Turian fleet maneuvers alarm batarian officials.",
+      "description": "Turian fleet maneuvers alarm batarian officials.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.ewiJtUOvZAMjXOfU"
+    },
+    {
+      "_id": "rjwC9NKAtEk1gUWt",
+      "type": "text",
+      "name": "Krogan clan summit on Tuchanka ends with only three deaths.",
+      "description": "Krogan clan summit on Tuchanka ends with only three deaths.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.rjwC9NKAtEk1gUWt"
+    },
+    {
+      "_id": "lNWEDrMxsCCJ2FSV",
+      "type": "text",
+      "name": "Volus trade guild raises tariffs on eezo shipments.",
+      "description": "Volus trade guild raises tariffs on eezo shipments.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.lNWEDrMxsCCJ2FSV"
+    },
+    {
+      "_id": "r5RfHLSa2GnF4Tfb",
+      "type": "text",
+      "name": "Elcor theater troupe's twelve-hour drama sells out again.",
+      "description": "Elcor theater troupe's twelve-hour drama sells out again.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.r5RfHLSa2GnF4Tfb"
+    },
+    {
+      "_id": "k2h0iYsjjA7bn8Hp",
+      "type": "text",
+      "name": "Quarian Migrant Fleet requests docking rights at a human colony.",
+      "description": "Quarian Migrant Fleet requests docking rights at a human colony.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.k2h0iYsjjA7bn8Hp"
+    },
+    {
+      "_id": "Dj3HIG3A6EW8wMJn",
+      "type": "text",
+      "name": "Extranet rumors of geth ships outside the Veil.",
+      "description": "Extranet rumors of geth ships outside the Veil.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.Dj3HIG3A6EW8wMJn"
+    },
+    {
+      "_id": "E0RjzCgZ3KoyeJOU",
+      "type": "text",
+      "name": "Hanar diplomats object to a documentary about the Enkindlers.",
+      "description": "Hanar diplomats object to a documentary about the Enkindlers.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.E0RjzCgZ3KoyeJOU"
+    },
+    {
+      "_id": "9brjTWBYmaAuFdwx",
+      "type": "text",
+      "name": "Omega power struggle leaves three gangs without leaders.",
+      "description": "Omega power struggle leaves three gangs without leaders.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.9brjTWBYmaAuFdwx"
+    },
+    {
+      "_id": "7y46Rsqsr06UUZrb",
+      "type": "text",
+      "name": "ExoGeni denies reports of a missing research team.",
+      "description": "ExoGeni denies reports of a missing research team.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.7y46Rsqsr06UUZrb"
+    },
+    {
+      "_id": "FUlTgAcOenKgWjfm",
+      "type": "text",
+      "name": "Alliance unveils new frigate, details classified.",
+      "description": "Alliance unveils new frigate, details classified.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.FUlTgAcOenKgWjfm"
+    },
+    {
+      "_id": "nZSZyy45LGBTGkCr",
+      "type": "text",
+      "name": "Illium market crash wipes out a dozen trading firms.",
+      "description": "Illium market crash wipes out a dozen trading firms.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.nZSZyy45LGBTGkCr"
+    },
+    {
+      "_id": "poEzCxE0sQImWkW3",
+      "type": "text",
+      "name": "A colony vanishes; officials blame slavers.",
+      "description": "A colony vanishes; officials blame slavers.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!QlFGeo7pGy8eYgTF.poEzCxE0sQImWkW3"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "WFet7TJ5ffWGvWpA",
+  "name": "Operatic",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "CSN3tmQAbgGnlL8L",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Your voice carries years of pitch training and carefull study. Your haunting melodies touch deeply into the emotions\nof others, bringing in joy or sorrow in unimaginable scale.</p>",
+      "chat": ""
+    },
+    "identifier": "operatic",
+    "classIdentifier": "musician",
+    "advancement": {
+      "61ewyknLkk79puCB": {
+        "_id": "61ewyknLkk79puCB",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.qv0zDnkFpPZgdocd",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "IYgPAkAHWucoEGue": {
+        "_id": "IYgPAkAHWucoEGue",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.CsYSgeK2TCRO6AWV",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "bZCfGCX9XsJ22FOS": {
+        "_id": "bZCfGCX9XsJ22FOS",
+        "type": "ItemGrant",
+        "level": 11,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.zPgncmMHva2uREiS",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Jnf9EsDe6YczBWUu": {
+        "_id": "Jnf9EsDe6YczBWUu",
+        "type": "ItemGrant",
+        "level": 17,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.ItFfLbohiY5wqBd4",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "39C2yTryjkMPprqD": {
+        "_id": "39C2yTryjkMPprqD",
+        "type": "ItemGrant",
+        "level": 20,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.1BpsfQ5xTGCOrFeF",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!WFet7TJ5ffWGvWpA"
+}

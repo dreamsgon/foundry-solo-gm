@@ -1,0 +1,139 @@
+{
+  "_id": "J8Vkoqx03uAD3kNz",
+  "name": "Armorer",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "M0nKtEEC7Wfg81qh",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Taking inspiration in armored warriors throughout history - or from that one popular comic book from Earth -\nyou put your technical expertise to the test and create a special suit of armor for yourself.</p>",
+      "chat": ""
+    },
+    "identifier": "armorer",
+    "classIdentifier": "engineer",
+    "advancement": {
+      "HBnUUWde0RXiFFKM": {
+        "_id": "HBnUUWde0RXiFFKM",
+        "type": "ItemGrant",
+        "level": 2,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Y7ebzAiiULxVb6a6",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "6WEw71HXFjZfJzIv": {
+        "_id": "6WEw71HXFjZfJzIv",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.qYQetUyBpKva7Xrm",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "TVELKILMsC9vtUpC": {
+        "_id": "TVELKILMsC9vtUpC",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.dw4AgcPs6vuhzUYj",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "jTy2gjxXM1RxitgI": {
+        "_id": "jTy2gjxXM1RxitgI",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.p1QTM5ekQqYsF9ns",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "9uGegq16OD32JtWR": {
+        "_id": "9uGegq16OD32JtWR",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Ho8dt6372xwi1JHM",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!J8Vkoqx03uAD3kNz"
+}

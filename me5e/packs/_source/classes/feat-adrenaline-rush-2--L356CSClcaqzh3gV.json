@@ -1,0 +1,46 @@
+{
+  "_id": "L356CSClcaqzh3gV",
+  "name": "Adrenaline Rush (2)",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "y6r34UWe41Cll3tl",
+  "system": {
+    "description": {
+      "value": "<p>Starting at 17th level, you can use Adrenaline Rush twice per short rest but not more than once in a single turn.</p>",
+      "chat": ""
+    },
+    "identifier": "adrenaline-rush-2",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Soldier 17",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 17
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!L356CSClcaqzh3gV"
+}

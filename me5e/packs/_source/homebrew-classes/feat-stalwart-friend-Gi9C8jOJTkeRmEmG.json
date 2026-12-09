@@ -1,0 +1,46 @@
+{
+  "_id": "Gi9C8jOJTkeRmEmG",
+  "name": "Stalwart Friend",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>At 6th level, you have advantage on saving throws against fear effects. In addition, you can also expend a use of Zero Sum to add +10 to an Intimidate check you make.</p>",
+      "chat": ""
+    },
+    "identifier": "stalwart-friend",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Valkyrie 6",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Gi9C8jOJTkeRmEmG"
+}

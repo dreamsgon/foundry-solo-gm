@@ -1,0 +1,57 @@
+{
+  "_id": "OYzJxh1TEFYnuEw0",
+  "name": "Elcor Hamlet Ticket",
+  "type": "loot",
+  "img": "systems/dnd5e/icons/svg/items/loot.svg",
+  "folder": "FuUpGeBbHsuza6sQ",
+  "system": {
+    "description": {
+      "value": "<p>A ticket to the fourteen-hour elcor production of Hamlet. With great anticipation: bring snacks.</p><p><em>Lore: the elcor Hamlet advertised on the Citadel (Mass Effect 2).</em></p>",
+      "chat": ""
+    },
+    "identifier": "elcor-hamlet-ticket",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 300,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "gear",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the elcor Hamlet advertised on the Citadel (Mass Effect 2)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!OYzJxh1TEFYnuEw0"
+}

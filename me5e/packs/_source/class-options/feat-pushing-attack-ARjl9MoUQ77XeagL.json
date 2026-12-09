@@ -1,0 +1,137 @@
+{
+  "_id": "ARjl9MoUQ77XeagL",
+  "name": "Pushing Attack",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/class.svg",
+  "folder": "XBn7ZWwMtxET0a0A",
+  "system": {
+    "description": {
+      "value": "<p>When an ally hits a creature with a weapon attack, you can expend one Command die to have it attempt to drive the\ntarget back. You add the Command die to the attack’s damage roll, and if the target is Large or smaller, it must make\na Strength saving throw. On a failed save, you push the target up to 15 feet away from it.</p>",
+      "chat": ""
+    },
+    "identifier": "BMCD_pushing-attack",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {
+      "zwm66Cr98u6Jl82C": {
+        "_id": "zwm66Cr98u6Jl82C",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "When an ally hits a creature with a weapon attack, you can expend one Command die to have it attempt to drive the target back. You add the Command die to the attack’s damage roll, and if the target is Large or smaller, it must make a Strength saving throw. On a failed save, you push the target up to  away from it."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "uses": {
+      "max": "4",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Command",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "commands"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ARjl9MoUQ77XeagL"
+}

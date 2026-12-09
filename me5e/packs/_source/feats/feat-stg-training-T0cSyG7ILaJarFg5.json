@@ -1,0 +1,90 @@
+{
+  "_id": "T0cSyG7ILaJarFg5",
+  "name": "STG Training",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "fPc5KFc8FMv536hM",
+  "system": {
+    "description": {
+      "value": "<p>The Special Tasks Group is trained to run every step and action through potential outcome scenarios\nfor the best possible result.</p>\n<ul>\n<li>Increase your Intelligence or Dexterity score by 1, to a maximum of 20.</li>\n<li>Whenever you make a Dexterity check, you gain a bonus to the check equal to your\nIntelligence modifier (minimum of +1).</li>\n</ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "stg-training",
+    "advancement": {
+      "VpZMNSESXbjhAEjC": {
+        "_id": "VpZMNSESXbjhAEjC",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "con",
+            "wis",
+            "cha"
+          ],
+          "points": 1
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "Salarian",
+    "enchant": {},
+    "cover": null,
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "stg-training"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!T0cSyG7ILaJarFg5"
+}

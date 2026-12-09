@@ -1,0 +1,5 @@
+2026/12/09-02:37:51.416584 7f648b7fe6c0 Delete type=3 #1
+2026/12/09-02:37:51.427195 7f6489ffb6c0 Level-0 table #5: started
+2026/12/09-02:37:51.429132 7f6489ffb6c0 Level-0 table #5: 52463 bytes OK
+2026/12/09-02:37:51.429628 7f6489ffb6c0 Delete type=0 #3
+2026/12/09-02:37:51.429844 7f6489ffb6c0 Manual compaction at level-0 from '!journal!1D7Ze4aZCzaQFen8' @ 72057594037927935 : 1 .. '!journal.pages!wgfEeVHb9MaIkU0v.ta5xjIrCQ8mffqCd' @ 0 : 0; will stop at (end)

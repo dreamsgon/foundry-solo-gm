@@ -1,0 +1,60 @@
+{
+  "_id": "DZ5ENC6pAWpdMlzA",
+  "name": "Remote Gun Operating",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite: 7th-level, Gun Mount</strong></p>\n<p>You have connected to the VI controlling the weapon on your beast. If you have not moved yet this turn, you can give up your movement to take manual control of the gun on your mount's back. You gain the ability to see through a camera on the gun, and can control and fire it using your omni-tool. While you look through your beast's weapon, you can use your Attack action to fire the weapon. Instead of the base modifier, you use your power attack modifier to make weapon attacks instead.</p>\n<p>While doing so, your visual focus is completely on looking through the camera, and thus you are blinded as long as you keep looking through the camera.</p>",
+      "chat": ""
+    },
+    "identifier": "TR_rgo",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!DZ5ENC6pAWpdMlzA"
+}

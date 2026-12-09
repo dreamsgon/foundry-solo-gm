@@ -1,0 +1,346 @@
+{
+  "_id": "nY4M5dyP7n2waSYe",
+  "name": "Andromeda: The Heleus Cluster",
+  "folder": null,
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!nY4M5dyP7n2waSYe",
+  "pages": [
+    {
+      "_id": "TGoZf1KG8VcrWZJg",
+      "name": "The Heleus Cluster",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Initiative's target, chosen because it looked full of golden worlds. When the arks arrived the worlds were not what the scans had promised, and a strange energy web called the Scourge had torn through the cluster.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.TGoZf1KG8VcrWZJg"
+    },
+    {
+      "_id": "ZQhGhjn5Lb92X5W3",
+      "name": "The Angara",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A people native to Heleus, emotional, open and strongly tied to family. They have fought the kett for decades from their world Aya and through the Resistance.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.ZQhGhjn5Lb92X5W3"
+    },
+    {
+      "_id": "3eTAXWdTYOzI0Bao",
+      "name": "The Kett",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>An empire that grows by exaltation, turning other species into kett. They view it as a gift. Nobody else does.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.3eTAXWdTYOzI0Bao"
+    },
+    {
+      "_id": "CVIWqJklHG87pkax",
+      "name": "Remnant",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Ancient machines and vaults left by a vanished builder race. Activating the vaults can make a whole world livable.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.CVIWqJklHG87pkax"
+    },
+    {
+      "_id": "ZTrt0LOl5kLPcO6X",
+      "name": "Pathfinders and SAM",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Each ark has a Pathfinder, a scout and leader chosen to find a home. The human Pathfinder is linked to SAM, an AI built into an implant, which can boost reflexes, analyze surroundings and, illegally by Milky Way standards, think for itself.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.ZTrt0LOl5kLPcO6X"
+    },
+    {
+      "_id": "COhIIis9VerN6wWy",
+      "name": "The Scourge",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A web of dark-energy tendrils that cuts through the Heleus Cluster, tearing ships apart and making travel dangerous. It was not natural.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.COhIIis9VerN6wWy"
+    },
+    {
+      "_id": "PimkdjfSJqMSu61r",
+      "name": "Remnant Vaults and Glyphs",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Remnant sites are run by machines that wake when someone touches the wrong thing. Their consoles use glyph puzzles, and a world's central vault controls its climate.</p><p><strong>At the table:</strong> a glyph puzzle is a great Intelligence check with stakes: fail, and the guardians wake up.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.PimkdjfSJqMSu61r"
+    },
+    {
+      "_id": "mgPMfEviz4aG1zmV",
+      "name": "The Archon and the Roekaar",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The kett leader in Heleus, the Archon, seeks Remnant power to exalt whole species. On the other side, the Roekaar are angaran militants who reject all outsiders, the Initiative included.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.mgPMfEviz4aG1zmV"
+    },
+    {
+      "_id": "CkAjEqHk7qCPIzEp",
+      "name": "Kadara and the Outcasts",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Exiles from the Nexus built a lawless port on Kadara, a moon of sulfur pools and smugglers. A good place for Terminus-style stories in a new galaxy.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!nY4M5dyP7n2waSYe.CkAjEqHk7qCPIzEp"
+    }
+  ]
+}

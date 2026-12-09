@@ -1,0 +1,109 @@
+{
+  "_id": "nKeUXrcmJDOuQqis",
+  "name": "Second Tracker Affinity Improvement",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "xACGer6ThhuHpgqW",
+  "system": {
+    "description": {
+      "value": "<p>Your second Tracker Affinity choice improves.</p>",
+      "chat": ""
+    },
+    "identifier": "second-tracker-affinity-improvement",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Tracker 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "utWRzY3Y7XwHUuwT": {
+        "_id": "utWRzY3Y7XwHUuwT",
+        "type": "ItemChoice",
+        "name": "Tracker Affinity Improvements",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.uSB5Cm93XQZK9Gxk"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.ukWvxWFKoTdMzsoF"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.iOHXAce8w3FGXbID"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.fzUjgNZ42rLf0XQF"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.56hWCZ5BKAGFA7iI"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.5KnjTDCmFLP9Vy18"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.pKGuhzYgPWxhc9ve"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.eue62zdUF9Rjct3K"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.kfJV3x3WoBy6vGRT"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!nKeUXrcmJDOuQqis"
+}

@@ -1,0 +1,128 @@
+{
+  "_id": "g46LzlKwn5HGxcID",
+  "name": "Disposition: Chaste",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>You understand the risks of your condition and make every attempt to avoid mating.</p>\n<p><strong>Alignment.</strong> Ardat-yakshi often develop psychopathy. Ardat-yakshi are normally evil, but can also be neutral.</p>\n<h3>Traits</h3><p><strong>Mental Resilience.</strong> Suppressing a constant urge has given you a strong mental resilience. You have advantage on saving throws against\nbeing charmed or frightened.</p><p><strong>Stave Off.</strong> If you spend one hour meditating each day, the DC of your Addiction saving throw does not increase.\nYou may meditate as part of a long rest. If you mate with another creature, replace this trait with the\nHunger trait from the Embrace disposition.</p>",
+      "chat": ""
+    },
+    "identifier": "ay-disposition-chaste",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "ZiRi9Oovz3tkbOZz": {
+        "_id": "ZiRi9Oovz3tkbOZz",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "wis"
+          ],
+          "points": 1
+        },
+        "value": {},
+        "flags": {}
+      },
+      "gRdpYY9mp1vywGQY": {
+        "_id": "gRdpYY9mp1vywGQY",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "egj4eIGdYJZh33MB": {
+        "_id": "egj4eIGdYJZh33MB",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.YBNJEcN7HIakUStx",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.8R1BHbK2TlTYMCZ8",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Ardat-Yakshi",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!g46LzlKwn5HGxcID"
+}

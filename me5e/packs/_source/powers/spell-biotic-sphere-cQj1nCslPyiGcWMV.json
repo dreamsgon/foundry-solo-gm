@@ -1,0 +1,162 @@
+{
+  "_id": "cQj1nCslPyiGcWMV",
+  "name": "Biotic Sphere",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/bio.svg",
+  "folder": "YaEJ7RFFwdxzeqIS",
+  "system": {
+    "description": {
+      "value": "<p>A shimmering barrier with 100 hit points extends out from you in a 15-foot sphere and moves with you, remaining centered on\nyou and hedging out hostile creatures. If a hostile creature is within the sphere when you cast this power, it is pushed\noutside of the sphere's radius.</p>\n<p>Any attack against a creature or targeted at a location within the sphere automatically hits the barrier instead. The barrier\nautomatically fails any saving throws.</p>\n<p>The barrier dissipates when it has 0 hit points. If an attack would deal more damage than the remaining hit points of the\nbarrier, it soaks all of the damage and then dissipates.</p>\n<p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 5th level, the barrier's health increases by 50 hit points.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Infuse Ammo.</strong> Friendly creatures inside the sphere add 1d6 force damage to all ranged weapon attacks against creatures outside of the sphere. This damage can detonate primed targets.</li><li><strong>Armored.</strong> The sphere has resistance to bludgeoning, piercing, slashing, and thunder damage, but only has 75 hit points.</li></ul><p><em>Classes: Adept</em></p>",
+      "chat": ""
+    },
+    "identifier": "biotic-sphere",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "count": "",
+        "contiguous": false,
+        "type": "sphere",
+        "size": "15",
+        "width": "",
+        "height": "",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "value": "",
+      "units": "self",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 4,
+    "school": "bio",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [
+      "concentration"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "minute",
+          "concentration": true,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "utility",
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "biotic",
+      "classes": [
+        "adept"
+      ],
+      "primes": null,
+      "detonates": false,
+      "tags": [
+        "protection"
+      ],
+      "author": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cQj1nCslPyiGcWMV"
+}

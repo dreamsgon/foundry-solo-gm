@@ -1,0 +1,81 @@
+{
+  "_id": "zWzNDHBv7elpbXwV",
+  "name": "Disposition: Acceptance",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>You have accepted your fate and believe that infrequent mating is necessary to your survival.</p>\n<p><strong>Alignment.</strong> Ardat-yakshi often develop psychopathy. Ardat-yakshi are normally evil, but can also be neutral.</p>",
+      "chat": ""
+    },
+    "identifier": "ay-disposition-acceptace",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "YkLjo6MkFSkajQXU": {
+        "_id": "YkLjo6MkFSkajQXU",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 3
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Ardat-Yakshi",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zWzNDHBv7elpbXwV"
+}

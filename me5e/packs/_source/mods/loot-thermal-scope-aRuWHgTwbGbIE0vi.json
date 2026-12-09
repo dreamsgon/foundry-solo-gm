@@ -1,0 +1,68 @@
+{
+  "_id": "aRuWHgTwbGbIE0vi",
+  "name": "Thermal Scope",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "oxDwOZsWLQ7ZYGSo",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Body · </em></p><p><strong>Fits:</strong> Assault Rifle, Sniper Rifle</p><blockquote>Detects creatures using thermal signatures.</blockquote><p>Looking through the scope gives the wielder Infrared Vision. When making a ranged weapon attack, you may choose whether or not to use Infrared Vision.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "thermal-scope",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 20000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "weapon"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "body",
+        "availability": [
+          "assault_rifle",
+          "sniper_rifle"
+        ],
+        "fx": {}
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!aRuWHgTwbGbIE0vi"
+}

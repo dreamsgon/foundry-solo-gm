@@ -1,0 +1,46 @@
+{
+  "_id": "FitShuDXT2BV6gUE",
+  "name": "Nerve Cluster Strikes",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 17th level, your unarmed strikes critically succeed on a roll of 18 or higher. In addition, your Body Blow strikes\ncan critically succeed on a roll of 16 or higher. These attacks are only considered critical successes if they would hit the target's AC.</p>",
+      "chat": ""
+    },
+    "identifier": "nerve-cluster-strikes",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Brawler 17",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 17
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!FitShuDXT2BV6gUE"
+}

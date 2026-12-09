@@ -1,0 +1,46 @@
+{
+  "_id": "q83Z9sdP7SYTFliZ",
+  "name": "Highlander",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>The Night Stalkers always begin their development by having extra holsters to be easily attachable on their armor of\nchoosing to carry more equipment to be out in the wilderness for longer.</p>\n<p>At 3rd level, your maximum grenade capacity increases by 2.</p>\n<p>As a Bonus Action, you may throw a Grenade or Mine to a point within 30 ft. of you. This\nGrenade or Mine is not primed to explode. It is treated as an explosive object, and may be detonated using your\nRemote Detonation feature.</p>",
+      "chat": ""
+    },
+    "identifier": "highlander",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Stalker 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!q83Z9sdP7SYTFliZ"
+}

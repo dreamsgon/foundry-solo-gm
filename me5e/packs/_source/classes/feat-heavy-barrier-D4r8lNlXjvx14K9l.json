@@ -1,0 +1,46 @@
+{
+  "_id": "D4r8lNlXjvx14K9l",
+  "name": "Heavy Barrier",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "PysnrELSUbP3XRX5",
+  "system": {
+    "description": {
+      "value": "<p>At 11th level, when you expend a barrier tick to reduce damage, each barrier tick reduces the damage by 2d8.</p>",
+      "chat": ""
+    },
+    "identifier": "heavy-barrier",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Vanguard 11",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 11
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 11000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!D4r8lNlXjvx14K9l"
+}

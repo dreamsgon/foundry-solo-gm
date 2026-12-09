@@ -1,0 +1,46 @@
+{
+  "_id": "QL6Z1VdYrsKWqiOy",
+  "name": "Biotic Ghost",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>Through mastery of the Exalted Prophets' meditation methods, you are able to push enough energy out to have a\ntemporary version of yourself to unleash in order to overwhelm your prey.</p>\n<p>At 18th level, as a Bonus Action you may spend 3 Focus Points to create a biotic copy of yourself with a range of\n5 ft.. This ghost is a copy of you, with your character's ability scores and weapons\n(Not Gear, e.g. Grenades or Heavy Weapons), and acts directly after your turn under your control.</p>\n<p>The Biotic Ghost is unable to cast powers (But it can however cast Cantrips). Additionally the Biotic Ghost\ncannot be targeted or damaged. At the start of your next turn, the ghost will dissipate from the battlefield and\nis no longer in the encounter. Before this happens, if the ghost is within 20 ft. of you at the\nstart of your next turn, you may choose to switch positions with your biotic ghost's current location.</p>\n<p>In addition, your Volt can now be upcasted to the 3rd level Volt version of Overload by spending 3 Focus Points</p>",
+      "chat": ""
+    },
+    "identifier": "biotic-ghost",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Cardinal 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!QL6Z1VdYrsKWqiOy"
+}

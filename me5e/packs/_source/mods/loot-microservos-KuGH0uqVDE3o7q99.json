@@ -1,0 +1,84 @@
+{
+  "_id": "KuGH0uqVDE3o7q99",
+  "name": "Microservos",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "ATgTbzgnzbjTBUuW",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Armor mod · Arms · Ariake Technologies</em></p><p><strong>Fits:</strong> Light, Medium, Heavy</p><blockquote>Microservos coordinate your melee strikes.</blockquote><p>+2 bonus to melee attack and damage rolls</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "microservos",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 30000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "armor"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "armor",
+        "placement": "arms",
+        "availability": [
+          "light",
+          "medium",
+          "heavy"
+        ],
+        "fx": {
+          "changes": [
+            {
+              "key": "system.bonuses.mwak.attack",
+              "type": "add",
+              "value": "+2",
+              "priority": null
+            },
+            {
+              "key": "system.bonuses.mwak.damage",
+              "type": "add",
+              "value": "+2",
+              "priority": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!KuGH0uqVDE3o7q99"
+}

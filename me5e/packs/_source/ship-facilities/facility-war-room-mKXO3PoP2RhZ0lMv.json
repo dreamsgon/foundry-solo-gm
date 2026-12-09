@@ -1,0 +1,90 @@
+{
+  "_id": "mKXO3PoP2RhZ0lMv",
+  "name": "War Room",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/recruit.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>A holo-table, an encrypted comm array and wall screens showing every theater of the war. Strategy sessions run here. <strong>Ship effect.</strong> The party can coordinate a fleet or cell operation from the war room. Allied ship captains can be contacted instantly through secure channels. <strong>Order: Recruit.</strong> The war council recruits up to six defenders, from elite marines to whole squads of volunteers, and the war room's officers keep your reputation in the right circles.</p><p><em>Vast: about 36 squares of deck space (a hangar-sized compartment). Install cost 3,000 cr and 125 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 17+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "war-room",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "vast"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": 6
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 2
+    },
+    "level": 17,
+    "order": "recruit",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "vast",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "warRoom"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!mKXO3PoP2RhZ0lMv"
+}

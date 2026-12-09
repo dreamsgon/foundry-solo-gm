@@ -1,0 +1,162 @@
+{
+  "_id": "odhsCPmUKjS9Meg5",
+  "name": "Mobile Platform: Hopper",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>Hoppers are a specialized geth platform, used primarily for stealth attacks, cyberwarfare and sabotage.</p>\n<p><strong>Age.</strong> Geth do not age, as they are constructs, and live as long as their bodies are not destroyed.</p>\n<p><strong>Alignment.</strong> Your standard Geth platform is neutral good, wanting to prosper and communicate with others, defending themselves only if threatened. Heretics are lawful evil, serving the Reapers and slavishly accomplishing their will.</p>\n<p><strong>Size.</strong> Standard geth are around 2 meters tall (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Eye Beam.</strong> Your eye can emit a powerful and damaging laser beam that is a natural ranged weapon with a normal range of 36m (90ft)\nand no long range. You are considered proficient with it and add your Dexterity modifier to its attack rolls. If you\nhit with it, you deal radiant damage equal to 1d10 + your Dexterity modifier.</p><p><strong>Hooks.</strong> Your appendages have tiny monomolecular hooks that grip onto almost any substance. If you use all\nfour appendages, your climbing speed is equal to your walking speed and you can move up, down, and\nacross vertical surfaces and upside down along ceilings.</p><p><strong>Limited Integration.</strong> You may only integrate Light Armor using your Integrated Protection trait.</p><p><strong>Spring Loaded.</strong> You can jump three times the normal distance.</p><p><strong>Stealth Unit.</strong> You are designed for covert operations, gaining proficiency in Stealth.</p>",
+      "chat": ""
+    },
+    "identifier": "mobile-platform-hopper",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "zMwkPNYhgjvEfsSI": {
+        "_id": "zMwkPNYhgjvEfsSI",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 1,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Sr1Qio80HxUCE0UZ": {
+        "_id": "Sr1Qio80HxUCE0UZ",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.lZv8mxrDC94stfzm",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.3SSQI3GyzSaC7fFW",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.vCFGjQuPxk9SRL3t",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.A7BgCuiofT1EhFsC",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.4wRrhUsjd13dRM3p",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Geth",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [
+    {
+      "_id": "dtZqNKQwVUQLJ2ED",
+      "name": "Speed",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "type": "upgrade",
+            "value": "40",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "type": "upgrade",
+            "value": "20",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!odhsCPmUKjS9Meg5.dtZqNKQwVUQLJ2ED"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!odhsCPmUKjS9Meg5"
+}

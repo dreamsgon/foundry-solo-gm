@@ -1,0 +1,103 @@
+{
+  "_id": "x0f2NyHKnOVXtQzB",
+  "name": "L2 Biotic Implant",
+  "type": "equipment",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "sCgsLi0e6igbS0gd",
+  "system": {
+    "description": {
+      "value": "<p>An early, unstable human amp. While installed you gain a +1 bonus to your power save DC. After you cast a power of 3rd level or higher, make a DC 10 Constitution saving throw or take 1d4 psychic damage from the migraine.</p><p><em>Lore: the L2 implants given to the first generation of human biotics, many of them trained at the Jump Zero camp (Mass Effect, Foundation comics).</em></p>",
+      "chat": ""
+    },
+    "identifier": "l2-biotic-implant",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 800,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "equipped": false,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    }
+  },
+  "effects": [
+    {
+      "_id": "S7BYpDIaonlyUwnH",
+      "name": "L2 Biotic Implant",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.spell.dc",
+            "type": "add",
+            "value": "1",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!x0f2NyHKnOVXtQzB.S7BYpDIaonlyUwnH"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the L2 implants given to the first generation of human biotics, many of them trained at the Jump Zero camp (Mass Effect, Foundation comics)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!x0f2NyHKnOVXtQzB"
+}

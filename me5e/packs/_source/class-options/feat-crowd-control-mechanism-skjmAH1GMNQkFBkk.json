@@ -1,0 +1,60 @@
+{
+  "_id": "skjmAH1GMNQkFBkk",
+  "name": "Crowd Control Mechanism",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite: 5th-level</strong></p>\n<p>You equip your beast with a small foldable exhaust that is capable of sending out a wide blast of damaging blasts,\nsuch as flames, liquid nitrogen or bursts of electricity. Select one of the following damage types; Fire, Cold,\nElectric, Acid, Radiant, Thunder. Then check the table below. As an action, you can command your beast to activate the\nC.C.M. it has. The damage, area of effect and any secondary effects are described in the table on the next page.\nFor Acid, a creature only takes damage from 1 of the acid projectiles.</p>\n<p>Your beast can use the C.C.M. three times, after which it must take a long rest to regain its uses. The DC for this ability equals your Powersave DC.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Damage type</th>\n<th>Area/Range</th>\n<th>Damage and Secondary effects</th>\n<th>Save type</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Fire</td>\n<td>6m Cone</td>\n<td>3d6 Fire, and Primed Fire</td>\n<td>Dex</td>\n</tr>\n<tr>\n<td>Cold</td>\n<td>4m Cone</td>\n<td>2d6 cold, movement speed slowed by 4m and Primed cold</td>\n<td>Con</td>\n</tr>\n<tr>\n<td>Lightning</td>\n<td>6m Cone</td>\n<td>3d4 lightning, primed lightning</td>\n<td>Dex</td>\n</tr>\n<tr>\n<td>Thunder</td>\n<td>6m radius around beast</td>\n<td>3d8 thunder, deafened and pushed back 4m, heard up to 120 meters away</td>\n<td>Con</td>\n</tr>\n<tr>\n<td>Radiant</td>\n<td>4m Cone</td>\n<td>2d10 radiant, blinded, creatures that are immune to being blinded do not take damage</td>\n<td>Con</td>\n</tr>\n<tr>\n<td>Acid</td>\n<td>3 points within 6m of beast, 2m radius each</td>\n<td>2d4 acid damage, and on failed save, AC reduced by 1 if wearing armor</td>\n<td>Dex</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "identifier": "TR_ccm",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!skjmAH1GMNQkFBkk"
+}

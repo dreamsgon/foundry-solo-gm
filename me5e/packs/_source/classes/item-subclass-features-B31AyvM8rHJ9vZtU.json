@@ -1,0 +1,20 @@
+{
+  "_id": "B31AyvM8rHJ9vZtU",
+  "name": "Subclass Features",
+  "type": "Item",
+  "folder": "M0nKtEEC7Wfg81qh",
+  "sorting": "a",
+  "sort": 2,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!B31AyvM8rHJ9vZtU"
+}

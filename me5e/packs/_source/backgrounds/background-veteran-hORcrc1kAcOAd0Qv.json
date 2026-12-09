@@ -1,0 +1,99 @@
+{
+  "_id": "hORcrc1kAcOAd0Qv",
+  "name": "Veteran",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Athletics, Perception</p>\n<p><strong>Tool Proficiencies</strong>. One gaming set and one starship system</p>\n<p><strong>Equipment</strong>. An insignia of rank, a trophy taken from a fallen enemy, a gaming set, a set of common clothes, a military uniform,\nand 1,000 credits</p>\n<p><strong>Feature: Military Rank</strong>. You have a military rank from your career as a soldier. Soldiers loyal to your former military\norganization still recognize your authority and influence, and they defer to you if they are of a lower rank. You can\ninvoke your rank to exert influence over other soldiers and requisition simple equipment for temporary use. You can also\nusually gain access to friendly military encampments and fortresses where your rank is recognized.</p>\n<p><strong>Specialty</strong>. During your time as a soldier, you had a specific role to play in your unit or army. Roll a d8 or choose\nfrom the options in the table below to determine your role:</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Role</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Infantry</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Medic</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Officer</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Pilot</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Quartermaster</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Scout</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Spy</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Communications</td>\n</tr>\n</tbody>\n</template></v-simple-table><hr>\n<h3>Suggested Characteristics</h3>\n<p>The horrors of war combined with the rigid discipline of military service leave their mark on all soldiers,\nshaping their ideals, creating strong bonds, and often leaving them scarred and vulnerable to fear, shame, and hatred.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Personality Trait</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I’m always polite and respectful.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I’m haunted by memories of war. I can’t get the images of violence out of my mind.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I’ve lost too many friends, and I’m slow to make new ones.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I’m full of inspiring and cautionary tales from my military experience relevant to almost every combat situation.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I can stare down a reaper without flinching.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I enjoy being strong and like breaking things.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>I have a crude sense of humor.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>I face problems head-on. A simple, direct solution is the best path to success.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Ideal</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Greater Good. Our lot is to lay down our lives in defense of others. (Good)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Responsibility. I do what I must and obey just authority. (Lawful)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Independence. When people follow orders blindly, they embrace a kind of tyranny. (Chaotic)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Might. In life as in war, the stronger force wins. (Evil)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Live and Let Live. Ideals aren’t worth killing over or going to war for. (Neutral)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Nation. My city, nation, or species are all that matter. (Any)</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Bond</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I would still lay down my life for the people I served with.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Someone saved my life on the battlefield. To this day, I will never leave a friend behind.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>My honor is my life.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I’ll never forget the crushing defeat my company suffered or the enemies who dealt it.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Those who fight beside me are those worth dying for.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I fight for those who cannot fight for themselves.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Flaw</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>The monstrous enemy we faced in battle still leaves me quivering with fear.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I have little respect for anyone who is not a proven warrior.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I made a terrible mistake in battle that cost many lives — and I would do anything to keep that mistake secret.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>My hatred of my enemies is blind and unreasoning.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I obey the law, even if the law causes misery.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I’d rather eat my armor than admit when I’m wrong.</td>\n</tr>\n</tbody>\n</template></v-simple-table><p><me-source-reference pages=\"42\"></me-source-reference></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "veteran",
+    "advancement": {
+      "rwfE7ZFKg2av8Lyv": {
+        "_id": "rwfE7ZFKg2av8Lyv",
+        "type": "Trait",
+        "name": "Tool Choice",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:starship:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "TrYP5g4InMoBWBko": {
+        "_id": "TrYP5g4InMoBWBko",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ath",
+            "skills:prc",
+            "tool:game:gaming"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "lLKhqbpxHMQhSkQs",
+        "type": "currency",
+        "count": 1000,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "veteran"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!hORcrc1kAcOAd0Qv"
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "eQhvmR5DcfvI5FaP",
+  "name": "Riot Shield",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "hU6vnmryToBV9u3S",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "kg"
+    },
+    "price": {
+      "value": 5000,
+      "denomination": "cr"
+    },
+    "rarity": "common",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "identifier": "riot-shield",
+    "description": {
+      "value": "<p>When you wield a shield in one hand, it increases your Armor Class by 2. You can benefit from only one shield at a time. A wielded shield (singular)\nis different from your kinetic barrier (shields, plural).</p>",
+      "chat": ""
+    },
+    "armor": {
+      "value": 2,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "shield",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!eQhvmR5DcfvI5FaP"
+}

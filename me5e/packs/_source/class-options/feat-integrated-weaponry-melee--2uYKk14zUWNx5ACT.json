@@ -1,0 +1,60 @@
+{
+  "_id": "2uYKk14zUWNx5ACT",
+  "name": "Integrated Weaponry (melee)",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "MDakE9Uz60CPLLOJ",
+  "system": {
+    "description": {
+      "value": "<p>Your body has integrated weapons located somewhere. This can vary from a bionic arm that you are now used to enough\nto swing, or blades that only now you've grown used to. Choose a physical damage type: Bludgeoning, Slashing, or Piercing. This is the base damage of your weapon.\nYou make attack rolls with this weapon using your Constitution Modifier. It deals 2d6 + your Constitution Modifier damage.</p>",
+      "chat": ""
+    },
+    "identifier": "MA_weaponry-melee",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Main Augment",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "main-augments"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!2uYKk14zUWNx5ACT"
+}

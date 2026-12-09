@@ -1,0 +1,46 @@
+{
+  "_id": "HjdDR2B53bOFKYSq",
+  "name": "Feedback",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, you can generate a shrill, piercing sound that distracts and harries your enemies when they need to focus.\nYou can chose to expend a use of Inspiration as a reaction to an ally being targeted by an attack or when an enemy\nis subject to a saving throw. You must chose to use this feature before the attack is made or the saving throw is rolled.\nWhen you do so, you roll the Inspiration die and your enemy subtracts that amount from their roll.</p>",
+      "chat": ""
+    },
+    "identifier": "feedback",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Techno 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!HjdDR2B53bOFKYSq"
+}

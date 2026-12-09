@@ -1,0 +1,162 @@
+{
+  "_id": "GZgH1lWSocd7ySzj",
+  "name": "Legionnaire",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "Mm4THAuUqCM8p4Lw",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Tech Knight</em></p><p>Somewhere in the Attican Traverse, lies the hidden human majority colony of Crimsonbank. This colony invites those\nthat want a life away from the Citadel and all, and a life of nothing but independence, fortune and glory with\nchallenging environmental conditions and dangerous wildlife.</p>\n<p>The Legionnaires, known to few outside of the colony as the &quot;Legion of Judgement&quot; became the police force\nthat maintained order within the colony. They rule with a fair but iron fist, organising hunts to find food\nfor the colony at a regular interval, while the rest patrol the streets to keep the peace. Legionnaires would only\nleave if they got tired of the colony policing life, searching the stars for an even more glorious purpose.</p>",
+      "chat": ""
+    },
+    "identifier": "legionnaire",
+    "classIdentifier": "soldier",
+    "advancement": {
+      "8CW28K0cPZXRzTVs": {
+        "_id": "8CW28K0cPZXRzTVs",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.qyBkAiICorZWqDKB",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.ZSzJf8SbZWYMiD9G",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "YvQlGPNNwxoz8E5S": {
+        "_id": "YvQlGPNNwxoz8E5S",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.wpv2ppPRWTitj7lx",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "xYrzN6Uwbe33BGS6": {
+        "_id": "xYrzN6Uwbe33BGS6",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.mvetKWQN3d7bQeJ1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "8YXQ9N0oJxTE2Dn1": {
+        "_id": "8YXQ9N0oJxTE2Dn1",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.TkyvQyiWmpvg1iOp",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "JoH1XFpGY2igBERC": {
+        "_id": "JoH1XFpGY2igBERC",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.GREo4WDQEuHbJOFz",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "npM6JAmxDVNYX0lC": {
+        "_id": "npM6JAmxDVNYX0lC",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "Justice: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.EQGyWZOSwvQlHhNk",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GZgH1lWSocd7ySzj"
+}

@@ -1,0 +1,148 @@
+{
+  "_id": "OzHd59Kf5XjmWZgb",
+  "name": "K'thara Pod",
+  "type": "consumable",
+  "img": "systems/dnd5e/icons/svg/items/consumable.svg",
+  "folder": "P0OPLPJb4RuA9vCz",
+  "system": {
+    "description": {
+      "value": "<p>A fist-sized fungal growth cultivated in geometric fields on the Amalgamate homeworld. To Amalgamates it is both a meal and a sacrament: molds inside the pod bring their nervous systems into harmony, and a shared pod lets thoughts touch across distance. The taste is earthy and intensely savory.</p><p><strong>Amalgamates.</strong> Eating a pod counts as a day's food. For the next hour, the range of your Resonance becomes 1 mile, and Amalgamates who ate from the same pod can share senses with you as an action.</p><p><strong>Other species.</strong> Eating a pod counts as a day's food, but the sensory flood can be a lot. Make a DC 12 Constitution saving throw. On a failure you are poisoned for 1 hour: phantom tastes, a confused hunger, and a strange buzz at the edge of your senses.</p><p><em>Headcanon/homebrew: not part of the official Mass Effect 5e rules.</em></p>",
+      "chat": ""
+    },
+    "identifier": "kthara-pod",
+    "source": {
+      "custom": "Homebrew species (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 50,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "equipped": false,
+    "attunement": "",
+    "type": {
+      "value": "food",
+      "subtype": ""
+    },
+    "properties": [],
+    "magicalBonus": null,
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "activities": {
+      "w5JlM7rVjkMJjxqz": {
+        "_id": "w5JlM7rVjkMJjxqz",
+        "type": "save",
+        "name": "Eat",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "Non-Amalgamates make the save; Amalgamates skip it."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "prompt": false,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "type": "self",
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "12"
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "homebrew": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!OzHd59Kf5XjmWZgb"
+}

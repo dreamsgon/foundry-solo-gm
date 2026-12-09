@@ -1,0 +1,1276 @@
+{
+  "_id": "El0r8ZyDHwJvogOJ",
+  "name": "Destiny Ascension",
+  "type": "vehicle",
+  "img": "systems/dnd5e/icons/svg/actors/vehicle.svg",
+  "folder": "q8JATlnVmgJiqyL8",
+  "system": {
+    "attributes": {
+      "ac": {
+        "flat": 28,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 8000,
+        "max": 8000,
+        "temp": 0,
+        "tempmax": 0,
+        "dt": null
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true
+      },
+      "capacity": {
+        "cargo": {
+          "value": 100,
+          "units": "tn"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": null,
+        "denomination": "cr"
+      },
+      "movement": {
+        "speeds": {
+          "fly": 10
+        },
+        "units": "ft",
+        "hover": true
+      },
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {},
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "max": 68,
+      "value": []
+    },
+    "passengers": {
+      "max": 11932,
+      "value": []
+    },
+    "details": {
+      "type": "space",
+      "biography": {
+        "value": "<p>The Destiny Ascension is an asari dreadnought and flagship of the Citadel Fleet.</p>\n<p><strong>Additional Systems</strong>: The Destiny Ascension is a living city, supporting a number of systems, including: Armory, GARDIAN,\nMedbay, Rec Room, Weapon Range, Exonet, and Luxury Kitchen.</p>\n<p><strong>Support Fighters</strong>: The Destiny Ascension has over 100 fighters and interceptors to support it during combat.</p><h3>Statistics</h3><ul><li><strong>Armor Class:</strong> 28</li><li><strong>Hit Points:</strong> 8,000</li><li><strong>Shield Points:</strong> 2,000</li><li><strong>Speed:</strong> 1</li><li><strong>Range:</strong> 1 FTL units</li><li><strong>Crew:</strong> 68 minimum, 12000 maximum</li><li><strong>Cargo:</strong> 100+</li><li><strong>Challenge:</strong> 28+</li><li><strong>Cost:</strong> Military issue</li></ul><p><strong>Shields.</strong> This vehicle has 2,000 shield points. Shields absorb damage before hit points and are tracked in the ME5e shield bar.</p><h3>Systems</h3><ul><li>Helm (5 crew)</li><li>Navigation (6 crew)</li><li>SSC (10 crew)</li><li>EWS (12 crew)</li><li>Drive (20 crew)</li><li>Weapons (15 crew)</li></ul><h3>Weapons</h3><ul><li><strong>Main Cannon (Recharge 5-6)</strong>: 2600 (4d12 × 100) radiant damage.</li><li><strong>Anti-Fighter Turrets</strong>: 700 (2d6 × 100) radiant damage.</li><li><strong>Long Range Beam Cannon</strong>: 1100 (2d10 × 100) radiant damage.</li></ul>",
+        "public": ""
+      }
+    },
+    "traits": {
+      "size": "grg",
+      "dimensions": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "gj29eon9CVKWRLai",
+      "name": "Helm Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-0",
+        "description": {
+          "value": "<p>Handles the ship's Helm system. Staffed by 5 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 5,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Helm"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.gj29eon9CVKWRLai"
+    },
+    {
+      "_id": "g9jcW1Wrm1KtIF00",
+      "name": "Navigation Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-1",
+        "description": {
+          "value": "<p>Handles the ship's Navigation system. Staffed by 6 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 6,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Navigation"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.g9jcW1Wrm1KtIF00"
+    },
+    {
+      "_id": "vckIwr8VXeenAe5f",
+      "name": "SSC Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-2",
+        "description": {
+          "value": "<p>Handles the ship's SSC system. Staffed by 10 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 10,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "SSC"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.vckIwr8VXeenAe5f"
+    },
+    {
+      "_id": "jOicDvmWyBTMYcmK",
+      "name": "EWS Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-3",
+        "description": {
+          "value": "<p>Handles the ship's EWS system. Staffed by 12 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 12,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "EWS"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.jOicDvmWyBTMYcmK"
+    },
+    {
+      "_id": "LjhulEBrSUw7USyu",
+      "name": "Drive Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-4",
+        "description": {
+          "value": "<p>Handles the ship's Drive system. Staffed by 20 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 20,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Drive"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.LjhulEBrSUw7USyu"
+    },
+    {
+      "_id": "MVzEoIxS12oKzs4n",
+      "name": "Weapons Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-5",
+        "description": {
+          "value": "<p>Handles the ship's Weapons system. Staffed by 15 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 15,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Weapons"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.MVzEoIxS12oKzs4n"
+    },
+    {
+      "_id": "s6ZA26ELz9LSo1Op",
+      "name": "Main Cannon (Recharge 5-6)",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "main-cannon-recharge-5-6",
+        "description": {
+          "value": "<p>2600 (4d12 × 100) radiant damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "recharge",
+              "type": "recoverAll",
+              "formula": "5"
+            }
+          ]
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "reach": null,
+          "units": "spec"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "radiant"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(4d12) * 100"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "dgBsZ41ZHbV0L6tH": {
+            "_id": "dgBsZ41ZHbV0L6tH",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "2600 (4d12 × 100) radiant damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.s6ZA26ELz9LSo1Op"
+    },
+    {
+      "_id": "9I159tFaZMS6NGHM",
+      "name": "Anti-Fighter Turrets",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "anti-fighter-turrets",
+        "description": {
+          "value": "<p>700 (2d6 × 100) radiant damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "reach": null,
+          "units": "spec"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "radiant"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(2d6) * 100"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "p8rUVi4YpO5xxDG0": {
+            "_id": "p8rUVi4YpO5xxDG0",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "700 (2d6 × 100) radiant damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1100,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.9I159tFaZMS6NGHM"
+    },
+    {
+      "_id": "tyZnoOU7S7IHYYCS",
+      "name": "Long Range Beam Cannon",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "long-range-beam-cannon",
+        "description": {
+          "value": "<p>1100 (2d10 × 100) radiant damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "reach": null,
+          "units": "spec"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "radiant"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(2d10) * 100"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "s2XDYNfje7BWbNWR": {
+            "_id": "s2XDYNfje7BWbNWR",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "1100 (2d10 × 100) radiant damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1200,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!El0r8ZyDHwJvogOJ.tyZnoOU7S7IHYYCS"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 2000,
+        "regen": 0,
+        "value": 2000
+      },
+      "vehicle": {
+        "class": "dreadnought",
+        "kind": "starship",
+        "speed": 1,
+        "range": {
+          "distance": 1,
+          "units": "ftlu"
+        },
+        "challenge": "28+",
+        "crewMaxText": "12000",
+        "cargoText": "100+"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Destiny Ascension",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 12,
+    "height": 12,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.shields"
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/vehicle.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!El0r8ZyDHwJvogOJ"
+}

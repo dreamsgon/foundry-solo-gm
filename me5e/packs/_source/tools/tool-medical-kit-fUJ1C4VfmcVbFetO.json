@@ -1,0 +1,62 @@
+{
+  "_id": "fUJ1C4VfmcVbFetO",
+  "name": "Medical Kit",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Medical Kits contain the necessary tools and supplies to triage injuries and treat diseases.</p>\n<p><strong>Insight</strong>. When you spend 1 minute observing an organic creature, you gain additional insight on if the creature is injured or weakened.</p>\n<p><strong>Investigation</strong>. When you investigate a dead organic creature, you gain insight into what caused its death and how long ago it died.</p>\n<p><strong>Medicine</strong>. You can spend a medi-gel to gain advantage when stabilizing a creature.</p>\n<p><strong>Healing Hands</strong>. During a short rest, you can clean and bind the wounds of up to six willing beasts and humanoids.\nEach creature that spends a Hit Die during this rest can forgo the roll and instead regain the maximum number of hit points the die can restore.\nA creature can do so only once per rest, regardless of how many Hit Dice it spends.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Close a wound</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Diagnose a sickness</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Craft a medicine to treat a disease</td>\n<td>20</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "medical-kit",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "wis",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "",
+      "baseItem": "medkit"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!fUJ1C4VfmcVbFetO"
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "3HbtJObyASh1pjP5",
+  "name": "Pathfinder Helmet",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "GwO0eZyiMpZGpMNj",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Medium head · Andromeda Initiative</em></p><blockquote>Pathfinder hardsuits are heavily modified from the Initiative suit baseline, foregoing certain scientific instruments in favor of added combat capability. The role of a Pathfinder includes threat neutralization, and improved stabilizers and targeting controls help ensure they can protect his or her team.</blockquote><ul>\n<li>+1 bonus to weapon attack rolls</li>\n</ul><h3>Pathfinder Set (4 pieces)</h3><ul><li><strong>3 pieces:</strong> Any critical hit against you becomes a normal hit.</li><li><strong>4 pieces:</strong> You gain a +5 bonus to initiative as long as you aren't incapacitated.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "pathfinder-helmet",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 34750,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eHead",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "head",
+        "weight": "medium",
+        "bonus": 0
+      },
+      "set": "pathfinder"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!3HbtJObyASh1pjP5"
+}

@@ -1,0 +1,99 @@
+<section class="mc-page mc-page-ship">
+  <div class="mc-panel mc-roster">
+    <h3 class="mc-panel-title">{{localize "ME5E.MC.Ship.Fleet"}}</h3>
+    <div class="mc-roster-list mc-scroll">
+      {{#each roster}}
+      <button type="button" class="mc-pick{{#if active}} is-active{{/if}}" data-action="pickShip" data-id="{{id}}">
+        <img src="{{img}}" alt="">
+        <span class="mc-pick-name">{{name}}</span>
+        <span class="mc-pick-sub">{{sub}}</span>
+      </button>
+      {{/each}}
+    </div>
+  </div>
+
+  {{#if ship}}
+  <div class="mc-ship-center">
+    <div class="mc-portrait is-contain">
+      <img src="{{ship.img}}" alt="">
+      <div class="mc-nameplate">
+        <h2>{{ship.name}}</h2>
+        <p>{{ship.line}}</p>
+      </div>
+    </div>
+
+    {{#if panels.specs}}
+    <div class="mc-panel mc-ship-specs">
+      <h3 class="mc-panel-title">{{localize "ME5E.MC.Ship.Specs"}}</h3>
+      <div class="mc-chips">
+        {{#each ship.specs}}
+        <div class="mc-chip is-text"><b>{{value}}</b><span>{{label}}</span></div>
+        {{/each}}
+      </div>
+    </div>
+    {{/if}}
+
+    <div class="mc-ship-actions">
+      <button type="button" class="mc-action" data-action="openSheet" data-id="{{ship.id}}">{{localize "ME5E.MC.Ship.OpenSheet"}}</button>
+      {{#if isGM}}{{#unless ship.isPrimary}}
+      <button type="button" class="mc-action" data-action="setPrimaryShip" data-id="{{ship.id}}">{{localize "ME5E.MC.Ship.MakePrimary"}}</button>
+      {{/unless}}{{/if}}
+    </div>
+  </div>
+
+  <div class="mc-ship-right">
+    {{#if panels.status}}
+    <div class="mc-panel mc-ship-vitals">
+      <h3 class="mc-panel-title">{{localize "ME5E.MC.Ship.Status"}}</h3>
+      <div class="mc-meter is-hp" style="--pct:{{ship.hp.pct}}%">
+        <span class="mc-meter-label">{{localize "ME5E.MC.Ship.Hull"}}</span>
+        <span class="mc-meter-track"><span class="mc-meter-fill"></span></span>
+        <span class="mc-meter-value">{{ship.hp.value}} <small>/ {{ship.hp.max}}</small></span>
+      </div>
+      <div class="mc-meter is-shield" style="--pct:{{ship.shields.pct}}%">
+        <span class="mc-meter-label">{{localize "ME5E.MC.Shields"}}</span>
+        <span class="mc-meter-track"><span class="mc-meter-fill"></span></span>
+        <span class="mc-meter-value">{{#if ship.shields.max}}{{ship.shields.value}} <small>/ {{ship.shields.max}}</small>{{else}}<small>{{localize "ME5E.MC.None"}}</small>{{/if}}</span>
+      </div>
+      <div class="mc-ship-ac">
+        <span>{{localize "ME5E.MC.AC"}}<b>{{ship.ac}}</b></span>
+        {{#if ship.threshold}}<span>{{localize "ME5E.MC.Ship.Threshold"}}<b>{{ship.threshold}}</b></span>{{/if}}
+        {{#if ship.challenge}}<span>{{localize "ME5E.MC.Ship.Challenge"}}<b>{{ship.challenge}}</b></span>{{/if}}
+      </div>
+    </div>
+    {{/if}}
+
+    {{#if panels.weapons}}
+    <div class="mc-panel mc-weapons">
+      <h3 class="mc-panel-title">{{localize "ME5E.MC.Ship.Weapons"}}</h3>
+      <ul class="mc-rows mc-scroll">
+        {{#each ship.weapons}}
+        <li class="is-block"><span class="mc-row-name">{{name}}</span>{{#if note}}<span class="mc-row-note">{{note}}</span>{{/if}}</li>
+        {{else}}
+        <li><span class="mc-muted">{{localize "ME5E.MC.Ship.NoWeapons"}}</span></li>
+        {{/each}}
+      </ul>
+    </div>
+    {{/if}}
+
+    {{#if panels.systems}}
+    <div class="mc-panel mc-systems">
+      <h3 class="mc-panel-title">{{localize "ME5E.MC.Ship.Systems"}}</h3>
+      <ul class="mc-rows mc-scroll">
+        {{#each ship.systems}}
+        <li class="is-block"><span class="mc-row-name">{{name}}</span>{{#if note}}<span class="mc-row-note">{{note}}</span>{{/if}}</li>
+        {{else}}
+        <li><span class="mc-muted">{{localize "ME5E.MC.Ship.NoSystems"}}</span></li>
+        {{/each}}
+      </ul>
+    </div>
+    {{/if}}
+  </div>
+  {{else}}
+  <div class="mc-panel mc-empty-page">
+    <h3 class="mc-panel-title">{{localize "ME5E.MC.Ship.NoneTitle"}}</h3>
+    <p class="mc-muted">{{#if isGM}}{{localize "ME5E.MC.Ship.NoneGM"}}{{else}}{{localize "ME5E.MC.Ship.NonePlayer"}}{{/if}}</p>
+    {{#if isGM}}<button type="button" class="mc-action" data-action="importShip">{{localize "ME5E.MC.Ship.Import"}}</button>{{/if}}
+  </div>
+  {{/if}}
+</section>

@@ -1,0 +1,62 @@
+{
+  "_id": "m5PjdH8Xw6ZyKOpP",
+  "name": "Musical Instrument",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Proficiency with a musical instrument indicates you are familiar with the techniques used to play it. You also have\nknowledge of some songs commonly performed with that instrument.</p>\n<p><strong>History</strong>. Your expertise aids you in recalling lore related to your instrument.</p>\n<p><strong>Performance</strong>. Your ability to put on a good show is improved when you incorporate an instrument into your act.</p>\n<p><strong>Compose a Tune</strong>. As part of a long rest, you can compose a new tune and lyrics for your instrument.</p>\n<p><strong>Distracting Performance</strong>. While performing with your instrument, you can try to distract one sentient creature\nyou can see who can see and hear you. Make a Charisma (Performance) check with your instrument contested by the humanoid's Wisdom (Insight)\ncheck. If your check succeeds, you grab the creature's attention enough that it makes Wisdom (Perception) and\nIntelligence (Investigation) checks with disadvantage until you stop performing.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Identify a tune</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Improvise a tune</td>\n<td>20</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "musical-instrument",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "cha",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "music",
+      "baseItem": "instrument"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!m5PjdH8Xw6ZyKOpP"
+}

@@ -1,0 +1,100 @@
+{
+  "_id": "9YI2PhREKgn9goB1",
+  "name": "Life Stage: Maiden",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>The Maiden stage begins at puberty and is marked by the drive to explore and experience. Most young asari\nare curious and restless, and it is not uncommon for many to try their hand at dancing in bars or\nworking as mercenaries during this time.</p>\n<p><strong>Age.</strong> Asari are very long-lived and can reach ages of over 1000 years.</p>\n<p><strong>Alignment.</strong> Asari are biased towards goodness, but exhibit a range of alignments not dissimilar to humans. Most Maiden stage asari are chaotic, Matrons level out to neutral, Matriarchs are heavily lawful.</p>\n<p><strong>Size.</strong> Asari have builds incredibly similar to female humans. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Restless Curiosity.</strong> Maidens tend to spend hundreds of years mastering talents, exploring, and experiencing\nanything and everything the galaxy has to offer. You have spent the past few decades mastering a\nparticular skill or trade, one you may forget about in your later years, but it's certainly a fun hobby for now.\nYou gain proficiency with one tool and one skill of your choice.</p>",
+      "chat": ""
+    },
+    "identifier": "lifestage-maiden",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "ztdkYVnWfsT5v2lh": {
+        "_id": "ztdkYVnWfsT5v2lh",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 2
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Ivc7nI2fKOCcfIuT": {
+        "_id": "Ivc7nI2fKOCcfIuT",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.93vwIjYC8xsEG6CD",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Asari",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!9YI2PhREKgn9goB1"
+}

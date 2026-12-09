@@ -1,0 +1,125 @@
+{
+  "_id": "q4Hq7GUkIfzYofTS",
+  "name": "Awakened Collector",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The Collectors are an enigmatic species that live beyond the Omega 4 Relay and controlled by the Reapers. When the Reaper-killer known as Leviathan fought the Collectors, it severed their connection to Harbinger</em></p>\n<p>The Collectors are an enigmatic species that live beyond the Omega 4 Relay, a mass relay within the same system as\nOmega, in the Terminus Systems. They are rarely seen in the Terminus itself, let alone Citadel space, and are\ngenerally regarded as a myth by Citadel citizens. Definite sightings of Collectors have been made on Omega every few centuries.</p>\n<h3>Genetic Modification</h3>\n<p>Collectors are former Protheans that have been completely subjugated by their Reaper masters. Their DNA shows signs of\n&quot;extensive genetic rewrite&quot; including three fewer chromosomes, reduced heterochromatin structure, and the elimination\nof superfluous &quot;junk&quot; sequences.</p>\n<h3>The Awakening</h3>\n<p>When the Reaper-killer known as Leviathan fought the Collectors, it severed their connection to Harbinger with a\nthrall device. Most Collector forces died as a result, but a few survived. Now, these rare individuals fight for the\nmemory of their people, a proud species broken by the Reapers.</p>\n<h3>Collector Names</h3>\n<p>Collector communication mostly consists of insectoid chirps and trills and little is known about the meaning of their names (if any).</p>\n<p><strong>Collector Names</strong>: Ci’h Ci’z, E’e’e’e’eht, Eep’p Ip, Giii’iiig, Hhheeek, Ih Ih Ih, Khyck, Tch Tch, ‘uhk ‘uhk, Wir H’h’h, Ywt’Ywt, Zzzk</p>\n<p><strong>Age.</strong> Little is known about collector lifespans, but general speculation is that they have slightly longer lifespans than Protheans, between 400 and 500 years.</p>\n<p><strong>Alignment.</strong> The results of years of indoctrination by Harbinger can have varied results on awakened collector individuals. Their alignment varies, but they tend towards lawful neutral.</p>\n<p><strong>Size.</strong> Like protheans, collectors are slightly taller than humans, but generally never taller than 2 meters (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Chitinous Exoskeleton.</strong> When you aren’t wearing armor, your AC is 13 + your Dexterity modifier. You can use your\nexoskeleton to determine your AC if the armor you wear would leave you with a lower AC. A held shield’s\nbenefits apply as normal while you use your natural exoskeleton.</p><p><strong>Seeker Swarm.</strong> Seeker Swarm\nAs an action, you call three seeker swarms that orbit around you. The swarms remain for 1 hour or until you dismiss\nthem as a bonus action. While active, you may use a bonus action to expend one to three swarms that hit a creature\nof your choice within 60 meters. A swarm deals 1d4 + 1 necrotic damage to its target and detonates any primed\ncondition (this damage bypasses shields). If you expend more than one swarm, they all strike simultaneously, and you\ncan direct them to hit one creature or several.</p>\n<p>Once you use this feature, you must take a long rest before using it again.</p><p><strong>Wings.</strong> You have fully developed wings that allow you to fly over short distances. You gain a flying speed of 12 meters but if\nyou end your movement in the air, you fall to the ground at the end of your turn.</p>\n<p>Additionally, whenever you suffer falling damage you only suffer half the amount.</p>",
+      "chat": ""
+    },
+    "identifier": "awakened-collector",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "GoHOhNUp5T6vrLpr": {
+        "_id": "GoHOhNUp5T6vrLpr",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "TKe3IxSWzvPjvmVW": {
+        "_id": "TKe3IxSWzvPjvmVW",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Like protheans, collectors are slightly taller than humans, but generally never taller than 2 meters (6'5\"). Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "5kUDOd8WTxZqgnaX": {
+        "_id": "5kUDOd8WTxZqgnaX",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.cnGADjabNniB6mx3",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.1UE0jlgoyPkmjZ5A",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.cC65JzRDfycLxnT7",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Awakened Collector",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "villainous",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!q4Hq7GUkIfzYofTS"
+}

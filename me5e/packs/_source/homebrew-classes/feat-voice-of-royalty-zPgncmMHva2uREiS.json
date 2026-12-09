@@ -1,0 +1,46 @@
+{
+  "_id": "zPgncmMHva2uREiS",
+  "name": "Voice of Royalty",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 11th level, you have permanent advantage on social checks against creatures of a high social standing.\nYour GM determines if the creature counts as having a high social standing: when in doubt, someone with a\nprestigious job or of high affluence is considered of &quot;higher social standing&quot; for the purposes of this ability.</p>",
+      "chat": ""
+    },
+    "identifier": "voice-of-royalty",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Operatic 11",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 11
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 11000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zPgncmMHva2uREiS"
+}

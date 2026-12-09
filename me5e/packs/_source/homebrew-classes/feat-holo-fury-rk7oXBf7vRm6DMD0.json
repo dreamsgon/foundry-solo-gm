@@ -1,0 +1,46 @@
+{
+  "_id": "rk7oXBf7vRm6DMD0",
+  "name": "Holo Fury",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, when you take the Attack action and have a Hologram out, you can make an additional attack from the\nhologram's position. When you gain the Extra Attack feature, you can make one attack in addition to your standard\nnumber of attacks per turn (at 5th level, you can attack three times per action. At 11th, 4 times, and at 20th, 5 times).</p>\n<p>You can use this feature a number of times equal to your proficiency modifier. You regain all uses of this feature when you take a long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "holo-fury",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Holo-Operative 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!rk7oXBf7vRm6DMD0"
+}

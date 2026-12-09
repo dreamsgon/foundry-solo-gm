@@ -1,0 +1,90 @@
+{
+  "_id": "LdJ2Z1eq9felvnRQ",
+  "name": "Fabricator",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/craft.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>A compact industrial printer with a polymer feed and a tooling cell. Everything the ship needs can be made here, given time, raw stock and a cranky technician. <strong>Ship effect.</strong> Counts as a tinker's and armorsmith's workbench. <strong>Order: Craft.</strong> The technicians fabricate a mod or kit; stocked for Heat Sink by default. Change the item to any mod or gear item your party can afford.</p><p><em>Roomy: about 16 squares of deck space. Install cost 1,000 cr and 45 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 5+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "fabricator",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "roomy"
+    },
+    "craft": {
+      "item": "Compendium.me5e-dnd5e.mods.Item.EGlLct786NyGaONF",
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": null
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 2
+    },
+    "level": 5,
+    "order": "craft",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "roomy",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "workshop"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!LdJ2Z1eq9felvnRQ"
+}

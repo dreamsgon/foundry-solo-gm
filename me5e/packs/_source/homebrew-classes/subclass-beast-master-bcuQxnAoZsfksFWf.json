@@ -1,0 +1,124 @@
+{
+  "_id": "bcuQxnAoZsfksFWf",
+  "name": "Beast Master",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "Hv2yH6n4evZoNBvi",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Helios</em></p>",
+      "chat": ""
+    },
+    "identifier": "beast-master",
+    "classIdentifier": "tracker",
+    "advancement": {
+      "06twnZxPgW59fvbG": {
+        "_id": "06twnZxPgW59fvbG",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.cSQ3NQ1vP9j8G0MV",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.DL2lzvBovaBdniU1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "mHanH07reo0JKktH": {
+        "_id": "mHanH07reo0JKktH",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.zJj7y8MSSjTZgMiI",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "jnjXsLt4hPuPsL5P": {
+        "_id": "jnjXsLt4hPuPsL5P",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.VFl21ijivT7R8O76",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "PkfQ94ifFmxFu6Jc": {
+        "_id": "PkfQ94ifFmxFu6Jc",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.HObEW7GrO35uObHF",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!bcuQxnAoZsfksFWf"
+}

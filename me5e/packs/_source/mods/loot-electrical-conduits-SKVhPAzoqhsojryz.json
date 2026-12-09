@@ -1,0 +1,83 @@
+{
+  "_id": "SKVhPAzoqhsojryz",
+  "name": "Electrical Conduits",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "uG2kmAFj15jv7LeL",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Ammo · </em></p><p><strong>Fits:</strong> Assault Rifle, Heavy Pistol, Smg, Shotgun, Sniper Rifle</p><blockquote>Augment the weapons firing system to arc lightning.</blockquote><p>The weapon loses the Burst Fire and Double Tap properties and gains the Arc property. If its range is\nfarther than /60 feet, its range becomes\n/60 feet.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "electrical-conduits",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 15000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "ammo"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "ammo",
+        "availability": [
+          "assault_rifle",
+          "heavy_pistol",
+          "smg",
+          "shotgun",
+          "sniper_rifle"
+        ],
+        "fx": {
+          "rangeMax": {
+            "value": 30,
+            "long": 60
+          },
+          "addProps": [
+            "arc"
+          ],
+          "removeProps": [
+            "bst",
+            "dtp"
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!SKVhPAzoqhsojryz"
+}

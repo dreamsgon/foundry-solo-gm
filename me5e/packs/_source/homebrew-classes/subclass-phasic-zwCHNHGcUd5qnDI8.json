@@ -1,0 +1,120 @@
+{
+  "_id": "zwCHNHGcUd5qnDI8",
+  "name": "Phasic",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "StenoRRCW5S2PxCK",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Your biotics are specialized to pass through energy fields without problem. With study and intent, you can even\nphase them through matter to attack targets from within.</p>",
+      "chat": ""
+    },
+    "identifier": "phasic",
+    "classIdentifier": "adept",
+    "advancement": {
+      "YOivDugHitzqi2s0": {
+        "_id": "YOivDugHitzqi2s0",
+        "type": "ItemGrant",
+        "level": 2,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.cu0LtgGjSRitZWm3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "b5wAz31UndoHulYt": {
+        "_id": "b5wAz31UndoHulYt",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Z82F9BAfnmJU7qKi",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "H964pj9zvgxpeKBl": {
+        "_id": "H964pj9zvgxpeKBl",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.h5DqHsBTsmu8MKox",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "pgk6nEpGgkkCYU06": {
+        "_id": "pgk6nEpGgkkCYU06",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.j95fTH2VjLZgzRh2",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zwCHNHGcUd5qnDI8"
+}

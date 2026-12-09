@@ -1,0 +1,86 @@
+{
+  "_id": "Jj5tI45Uxm2VoiCQ",
+  "name": "Rec Room",
+  "type": "equipment",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "wsskojW5lv93JVU1",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 100000,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": true,
+    "container": null,
+    "identifier": "rec-room",
+    "description": {
+      "value": "<p>When you roll a d6 to determine how many crew become disgruntled, subtract 2 from the roll. Downtime\nActivity - Training (disguise kit, gaming set, musical instrument, painter’s supplies)</p><p><em>Ship system:</em> Special. <em>Cost:</em> 100,000 cr.</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": null
+    },
+    "properties": [],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {},
+    "cover": null,
+    "crew": {
+      "max": null,
+      "value": []
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "conditions": "",
+      "units": "ft",
+      "value": null
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shipSystem": "Special",
+      "prerequisite": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Jj5tI45Uxm2VoiCQ"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "tEvvsD2JqHy7ea7W",
+  "name": "Biotic Furor",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/experiment.svg",
+  "folder": "tIr3UndwVS336JP6",
+  "system": {
+    "description": {
+      "value": "<p>At 6th level, when you make an attack action on your turn, you can substitute one of the attacks\nyou make with one biotic cantrip. If you do so, it's range is reduced by half, and you don't\ngain the benefit of any enhancements that you might have for that cantrip.</p>",
+      "chat": ""
+    },
+    "identifier": "biotic-furor",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Biotic 6",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!tEvvsD2JqHy7ea7W"
+}

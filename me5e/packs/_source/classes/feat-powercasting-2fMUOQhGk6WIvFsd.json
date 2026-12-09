@@ -1,0 +1,46 @@
+{
+  "_id": "2fMUOQhGk6WIvFsd",
+  "name": "Powercasting",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "PysnrELSUbP3XRX5",
+  "system": {
+    "description": {
+      "value": "<h3>Cantrips</h3>\n<p>At 1st level, you know four cantrips of your choice from the vanguard power list. You learn additional vanguard cantrips of\nyour choice at higher levels, as shown in the Cantrips column of the Vanguard table.</p>\n<p>Instead of learning a new cantrip, you may instead learn the advanced version of a cantrip you already know.</p>\n<h3>Power Slots</h3>\n<p>The Vanguard table shows how many power slots you have to cast your powers of 1st level and higher. To cast one of these\nvanguard powers, you must expend a slot of the power’s level or higher. You regain all expended power slots when you finish\na long rest.</p>\n<p>For example, if you know the 1st-level power lance and have a 1st-level and a 2nd-level power slot available, you can\ncast lance using either slot.</p>\n<h3>Powers Known of 1st Level and Higher</h3>\n<p>Starting at 2nd level, you know two 1st-level powers of your choice from the vanguard power list.</p>\n<p>The powers Known column of the Vanguard table shows when you learn more vanguard powers of your choice. Each of these powers\nmust be of a level for which you have power slots. For instance, when you reach 9th level in this class, you can learn\none new power of 1st or 2nd level.</p>\n<p>Additionally, when you learn a new power, you may instead choose one of the powers you know and learn an advanced\nversion of it. You select one of the advancement options listed in the power description. Whenever you cast the power,\nyou cast the advanced version of it. You can only learn one advancement for each power.</p>\n<h3>Powercasting Ability</h3>\n<p>Vanguards are outfitted with the L5n biotic implant which draws upon their inner strength of will and focus on their\nphysical mnemonics. As a vanguard, you use your Wisdom whenever a power refers to your powercasting ability. In addition,\nyou use your Wisdom modifier when setting the saving throw DC for a biotic power you cast and when making an attack roll with one.</p>\n<p><strong>Power save DC</strong> = 8 + your proficiency bonus + your Wisdom modifier</p>\n<p><strong>Power attack modifier</strong> = your proficiency bonus + your Wisdom modifier</p>",
+      "chat": ""
+    },
+    "identifier": "powercasting-vanguard",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Vanguard 1",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!2fMUOQhGk6WIvFsd"
+}

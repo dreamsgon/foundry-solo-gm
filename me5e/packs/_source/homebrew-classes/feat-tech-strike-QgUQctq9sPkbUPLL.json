@@ -1,0 +1,46 @@
+{
+  "_id": "QgUQctq9sPkbUPLL",
+  "name": "Tech Strike",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>Starting from 3rd level, once per turn during a Melee Weapon attack, spending a minimum of 1 Tech Point, you can use your omni-tool to enhance your wielded weapon's strike, limited to your Tech Point limit.</p>\n<p>You may only have one Tech Strike program installed to your omni-tool per short or long rest.</p>\n<p>Like Melee Weapon attacks, this bonus damage also bypasses shields, but the damage dice from Tech Strike does not double on a critical hit. Additionally, you are immune to all detonation effects of any primes that are caused by your Tech Strike.</p>\n<p>The Tech Strike can be upcasted, spending additional Tech Points to add 1d8 of the chosen strike's element to the attack's damage, per Tech Point spent. The total amount of Tech Points spent for Tech Strike cannot pass beyond your Tech Point Limit. Upcasting does not increase the Blazing Strike's extra damage on the creature's next turn.</p>\n<h3>Tech Strike Programs</h3>\n<p><strong>Frostbite Strike:</strong> Your attack adds 2d8 Cold Damage, and the creature's movement is reduced by 15 ft.\nfor its next turn. The attack also inflicts the primed (cold) condition until the end of your next turn.</p>\n<p><strong>Blazing Strike</strong>: Your attack adds 2d8 Fire Damage, and your attack ignites the creature's wound for an extra\n1d8 fire damage on its next turn. The attack also inflicts the primed (fire) condition until the end of your next turn.</p>\n<p><strong>Storm Strike</strong>: Your attack adds 2d8 Lightning Damage, then the lightning will arc to another creature within 5 ft.\nof your choosing for half of the bonus lightning damage result. The attack also inflicts the primed (lightning)\ncondition until the end of your next turn.</p>",
+      "chat": ""
+    },
+    "identifier": "tech-strike",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Engi Knight 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!QgUQctq9sPkbUPLL"
+}

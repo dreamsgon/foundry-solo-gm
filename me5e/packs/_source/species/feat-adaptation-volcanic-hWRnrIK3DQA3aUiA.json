@@ -1,0 +1,82 @@
+{
+  "_id": "hWRnrIK3DQA3aUiA",
+  "name": "Adaptation: Volcanic",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p><strong>Age.</strong> Vorcha have extremely short lifespans and only live for 20 years. They reach adulthood shortly after their first year.</p>\n<p><strong>Alignment.</strong> Most vorcha are chaotic evil or almost always chaotic even if their morality is strengthened.</p>\n<p><strong>Size.</strong> Vorcha are taller on average than humans (though they naturally slouch) and relatively slender. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Cold Blooded.</strong> After 1 week, you have advantage on Constitution saving throws to resist exhaustion due to extreme heat.</p><p><strong>Callused Skin.</strong> After 1 year, you gain resistance to fire damage.</p>",
+      "chat": ""
+    },
+    "identifier": "adaptation-volcanic",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "RRedh9IOJxnp0tmg": {
+        "_id": "RRedh9IOJxnp0tmg",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.l4i5wzsDQWp1OGce",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.cLTe3UcYCIZl8zbQ",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Vorcha",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!hWRnrIK3DQA3aUiA"
+}

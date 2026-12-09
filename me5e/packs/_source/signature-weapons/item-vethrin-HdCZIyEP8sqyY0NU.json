@@ -1,0 +1,20 @@
+{
+  "_id": "HdCZIyEP8sqyY0NU",
+  "name": "Vethrin",
+  "type": "Item",
+  "folder": "hjNQQ5ggpcvO8KaE",
+  "sorting": "a",
+  "sort": 4000,
+  "color": null,
+  "description": "<p>The Vethrin are nocturnal burrowers who talk in flashes of living light across the dark tunnels of their home world. Matriarchal clans hold their warrens by formal duels fought in dim chambers, where a lit-up opponent is a dead one, so duellists learn to fight by sound and heat. Their guest-rites are strict, their grudges long, and their weapons are as likely to blind or dissolve a foe as to shoot it.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!HdCZIyEP8sqyY0NU"
+}

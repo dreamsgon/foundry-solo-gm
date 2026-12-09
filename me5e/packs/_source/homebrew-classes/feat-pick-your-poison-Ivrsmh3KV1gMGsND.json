@@ -1,0 +1,81 @@
+{
+  "_id": "Ivrsmh3KV1gMGsND",
+  "name": "Pick your Poison",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>When you first pick this subclass at 2nd level, choose one of the following powers: Noxious Gas or Fuel Spill.</p>\n<p>You are always considered to have this power prepared, and it doesn't count towards your total powers known.\nYou also gain proficiency with the chemist's kit.</p>\n<p>Additionally, when you use Fuel Spill or Noxious Gas, you are now able to have a\nmaximum of 3 areas of those powers active at once.</p>",
+      "chat": ""
+    },
+    "identifier": "pick-your-poison",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Chemist 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "nFdoPboH9VrGb8EC": {
+        "_id": "nFdoPboH9VrGb8EC",
+        "type": "ItemChoice",
+        "name": "Choose one power",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "spell"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Ivrsmh3KV1gMGsND"
+}

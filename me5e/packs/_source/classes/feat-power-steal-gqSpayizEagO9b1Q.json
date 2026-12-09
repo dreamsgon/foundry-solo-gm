@@ -1,0 +1,46 @@
+{
+  "_id": "gqSpayizEagO9b1Q",
+  "name": "Power Steal",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, you gain the ability to clone power effects onto your omni-tool.</p>\n<p>Immediately after a creature casts a power that targets you or includes you in its area of effect, you can use your\nreaction to force the creature to make a saving throw with its powercasting ability modifier. The DC equals your power\nsave DC. On a failed save, you negate the power's effect on you and you copy a temporary version of the power onto\nyour omni-tool if it is at least 1st level and of a level you can cast (it does not have to be a tech power). For the\nnext 8 hours, you know the power and can cast it using your tech points. The creature can't cast that power until the\n8 hours have passed.</p>\n<p>Once you use this feature, you can't use it again until you finish a long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "power-steal",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Mastermind 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!gqSpayizEagO9b1Q"
+}

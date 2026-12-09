@@ -1,0 +1,71 @@
+{
+  "_id": "qFYwyIgMnldPYX8U",
+  "name": "Rebalanced Field Coils",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "5zUDKgCUCz8gSdrV",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Magazine · </em></p><p><strong>Fits:</strong> Assault Rifle, Heavy Pistol, Smg, Shotgun, Sniper Rifle</p><blockquote>A specialized thermal clip that expunges kinetic energy into projectiles after a number of shots.</blockquote><p>+1 on damage rolls made with this weapon if its current heat is less than half its maximum heat</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "rebalanced-field-coils",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 18000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "weapon"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "magazine",
+        "availability": [
+          "assault_rifle",
+          "heavy_pistol",
+          "smg",
+          "shotgun",
+          "sniper_rifle"
+        ],
+        "fx": {}
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!qFYwyIgMnldPYX8U"
+}

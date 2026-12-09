@@ -1,0 +1,622 @@
+{
+  "_id": "Y7lvgZ29gi6FciR9",
+  "name": "Collector Ship",
+  "type": "vehicle",
+  "img": "systems/dnd5e/icons/svg/actors/vehicle.svg",
+  "folder": "on1ffF51vd5lhB2G",
+  "system": {
+    "attributes": {
+      "ac": {
+        "flat": 20,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 2100,
+        "max": 2100,
+        "temp": 0,
+        "tempmax": 0,
+        "dt": null
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true
+      },
+      "capacity": {
+        "cargo": {
+          "value": 200,
+          "units": "tn"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": null,
+        "denomination": "cr"
+      },
+      "movement": {
+        "speeds": {
+          "fly": 30
+        },
+        "units": "ft",
+        "hover": true
+      },
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {},
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "max": 20,
+      "value": []
+    },
+    "passengers": {
+      "max": 180,
+      "value": []
+    },
+    "details": {
+      "type": "space",
+      "biography": {
+        "value": "<p>A strange hybrid of an organic hive and metal, a Collector Ship carries the enigmatic Collectors, a species of\nmysterious beings from beyond the Omega-4 Relay. Their technology is light years more advanced than anything in\nthe known galaxy, and their powerful ships are no exception.</p>\n<p><strong>Multi-Attack</strong>: A Collector Ship can make one <em>Main Cannon</em> attack or three <em>Occular Cannon</em> attacks once per turn.</p>\n<p><strong>Special</strong>: A Collector Ship's scanner is so advanced that ships integrated with a stealth drive do not gain the benefits\nof the system, and the collector ship maybe detect them without disadvantage.</p>\n<p><strong>Additional Systems</strong>: The majority of the interior of these ships exist to store collection pods. They can be\nlarge enough to fit an entire planet's worth of pods.</p><h3>Statistics</h3><ul><li><strong>Armor Class:</strong> 20</li><li><strong>Hit Points:</strong> 2,100</li><li><strong>Shield Points:</strong> 1,400</li><li><strong>Speed:</strong> 3</li><li><strong>Range:</strong> 10 FTL units</li><li><strong>Crew:</strong> 20 minimum, 200 maximum</li><li><strong>Cargo:</strong> 200</li><li><strong>Challenge:</strong> 18</li><li><strong>Cost:</strong> Not for sale</li></ul><p><strong>Shields.</strong> This vehicle has 1,400 shield points. Shields absorb damage before hit points and are tracked in the ME5e shield bar.</p><h3>Systems</h3><ul><li>Helm / Navigation / EWS / SSC / Weapons (1 Collector General or 10 non-Collector Generals (2 per system))</li></ul><h3>Weapons</h3><ul><li><strong>Main Cannon</strong>: 1000 (1d10+4 × 100) radiant damage.</li><li><strong>Occular Cannons (x3)</strong>: 300 (1d4 × 100) radiant damage.</li></ul>",
+        "public": ""
+      }
+    },
+    "traits": {
+      "size": "grg",
+      "dimensions": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e homebrew by Connor Maxwell",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "CELJ6cbK5XqjVRUh",
+      "name": "Helm / Navigation / EWS / SSC / Weapons Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-0",
+        "description": {
+          "value": "<p>Handles the ship's Helm, Navigation, EWS, SSC, Weapons systems. Staffed by 1 Collector General or 10 non-Collector Generals (2 per system).</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 1,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Helm",
+              "Navigation",
+              "EWS",
+              "SSC",
+              "Weapons"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!Y7lvgZ29gi6FciR9.CELJ6cbK5XqjVRUh"
+    },
+    {
+      "_id": "Me4gClrVp89LJ6gp",
+      "name": "Main Cannon",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "main-cannon",
+        "description": {
+          "value": "<p>1000 (1d10+4 × 100) radiant damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "reach": null,
+          "units": "spec"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "radiant"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(1d10+4) * 100"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "PXFBoYQnK0vVr8vR": {
+            "_id": "PXFBoYQnK0vVr8vR",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "1000 (1d10+4 × 100) radiant damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!Y7lvgZ29gi6FciR9.Me4gClrVp89LJ6gp"
+    },
+    {
+      "_id": "Rxr7Vwiqmlffqkj3",
+      "name": "Occular Cannons (x3)",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "occular-cannons-x3",
+        "description": {
+          "value": "<p>300 (1d4 × 100) radiant damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "reach": null,
+          "units": "spec"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "radiant"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(1d4) * 100"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "bDEM09uovB8BRCCh": {
+            "_id": "bDEM09uovB8BRCCh",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "300 (1d4 × 100) radiant damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1100,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!Y7lvgZ29gi6FciR9.Rxr7Vwiqmlffqkj3"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 1400,
+        "regen": 0,
+        "value": 1400
+      },
+      "vehicle": {
+        "class": "cruiser",
+        "kind": "starship",
+        "speed": 3,
+        "range": {
+          "distance": 10,
+          "units": "ftlu"
+        },
+        "challenge": "18",
+        "crewMaxText": "200",
+        "cargoText": "200"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Collector Ship",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 6,
+    "height": 6,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.shields"
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/vehicle.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!Y7lvgZ29gi6FciR9"
+}

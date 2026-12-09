@@ -1,0 +1,303 @@
+{
+  "_id": "PgPN0hu1vbq8TM6J",
+  "name": "Geth Pulse Rifle VII",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "folder": "KGIuwm2RHFBlAVBY",
+  "system": {
+    "source": {
+      "custom": "ME1 Arsenal (homebrew)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><strong>Heat:</strong> 7</p><p><em>Geth Armory · Assault Rifle · Tier VII</em></p><p><strong>Heat:</strong> 7. <strong>Attack:</strong> +2. <strong>Damage:</strong> 3d8 + 1. <strong>Mods:</strong> none.</p><p><em>ME1 stats (tier I to X):</em> damage 280-322, shots before overheating 29-36, accuracy 80-81.</p><p>Geth Armory weapons accept no mods or upgrades.</p><p><em>ME1 Arsenal (homebrew).</em> The Mass Effect 1 armory converted to ME5e: every model comes in tiers I to X. As a guide, tiers I-II suit levels 1-4, III-IV levels 5-8, V-VII levels 9-14, VIII-IX levels 15-18 and X levels 19-20. Stats are derived from each model's ME1 damage, heat and accuracy.</p>",
+      "chat": ""
+    },
+    "identifier": "assault-rifle-geth-pulse-rifle-vii",
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "kg"
+    },
+    "price": {
+      "value": 66650,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "range": {
+      "value": 60,
+      "long": 180,
+      "reach": null,
+      "units": "ft"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": 3,
+        "denomination": 8,
+        "bonus": "1",
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      }
+    },
+    "armor": {
+      "value": null
+    },
+    "type": {
+      "value": "assaultRifle",
+      "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [
+      "two",
+      "bst"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "requireMagic": false,
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "attack",
+        "attack": {
+          "ability": "",
+          "bonus": "2",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        }
+      },
+      "me5eBurstFire000": {
+        "_id": "me5eBurstFire000",
+        "name": "Burst Fire",
+        "img": "",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "Burst Fire: 10-ft cube, Dex save or take the weapon's damage. Uses 3 heat."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "override": true,
+          "template": {
+            "type": "cube",
+            "size": "10",
+            "count": "1",
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false,
+            "type": "creature"
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "requireMagic": false,
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "flags": {
+          "me5e-dnd5e": {
+            "heatCost": 3
+          }
+        },
+        "type": "save",
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 8,
+              "bonus": "@mod + 1",
+              "types": [
+                "piercing"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.dex.mod + @prof"
+          }
+        }
+      }
+    },
+    "mastery": ""
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "heat": {
+        "max": 7,
+        "value": 7
+      },
+      "slots": null,
+      "tier": 7,
+      "modSlots": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!PgPN0hu1vbq8TM6J"
+}

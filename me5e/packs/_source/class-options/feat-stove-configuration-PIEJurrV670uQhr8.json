@@ -1,0 +1,60 @@
+{
+  "_id": "PIEJurrV670uQhr8",
+  "name": "Stove Configuration",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite: Synthetic Beast</strong></p>\n<p>Your beast has a hidden compartment underneath some of its armor plating, which when opened reveals a six-burner stove\nand a small counter. While in this configuration, your beast cannot move or take any actions besides using a free action\nto fold up the stove. You have advantage on ability checks with Cook's Utensils while using them with your beast in this configuration.</p>",
+      "chat": ""
+    },
+    "identifier": "TR_stove-configuration",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!PIEJurrV670uQhr8"
+}

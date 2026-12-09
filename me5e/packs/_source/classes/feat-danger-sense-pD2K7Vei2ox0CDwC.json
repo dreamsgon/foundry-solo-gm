@@ -1,0 +1,46 @@
+{
+  "_id": "pD2K7Vei2ox0CDwC",
+  "name": "Danger Sense",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "PysnrELSUbP3XRX5",
+  "system": {
+    "description": {
+      "value": "<p>Starting at 2nd level, you gain an uncanny sense of when things nearby aren't as they should be, giving you an edge when you dodge away from danger.\nYou have advantage on Dexterity saving throws against effects that you can see, such as traps and powers. To gain this\nbenefit, you can't be blinded, deafened, or incapacitated.</p>",
+      "chat": ""
+    },
+    "identifier": "danger-sense",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Vanguard 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!pD2K7Vei2ox0CDwC"
+}

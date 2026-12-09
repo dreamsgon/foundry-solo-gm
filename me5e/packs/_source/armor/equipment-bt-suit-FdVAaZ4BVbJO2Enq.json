@@ -1,0 +1,93 @@
+{
+  "_id": "FdVAaZ4BVbJO2Enq",
+  "name": "BT Suit",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "bix9OSsgQxW2lQkD",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Light body armor · Rosenkov Materials</em></p><blockquote>Equipped with a full battle telemetry system to increase Omni-tool power efficiency.</blockquote><ul>\n<li>You can regain 2d4 tech points every short rest.</li>\n</ul>",
+      "chat": ""
+    },
+    "identifier": "bt-suit",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 73950,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eBody",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "body",
+        "weight": "light",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 5,
+        "regen": 5
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!FdVAaZ4BVbJO2Enq"
+}

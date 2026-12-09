@@ -1,0 +1,399 @@
+/* ==========================================================================
+   Combat tab
+   ========================================================================== */
+
+.dnd5e2.me5e-sheet .tab.me5e-combat {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 12px 16px;
+}
+.dnd5e2.me5e-sheet .tab.me5e-combat.active { display: flex; }
+
+.me5e-sheet .me5e-panel-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.me5e-sheet .me5e-panel-row > .me5e-panel { flex: 1 1 200px; }
+
+.me5e-sheet .me5e-panel {
+  position: relative;
+  --me5e-frame-accent: var(--me5e-primary);
+  --me5e-frame-accent-w: 3px;
+  --me5e-frame-fill: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 8%, var(--me5e-bg-2)), var(--me5e-bg-1));
+  padding: 8px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.me5e-sheet .me5e-panel.me5e-tech,
+.me5e-sheet .me5e-panel.me5e-gear { --me5e-frame-accent: var(--me5e-secondary); }
+.me5e-sheet .me5e-panel.me5e-barrier { --me5e-frame-accent: #8d63ff; }
+
+.me5e-sheet .me5e-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  border: none;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--me5e-primary-bright);
+}
+.me5e-sheet .me5e-tech .me5e-panel-title,
+.me5e-sheet .me5e-gear .me5e-panel-title { color: var(--me5e-secondary-bright); }
+.me5e-sheet .me5e-barrier .me5e-panel-title { color: #b49bff; }
+/* Section icons carry the orange accent; titles stay blue (or the panel's own color) */
+.me5e-sheet .me5e-panel-title > :is(i, dnd5e-icon, svg) { color: var(--me5e-secondary); --icon-fill: var(--me5e-secondary); }
+.me5e-sheet .me5e-armor .me5e-panel-title > :is(i, dnd5e-icon, svg) { color: var(--me5e-accent-green); --icon-fill: var(--me5e-accent-green); }
+.me5e-sheet .me5e-barrier .me5e-panel-title > :is(i, dnd5e-icon, svg) { color: #b49bff; --icon-fill: #b49bff; }
+
+.me5e-sheet .me5e-badge {
+  margin-left: auto;
+  padding: 1px 6px;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  font-size: 10px;
+  letter-spacing: .05em;
+  opacity: .85;
+}
+.me5e-sheet .me5e-badge.warn { color: var(--me5e-danger); }
+
+/* Big bar (shields, tech) */
+.me5e-sheet .me5e-bigbar {
+  position: relative;
+  height: 30px;
+  background: var(--me5e-bg-0);
+  border: 1px solid var(--me5e-line);
+  overflow: hidden;
+}
+.me5e-sheet .me5e-bigbar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--pct);
+  background:
+    repeating-linear-gradient(90deg, transparent 0 10px, rgb(0 0 0 / 30%) 10px 12px),
+    linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 60%, black), var(--me5e-primary-bright));
+  box-shadow: var(--me5e-glow);
+  transition: width .3s ease;
+}
+.me5e-sheet .me5e-tech .me5e-bigbar-fill {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 10px, rgb(0 0 0 / 30%) 10px 12px),
+    linear-gradient(90deg, color-mix(in srgb, var(--me5e-secondary) 60%, black), var(--me5e-secondary-bright));
+  box-shadow: var(--me5e-glow-2);
+}
+.me5e-sheet .me5e-shields.recharging .me5e-bigbar-fill { animation: me5e-pulse 1.2s ease-in-out infinite; }
+@keyframes me5e-pulse { 50% { filter: brightness(1.5); } }
+
+.me5e-sheet .me5e-bigbar-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 4px #000;
+}
+.me5e-sheet .me5e-bigbar-label input,
+.me5e-sheet .me5e-stat input {
+  width: 3em;
+  height: 1.5em;
+  padding: 0;
+  text-align: center;
+  font-weight: bold;
+  background: rgb(0 0 0 / 35%);
+  border: 1px solid transparent;
+  color: inherit;
+}
+.me5e-sheet .me5e-bigbar-label input:hover,
+.me5e-sheet .me5e-stat input:hover { border-color: var(--me5e-line); }
+
+.me5e-sheet .me5e-panel-foot {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.me5e-sheet .me5e-panel-foot .hint { color: var(--me5e-muted); font-size: 11px; }
+.me5e-sheet .me5e-stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: auto;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--me5e-muted);
+}
+.me5e-sheet .me5e-stat strong { color: var(--me5e-text); font-size: 13px; }
+
+/* Buttons */
+.me5e-sheet .me5e-btn {
+  flex: 0 0 auto;
+  width: auto;
+  height: 24px;
+  padding: 0 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--me5e-font);
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--me5e-primary-bright);
+  background: color-mix(in srgb, var(--me5e-primary) 12%, transparent);
+  border: 1px solid var(--me5e-primary);
+  border-radius: 0;
+  cursor: pointer;
+}
+.me5e-sheet .me5e-btn:hover:not(:disabled) { background: color-mix(in srgb, var(--me5e-primary) 30%, transparent); box-shadow: var(--me5e-glow); }
+.me5e-sheet .me5e-btn.primary {
+  color: var(--me5e-bg-0);
+  background: var(--me5e-secondary);
+  border-color: var(--me5e-secondary-bright);
+}
+.me5e-sheet .me5e-btn.primary:hover:not(:disabled) { background: var(--me5e-secondary-bright); box-shadow: var(--me5e-glow-2); }
+.me5e-sheet .me5e-btn:disabled { opacity: .4; cursor: not-allowed; }
+.me5e-sheet .me5e-btn.icon { padding: 0 6px; }
+
+/* Pips (barrier ticks, heat) */
+.me5e-sheet .me5e-pips,
+.me5e-sheet .me5e-heat-pips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.me5e-sheet .me5e-pips .pip {
+  width: 18px;
+  height: 18px;
+  border: 1px solid #8d63ff;
+  transform: rotate(45deg) scale(.75);
+  background: transparent;
+}
+.me5e-sheet .me5e-pips .pip.filled { background: #8d63ff; box-shadow: 0 0 8px #8d63ff; }
+.me5e-sheet .me5e-barrier.active { --me5e-frame-line: #8d63ff; --me5e-frame-fill: linear-gradient(180deg, color-mix(in srgb, #8d63ff 22%, var(--me5e-bg-2)), var(--me5e-bg-1)); }
+
+.me5e-sheet .me5e-heat-pips { flex-wrap: nowrap; gap: 2px; width: 100%; }
+.me5e-sheet .me5e-heat-pips .pip {
+  flex: 0 1 7px;
+  min-width: 3px;
+  height: 14px;
+  transform: skewX(-12deg);
+  border: 1px solid var(--me5e-secondary);
+  background: transparent;
+}
+.me5e-sheet .me5e-heat-pips .pip.filled { background: var(--me5e-secondary); box-shadow: var(--me5e-glow-2); }
+.me5e-sheet .me5e-heat-pips.empty .pip { border-color: var(--me5e-danger); }
+
+/* Chips (properties, mods) */
+.me5e-sheet .me5e-chips { display: flex; flex-wrap: wrap; gap: 3px; }
+.me5e-sheet .me5e-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0 5px;
+  block-size: 16px;
+  font-size: 10px;
+  line-height: 16px;
+  white-space: nowrap;
+  color: var(--me5e-text);
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 30%);
+}
+.me5e-sheet .me5e-chip.type { color: var(--me5e-primary-bright); border-color: color-mix(in srgb, var(--me5e-primary) 50%, transparent); }
+.me5e-sheet .me5e-chip.mod { color: var(--me5e-secondary-bright); border-color: color-mix(in srgb, var(--me5e-secondary) 55%, transparent); }
+.me5e-sheet .me5e-chip.mod i { font-size: 8px; }
+.me5e-sheet .me5e-chip.muted { color: var(--me5e-muted); }
+
+/* Weapons table */
+.me5e-sheet .me5e-weapon-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.me5e-sheet .me5e-weapon {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 40px minmax(70px, .8fr) 64px 64px;
+  grid-template-areas: "img main hit dmg range heat" "img actions actions actions actions actions";
+  align-items: center;
+  column-gap: 8px;
+  row-gap: 4px;
+  padding: 6px 4px;
+  border-block-start: 1px solid color-mix(in srgb, var(--me5e-line) 70%, transparent);
+}
+.me5e-sheet .me5e-weapon:hover { background: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 10%, transparent), transparent); }
+.me5e-sheet .me5e-weapon.unequipped { opacity: .55; }
+.me5e-sheet .me5e-weapon.me5e-table-head {
+  grid-template-areas: "img main hit dmg range heat";
+  padding-block: 0 2px;
+  border: none;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--me5e-muted);
+}
+.me5e-sheet .me5e-weapon.me5e-table-head > span:last-child { display: none; }
+.me5e-sheet .me5e-weapon .c { text-align: center; justify-content: center; }
+.me5e-sheet .me5e-weapon-img {
+  grid-area: img;
+  align-self: start;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  object-fit: cover;
+  cursor: pointer;
+}
+.me5e-sheet .me5e-weapon-main { grid-area: main; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.me5e-sheet .me5e-weapon-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: .03em;
+  color: var(--me5e-text);
+}
+.me5e-sheet .me5e-weapon-name a { cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me5e-sheet .me5e-weapon-name a:hover { color: var(--me5e-primary-bright); text-shadow: var(--me5e-glow); }
+.me5e-sheet .me5e-equip { font-size: 10px; color: var(--me5e-muted); opacity: .6; }
+.me5e-sheet .me5e-equip.active { color: var(--me5e-accent-green); opacity: 1; }
+.me5e-sheet .me5e-weapon > :nth-child(3) { grid-area: hit; }
+.me5e-sheet .me5e-weapon > :nth-child(4) { grid-area: dmg; }
+.me5e-sheet .me5e-weapon > :nth-child(5) { grid-area: range; }
+.me5e-sheet .me5e-weapon > :nth-child(6) { grid-area: heat; }
+.me5e-sheet .me5e-weapon-stat { display: flex; font-size: 13px; color: var(--me5e-text); }
+.me5e-sheet .me5e-weapon-stat strong { font-weight: normal; }
+.me5e-sheet .me5e-weapon-stat.c strong { font-weight: bold; font-size: 15px; }
+.me5e-sheet .me5e-weapon-heat { display: flex; flex-direction: column; gap: 2px; align-items: start; }
+.me5e-sheet .me5e-weapon-heat .label { font-size: 10px; color: var(--me5e-secondary-bright); }
+.me5e-sheet .me5e-weapon-actions {
+  grid-area: actions;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 4px;
+}
+.me5e-sheet .me5e-weapon-foot { padding-block-start: 6px; border-block-start: 1px solid var(--me5e-line); }
+.me5e-sheet .me5e-empty { color: var(--me5e-muted); font-style: italic; margin: 0; }
+.me5e-sheet .me5e-stat.warn, .me5e-sheet .me5e-stat.warn strong { color: var(--me5e-danger); }
+
+/* Weapon slot and power slot pips */
+.me5e-sheet .me5e-slot-pips, .me5e-sheet .me5e-power-pips { display: inline-flex; gap: 3px; align-items: center; }
+.me5e-sheet .me5e-slot-pips .pip {
+  width: 20px;
+  height: 8px;
+  border: 1px solid var(--me5e-primary);
+  transform: skewX(-25deg);
+}
+.me5e-sheet .me5e-slot-pips .pip.filled { background: var(--me5e-primary); box-shadow: var(--me5e-glow); }
+.me5e-sheet .me5e-slot-pips .pip.over { border-color: var(--me5e-danger); background: var(--me5e-danger); }
+.me5e-sheet .me5e-power-pips .pip {
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--me5e-secondary);
+  transform: rotate(45deg) scale(.8);
+}
+.me5e-sheet .me5e-power-pips .pip.filled { background: var(--me5e-secondary); box-shadow: var(--me5e-glow-2); }
+
+/* Armor */
+.me5e-sheet .me5e-panel.me5e-armor { --me5e-frame-accent: var(--me5e-accent-green); }
+.me5e-sheet .me5e-armor .me5e-panel-title { color: var(--me5e-accent-green-bright); }
+.me5e-sheet .me5e-armor-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.me5e-sheet .me5e-armor-slot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 58px;
+  padding: 5px 6px;
+  background: rgb(0 0 0 / 28%);
+  border: 1px dashed var(--me5e-line);
+}
+.me5e-sheet .me5e-armor-slot.filled { border-style: solid; border-color: color-mix(in srgb, var(--me5e-accent-green) 45%, var(--me5e-line)); }
+.me5e-sheet .me5e-armor-slot.filled.medium { border-color: color-mix(in srgb, var(--me5e-primary) 60%, transparent); }
+.me5e-sheet .me5e-armor-slot.filled.heavy { border-color: color-mix(in srgb, var(--me5e-secondary) 60%, transparent); }
+.me5e-sheet .me5e-armor-place { font-size: 10px; font-weight: bold; letter-spacing: .12em; text-transform: uppercase; color: var(--me5e-muted); }
+.me5e-sheet .me5e-armor-name { font-size: 12px; font-weight: bold; color: var(--me5e-text); cursor: pointer; line-height: 1.15; }
+.me5e-sheet .me5e-armor-name:hover { color: var(--me5e-primary-bright); }
+.me5e-sheet .me5e-armor-sub { font-size: 10px; color: var(--me5e-muted); }
+.me5e-sheet .me5e-armor-empty { font-size: 11px; color: var(--me5e-muted); font-style: italic; }
+.me5e-sheet .me5e-armor-mod { position: absolute; inset: 4px 6px auto auto; font-size: 10px; color: var(--me5e-muted); }
+.me5e-sheet .me5e-armor-mod:hover { color: var(--me5e-secondary); }
+
+/* Powercasting */
+.me5e-sheet .me5e-panel.me5e-powers { --me5e-frame-accent: var(--me5e-secondary); }
+.me5e-sheet .me5e-powers .me5e-panel-title { color: var(--me5e-secondary-bright); }
+.me5e-sheet .me5e-slot-rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px 12px; }
+.me5e-sheet .me5e-slot-row { display: flex; align-items: center; gap: 6px; font-size: 11px; }
+.me5e-sheet .me5e-slot-label { min-width: 34px; color: var(--me5e-muted); text-transform: uppercase; letter-spacing: .06em; }
+.me5e-sheet .me5e-slot-count { margin-left: auto; color: var(--me5e-text); font-weight: bold; }
+.me5e-sheet .me5e-slot-row.pact .me5e-power-pips .pip { border-color: #b49bff; }
+.me5e-sheet .me5e-slot-row.pact .me5e-power-pips .pip.filled { background: #8d63ff; box-shadow: 0 0 6px #8d63ff; }
+
+/* Gear */
+.me5e-sheet .me5e-gear-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+.me5e-sheet .me5e-gear-list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 4px;
+  background: rgb(0 0 0 / 25%);
+  border: 1px solid var(--me5e-line);
+  border-inline-start: 2px solid var(--me5e-secondary);
+}
+.me5e-sheet .me5e-gear-list li.medigel, .me5e-sheet .me5e-gear-list li.omnigel { border-inline-start-color: var(--me5e-accent-green); }
+.me5e-sheet .me5e-gear-list li.ammo { border-inline-start-color: var(--me5e-primary); }
+.me5e-sheet .me5e-gear-list img { width: 22px; height: 22px; border: none; cursor: pointer; }
+.me5e-sheet .me5e-gear-list .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; font-size: 12px; }
+.me5e-sheet .me5e-gear-list .uses { font-size: 10px; color: var(--me5e-muted); }
+.me5e-sheet .me5e-gear-list .count { font-weight: bold; font-size: 13px; }
+.me5e-sheet .me5e-gear-list li.warn .count { color: var(--me5e-danger); }
+.me5e-sheet .me5e-gear-list .me5e-btn { height: 20px; }
+
+/* Statuses */
+.me5e-sheet .me5e-status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 4px;
+}
+.me5e-sheet .me5e-status {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 6px;
+  font-family: var(--me5e-font);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  text-align: start;
+  line-height: 1;
+  color: var(--me5e-muted);
+  background: rgb(0 0 0 / 25%);
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  cursor: pointer;
+}
+.me5e-sheet .me5e-status span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me5e-sheet .me5e-status img { width: 14px; height: 14px; border: none; opacity: .7; flex: none; }
+.me5e-sheet .me5e-status:hover { border-color: var(--me5e-primary); color: var(--me5e-text); }
+.me5e-sheet .me5e-status.active {
+  color: var(--me5e-bg-0);
+  background: var(--me5e-secondary);
+  border-color: var(--me5e-secondary-bright);
+  box-shadow: var(--me5e-glow-2);
+}
+.me5e-sheet .me5e-status.active img { filter: invert(1); opacity: 1; }
+.me5e-sheet .me5e-panel-row > .me5e-panel.me5e-gear { flex: 1 1 230px; }
+.me5e-sheet .me5e-panel-row > .me5e-panel.me5e-statuses { flex: 1.4 1 260px; }

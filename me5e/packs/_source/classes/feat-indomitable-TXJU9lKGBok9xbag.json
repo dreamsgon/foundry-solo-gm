@@ -1,0 +1,46 @@
+{
+  "_id": "TXJU9lKGBok9xbag",
+  "name": "Indomitable",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "y6r34UWe41Cll3tl",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level, you can reroll a saving throw that you fail. If you do so, you must use the new roll, and you can't use this feature\nagain until you finish a Long Rest.</p>",
+      "chat": ""
+    },
+    "identifier": "indomitable-1",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Soldier 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TXJU9lKGBok9xbag"
+}

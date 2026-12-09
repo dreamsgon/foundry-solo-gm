@@ -1,0 +1,46 @@
+{
+  "_id": "LDBMsC0o3ppK45CS",
+  "name": "Biotic Scar",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/experiment.svg",
+  "folder": "tIr3UndwVS336JP6",
+  "system": {
+    "description": {
+      "value": "<p>Beggining at 1st level, you gain a small power list. Your powers use your Constitution modifier as your\npowercasting modifier, and you regain all power slots used on a long rest. You can choose from the\ncantrips available to the Adept, and from the powers available to the Vanguard</p>\n<h4>Biotic Experiment Powercasting</h4>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Cantrips Known</th>\n<th>Powers Known</th>\n<th>Lvl 1</th>\n<th>Lvl 2</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1st</td>\n<td>1</td>\n<td>0</td>\n<td>-</td>\n<td>-</td>\n</tr>\n<tr>\n<td>2nd</td>\n<td>1</td>\n<td>0</td>\n<td>-</td>\n<td>-</td>\n</tr>\n<tr>\n<td>3rd</td>\n<td>1</td>\n<td>2</td>\n<td>2</td>\n<td>-</td>\n</tr>\n<tr>\n<td>4th</td>\n<td>1</td>\n<td>2</td>\n<td>2</td>\n<td>-</td>\n</tr>\n<tr>\n<td>5th</td>\n<td>1</td>\n<td>2</td>\n<td>2</td>\n<td>-</td>\n</tr>\n<tr>\n<td>6th</td>\n<td>1</td>\n<td>3</td>\n<td>2</td>\n<td>-</td>\n</tr>\n<tr>\n<td>7th</td>\n<td>2</td>\n<td>3</td>\n<td>2</td>\n<td>-</td>\n</tr>\n<tr>\n<td>8th</td>\n<td>2</td>\n<td>3</td>\n<td>2</td>\n<td>1</td>\n</tr>\n<tr>\n<td>9th</td>\n<td>2</td>\n<td>4</td>\n<td>3</td>\n<td>1</td>\n</tr>\n<tr>\n<td>10th</td>\n<td>2</td>\n<td>4</td>\n<td>3</td>\n<td>1</td>\n</tr>\n<tr>\n<td>11th</td>\n<td>2</td>\n<td>4</td>\n<td>3</td>\n<td>1</td>\n</tr>\n<tr>\n<td>12th</td>\n<td>2</td>\n<td>5</td>\n<td>3</td>\n<td>2</td>\n</tr>\n<tr>\n<td>13th</td>\n<td>3</td>\n<td>5</td>\n<td>3</td>\n<td>2</td>\n</tr>\n<tr>\n<td>14th</td>\n<td>3</td>\n<td>5</td>\n<td>3</td>\n<td>2</td>\n</tr>\n<tr>\n<td>15th</td>\n<td>3</td>\n<td>6</td>\n<td>4</td>\n<td>2</td>\n</tr>\n<tr>\n<td>16th</td>\n<td>3</td>\n<td>6</td>\n<td>4</td>\n<td>3</td>\n</tr>\n<tr>\n<td>17th</td>\n<td>3</td>\n<td>6</td>\n<td>4</td>\n<td>3</td>\n</tr>\n<tr>\n<td>18th</td>\n<td>3</td>\n<td>7</td>\n<td>4</td>\n<td>3</td>\n</tr>\n<tr>\n<td>19th</td>\n<td>4</td>\n<td>7</td>\n<td>4</td>\n<td>3</td>\n</tr>\n<tr>\n<td>20th</td>\n<td>4</td>\n<td>7</td>\n<td>4</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>",
+      "chat": ""
+    },
+    "identifier": "powercasting-biotic-scar",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Biotic 1",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!LDBMsC0o3ppK45CS"
+}

@@ -1,0 +1,486 @@
+{
+  "_id": "EA1TLOO6t2nxDIJF",
+  "name": "Names: Drell",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "ObUvm0HnrLSuNHVB",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!EA1TLOO6t2nxDIJF",
+  "results": [
+    {
+      "_id": "wO5cATxsx5fuXEPY",
+      "type": "text",
+      "name": "Aeran",
+      "description": "Aeran",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.wO5cATxsx5fuXEPY"
+    },
+    {
+      "_id": "cL9YzrvWc1fYij6j",
+      "type": "text",
+      "name": "Belen",
+      "description": "Belen",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.cL9YzrvWc1fYij6j"
+    },
+    {
+      "_id": "oAdw6dGxpiVuw6pU",
+      "type": "text",
+      "name": "Coru",
+      "description": "Coru",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.oAdw6dGxpiVuw6pU"
+    },
+    {
+      "_id": "3ZN5CzcJTvC1hoaS",
+      "type": "text",
+      "name": "Dahrik",
+      "description": "Dahrik",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.3ZN5CzcJTvC1hoaS"
+    },
+    {
+      "_id": "53fonNcrakUgUIcd",
+      "type": "text",
+      "name": "Esk",
+      "description": "Esk",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.53fonNcrakUgUIcd"
+    },
+    {
+      "_id": "5ggg6k8WR3L6E6eg",
+      "type": "text",
+      "name": "Feron",
+      "description": "Feron",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.5ggg6k8WR3L6E6eg"
+    },
+    {
+      "_id": "KbVHcEdGir6r8N8N",
+      "type": "text",
+      "name": "Iros",
+      "description": "Iros",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.KbVHcEdGir6r8N8N"
+    },
+    {
+      "_id": "FbV6SPCXeUMXPvHv",
+      "type": "text",
+      "name": "Kalun",
+      "description": "Kalun",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.FbV6SPCXeUMXPvHv"
+    },
+    {
+      "_id": "pFI1vjWFKRCShHdn",
+      "type": "text",
+      "name": "Laris",
+      "description": "Laris",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.pFI1vjWFKRCShHdn"
+    },
+    {
+      "_id": "yvwHOsXGyTykNx3u",
+      "type": "text",
+      "name": "Meth",
+      "description": "Meth",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.yvwHOsXGyTykNx3u"
+    },
+    {
+      "_id": "s97TwXPy1RsLomxK",
+      "type": "text",
+      "name": "Nayra",
+      "description": "Nayra",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.s97TwXPy1RsLomxK"
+    },
+    {
+      "_id": "No8eT87oTh1bFhaO",
+      "type": "text",
+      "name": "Oril",
+      "description": "Oril",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.No8eT87oTh1bFhaO"
+    },
+    {
+      "_id": "c31bDjALeuBjnBZh",
+      "type": "text",
+      "name": "Pashe",
+      "description": "Pashe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.c31bDjALeuBjnBZh"
+    },
+    {
+      "_id": "1zq4hVdOCQIIJWoH",
+      "type": "text",
+      "name": "Ressen",
+      "description": "Ressen",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.1zq4hVdOCQIIJWoH"
+    },
+    {
+      "_id": "KNijqfsjWuHHxFRk",
+      "type": "text",
+      "name": "Sial",
+      "description": "Sial",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.KNijqfsjWuHHxFRk"
+    },
+    {
+      "_id": "DjiunAEiPM1WYUcF",
+      "type": "text",
+      "name": "Tharo",
+      "description": "Tharo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.DjiunAEiPM1WYUcF"
+    },
+    {
+      "_id": "Tc7bDQKg0UUSW348",
+      "type": "text",
+      "name": "Uvo",
+      "description": "Uvo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.Tc7bDQKg0UUSW348"
+    },
+    {
+      "_id": "1hU7ncG8uzQROdgy",
+      "type": "text",
+      "name": "Valek",
+      "description": "Valek",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.1hU7ncG8uzQROdgy"
+    },
+    {
+      "_id": "2Q0zSLH2hOaICagd",
+      "type": "text",
+      "name": "Yeso",
+      "description": "Yeso",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.2Q0zSLH2hOaICagd"
+    },
+    {
+      "_id": "tMSOjyK8miNT0goM",
+      "type": "text",
+      "name": "Zhal",
+      "description": "Zhal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!EA1TLOO6t2nxDIJF.tMSOjyK8miNT0goM"
+    }
+  ]
+}

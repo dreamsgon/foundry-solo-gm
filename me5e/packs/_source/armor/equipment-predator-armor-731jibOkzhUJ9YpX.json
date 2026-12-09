@@ -1,0 +1,93 @@
+{
+  "_id": "731jibOkzhUJ9YpX",
+  "name": "Predator Armor",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "luDefcImHhNFORXe",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Medium body armor · Armax Arsenal</em></p><blockquote>Standard issue armor for Turian infantry. The interlocking plates provide increased protection against potentially fatal wounds.</blockquote><ul>\n<li>+4 thermal clip capacity.</li>\n<li>Any critical hit against you becomes a normal hit</li>\n</ul>",
+      "chat": ""
+    },
+    "identifier": "predator-armor",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 31450,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eBody",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "body",
+        "weight": "medium",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 5,
+        "regen": 5
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!731jibOkzhUJ9YpX"
+}

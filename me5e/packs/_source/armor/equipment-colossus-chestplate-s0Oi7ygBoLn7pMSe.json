@@ -1,0 +1,94 @@
+{
+  "_id": "s0Oi7ygBoLn7pMSe",
+  "name": "Colossus Chestplate",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "ZiyJz1Ju0e3l8KTG",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Heavy chest · Kassa Fabrication</em></p><blockquote>A bulky, heavy armor set that is difficult to wear for those not in superior shape. But considered the galaxy's best defensive suit.</blockquote><ul>\n<li>Requires STR 18.</li>\n<li>10 shields (regen 5).</li>\n</ul><h3>Colossus Set (4 pieces)</h3><ul><li><strong>2 pieces:</strong> Resistance to necrotic and cold damage.</li><li><strong>3 pieces:</strong> Resistance to fire and force damage.</li><li><strong>4 pieces:</strong> Resistance to lightning damage.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "colossus-chestplate",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 54450,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eChest",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "chest",
+        "weight": "heavy",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 10,
+        "regen": 5
+      },
+      "set": "colossus"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!s0Oi7ygBoLn7pMSe"
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "ZEdsDel8FWfhUW5C",
+  "name": "Ossurans",
+  "type": "Item",
+  "folder": "hjNQQ5ggpcvO8KaE",
+  "sorting": "a",
+  "sort": 3000,
+  "color": null,
+  "description": "<p>The Ossurans are slow-lived, crystalline-hided beings from a mineral world, whose bodies ring when struck. Their culture is built on resonance: a family is identified by its tone, agreements are sealed by humming together and a lie is said to go out of tune. Shaping and tuning matter more than speed, and they treat memory as something that can be stored in stone. They dislike haste, but once roused they fight with a heavy, ringing patience.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!ZEdsDel8FWfhUW5C"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "1rB2W7DX60TXzTSM",
+  "name": "Fulminate",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, your poisons are deadly. When you deal Poison damage with your Sneak Toxin or Injection features, your\ntarget takes half of the damage again on the beginning of their next turn.</p>",
+      "chat": ""
+    },
+    "identifier": "fulminate",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Poisoner 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1rB2W7DX60TXzTSM"
+}

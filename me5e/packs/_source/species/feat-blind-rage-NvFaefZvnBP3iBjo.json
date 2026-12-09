@@ -1,0 +1,58 @@
+{
+  "_id": "NvFaefZvnBP3iBjo",
+  "name": "Blind Rage",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "2jtmmcdO0sJXfu8H",
+  "system": {
+    "description": {
+      "value": "<p>Whenever you have less than half your hit points remaining and suffer damage to your hit points, you must succeed on a\nDC 15 Wisdom saving throw or enter a blind rage, immediately losing concentration on any powers you are maintaining.\nYou must also make the saving throw whenever you choose to enter your blood rage.</p>\n<p>While in a blind rage, you must use your action and any potential bonus actions or reactions each round to attack the\ncreature nearest to you. If you can make extra attacks as part of the Attack action, you use those extra attacks,\nmoving to attack the next nearest creature after you kill your current target. If you have multiple possible targets,\nyou attack one at random.</p>\n<p>You are in a blind range until you die, are incapacitated, or start your turn with no creatures within\n60 feet of you that you can see or hear.</p>",
+      "chat": ""
+    },
+    "identifier": "blind-rage",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Tank-Bred",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!NvFaefZvnBP3iBjo"
+}

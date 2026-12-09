@@ -1,0 +1,20 @@
+{
+  "_id": "kjt4EN4OIM2i1T3b",
+  "name": "Class Features",
+  "type": "Item",
+  "folder": "qe62d8ModQne6gs5",
+  "sorting": "a",
+  "sort": 1,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!kjt4EN4OIM2i1T3b"
+}

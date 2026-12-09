@@ -1,0 +1,89 @@
+{
+  "_id": "BfRaRpmttIPmuI9s",
+  "name": "Mechanic",
+  "type": "feat",
+  "img": "icons/svg/village.svg",
+  "folder": "VSkIYKcXWik5oTRy",
+  "system": {
+    "description": {
+      "value": "<p>Background specialty: Mechanic.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "bg-mechanic",
+    "advancement": {
+      "6XNwsehERDXKYK4H": {
+        "_id": "6XNwsehERDXKYK4H",
+        "type": "Trait",
+        "name": "Tool Choice",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:tinker",
+                "tool:starship:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "",
+    "enchant": {},
+    "cover": null,
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "BG_mechanic",
+      "grants": []
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!BfRaRpmttIPmuI9s"
+}

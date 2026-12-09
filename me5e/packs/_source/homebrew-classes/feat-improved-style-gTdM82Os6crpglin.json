@@ -1,0 +1,109 @@
+{
+  "_id": "gTdM82Os6crpglin",
+  "name": "Improved Style",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level, you can choose another Fighting Style. Alternatively, you can select your fighting Style again,\nwhich improves it in the following ways:</p>\n<p><strong>Improved Ambidextrous</strong>: Whenever you make a reaction attack, you can make an attack with both of your weapons. You can also reload two weapons with the same action.</p>\n<p><strong>Improved Assault</strong>: When you make a Burst Fire attack, the DC of the saving throw increases by an additional +1 per creature in the area of effect.</p>\n<p><strong>Improved Brawler</strong>: Any enemy you hit with a melee attack has their speed halved for the rest of the round. If you hit a target with an attack of opportunity with a melee weapon, their speed becomes 0 instead.</p>\n<p><strong>Improved Carnage</strong>: When you reroll a die that landed on a 1 or a 2, you an roll twice and pick the highest result.</p>\n<p><strong>Improved Close Quarters Shooter</strong>: When making a ranged attack while you are within 2m of a hostile creature, you now gain advantage on the attack roll against it. Your ranged attacks now igore full cover against targets within 10m of you.</p>\n<p><strong>Improved Defense</strong>: You gain an additional +1 AC while wearing armor.</p>\n<p><strong>Improved Free Hand</strong>: You may benefit from the bonus of this style when wielding any weapon.</p>\n<p><strong>Improved Protection</strong>: Your ally gains resistance to the damage type of the triggering attack.</p>\n<p><strong>Improved Sniper</strong>: Your bonus to damage becomes +4</p>",
+      "chat": ""
+    },
+    "identifier": "improved-style",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of War 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "OC7opZQBGaZ3DrIQ": {
+        "_id": "OC7opZQBGaZ3DrIQ",
+        "type": "ItemChoice",
+        "name": "Fighting Styles",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.w0nuGVPZb1uRR6Xq"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.koqP2QeRMZebPwam"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.JJDI6i2BMGfevwUP"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.pYIZzJHA1z5427pG"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.wHYaqJxLH8okUYa7"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.GMbh9ZixUP2amjFY"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.KdOceZvoCrqwQ1ze"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.Wg68pA0aifRT92LN"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.sYnXfETEYIgGRj6J"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!gTdM82Os6crpglin"
+}

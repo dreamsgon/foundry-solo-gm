@@ -1,0 +1,46 @@
+{
+  "_id": "5vVaJb8O6LffhVDS",
+  "name": "Napalm Burst",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, when you spend a unit of Fuel to use your Havoc Strike, you can spend an additional\n2 Fuel to have every creature in the radius of impact make a Dexterity Saving throw\n(DC= 8+ Proficiency+the modifier you chose at 3rd level) or become Primed (fire) until the end of their next turn.</p>",
+      "chat": ""
+    },
+    "identifier": "napalm-burst",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Armiger 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!5vVaJb8O6LffhVDS"
+}

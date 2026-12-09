@@ -1,0 +1,57 @@
+{
+  "_id": "t8jeIvCftaia6Fss",
+  "name": "Hanar Enkindler Icon",
+  "type": "loot",
+  "img": "systems/dnd5e/icons/svg/items/loot.svg",
+  "folder": "FuUpGeBbHsuza6sQ",
+  "system": {
+    "description": {
+      "value": "<p>A small Prothean-styled icon. Hanar who see it are inclined to be polite at length.</p><p><em>Lore: the hanar faith in the Enkindlers.</em></p>",
+      "chat": ""
+    },
+    "identifier": "hanar-enkindler-icon",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 80,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "gear",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the hanar faith in the Enkindlers."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!t8jeIvCftaia6Fss"
+}

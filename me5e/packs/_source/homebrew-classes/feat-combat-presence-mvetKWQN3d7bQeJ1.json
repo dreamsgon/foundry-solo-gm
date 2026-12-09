@@ -1,0 +1,46 @@
+{
+  "_id": "mvetKWQN3d7bQeJ1",
+  "name": "Combat Presence",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>Your skills further develop to work with a partner to neutralise a threat, like the Legion did back home.</p>\n<p>At 10th level, as a Bonus Action, you may perform a Help Action on an allied creature within 5 ft. of a\ncreature that's also within 5 ft. of you.</p>",
+      "chat": ""
+    },
+    "identifier": "combat-presence",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Legionnaire 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!mvetKWQN3d7bQeJ1"
+}

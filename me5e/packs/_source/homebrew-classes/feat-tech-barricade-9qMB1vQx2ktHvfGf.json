@@ -1,0 +1,46 @@
+{
+  "_id": "9qMB1vQx2ktHvfGf",
+  "name": "Tech Barricade",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, when you use Tech Armor, you can instead chose to activate an omni-barricade for you and your teammates.\nWhen you do so, you don't gain the normal benefits of Tech Armor, but any allies adjacent to you gain the benefits of\nhalf cover. The bonus remains for as long as your Tech Barrier would have held up.</p>\n<p>If an attack misses a target behind the Barricade because of this bonus, that means the barricade took a hit. The\nbarricade can take a number of hits before breaking equal to your Sentinel Level divided by 3, plus your powercasting modifier</p>",
+      "chat": ""
+    },
+    "identifier": "tech-barricade",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Warleader 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!9qMB1vQx2ktHvfGf"
+}

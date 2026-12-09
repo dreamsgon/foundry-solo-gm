@@ -1,0 +1,120 @@
+{
+  "_id": "kpedNGcL76Gw1GDr",
+  "name": "Path of the Voidhopper",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "ywVvTaT6LiwVzZzx",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>You took the path of least resistance: the one which doesn't exist. As a Voidhopper, you focus your biotic prowess\ninto the difficult yet awesome power of Blinking, rushing in between adversaries and leaving them confused as to your\nwhereabouts.</p>\n<p><strong>Addendum</strong>: Whenever a feature of the Voidhopper states you need to move half your speed, it also means you\ncannot end your movement in the same square that you started in.</p>",
+      "chat": ""
+    },
+    "identifier": "path-of-the-voidhopper",
+    "classIdentifier": "explorer",
+    "advancement": {
+      "BNoQ4yyDZwyWueZD": {
+        "_id": "BNoQ4yyDZwyWueZD",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.1ny7Rc40LuGqUl3O",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "otkxbPjdeNyZ0dJ0": {
+        "_id": "otkxbPjdeNyZ0dJ0",
+        "type": "ItemGrant",
+        "level": 5,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.uWO48kHwPoqIW63N",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "mcObRwhAdsQhdhfZ": {
+        "_id": "mcObRwhAdsQhdhfZ",
+        "type": "ItemGrant",
+        "level": 9,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.cr1LHuTsThxwbdq0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "JacO5MjJvebVmCYS": {
+        "_id": "JacO5MjJvebVmCYS",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Vd6wOQb1OE0ATQBy",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!kpedNGcL76Gw1GDr"
+}

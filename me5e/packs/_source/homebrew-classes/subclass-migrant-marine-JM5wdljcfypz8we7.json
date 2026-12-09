@@ -1,0 +1,158 @@
+{
+  "_id": "JM5wdljcfypz8we7",
+  "name": "Migrant Marine",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "Mm4THAuUqCM8p4Lw",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>The Migrant Marines are an expeditionary force, used for key precision missions within Geth territory for the\nbetterment of the Floatilla. Be it for research or for gauging enemy strengths, you've optimized your combat tools for\nanalysis: everything has a weak point, and you know how to hit it hard.</p>\n<p><strong>Restricted to Quarian</strong>: This subclass is canonically only available to Quarian characters. Consult with your GM about waiving this restriction.</p>",
+      "chat": ""
+    },
+    "identifier": "migrant-marine",
+    "classIdentifier": "soldier",
+    "advancement": {
+      "jEXE7Lzej6eFTed2": {
+        "_id": "jEXE7Lzej6eFTed2",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.evE1aa38KoRqNVnU",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "y4F21feRo2IM23dh": {
+        "_id": "y4F21feRo2IM23dh",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.ISyUGxlUZsE91JCE",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "xthHwqSfEMLXvBR9": {
+        "_id": "xthHwqSfEMLXvBR9",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.EUbRORaNxg49EtX9",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "UfdDVF1DkHKzmn0Z": {
+        "_id": "UfdDVF1DkHKzmn0Z",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.KOPgiLdhqgjy6SLK",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "A6p378ErKVhiT7ld": {
+        "_id": "A6p378ErKVhiT7ld",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.9omu0hL3r5pav6wS",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "8zx6ECgnN2clgWAC": {
+        "_id": "8zx6ECgnN2clgWAC",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "Tactical Sweep: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.Gl0cQCLaSouZctXH",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!JM5wdljcfypz8we7"
+}

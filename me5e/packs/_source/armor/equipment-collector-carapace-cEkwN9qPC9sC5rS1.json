@@ -1,0 +1,134 @@
+{
+  "_id": "cEkwN9qPC9sC5rS1",
+  "name": "Collector Carapace",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "RqSViGhzPaLsmjLw",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Heavy body armor · Cerberus Skunkworks</em></p><blockquote>The Collectors' chitinous armor is flexible and even tougher than ballistic fibers. Its organic construction allows it to be self-healing, and the muscle-like tissue that assists movement ensures it is comfortable to wear despite its weight. This suit was originally adapted out of salvaged Collector technology by Cerberus and is incredibly difficult to find on the galactic market.</blockquote><ul>\n<li>+1 AC.</li>\n<li>Increase walking speed by .</li>\n</ul><h3>Collector Set (2 pieces)</h3><ul><li><strong>2 pieces:</strong> Once per long rest, when you fall below 0 hit points, you immediately become stabilized.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "collector-carapace",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 44750,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eBody",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [
+    {
+      "_id": "UVeuCMqvDnA2JcNp",
+      "name": "Speed Bonus",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "type": "add",
+            "value": "10",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!cEkwN9qPC9sC5rS1.UVeuCMqvDnA2JcNp"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "body",
+        "weight": "heavy",
+        "bonus": 1
+      },
+      "shields": {
+        "max": 5,
+        "regen": 5
+      },
+      "set": "collector"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cEkwN9qPC9sC5rS1"
+}

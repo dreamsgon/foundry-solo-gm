@@ -1,0 +1,139 @@
+{
+  "_id": "6F14uiXOTIacnh8F",
+  "name": "Artillerist",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "EwseimRYGDxzLtHJ",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>You learned that, maybe, staying on the defensive is not the best idea. Instead of creating armor with your proficiency, you can alternate between hardened protection, or a lethal, awe inspiring bombardment of powers.</p>",
+      "chat": ""
+    },
+    "identifier": "artillerist",
+    "classIdentifier": "sentinel",
+    "advancement": {
+      "j34PNiTlEFWNxLN6": {
+        "_id": "j34PNiTlEFWNxLN6",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.D72ME6f4BqKv6x2n",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "TB2SVeaiM740Njdm": {
+        "_id": "TB2SVeaiM740Njdm",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.jBl4dBxSlVYtDHlL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ldPtbXfnaa4GXg3A": {
+        "_id": "ldPtbXfnaa4GXg3A",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.DjpgoP5oUfhYXIB2",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "EWTqodWwPPISLdZu": {
+        "_id": "EWTqodWwPPISLdZu",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.UCs3HO0abJQyZ2Al",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "aqGs3zUjWiD86W1u": {
+        "_id": "aqGs3zUjWiD86W1u",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.1UsIDmqJZYqCTFOQ",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!6F14uiXOTIacnh8F"
+}

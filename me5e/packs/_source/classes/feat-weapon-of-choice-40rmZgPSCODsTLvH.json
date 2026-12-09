@@ -1,0 +1,100 @@
+{
+  "_id": "40rmZgPSCODsTLvH",
+  "name": "Weapon of Choice",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>By 3rd level, you have undergone extensive training with a single weapon type. Choose a weapon type which becomes your Weapon of Choice.\nWhen you are holding your Weapon of Choice you gain a set of abilities that are fueled by special dice called superiority dice.\nYou may spend 1 month of intensive training to exchange your Weapon of Choice with another weapon type.</p>\n<p><strong>Superiority Dice</strong>: You have four superiority dice, which are d8s. A superiority die is expended when you use it.\nYou regain all of your expended superiority dice when you finish a short or long rest.</p>\n<p>You can expend superiority dice to gain a number of different benefits:</p>\n<ul>\n<li>When you make a weapon attack against a creature with your Weapon of Choice, you can expend one superiority die to add\nit to the attack roll. You can use this ability before or after making the attack roll, but before any of the effects of\nthe attack are applied.</li>\n<li>When you damage a creature with a weapon attack from your Weapon of Choice, you can expend one superiority die to add\nit to the damage roll. You can use this ability after rolling damage. If the attack causes the target to make a Constitution\nsaving throw to maintain concentration, it has disadvantage on that save.</li>\n<li>When you are hit by a melee attack, if you are currently holding your Weapon of Choice, you can expend one superiority\ndie as a reaction, adding the number rolled to your AC. If the attack still hits, you take half damage from it.</li>\n</ul>",
+      "chat": ""
+    },
+    "identifier": "weapon-of-choice-1",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Weapon Master 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "ASSY7xW1p73TC6U1": {
+        "_id": "ASSY7xW1p73TC6U1",
+        "type": "ItemChoice",
+        "name": "Weapon of Choice",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.M31oUWy1JkFYtjnj"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.wDrym5DZEDfNWam1"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.sRwCcAphhDCnkkrq"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.1girP8ujCjzHhLsZ"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.RcoBZBpN2UdUXUc9"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.B141xoiZ2WxqBxOy"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!40rmZgPSCODsTLvH"
+}

@@ -1,0 +1,189 @@
+{
+  "_id": "2ZQtcQJqkQnzaJYG",
+  "name": "Noxious Gas",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/tec.svg",
+  "folder": "k9YCoA6DOtei7l1k",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Helios</em></p><p>You fire a canister filled with toxic gas, creating a large cloud of greenish gas in an area within range. It spreads\naround corners and the area inside is heavily obscured. All creatures that start their turn inside the gas must make a\nConstitution saving throw, or take 2d6 acid damage. The cloud remains there for 1 minute, or until a strong wind\ndisperses it. When the power ends (You can do this at any time, even when it's not your turn) the canister stops\nemitting gas and returns to you. You only have 1 canister, and can thus only have 1 gas cloud active at a time.</p>\n<p><strong>At Higher Levels</strong>. When cast at a higher level, the damage increases by 2d6, and the radius increases by  for each level above 1st.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Flammable.</strong> The cloud of Noxious gas becomes flammable. If something that deals fire damage hits the cloud, it explodes, forcing all creatures inside the cloud to make a Dexterity saving throw, dealing 3d6 fire damage on a fail, or half as much on a success, and priming (fire) all creatures inside the cloud. The damage increases by 2d6 for each level above 1st.</li><li><strong>Gas Visor.</strong> You found a way to see through the gas using a special program in your HUD. You have vision over all creatures inside the gas, unbothered by the cloud. Additionally, creatures cannot hide from you inside the cloud.</li></ul><p><em>Classes: Tracker, Sentinel, Infiltrator, Engineer, Explorer</em></p>",
+      "chat": ""
+    },
+    "identifier": "noxious-gas",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "count": "",
+        "contiguous": false,
+        "type": "sphere",
+        "size": "20",
+        "width": "",
+        "height": "",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "value": "60",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "tec",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "save",
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "acid"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 2,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "tech",
+      "classes": [
+        "tracker",
+        "sentinel",
+        "infiltrator",
+        "engineer",
+        "explorer"
+      ],
+      "primes": null,
+      "detonates": false,
+      "tags": [
+        "damage"
+      ],
+      "author": "Helios"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!2ZQtcQJqkQnzaJYG"
+}

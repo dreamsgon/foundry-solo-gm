@@ -1,0 +1,46 @@
+{
+  "_id": "cu0LtgGjSRitZWm3",
+  "name": "Phase Through Matter",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 2nd level, your powers are tuned to bypass shields. When you cast a power or a cantrip, you can chose to\nlower it's damage die by one size. If you do so, the damage of the power ignores shields and barrier.</p>",
+      "chat": ""
+    },
+    "identifier": "phase-through-matter",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Phasic 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cu0LtgGjSRitZWm3"
+}

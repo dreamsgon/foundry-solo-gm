@@ -1,0 +1,94 @@
+{
+  "_id": "zzAt4l1S7H4Nhb5i",
+  "name": "Cerberus Ajax Vest",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "r0cyH99Wy7v6qeo3",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Medium chest · Cerberus Skunkworks</em></p><blockquote>Among Cerberus soldiers, Ajax armor is favored by those brave or unlucky enough to lead charges to break enemy formations. Its role is to keep the wearer standing and shooting as long as possible. It offers some benefit to omni-tool and biotic amp systems, but its main emphasis is boosting and recharging its kinetic barrier and bleeding off weapon heat through coolant circulation in its gloves.</blockquote><ul>\n<li>20 shields.</li>\n</ul><h3>Cerberus Ajax Set (4 pieces)</h3><ul><li><strong>2 pieces:</strong> Equipped weapons have increased heat equal to half its base heat (rounded down).</li><li><strong>4 pieces:</strong> Shield Regen 20</li></ul>",
+      "chat": ""
+    },
+    "identifier": "cerberus-ajax-vest",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 58500,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eChest",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "chest",
+        "weight": "medium",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 20,
+        "regen": 5
+      },
+      "set": "cerberus-ajax"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zzAt4l1S7H4Nhb5i"
+}

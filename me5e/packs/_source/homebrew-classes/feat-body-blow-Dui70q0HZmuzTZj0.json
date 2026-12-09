@@ -1,0 +1,46 @@
+{
+  "_id": "Dui70q0HZmuzTZj0",
+  "name": "Body Blow",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>Also at 3rd level, when you make an attack roll with an unarmed strike on your turn and hit, you can spend your\nbonus action to attempt a Body Blow. If you do, roll the attack again, using the same modifiers, against the\nsame AC number of the target. If you hit this second attack, it deals no damage, but the target is stunned for 1 round.\nIf your Body Blow roll is a critical hit, the target is instead paralyzed for 1 round.</p>",
+      "chat": ""
+    },
+    "identifier": "body-blow",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Brawler 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Dui70q0HZmuzTZj0"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "LAzM3u3P1sWSyRdr",
+  "name": "Remote Ignition",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>Having learned the usefulness of setting your creations aflame, you strive to make the utmost use of it.</p>\n<p>Starting at 10th level, when a creature enters the area of effect of your Noxious Gas cloud or Fuel Spill, or\nafter casting either of these powers, or seeing it being cast by an ally, you may use a reaction to fling a\nspark at it with your omni-tool, igniting the cloud or spill.</p>",
+      "chat": ""
+    },
+    "identifier": "remote-ignition",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Chemist 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!LAzM3u3P1sWSyRdr"
+}

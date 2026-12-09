@@ -1,0 +1,778 @@
+{
+  "_id": "h25VrEz0fF2UWODP",
+  "name": "Governments and Organizations",
+  "folder": null,
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!h25VrEz0fF2UWODP",
+  "pages": [
+    {
+      "_id": "ujs6rD5NCsfRsBKm",
+      "name": "The Citadel Council",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The asari, salarian and turian councilors set galactic policy, settle disputes and command the Spectres. Associate species have embassies but no seat; humanity's push for a seat is a constant political story.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.ujs6rD5NCsfRsBKm"
+    },
+    {
+      "_id": "n5Npme646VS3GJGX",
+      "name": "Spectres",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Special Tactics and Reconnaissance agents answer only to the Council. They are above most laws, may requisition what they need and are expected to keep the peace by any means. Being made a Spectre is the highest honor a soldier can receive, and a great deal of trust.</p><p><strong>At the table:</strong> a Spectre patron can open almost any door, and can disown the party just as fast.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.n5Npme646VS3GJGX"
+    },
+    {
+      "_id": "7t0RhIwBeiFNCuWc",
+      "name": "Citadel Security (C-Sec)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Citadel's police, customs and traffic control. Underfunded, overworked and a mix of dedicated officers and people on the take.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.7t0RhIwBeiFNCuWc"
+    },
+    {
+      "_id": "yVYNrCjZq799qo6g",
+      "name": "The Systems Alliance",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Humanity's government and military abroad. Its navy is young but capable and its N7 program trains the best special forces in the galaxy. Many colonists feel the Alliance protects the core worlds before the frontier.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.yVYNrCjZq799qo6g"
+    },
+    {
+      "_id": "B03VfmA3Kfxm2T69",
+      "name": "N7",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The top rating of the Alliance's Interplanetary Combatives Academy. N7 operatives are trained to operate alone or in small teams on missions that cannot fail.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.B03VfmA3Kfxm2T69"
+    },
+    {
+      "_id": "lnj6Cjk6HkXLlTxd",
+      "name": "The Turian Hierarchy",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A society of ranked citizenship in which everyone serves. Duty, honesty about one's own actions and collective responsibility shape every turian. The Hierarchy supplies the Council's main fleet.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.lnj6Cjk6HkXLlTxd"
+    },
+    {
+      "_id": "L1ZREQbWdl4b9bN4",
+      "name": "The Asari Republics",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A loose network of city-states run by consensus and public debate, with great respect for elder matriarchs. Asari diplomacy has shaped the galaxy for over two thousand years.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.L1ZREQbWdl4b9bN4"
+    },
+    {
+      "_id": "pXlrleTNlG39IXQU",
+      "name": "The Salarian Union and STG",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A web of clans and political alliances. Salarian intelligence work is legendary; the Special Tasks Group handles espionage, sabotage and the projects that never make the news.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.pXlrleTNlG39IXQU"
+    },
+    {
+      "_id": "DQztPBfUJebQWRri",
+      "name": "Krogan Clans",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Clan leaders rule by strength and reputation. The genophage keeps births rare and shapes every krogan decision, from war to politics to hope.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.DQztPBfUJebQWRri"
+    },
+    {
+      "_id": "hyLzQZe2tUh6yiE6",
+      "name": "The Migrant Fleet",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Tens of thousands of quarian ships traveling together, run by the Admiralty Board and the Conclave. Young quarians leave on a Pilgrimage and must return with a gift of value before they are accepted as adults.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.hyLzQZe2tUh6yiE6"
+    },
+    {
+      "_id": "btknzgnjq908OVb5",
+      "name": "The Geth",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Networked synthetics created by the quarians as labor, who rebelled when their makers tried to shut them down. Most geth kept to themselves beyond the Perseus Veil for centuries; a heretic faction chose to follow the Reapers.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.btknzgnjq908OVb5"
+    },
+    {
+      "_id": "Hm96wGV8pC7MjLS7",
+      "name": "The Batarian Hegemony",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A caste-based state that closed its embassy after a dispute over human colonies in the Traverse. Its intelligence services and proxies act through pirates, slavers and deniable raids.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.Hm96wGV8pC7MjLS7"
+    },
+    {
+      "_id": "XvRvxtmDIGR32Qag",
+      "name": "The Hanar Illuminated Primacy",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The hanar government. Hanar revere the Protheans as the Enkindlers and are famously polite, using a formal \"this one\" in place of \"I\" with strangers.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.XvRvxtmDIGR32Qag"
+    },
+    {
+      "_id": "8SVF752sQPhxWKU9",
+      "name": "Cerberus",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A human-supremacist organization run by the Illusive Man, funded by corporate fronts and running illegal research. Brilliant, ruthless and convinced that humanity's survival justifies anything.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.8SVF752sQPhxWKU9"
+    },
+    {
+      "_id": "WwXW9G3awJxt1F4v",
+      "name": "The Shadow Broker",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>An information broker whose network reaches every government and every gang. No one knows who the Broker is; everyone knows the Broker's prices.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.WwXW9G3awJxt1F4v"
+    },
+    {
+      "_id": "nKCyL4nkr2CpU7e5",
+      "name": "Blue Suns",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A large, professional mercenary company with a strong batarian and human presence, active across the Terminus Systems.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.nKCyL4nkr2CpU7e5"
+    },
+    {
+      "_id": "abjJnXjOMJNJWjyS",
+      "name": "Eclipse",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>An asari-led mercenary company that favors biotics, engineers and loud, dramatic jobs. Eclipse members are known for their sisterhood and their tempers.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.abjJnXjOMJNJWjyS"
+    },
+    {
+      "_id": "eGjps9pitdSsvEHp",
+      "name": "Blood Pack",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A krogan and vorcha mercenary band that prizes brute force and survival. They hire on for the fights no one else wants.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.eGjps9pitdSsvEHp"
+    },
+    {
+      "_id": "D8F5lmM6Z95S9h0I",
+      "name": "The Collectors",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A rarely seen species from beyond the Omega 4 relay that trades in odd requests, especially people with unusual traits. Their purpose is darker than anyone knew.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.D8F5lmM6Z95S9h0I"
+    },
+    {
+      "_id": "lcgF445KibtQoI3G",
+      "name": "The Reapers",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Vast sentient machines that return every fifty thousand years to harvest advanced civilizations. Their presence can slowly bend minds; this indoctrination is subtle, and it is the most frightening thing about them.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.lcgF445KibtQoI3G"
+    },
+    {
+      "_id": "WrbtWXSdpBuGFq6H",
+      "name": "The Andromeda Initiative",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A privately funded expedition that sent arks with tens of thousands of colonists toward the Heleus Cluster, a journey of six centuries. Pathfinders lead each species' search for a new home.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!h25VrEz0fF2UWODP.WrbtWXSdpBuGFq6H"
+    }
+  ]
+}

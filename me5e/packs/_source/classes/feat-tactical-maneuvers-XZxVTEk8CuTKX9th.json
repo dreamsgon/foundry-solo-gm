@@ -1,0 +1,46 @@
+{
+  "_id": "XZxVTEk8CuTKX9th",
+  "name": "Tactical Maneuvers",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>At 14th level, you can provide leadership that allows your allies to move in perfect harmony.</p>\n<p>In place of moving, you can instead allow up to three allies within 60 ft. move up to half their speed. The chosen allies\nmust be capable of taking actions in order to move in this manner.</p>",
+      "chat": ""
+    },
+    "identifier": "tactical-maneuvers",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Bastion 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!XZxVTEk8CuTKX9th"
+}

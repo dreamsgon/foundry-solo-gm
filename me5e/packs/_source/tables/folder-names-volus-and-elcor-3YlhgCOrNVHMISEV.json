@@ -1,0 +1,394 @@
+{
+  "_id": "3YlhgCOrNVHMISEV",
+  "name": "Names: Volus and Elcor",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "ObUvm0HnrLSuNHVB",
+  "formula": "1d16",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!3YlhgCOrNVHMISEV",
+  "results": [
+    {
+      "_id": "MFjHx9LLzaKUkbDq",
+      "type": "text",
+      "name": "Barla Ven (volus)",
+      "description": "Barla Ven (volus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.MFjHx9LLzaKUkbDq"
+    },
+    {
+      "_id": "q1PrxVK06TpPEpHR",
+      "type": "text",
+      "name": "Dorr Tav (volus)",
+      "description": "Dorr Tav (volus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.q1PrxVK06TpPEpHR"
+    },
+    {
+      "_id": "cRRSx53hx7PSLLoI",
+      "type": "text",
+      "name": "Kel Morrin (volus)",
+      "description": "Kel Morrin (volus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.cRRSx53hx7PSLLoI"
+    },
+    {
+      "_id": "Dqa97uBDpwWzHcUo",
+      "type": "text",
+      "name": "Neth Barra (volus)",
+      "description": "Neth Barra (volus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.Dqa97uBDpwWzHcUo"
+    },
+    {
+      "_id": "ASbM466X5SmEUaHv",
+      "type": "text",
+      "name": "Pon Kassar (volus)",
+      "description": "Pon Kassar (volus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.ASbM466X5SmEUaHv"
+    },
+    {
+      "_id": "uMuZo2JHAu1DRRLU",
+      "type": "text",
+      "name": "Tullo Vesh (volus)",
+      "description": "Tullo Vesh (volus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.uMuZo2JHAu1DRRLU"
+    },
+    {
+      "_id": "yI8hn6uEu0ir4Y0T",
+      "type": "text",
+      "name": "Ulmar Dov (volus)",
+      "description": "Ulmar Dov (volus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.yI8hn6uEu0ir4Y0T"
+    },
+    {
+      "_id": "FXEqNo0JL9FA0uIf",
+      "type": "text",
+      "name": "Zan Hollo (volus)",
+      "description": "Zan Hollo (volus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.FXEqNo0JL9FA0uIf"
+    },
+    {
+      "_id": "G5yFwxGfzQ63E0OW",
+      "type": "text",
+      "name": "Berrak (elcor)",
+      "description": "Berrak (elcor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.G5yFwxGfzQ63E0OW"
+    },
+    {
+      "_id": "iOkVSLVYtm8aQmDb",
+      "type": "text",
+      "name": "Dumarr (elcor)",
+      "description": "Dumarr (elcor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.iOkVSLVYtm8aQmDb"
+    },
+    {
+      "_id": "cUGCb3bN0yzFCdLG",
+      "type": "text",
+      "name": "Goloth (elcor)",
+      "description": "Goloth (elcor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.cUGCb3bN0yzFCdLG"
+    },
+    {
+      "_id": "Ldg0Izd32Wm5CuLR",
+      "type": "text",
+      "name": "Hemmuth (elcor)",
+      "description": "Hemmuth (elcor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.Ldg0Izd32Wm5CuLR"
+    },
+    {
+      "_id": "aV78KKGjGMSs1cFH",
+      "type": "text",
+      "name": "Kolvar (elcor)",
+      "description": "Kolvar (elcor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.aV78KKGjGMSs1cFH"
+    },
+    {
+      "_id": "DuCQQuYlxXLgtz5Q",
+      "type": "text",
+      "name": "Lummok (elcor)",
+      "description": "Lummok (elcor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.DuCQQuYlxXLgtz5Q"
+    },
+    {
+      "_id": "wgvGd0hrxYaI0RrY",
+      "type": "text",
+      "name": "Morrath (elcor)",
+      "description": "Morrath (elcor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.wgvGd0hrxYaI0RrY"
+    },
+    {
+      "_id": "0KeWA2ZFQD2YfuRw",
+      "type": "text",
+      "name": "Vulkarr (elcor)",
+      "description": "Vulkarr (elcor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!3YlhgCOrNVHMISEV.0KeWA2ZFQD2YfuRw"
+    }
+  ]
+}

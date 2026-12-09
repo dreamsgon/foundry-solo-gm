@@ -1,0 +1,137 @@
+{
+  "_id": "L0NrvJ5ll8j2fgzj",
+  "name": "Calm Emotions",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/renown.svg",
+  "folder": "DY8PTzKS2RcfhBi2",
+  "system": {
+    "description": {
+      "value": "<p><strong>Requires:</strong> 30 Paragon reputation.</p><p>You attempt to suppress strong emotions in a group of people. Each sentient creature (Intelligence 4 more) that can\nhear you must make a Charisma saving throw; a creature can choose to fail this saving throw if it wishes. If a creature\nfails its saving throw, choose one of the following two effects.</p>\n<p>You can suppress any effect causing a target to be charmed or frightened, immediately ending the condition.</p>\n<p>Alternatively, you can make a target indifferent about creatures of your choice that it is hostile toward. This\nindifference ends if the target is attacked or harmed or if it witnesses any of its allies being harmed.\nThe indifference lasts at least 1 minute, unless the GM rules otherwise.</p>\n<p>You may use this benefit once per long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "REP_calm-emotions",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {
+      "ZCJmpJrQB8ENqQmP": {
+        "_id": "ZCJmpJrQB8ENqQmP",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "Each sentient creature that can hear you must make on a DC {{ dc }} CHA saving throw; creatures can choose to fail automatically. For each failure, choose to end the charmed or frightened condition or make the creature indifferent about creatures of your choice (the indifference lasts 1 minute and ends if the target is attacked or harmed or witnesses its allies being attacked or harmed)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Reputation Benefit",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "benefits"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!L0NrvJ5ll8j2fgzj"
+}

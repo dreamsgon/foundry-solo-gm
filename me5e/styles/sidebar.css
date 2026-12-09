@@ -1,0 +1,319 @@
+/* ==========================================================================
+   Character sidebar: portrait card, stats, meters, death saves, favorites.
+   ========================================================================== */
+
+/* Card: no gold frame, a thin holo panel */
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 7%, var(--me5e-bg-1)), var(--me5e-bg-0));
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  box-shadow: none;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .card-tab {
+  background: var(--me5e-bg-1);
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  box-shadow: none;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .card-tab > i { color: var(--me5e-primary-bright); }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .card-tab:hover > i { color: var(--me5e-secondary); }
+
+/* Portrait (square fallback when the reputation ring is not drawn) */
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .card .portrait > :is(img, video) {
+  border-block-end: 1px solid var(--me5e-primary);
+  border-radius: 0;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .card .portrait::after {
+  border: 1px solid color-mix(in srgb, var(--me5e-primary) 60%, transparent);
+  box-shadow: inset 0 0 12px color-mix(in srgb, var(--me5e-primary) 35%, transparent);
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .card .portrait > label.slide-toggle {
+  color: var(--me5e-primary-bright);
+  background: linear-gradient(to bottom, rgb(0 0 0 / 70%) 70%, transparent);
+  font-size: 11px;
+  letter-spacing: .1em;
+  z-index: 3;
+}
+
+/* Stats block */
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .stats {
+  padding: 0 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .stats .top {
+  align-items: center;
+  min-block-size: 0;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .stats .top .pips { padding: 6px 4px; gap: 4px; flex: 1; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .stats .top .pips:first-child { justify-content: end; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .stats .top .pips:last-child { justify-content: start; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .ac-badge {
+  inline-size: 64px;
+  block-size: 72px;
+  margin-block-start: -26px;
+  z-index: 2;
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 1;
+  display: grid;
+  place-content: center;
+  padding-block-end: 12px;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .ac-badge::marker { content: none; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .ac-badge > div::after,
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .ac-badge > button::after {
+  content: "AC";
+  display: block;
+  margin-block-start: 1px;
+  font-size: 9px;
+  letter-spacing: .15em;
+  color: var(--me5e-secondary);
+  text-shadow: none;
+}
+
+/* Lozenges: one row of three */
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .stats .lozenges {
+  margin: 0;
+  padding: 0;
+  gap: 6px;
+  justify-content: space-between;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .stats .lozenges .lozenge {
+  flex: 1 1 0;
+  inline-size: auto;
+  block-size: 48px;
+  margin: 0;
+  justify-content: start;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .card .stats .lozenges .lozenge .value { font-size: 18px; font-weight: bold; }
+
+/* Exhaustion and death-save pips: small diamonds */
+.dnd5e2.me5e-sheet .pips .pip {
+  --pip-size: 11px;
+  inline-size: var(--pip-size);
+  block-size: var(--pip-size);
+  margin: 2px;
+  border-radius: 0;
+  border: 1px solid var(--me5e-primary);
+  background: var(--me5e-bg-0);
+  transform: rotate(45deg);
+  box-shadow: none;
+}
+.dnd5e2.me5e-sheet .pips .pip.filled {
+  background: var(--me5e-secondary);
+  border-color: var(--me5e-secondary-bright);
+  box-shadow: var(--me5e-glow-2);
+}
+.dnd5e2.me5e-sheet .pips .pip:not(:disabled):is(:hover, :focus-visible) { box-shadow: var(--me5e-glow); border-color: var(--me5e-primary-bright); }
+.dnd5e2.me5e-sheet .pips .pip.filled.death { background: var(--me5e-danger); border-color: #ff8b80; }
+.dnd5e2.me5e-sheet .pips .pip.filled.death::before { transform: rotate(-45deg); color: var(--me5e-bg-0); font-size: 7px; }
+
+/* Inspiration: orange diamond */
+.dnd5e2.me5e-sheet .sheet-header .inspiration {
+  background: var(--me5e-bg-0);
+  border: 2px solid var(--me5e-secondary);
+  border-radius: 0;
+  transform: rotate(45deg) scale(.8);
+  filter: none;
+  box-shadow: 0 0 6px color-mix(in srgb, var(--me5e-secondary) 50%, transparent);
+}
+.dnd5e2.me5e-sheet .sheet-header .inspiration:hover { box-shadow: var(--me5e-glow-2); filter: none; }
+.dnd5e2.me5e-sheet .sheet-header .inspiration[aria-pressed=true] {
+  background: var(--me5e-secondary);
+  box-shadow: var(--me5e-glow-2), 0 0 14px var(--me5e-secondary);
+}
+.dnd5e2.me5e-sheet .sheet-header .inspiration[aria-pressed=true]::after {
+  background: var(--me5e-bg-0);
+  transform: none;
+  box-shadow: none;
+}
+
+/* ---------- Meters: label row above a slim bar ---------- */
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .meter-group { padding: 0; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .meter-group + .meter-group { margin: 0; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .meter-group > .label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-block-size: 18px;
+  margin-block-end: 3px;
+  font-family: var(--me5e-font);
+  font-size: 11px;
+  letter-spacing: .12em;
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .meter-group > .label .config-button { margin-inline-start: auto; color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet .meter {
+  --meter-background: var(--me5e-bg-0);
+  block-size: 22px;
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background: var(--me5e-bg-0);
+  box-shadow: inset 0 0 8px rgb(0 0 0 / 60%);
+}
+.dnd5e2.me5e-sheet .meter .progress,
+.dnd5e2.me5e-sheet .meter.progress { border-radius: 0; }
+.dnd5e2.me5e-sheet .meter .progress::before, .dnd5e2.me5e-sheet .meter.progress::before { border-radius: 0; }
+.dnd5e2.me5e-sheet .meter .label {
+  font-family: var(--me5e-font);
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 3px #000, 0 0 6px #000;
+}
+.dnd5e2.me5e-sheet .meter .label :is(.separator, .max) { color: rgb(255 255 255 / 70%); }
+.dnd5e2.me5e-sheet .meter .label .bonus { color: var(--me5e-secondary-bright); }
+
+/* Hit points: red ME health bar */
+.dnd5e2.me5e-sheet .meter.hit-points .progress::before,
+.dnd5e2.me5e-sheet .meter.hit-points.progress::before {
+  background: linear-gradient(90deg, #6e1414, #d8382f 70%, #ff5a47);
+  border-inline-end: 2px solid #ff9a8a;
+  box-shadow: 0 0 8px rgb(255 60 50 / 50%);
+}
+.dnd5e2.me5e-sheet .meter.hit-points .progress.temp-positive::before { border-inline-end-color: var(--me5e-secondary-bright); }
+.dnd5e2.me5e-sheet .meter.hit-points .tmp {
+  border: none;
+  border-inline-start: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 40%);
+}
+.dnd5e2.me5e-sheet .meter.hit-points .tmp input {
+  color: var(--me5e-secondary-bright);
+  font-weight: bold;
+  background: none;
+  border: none;
+}
+.dnd5e2.me5e-sheet .meter.hit-points .tmp input::placeholder { color: var(--me5e-muted); font-weight: normal; font-size: 11px; letter-spacing: .1em; }
+
+/* Hit dice: green (recovery) segments */
+.dnd5e2.me5e-sheet .meter.hit-dice.progress::before {
+  background: repeating-linear-gradient(90deg, transparent 0 14px, rgb(0 0 0 / 45%) 14px 16px),
+              linear-gradient(90deg, color-mix(in srgb, var(--me5e-accent-green) 45%, black), var(--me5e-accent-green));
+  border-inline-end: 2px solid var(--me5e-accent-green-bright);
+}
+
+/* ME5e meters (shields, barrier, tech): segmented like the in-game HUD */
+.dnd5e2.me5e-sheet .me5e-meter-group .label .me5e-sub {
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--me5e-muted);
+  opacity: 1;
+}
+.dnd5e2.me5e-sheet .me5e-meter-group .me5e-action { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet .me5e-meter-group .me5e-action:hover { color: var(--me5e-primary-bright); text-shadow: var(--me5e-glow); }
+.dnd5e2.me5e-sheet .me5e-progress::before { border-radius: 0; }
+.dnd5e2.me5e-sheet .me5e-progress.shields::before {
+  background: repeating-linear-gradient(90deg, transparent 0 9px, rgb(0 0 0 / 55%) 9px 11px),
+              linear-gradient(90deg, #1b5c9c, #49b3ff);
+  box-shadow: 0 0 8px rgb(73 179 255 / 45%);
+}
+.dnd5e2.me5e-sheet .me5e-progress.shields.recharging::before {
+  background: repeating-linear-gradient(90deg, transparent 0 9px, rgb(0 0 0 / 55%) 9px 11px),
+              repeating-linear-gradient(45deg, #1b5c9c 0 6px, #49b3ff 6px 12px);
+  animation: me5e-pulse 1.2s ease-in-out infinite;
+}
+.dnd5e2.me5e-sheet .me5e-progress.barrier::before {
+  background: repeating-linear-gradient(90deg, transparent 0 9px, rgb(0 0 0 / 50%) 9px 11px),
+              linear-gradient(90deg, #3e2280, #9a74ff);
+  box-shadow: 0 0 8px rgb(141 99 255 / 45%);
+}
+.dnd5e2.me5e-sheet .me5e-progress.tech::before {
+  background: repeating-linear-gradient(90deg, transparent 0 9px, rgb(0 0 0 / 50%) 9px 11px),
+              linear-gradient(90deg, #8a4210, #ff9a3c);
+  box-shadow: 0 0 8px rgb(255 154 60 / 40%);
+}
+.dnd5e2.me5e-sheet .me5e-meter .label { gap: 3px; }
+.dnd5e2.me5e-sheet .me5e-meter .label input.me5e-value,
+.dnd5e2.me5e-sheet .me5e-meter .label input.me5e-max {
+  inline-size: 2.4em;
+  block-size: 18px;
+  font-size: 14px;
+  color: #fff;
+  text-shadow: inherit;
+}
+.dnd5e2.me5e-sheet .me5e-meter .label input.me5e-value { text-align: end; }
+.dnd5e2.me5e-sheet .me5e-meter .label input.me5e-max { text-align: start; }
+.dnd5e2.me5e-sheet .me5e-meter .label .separator { color: rgb(255 255 255 / 70%); }
+.dnd5e2.me5e-sheet .me5e-meter .label .max { min-inline-size: 2.4em; text-align: start; }
+.dnd5e2.me5e-sheet .me5e-meter-group input.me5e-regen {
+  inline-size: 2.2em;
+  block-size: 16px;
+  font-size: 11px;
+  border-radius: 0;
+  background: rgb(0 0 0 / 40%);
+}
+.dnd5e2.me5e-sheet .me5e-resources {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ---------- Death saves tray ---------- */
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .card .death-tray .death-saves {
+  background: var(--me5e-bg-1);
+  border: 1px solid var(--me5e-danger);
+  border-radius: 0;
+  box-shadow: 0 0 10px color-mix(in srgb, var(--me5e-danger) 30%, transparent);
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .card .death-tray .death-tab { border-color: var(--me5e-line); }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sidebar .card .death-tray .death-tab > i { color: var(--me5e-danger); }
+
+/* ---------- Favorites: chamfered quick-use rows ---------- */
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > h3 {
+  color: var(--me5e-primary-bright);
+  border-block-end: 1px solid var(--me5e-line);
+  font-size: 12px;
+  letter-spacing: .14em;
+  padding-block-end: 4px;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul { display: flex; flex-direction: column; gap: 4px; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul li:not(.drop),
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul li:first-child:not(.drop) {
+  margin: 0;
+  padding: 4px 6px 4px 4px;
+  gap: 8px;
+  --me5e-frame-accent: var(--me5e-secondary);
+  --me5e-frame-accent-w: 2px;
+  --me5e-frame-shape: var(--me5e-chamfer-sm);
+  --me5e-frame-fill: linear-gradient(90deg, color-mix(in srgb, var(--me5e-secondary) 10%, var(--me5e-bg-1)), var(--me5e-bg-0));
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul li:not(.drop):hover {
+  --me5e-frame-line: var(--me5e-primary);
+  --me5e-frame-fill: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 22%, var(--me5e-bg-1)), var(--me5e-bg-0));
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul img {
+  inline-size: 28px;
+  block-size: 28px;
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background: rgb(0 0 0 / 40%);
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .name-stacked { min-inline-size: 0; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .name-stacked .title {
+  font-family: var(--me5e-font);
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--me5e-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .name-stacked .subtitle { color: var(--me5e-muted); font-size: 10px; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .info { flex: 0 0 auto; min-inline-size: 36px; align-items: end; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .info .primary { font-family: var(--me5e-font); color: var(--me5e-text); font-size: 15px; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .info .primary.uses .value { color: var(--me5e-secondary-bright); }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .info .secondary { font-size: 10px; color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .drop {
+  border: 1px dashed var(--me5e-line);
+  border-radius: 0;
+  color: var(--me5e-muted);
+  font-size: 11px;
+  letter-spacing: .1em;
+  opacity: .8;
+  padding: 8px;
+  margin: 2px 0 0;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-body .sidebar .favorites > ul .deletion-control { color: var(--me5e-danger); }

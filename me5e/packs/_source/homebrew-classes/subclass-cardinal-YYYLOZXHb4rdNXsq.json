@@ -1,0 +1,200 @@
+{
+  "_id": "YYYLOZXHb4rdNXsq",
+  "name": "Cardinal",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "41wzlwe7QbK9LMD5",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Tech Knight</em></p><p>Somewhere in the Attican Traverse, lies the hidden human majority colony of Crimsonbank. This colony invites those\nthat want a life away from the Citadel and all, and a life of nothing but independence, fortune and glory with\nchallenging environmental conditions and dangerous wildlife.</p>\n<p>In the tropical swamps towards the equator, the &quot;Exalted Prophets&quot; took residence within the swamps and became obsessed\nwith the biotic beasts within, to the point of near worship, wanting the gifts of their power for themselves. Consuming\nthese beasts for the majority of their lives have given them unique biotic traits, to the point of being able to summon\nweapons using their own biotic amps, their own ferocity making them stronger.</p>",
+      "chat": ""
+    },
+    "identifier": "cardinal",
+    "classIdentifier": "vanguard",
+    "advancement": {
+      "bb9PScg502xiEPX7": {
+        "_id": "bb9PScg502xiEPX7",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.zVJNB2WrRHAGzyOy",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.oIkVxJCBrEDKKKKP",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "8xvFsLMSSn29XxgW": {
+        "_id": "8xvFsLMSSn29XxgW",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.sSKus9d42gFXPhRD",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "QGTgf7vXiHrWhjCn": {
+        "_id": "QGTgf7vXiHrWhjCn",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.hevrBbXNqmASNIDW",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "LQNcXwPP7Xs1jZce": {
+        "_id": "LQNcXwPP7Xs1jZce",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.yvYCQ68IJxVKz5LD",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "CmbcW7hFY6RZVHIe": {
+        "_id": "CmbcW7hFY6RZVHIe",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.QL6Z1VdYrsKWqiOy",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ThiNLFOUvpCWetgk": {
+        "_id": "ThiNLFOUvpCWetgk",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "Amplify: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "wzYA0c7fpkAWkrO7": {
+        "_id": "wzYA0c7fpkAWkrO7",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "Biotic Ghost: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "2CXdQdgp0K5w9ama": {
+        "_id": "2CXdQdgp0K5w9ama",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "Volt: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!YYYLOZXHb4rdNXsq"
+}

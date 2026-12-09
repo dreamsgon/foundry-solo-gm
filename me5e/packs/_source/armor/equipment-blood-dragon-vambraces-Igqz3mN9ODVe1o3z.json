@@ -1,0 +1,90 @@
+{
+  "_id": "Igqz3mN9ODVe1o3z",
+  "name": "Blood Dragon Vambraces",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "9GOSDdNbtct1JW7f",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Medium arms · Armax Arsenal</em></p><blockquote>Originally created for Earth's Urban Combat Championship league, this set of armor has undergone as much or more field testing than those of modern militaries. It uses a unique, proprietary power cell that costs as much as a EUCC rookie's contract. The armor's microframe computer adapts to any top-tier omni-tool, kinetic barrier, or biotic amp, giving breathtaking and error-free performance.</blockquote><ul>\n<li>+1 bonus to power attack rolls and power saving throw DCs.</li>\n</ul><h3>Blood Dragon Set (4 pieces)</h3><ul><li><strong>2 pieces:</strong> When you roll a 1 on a damage die for an attack you make with a biotic or tech power, you can reroll the die and must use the new roll, even if the new roll is a 1.</li><li><strong>4 pieces:</strong> When you roll a 1 or 2 on a damage die for an attack you make with a biotic or tech power, you can reroll the die and must use the new roll, even if the new roll is a 1 or 2.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "blood-dragon-vambraces",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 32050,
+      "denomination": "cr"
+    },
+    "rarity": "veryRare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eArms",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "arms",
+        "weight": "medium",
+        "bonus": 0
+      },
+      "set": "blood-dragon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Igqz3mN9ODVe1o3z"
+}

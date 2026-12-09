@@ -1,0 +1,83 @@
+{
+  "_id": "RTdnZQ5BMBPGelVR",
+  "name": "Explosive Ammo",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "uG2kmAFj15jv7LeL",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Ammo · </em></p><p><strong>Fits:</strong> Assault Rifle, Heavy Pistol, Smg, Shotgun, Sniper Rifle</p><blockquote>Fire exploding projectiles</blockquote><p>You may use a bonus action to toggle the following effect on or off: Successful ranged attacks deal an additional 1d8 thunder damage, but each attack drains 2 heat.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "explosive-ammo",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 15000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "ammo"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "ammo",
+        "availability": [
+          "assault_rifle",
+          "heavy_pistol",
+          "smg",
+          "shotgun",
+          "sniper_rifle"
+        ],
+        "fx": {
+          "conditional": [
+            {
+              "label": "Explosive Ammo (on)",
+              "damageType": null,
+              "number": 1,
+              "denomination": 8,
+              "type": "thunder",
+              "heatCost": 1,
+              "attack": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!RTdnZQ5BMBPGelVR"
+}

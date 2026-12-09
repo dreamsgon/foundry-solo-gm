@@ -1,0 +1,109 @@
+{
+  "_id": "IkUq5NVc2kmuVQpz",
+  "name": "Hammer the Gap",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, you gain a better understanding of small arms. You gain the Ambidextrous Fighting Style. If you already\nhave that Fighting Style, you may select another fighting style of your choice.</p>\n<p>Whenver you make an attack with a small arm (Heavy Pistol or SMG) on your turn, you gain a\nstacking +1 bonus to all damage rolls for every shot after the first one\n(your first shot is performed at no bonus, the second has +1, the third +2, etc...). This damage lasts until the end of your current turn.</p>",
+      "chat": ""
+    },
+    "identifier": "hammer-the-gap",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Painkiller 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "Luj8GvZE9OLXrnTl": {
+        "_id": "Luj8GvZE9OLXrnTl",
+        "type": "ItemChoice",
+        "name": "Fighting Styles",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.w0nuGVPZb1uRR6Xq"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.koqP2QeRMZebPwam"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.JJDI6i2BMGfevwUP"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.pYIZzJHA1z5427pG"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.wHYaqJxLH8okUYa7"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.GMbh9ZixUP2amjFY"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.KdOceZvoCrqwQ1ze"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.Wg68pA0aifRT92LN"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.sYnXfETEYIgGRj6J"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!IkUq5NVc2kmuVQpz"
+}

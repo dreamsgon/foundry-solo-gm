@@ -1,0 +1,106 @@
+{
+  "_id": "mQRAbUUOARdnpVOG",
+  "name": "Sneak Toxin",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level, learn another toxin.</p>",
+      "chat": ""
+    },
+    "identifier": "sneak-toxin-2",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Poisoner 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "SyQEIITI2Zi47YsG": {
+        "_id": "SyQEIITI2Zi47YsG",
+        "type": "ItemChoice",
+        "name": "Sneak Toxins",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.508rSrMf6w75hedf"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.HUr9WcEbbC3DJXbr"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.dGp3TpJFceP2vn0C"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.vMuPW5vuyakvRWC7"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.cfyoed6wJQlyF8YW"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.PmzZXXAfevGwEVnZ"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.YTwX4bZ1xFAYqzun"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.9RsyB1vG8iVuB4so"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!mQRAbUUOARdnpVOG"
+}

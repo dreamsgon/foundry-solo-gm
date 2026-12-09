@@ -1,0 +1,63 @@
+{
+  "_id": "bgR3twWvOdZwZnT5",
+  "name": "About Raloi (Headcanon)",
+  "type": "loot",
+  "img": "icons/svg/book.svg",
+  "folder": "PTATznCQWeinIs55",
+  "system": {
+    "source": {
+      "custom": "Signature Weapons (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p>Canon says very little about the raloi, so everything here is headcanon: treat them however fits your table. These weapons assume a quick, sleek people who favour precise, quiet technology and low-profile tactics.</p><p><em>Headcanon/homebrew note for this group of weapons.</em></p>",
+      "chat": ""
+    },
+    "identifier": "about-raloi-headcanon",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!bgR3twWvOdZwZnT5"
+}

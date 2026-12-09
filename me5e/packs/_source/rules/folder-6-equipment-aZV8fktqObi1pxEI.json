@@ -1,0 +1,310 @@
+{
+  "_id": "aZV8fktqObi1pxEI",
+  "name": "6. Equipment",
+  "folder": "mN1hROtkVu8PZc3e",
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!aZV8fktqObi1pxEI",
+  "pages": [
+    {
+      "_id": "oDVvTSoW75mi5bsK",
+      "name": "Starting Equipment",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>When you create your character, you receive equipment based on a combination of your class and background. Alternatively,\nyou can start with a number of credits based on your class and spend them on items from the equipment section. See\nthe Starting Wealth by Class table to determine how many credits you have to spend.\nfor more information on using racial starting credits.</p>\n<p>You decide how your character came by this starting equipment. It might have been an inheritance or goods that the\ncharacter purchased during his or her upbringing. You might have been equipped with a weapon, armor, and a backpack as\npart of military service. You might even have stolen your gear. A weapon could be a family heirloom, passed down from\ngeneration to generation until your character finally took up the mantle and followed in an ancestor’s space faring footsteps.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th colspan=\"2\">Starting Wealth by Class</th>\n</tr>\n<tr>\n<th>Class</th>\n<th>Credits</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Adept</td>\n<td>6d8 x 1,000 credits</td>\n</tr>\n<tr>\n<td>Engineer</td>\n<td>6d8 x 1,000 credits</td>\n</tr>\n<tr>\n<td>Infiltrator</td>\n<td>7d8 x 1,000 credits</td>\n</tr>\n<tr>\n<td>Sentinel</td>\n<td>7d8 x 1,000 credits</td>\n</tr>\n<tr>\n<td>Soldier</td>\n<td>8d8 x 1,000 credits</td>\n</tr>\n<tr>\n<td>Vanguard</td>\n<td>7d8 x 1,000 credits</td>\n</tr>\n</tbody>\n</template></v-simple-table><p><me-source-reference pages=\"43\" source=\"basic\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!aZV8fktqObi1pxEI.oDVvTSoW75mi5bsK"
+    },
+    {
+      "_id": "keyJotC4FxUJgwrI",
+      "name": "Armor",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>To survive in the galaxy, your character needs to wear armor. Not only does armor abate damage from extremely powerful,\nfuturistic weapons but armor also supplies <strong>shield points</strong>, also called shields.</p>\n<h3>Armor Stats</h3>\n<p><strong>Armor Proficiency</strong>. Just like 5th edition, anyone can put on armor. However, only those proficient in the armor type\nknow how to wear it effectively. Your class gives you proficiency with certain types of armor (light, medium, or heavy).\nIf you are wearing 2 or more pieces of armor that you lack proficiency with, you have disadvantage on any ability check,\nsaving throw, or Attack roll that involves Strength or Dexterity. If you are wearing 4 pieces of armor you lack\nproficiency with, you cannot cast powers.</p>\n<p><strong>Armor Class (AC)</strong>. Armor protects its wearer from attacks. The armor you wear determines your base Armor Class.</p>\n<p><strong>Shield Points</strong>. All armor chest pieces provide some amount of shield points.\nSee the Combat &gt; Shields for more information.</p>\n<p><strong>Consumable Capacities</strong>. Each armor type, except headwear has compartments for certain mission-critical gear. Chest armor\nhas 6 thermal clip slots, and 2 medi-gel slots. Leg armor has 2 thermal clip slots and 2 grenade slots. Arm armor has 2 thermal clip slots and 2 medi-gel slots.\nBecause body armor is a combination of chest, legs, and arms, it's resulting totals are 10 thermal clip, 4 medi-gel, and 2 grenade slots.\nAn armor piece will indicate if it has an increase in any of these capacities.</p>\n<h3>Mix &amp; Match <v-chip color=\"info\" small>new</v-chip></h3>\n<p>Unlike D&amp;D 5th edition, armor in Mass Effect 5e can be mixed between armor placements on the body. There are 4 armor placements:\n<strong>Head</strong>, <strong>Chest</strong>, <strong>Arms</strong>, and <strong>Legs</strong>.</p>\n<p>Your base AC is 10 and each piece of armor provides an AC bonus depending on its type and placement as listed in\nthe Armor / AC table.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"4\"><strong>Armor / AC</strong></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">Placement/Type</th>\n<th style=\"text-align:center\">Light</th>\n<th style=\"text-align:center\">Medium</th>\n<th style=\"text-align:center\">Heavy</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Chest</td>\n<td style=\"text-align:center\">+1 AC</td>\n<td style=\"text-align:center\">+2 AC</td>\n<td style=\"text-align:center\">+3 AC</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Arms</td>\n<td style=\"text-align:center\">No bonus</td>\n<td style=\"text-align:center\">+1 AC</td>\n<td style=\"text-align:center\">+2 AC</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Legs</td>\n<td style=\"text-align:center\">No bonus</td>\n<td style=\"text-align:center\">+1 AC</td>\n<td style=\"text-align:center\">+2 AC</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Head</td>\n<td style=\"text-align:center\" colspan=\"3\">Unless otherwise listed, headwear provides no bonus to AC.</td>\n</tr>\n</tbody>\n</template></v-simple-table><p>Additionally, there are bonuses and limitations for the combination of armor types you are wearing,\nexplained in the Armor Bonuses and Limitations table.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"4\"><strong>Armor Bonuses and Limitations</strong></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">If you are wearing...</th>\n<th style=\"text-align:center\">Dexterity Bonus to AC</th>\n<th style=\"text-align:center\">Strength</th>\n<th style=\"text-align:center\">Stealth</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">3+ pieces of Heavy armor</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">Str 16</td>\n<td style=\"text-align:center\">Disadvantage</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">2 pieces of Heavy armor</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">Str 15</td>\n<td style=\"text-align:center\">Disadvantage</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">1 piece of Heavy armor</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">Str 13</td>\n<td style=\"text-align:center\">Disadvantage</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">3+ pieces of Medium armor</td>\n<td style=\"text-align:center\">Max +2</td>\n<td style=\"text-align:center\">Str 13</td>\n<td style=\"text-align:center\">Disadvantage</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">2 pieces of Medium armor</td>\n<td style=\"text-align:center\">Max +2</td>\n<td style=\"text-align:center\">Str 12</td>\n<td style=\"text-align:center\">-</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">1 piece of Medium armor</td>\n<td style=\"text-align:center\">Max +2</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">-</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Light or no armor</td>\n<td style=\"text-align:center\">+ Dex modifier</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">-</td>\n</tr>\n<tr>\n<td style=\"text-align:left\" colspan=\"3\"><em>Body Armor is considered three pieces (arms, chest, and legs)</em></td>\n</tr>\n</tbody>\n</template></v-simple-table><p><strong>Body Armor</strong>. Body armor is a special type of armor piece that consists of 3 pieces of armor: Chest, Arms, and Legs. Body\narmor is completely integrated (all or none), therefore, you cannot swap out pieces from other sets. I.e., if you're\nwearing the Duelist body armor, you cannot replace the legs from it with the Lockdown Greaves. This rule is, of course, flexible,\nas GMs might allow this type of tinkering in exchange for time, credits, and/or skill checks.</p>\n<p><strong>Heavier Armor</strong>. Heavier armor interferes with the wearer’s ability to move quickly, stealthily, and freely. If the\nArmor Bonuses and Limitations table shows “Str 12” or “Str 16” in the Strength column for an armor type, the armor\nreduces the wearer’s speed by 10 feet unless the wearer has a Strength score equal to or higher than the listed score.</p>\n<p>For simplicity's sake, you cannot mix armor <em>within</em> placements. I.e., you cannot have a heavy piece of on your right arm\nand a light piece of armor on your left.</p>\n<h3>Variant: Encumbrance</h3>\n<p>If you are using the Variant: Encumbrance rules,\nuse the Armor Piece Weights table to determine the total weight of the armor you're wearing.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\">Placement/Type</th>\n<th style=\"text-align:center\">Light</th>\n<th style=\"text-align:center\">Medium</th>\n<th style=\"text-align:center\">Heavy</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Chest</td>\n<td style=\"text-align:center\">3kg</td>\n<td style=\"text-align:center\">6kg</td>\n<td style=\"text-align:center\">10kg</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Arms</td>\n<td style=\"text-align:center\">1kg</td>\n<td style=\"text-align:center\">2kg</td>\n<td style=\"text-align:center\">3kg</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Legs</td>\n<td style=\"text-align:center\">1kg</td>\n<td style=\"text-align:center\">2kg</td>\n<td style=\"text-align:center\">3kg</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Head</td>\n<td style=\"text-align:center\" colspan=\"3\">All headwear weighs 2kg</td>\n</tr>\n</tbody>\n</template></v-simple-table><h3>Set Bonuses</h3>\n<p>Some armor can provide a set bonus, which are additional benefits you receive from wearing multiple pieces from the same set, signifying the armors\ncomponent pieces working together for a unified integration. Armor with the same base name is part of a set, e.g. the <strong>Colossus</strong> greaves, chestplate,\ngauntlets, and helmet are all part of the Colossus set.</p>\n<p>If an armor piece is part of a set and has a set bonus, each armor piece will indicate the bonus you receive from wearing\na certain number of items in that set. <em>Note: You only receive the benefit once per set</em> and the benefit ends immediately if you fall below the threshold.</p>\n<v-alert value type=\"info\"><p><strong>SET BONUS EXAMPLE</strong></p>\n<p>Medium armor with a set bonus of...</p>\n<ul>\n<li>Set Bonus (2 of 4): +1 AC</li>\n<li>Set Bonus (4 of 4): +1 AC</li>\n</ul>\n<p>If you are wearing the head and chest pieces, you gain +0 AC from the helmet and +2 AC from the chest piece (as calculated\nusing the Armor / AC table). In addition you gain +1 AC from wearing 2 pieces of the set. Note, you <em>do not</em> gain +1 AC\nfor the head <em>and</em> +1 AC for the chest. As soon as you remove either the helmet or the chest\napiece, you loose the +1 AC bonus from the set.</p>\n</v-alert><h3>Environmental Protection <v-chip color=\"info\" small>new</v-chip></h3>\n<p>All armor provides basic environmental protection from the vacuum of space or hazardous atmospheres. Armor supplies enough\nair and heat to the wearer for 8 hours of activity or 16 hours if the operative remains motionless. Your GM may require\nthat your character wear a helmet to gain this benefit, or they may use the <strong>bubble rule</strong> and claim that all armor suits\ncan cast an energy &quot;bubble&quot; around your characters head to keep air in and the environment out.</p>\n<h3>Getting Into and Out of Armor</h3>\n<p>The time it takes to don or doff armor depends on the armor you are wearing.</p>\n<p><strong>Don</strong>. This is the time it takes to put on armor. You benefit from the armor's AC only if you take the full time to don the suit of armor.</p>\n<p><strong>Doff</strong>. This is the time it takes to take off armor. If you have help, reduce this time by half.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Category</th>\n<th>Don</th>\n<th>Doff</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Light Armor</td>\n<td>1 minute</td>\n<td>1 minute</td>\n</tr>\n<tr>\n<td>Medium Armor</td>\n<td>5 minutes</td>\n<td>1 minute</td>\n</tr>\n<tr>\n<td>Heavy Armor</td>\n<td>10 minutes</td>\n<td>5 minutes</td>\n</tr>\n</tbody>\n</template></v-simple-table><p>If you are wearing multiple categories of armor (light legs, heavy chest, etc), the time is takes to Don/Doff is based on the\naverage time for all the pieces you are wearing. For example, if you are wearing no helmet, light arms, medium legs, and heavy chest armor\nthe total time would be:</p>\n<p>(0 minutes (head) + 1 minute (arms) + 5 minutes (legs) + 10 minutes (chest)) / 4 = 4 minutes</p>\n<p><me-source-reference pages=\"62-63\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!aZV8fktqObi1pxEI.keyJotC4FxUJgwrI"
+    },
+    {
+      "_id": "ZWvJ3hgcHlNVEnWY",
+      "name": "Custom Armor",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>For characters that want to create unique armor pieces, they can craft or purchase upgradable armor pieces. To craft armor\npieces, your character needs to be proficient with Armorsmith's or Tailor's tools. Then they must spend the necessary\namount of time and omni-gel as listed in the Customizable Armor Costs table. <em>Note: it takes much less time and resources to craft\nthese basic armor pieces than it does to craft armor sets due to the simplicity of the armor your character is creating</em>.</p>\n<p>Characters may instead purchase customizable armor for the cost listed in the Customizable Armor Costs table.</p>\n<p>Once you have crafted or purchased your armor piece, it is time to add benefits to the armor using <strong>armor mods</strong>. Each\npiece of customizable armor has a set number of mod slots and you can add additional slots (up to the maximum) for more\ntime and omni-gel (if crafting) or credits (if purchasing).</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"6\"><em><strong>Customizable Armor Costs Table</strong></em></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">Slot/Type</th>\n<th style=\"text-align:center\">Light</th>\n<th style=\"text-align:center\">Medium</th>\n<th style=\"text-align:center\">Heavy</th>\n<th style=\"text-align:center\">Mod Slots <em>(max)</em></th>\n<th style=\"text-align:right\">Crafting Time/Cost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Chest</td>\n<td style=\"text-align:center\">8,000</td>\n<td style=\"text-align:center\">10,000</td>\n<td style=\"text-align:center\">12,000</td>\n<td style=\"text-align:center\">2 <em>(3)</em></td>\n<td style=\"text-align:right\">24 hours &amp; 10 omni-gel</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Arms</td>\n<td style=\"text-align:center\">2,000</td>\n<td style=\"text-align:center\">3,000</td>\n<td style=\"text-align:center\">4,000</td>\n<td style=\"text-align:center\">0 <em>(2)</em></td>\n<td style=\"text-align:right\">8 hours &amp; 2 omni-gel</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Legs</td>\n<td style=\"text-align:center\">2,000</td>\n<td style=\"text-align:center\">3,000</td>\n<td style=\"text-align:center\">4,000</td>\n<td style=\"text-align:center\">0 <em>(2)</em></td>\n<td style=\"text-align:right\">8 hours &amp; 2 omni-gel</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Head</td>\n<td style=\"text-align:center\" colspan=\"3\">5,000</td>\n<td style=\"text-align:center\">1 <em>(3)</em></td>\n<td style=\"text-align:right\">16 hours &amp; 5 omni-gel</td>\n</tr>\n<tr>\n<td style=\"text-align:left\" colspan=\"6\"><strong>Additional Mod Slots.</strong> 20,000 credits or 8 hours &amp; 10 omni-gel</td>\n</tr>\n</tbody>\n</template></v-simple-table><v-alert value type=\"info\"><p><strong>EXAMPLE ARMOR CREATION</strong></p>\n<p>Imogen wants to create a fancy chest piece for her character Tiiva. She wants to add another mod slot for a\nmaximum of 3 armor mods. Tiiva spends 4 long rests (8 hours in each rest) and 20 omni-gel to create a medium piece of\nchest armor. Alternatively, she could have spent 30,000 credits to purchase the armor piece. Next Imogen spends 30,000 credits\non the ablative coating mod. She also looted an asymmetric defense layer mod from a previous\nmission. She spends 2 more long rests applying those mods, giving her chest armor resistance to piercing damage\nand +2 AC. She leaves her third slot empty for the time being, hoping to loot another mod and fit it in later.</p>\n</v-alert>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!aZV8fktqObi1pxEI.ZWvJ3hgcHlNVEnWY"
+    },
+    {
+      "_id": "SCH4z1a3EZvcz7EJ",
+      "name": "Weapons",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Your class grants proficiency in certain weapons, reflecting both the class's focus and the weapons you are most likely to\nuse. Whether you favor an assault rifle or a sword, your weapon and your ability to wield it effectively can mean the\ndifference between life and death while on a mission.</p>\n<p>The Weapons List shows the available weapons, their price and weight, the damage\nthey deal when they hit, and any special properties they possess. Every weapon is classified as either melee or ranged.\nA melee weapon is used to attack a target within 5 feet of you, whereas a ranged weapon is used to attack a target at\na distance.</p>\n<h3>Weapon Proficiency <v-chip color=\"warning\" text-color=\"black\" small>change</v-chip></h3>\n<p>You must be proficient with a weapon type to add your proficiency modifier to the attack roll. There are 6 distinct weapon\ntypes and all weapons fall into one of the following types.</p>\n<ul>\n<li><strong>Assault Rifles</strong>. The most common weapons of the military. These are generally medium-range weapons that deal average damage with a high heat capacity.</li>\n<li><strong>Heavy Pistols</strong>. The most common gun type in the Mass Effect universe. Simple but effective.</li>\n<li><strong>Sub-machine Guns (SMGs)</strong>. Single-handed, rapid fire weapons that have a short range.</li>\n<li><strong>Shotguns</strong>. Close-range, high-damage blasts.</li>\n<li><strong>Sniper Rifles</strong>. Precision instruments meant for long range or stealthy combat.</li>\n<li><strong>Melee</strong>. Used in close-quarters combat. <em>Damage resulting from melee weapon attacks by-pass shields</em>.</li>\n</ul>\n<h3>Weapon Properties</h3>\n<p>Many weapons have special properties related to their use, as shown in the Weapons List.</p>\n<p>See: Appendix &gt; Weapon Properties</p>\n<h3>Improvised Weapons</h3>\n<p>Sometimes characters don't have their weapons and have to attack with whatever is at hand. An improvised weapon includes\nany object you can wield in one or two hands, such as broken glass, a table leg, a frying pan, a crowbar, or the arm of a geth.</p>\n<p>Often, an improvised weapon is similar to an actual weapon and can be treated as such. For example, a table leg is akin to\na club (melee weapon). At the GM's option, a character proficient with a weapon can use a similar object as if it were\nthat weapon and use his or her proficiency bonus.</p>\n<p>An object that bears no resemblance to a weapon deals 1d4 damage (the GM assigns a damage type appropriate to the object).\nIf a character uses a ranged weapon to make a melee attack or throws a melee weapon that does not have the thrown property,\nit also deals 1d4 damage. An improvised thrown weapon has a normal range of 20 feet and a long range of 60 feet.\nLight improvised thrown weapons have ranges of 30 feet and 90 feet, and heavy\nimprovised ranged weapons have ranges of 15 feet and 30 feet.</p>\n<h3>Thermal Clips <v-chip color=\"info\" small>new</v-chip></h3>\n<p>Ranged weapons (guns) use thermal clips to abate heat, requiring an action to load a new thermal clip into the weapon. More information\nabout reloading can be found in Combat &gt; Actions in Combat.</p>\n<h3>Carrying, Holstering, and Drawing Weapons <v-chip color=\"info\" small>new</v-chip></h3>\n<p>You have 4 weapon slots unless a feature or armor mod allows you to have more. <strong>Two-handed</strong> weapons take up 2 slots.\nIf using the Variant: Encumbrance rule, you can carry as many weapons as your carry capacity will allow.</p>\n<p>You can holster one weapon you're wielding or draw one weapon you're carrying as a free action. This is true for all weapon types.\nHowever, to holster one weapon <em>then</em> draw a second weapon would require an action.\nBut the GM might allow a Sleight of Hand check to see if you can holster and draw at the cost of your bonus action.</p>\n<p><me-source-reference pages=\"64-68\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!aZV8fktqObi1pxEI.SCH4z1a3EZvcz7EJ"
+    },
+    {
+      "_id": "gcxJRdGcGHoc2x2S",
+      "name": "Mods",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Armor and Weapon mods allow you to upgrade your equipment, providing powerful bonuses. Weapon and armor mods have their\nown costs. Operatives who are proficient with Tinker's tools can craft mods but most can be purchased from your local equipment\nshop. Once you've acquired your mod, you can install it yourself (if you're proficient with Armorsmith's, Tailor's, or\nWeaponsmith's tools) or you can have an equipment shop install it for you.</p>\n<p>See Equipment &gt; Mods for the full list of weapon and armor mods.</p>\n<h3>Removing Mods</h3>\n<p>In general, mods cannot be removed. Those proficient with Armorsmith's, Tailor's, or Weaponsmith's tools may attempt to\nsalvage mods at the risk of destroying the weapon or armor and all other installed mods. Equipment shops around the galaxy\ntypically won't offer this service for fear of a lawsuit.</p>\n<h3>Weapon Mods</h3>\n<ul>\n<li><strong>Ranged weapon mod slots</strong>. Magazine, Body, Ammo, and Barrel.</li>\n<li><strong>Melee weapon mod slots</strong>. Grip and Strike.</li>\n</ul>\n<p>Weapons are only allowed one mod per slot.  For example, the M-8 Avenger cannot have the Ultralight Materials and the\nPrecision Scope, because both of those mods utilize the Body slot. Some mods are limited by weapon type. For example,\nthe Stunner mod is only available for placement on Heavy Pistols and SMGs. Finally, you cannot add weapon mods to any\nweapon with the <em>special</em> property.</p>\n<h3>Armor Mods</h3>\n<p>Installing armor mods requires you to craft or purchase a piece of customizable armor. See\nthe Creating Armor section above. Each piece of customizable armor\nhas a set number of mod slots. You must select a mod with a matching armor piece, i.e. chest, head, legs, or arms.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!aZV8fktqObi1pxEI.gcxJRdGcGHoc2x2S"
+    },
+    {
+      "_id": "rYMYZoUSe9G6e2Ly",
+      "name": "Mission Critical Gear",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Mission critical gear (or &quot;gear&quot; for short), is a catch-all category that contains consumables (e.g., medi-gel, thermal clips, and grenades),\nbut also permanent equipment like heavy weapons and tools.</p>\n<p>Notable additions are:</p>\n<ul>\n<li><strong>Thermal Clips</strong>. A replacement for 5e's ammunition.</li>\n<li><strong>Heavy Weapons</strong>. Unique and deadly weapons with a unique ammunition type.</li>\n<li><strong>Heavy Weapon Charges</strong>. Ammunition for more powerful weapons, like missile and grenade launchers.</li>\n<li><strong>Medi-gel</strong>. A replacement for health potions.</li>\n<li><strong>Omni-gel</strong>. A crafting material.</li>\n<li><strong>Grenades &amp; Mines</strong>. These work similarly to spell scrolls, but don't require casters to use them and cannot be &quot;copied&quot;.</li>\n<li><strong>Omni-tool Programs</strong>. These are programs that can be installed on omni-tools and cover many of the edge-case benefits of D&amp;D 5e's wondrous items.</li>\n</ul>\n<p>See the Gear list for more information about each of these items.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!aZV8fktqObi1pxEI.rYMYZoUSe9G6e2Ly"
+    },
+    {
+      "_id": "MvNAKckCgqfvXCxI",
+      "name": "Tools & Kits",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A tool helps you to do something you couldn't otherwise do, such as craft or repair an item, forge a document, or hack\na security system. Your species, class, background, or feats give you proficiency with certain tools. Proficiency with a\ntool allows you to add your proficiency bonus to any ability check you make using that tool. Tool use is not tied to\na single ability since proficiency with a tool represents broader knowledge of its use.</p>\n<h3>Tool Proficiency <v-chip color=\"warning\" text-color=\"black\" small>change</v-chip></h3>\n<p>Mass Effect 5e utilizes the Tool Proficiency rules found in Xanathar's Guide to Everything (pg. 78). In summary, it's\nunclear when a player should use a tool proficiency and a skill proficiency. The rule of thumb is that tools have\nspecific applications whereas skills are very broad, but this limits the use of tools.</p>\n<p>Thus, to make tool proficiencies more attractive, Xanathar's Guide to Everything added benefits to combining tools with\nskills. The first is that combining a tool with a skill gives the player advantage when making the skill check.\nThe second benefit is that tools provide additional non-combat features.</p>\n<p><strong>Advantage or Added Benefit</strong>. When the character combines their tool proficiency with a skill, they gain <em>additional insight</em>\nwhich means the operative either gains advantage on the skill check or they can gain an added benefit, decided by the GM.</p>\n<p>For example, a character that is proficient with Hacking Tools gains advantage when combining their tool proficiency\nwith an Intelligence (Investigation) check when utilizing networked systems (like the exonet) or they might gain\nan added benefit, such as finding some additional information or key codes.</p>\n<p><strong>Unique Skill</strong>. Operatives proficient in a tool have a unique activity they can perform during a short or long rest.\nFor example, a character proficient with Armorsmith's Workbench can craft armor or attempt to remove mods.</p>\n<p><strong>Sample Activities</strong>. Each tool also has sample activity DCs. These are examples and not an exhaustive list. GMs can adjust\nDCs or create new activities as they see fit. These activities require a skill check, but the skill used is up to the GM.\nFor example, an operative proficient with hacking tools can disable a security system. This would likely require an\nIntelligence (Electronics) check, but if the security system required splicing wires, it might require a Dexterity (Sleight of Hand)\ncheck instead.</p>\n<p>See Appendix &gt; Tool Proficiencies</p>\n<p><me-source-reference pages=\"70\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!aZV8fktqObi1pxEI.MvNAKckCgqfvXCxI"
+    },
+    {
+      "_id": "ynX5tLxrIBRVLRTR",
+      "name": "Omni-tool Programs",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Omni-tools are handheld devices that combine a computer microframe, sensor analysis pack, and minifacturing fabricator.\nThe fabrication module can rapidly assemble small three-dimensional objects from common, reusable industrial plastics,\nceramics, and light alloys. This allows for field repairs and modifications to most standard items, as well as the\nreuse of salvaged equipment.</p>\n<p>Most omni-tools come with a standard set of functionality, including scanning, remote interfacing, and some fabricator\ndesigns.  However, there exist in the galaxy a number of advanced omni-tool programs that are not available for the general\npopulation's consumption. These programs tend to be of military design, experimental hacks or deprecated programs\nthat have been scrubbed from the exonet.</p>\n<h3>Installation</h3>\n<p>Some omni-tool programs require an operative to integrate the module into the tool's microframe before the benefits can\nbe used. This process is called Installation, and certain programs have a prerequisite for it.</p>\n<p>Installation requires an operative to spend a short rest focused on only installing and debugging the program. If the short\nrest is interrupted, the installation attempt fails. Otherwise, at the end of the short rest, the operative gains the\nbenefits of the program.</p>\n<p>A program can be installed to only one omni-tool at a time. Almost all programs come with a powerful DRM and security\nsystem that prevents the program being installed on multiple omni-tools or replicated. Interestingly,\nbefore the humans were granted an embassy on the Citadel in 2165, the concept of digital rights management was foreign to\nthe other species of the galaxy. But since 2165, omni-tool programs have been locked down. Attempting to hack the DRM\ngenerally has a terrible result.</p>\n<p>An omni-tool can only have three programs activated at once. Any attempt to install to a fourth program fails; the operative\nmust first uninstall the program from their tool (this also takes a short rest). Once uninstalled, the program can be\ntraded and installed on a separated tool. Additionally, omni-tools can't have more than one copy of a program installed.</p>\n<h3>Single-Use Programs</h3>\n<p>Manufacturers and militaries quickly realized it was much easier, cheaper, faster, and (usually) safer to send bits of\ndata rather than physical products, and let fabricators generate the devices on site using generic materials, like omni-gel.\nAfter the advent of omni-tools, a number of industries used this method to ship their products. However, to avoid\nunauthorized replication, the programs would scrub themselves once the job was complete.</p>\n<p>Omni-tool programs that don't require installation are single-use and cost a number of omni-gel to create the final product.\nOnce used, the program is completely wiped. As with installed programs, attempts to recreate these pieces of code can be\ncostly, even deadly.</p>\n<h3>Unstable Programs</h3>\n<p>Unstable Programs are entirely experimental, therefore the number of times you can run the program varies widely. In some\ncases, unstable programs are single-use programs that are hacked for multiple uses. A GM can create an Unstable Program\nfrom a Single-Use program by assigning a die roll (d4, d6, etc) to the number of times the program can be used.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!aZV8fktqObi1pxEI.ynX5tLxrIBRVLRTR"
+    }
+  ]
+}

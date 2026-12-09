@@ -1,0 +1,90 @@
+{
+  "_id": "urZKzKYtmqvS0i2v",
+  "name": "Engineering Deck",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/craft.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>The beating heart of the ship: coolant lines, power conduits, plasma shunts and the engineers who live among them. <strong>Ship effect.</strong> Engineers aboard can attempt the System Repair and Restore actions from anywhere on the deck, and a ship with an Engineering Deck regains 10 hit points at the end of each day without anyone doing anything. <strong>Order: Craft.</strong> Builds shield batteries and similar power hardware. Default: Shield Battery.</p><p><em>Vast: about 36 squares of deck space (a hangar-sized compartment). Install cost 3,000 cr and 125 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 5+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "engineering-deck",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "vast"
+    },
+    "craft": {
+      "item": "Compendium.me5e-dnd5e.mods.Item.QrYs22vioOVRAMef",
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": null
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 3
+    },
+    "level": 5,
+    "order": "craft",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "vast",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "smithy"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!urZKzKYtmqvS0i2v"
+}

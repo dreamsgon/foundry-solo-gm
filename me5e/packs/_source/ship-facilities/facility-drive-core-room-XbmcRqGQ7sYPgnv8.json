@@ -1,0 +1,90 @@
+{
+  "_id": "XbmcRqGQ7sYPgnv8",
+  "name": "Drive Core Room",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/empower.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>The eezo drive core hums behind blast glass, a faint blue light flickering across the faces of the engineers who tend it. <strong>Ship effect.</strong> Adds +1 to the ship's range and +1 to Restore rolls. This does not stack with Auxiliary Power Cells upgrades. <strong>Order: Empower.</strong> The engineers tune the drive core. Until the next Bastion turn, the ship can take the Burn action (see Ship Actions by Role) one additional time per combat.</p><p><em>Vast: about 36 squares of deck space (a hangar-sized compartment). Install cost 3,000 cr and 125 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 13+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "drive-core-room",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "vast"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": null
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 3
+    },
+    "level": 13,
+    "order": "empower",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "vast",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "observatory"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!XbmcRqGQ7sYPgnv8"
+}

@@ -1,0 +1,886 @@
+{
+  "_id": "GQ9Zo0zU0z39MWuc",
+  "name": "The Galaxy and Its Places",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!GQ9Zo0zU0z39MWuc",
+  "pages": [
+    {
+      "_id": "lCWUzKazQimOoWsK",
+      "name": "The Mass Relay Network",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Ancient relays link the galaxy's clusters. A ship lined up with a relay is thrown along a corridor of reduced mass to its partner relay, crossing hundreds of light years in moments. Primary relays reach across the galaxy; secondary relays only reach nearby systems. Inactive relays are left alone by Council law, a lesson learned the hard way during the Rachni Wars.</p><p><strong>At the table:</strong> a relay jump is the start of a new scene. Who controls a relay controls the trade and the travel through a whole cluster.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.lCWUzKazQimOoWsK"
+    },
+    {
+      "_id": "RolnQ7N0tBNpnRwD",
+      "name": "The Citadel",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A huge station in the Serpent Nebula, older than anyone can prove, and the seat of the Citadel Council. Five long Wards hold millions of residents; the Presidium ring holds embassies, offices and parks. The station is tended by the keepers, quiet creatures that no one is allowed to disturb.</p><p><strong>Hooks:</strong> embassy politics, C-Sec cases, smugglers in the lower Wards, a Spectre who needs deniable help.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.RolnQ7N0tBNpnRwD"
+    },
+    {
+      "_id": "0A8vXILUvxiYbuRW",
+      "name": "Citadel Space",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The systems that accept Council law and pay into its fleets: most of the asari, turian, salarian, human, volus and elcor worlds. Law, licensing and trade standards are strict here, and weapons beyond a civilian grade need permits.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.0A8vXILUvxiYbuRW"
+    },
+    {
+      "_id": "OaB8QR79UBBQDGxS",
+      "name": "The Attican Traverse",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A frontier region between Citadel space and the Terminus Systems. Human colonies spread here quickly, which put the Alliance on a collision course with the batarians. Raids, pirates and slavers are a fact of life.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.OaB8QR79UBBQDGxS"
+    },
+    {
+      "_id": "Dhd2GpLOknJke62g",
+      "name": "The Terminus Systems",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Independent space beyond Council law, ruled by warlords, mercenary companies and whoever holds the guns. Fortunes are made here and people disappear here. Omega is its most famous port.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.Dhd2GpLOknJke62g"
+    },
+    {
+      "_id": "hDA82V7J6OS0Fbo9",
+      "name": "The Skyllian Verge",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A contested border region of the Traverse, home to Elysium and other human colonies, and the target of the batarian-backed Skyllian Blitz.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.hDA82V7J6OS0Fbo9"
+    },
+    {
+      "_id": "2pT7tWwYOhf4BTrS",
+      "name": "Earth",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Humanity's homeworld in the Sol system. After first contact it became the political center of the Systems Alliance, with Arcturus Station as its military hub. The Charon relay, once buried in ice off Pluto, opened the galaxy to humans.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.2pT7tWwYOhf4BTrS"
+    },
+    {
+      "_id": "xckmyKJn2VoVSRhW",
+      "name": "Mars",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The red planet's Prothean archive taught humanity how to use element zero. The archive is still studied, and still guarded.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.xckmyKJn2VoVSRhW"
+    },
+    {
+      "_id": "hQfqGWcgakO6pJGG",
+      "name": "Palaven",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The turian homeworld. Its thin magnetic field lets harsh radiation through, which is why turians evolved metallic carapaces. Its moon Menae hosts military bases.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.hQfqGWcgakO6pJGG"
+    },
+    {
+      "_id": "Lf2DVv4cyaROTkEk",
+      "name": "Thessia",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The asari homeworld, rich in element zero and in history. Grand cities, old temples and a culture that has had a very long time to refine itself.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.Lf2DVv4cyaROTkEk"
+    },
+    {
+      "_id": "vcsbNSxKeqZQCDmq",
+      "name": "Tuchanka",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The krogan homeworld, scarred by ancient nuclear war and harsh predators. Clans hold territory by strength; the Urdnot clan has done better than most at holding it by sense as well.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.vcsbNSxKeqZQCDmq"
+    },
+    {
+      "_id": "Dzm8Lxt5idSs2RQn",
+      "name": "Sur'Kesh",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The salarian homeworld: humid, green and heavily secured. Home to the research facilities of the Special Tasks Group, many of them hidden.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.Dzm8Lxt5idSs2RQn"
+    },
+    {
+      "_id": "0UYgduY6CleVTi4P",
+      "name": "Rannoch",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The quarian homeworld, lost to the geth during the Morning War. Quarians have lived aboard the Migrant Fleet ever since, and many dream of going home.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.0UYgduY6CleVTi4P"
+    },
+    {
+      "_id": "UddFIkqKlGWXzCHV",
+      "name": "Khar'shan",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The batarian homeworld, capital of the Batarian Hegemony. Closed, strictly ruled and rarely visited by outsiders.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.UddFIkqKlGWXzCHV"
+    },
+    {
+      "_id": "omfA7XrgaoyIkN09",
+      "name": "Kahje",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>An ocean world, home of the hanar. The drell live here as well, brought from their dying homeworld by the hanar and bound to them by the Compact.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.omfA7XrgaoyIkN09"
+    },
+    {
+      "_id": "BGRPBJqtPdxxB6Hj",
+      "name": "Irune and Dekuuna",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Irune, homeworld of the volus, has a high-pressure ammonia atmosphere. Dekuuna, homeworld of the elcor, has crushing gravity. Both species need suits or special habitats to live elsewhere.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.BGRPBJqtPdxxB6Hj"
+    },
+    {
+      "_id": "hExAU35Jza8qLEph",
+      "name": "Omega",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A mining asteroid turned into a sprawling station in the Terminus Systems. There is one rule on Omega: do not cross the person in charge. Gangs, mercenaries, clinics, nightclubs and markets for anything.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.hExAU35Jza8qLEph"
+    },
+    {
+      "_id": "fhAuXcWUOiIbqw3F",
+      "name": "Illium",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A glittering asari trade world on the edge of the Terminus Systems. Anything is legal if the paperwork is right, including indentured servitude.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.fhAuXcWUOiIbqw3F"
+    },
+    {
+      "_id": "f0uuruI2Nu0RBsNV",
+      "name": "Noveria",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A frozen world rented out to corporations for research that would not be allowed elsewhere. Corporate security, blizzards and closed labs.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.f0uuruI2Nu0RBsNV"
+    },
+    {
+      "_id": "lICA4cOoy211V0FO",
+      "name": "Feros",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A world of ancient Prothean cities and an ExoGeni colony built in the ruins. Something under the surface has opinions about the colonists.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.lICA4cOoy211V0FO"
+    },
+    {
+      "_id": "YZDgpBRqxkhBwxR7",
+      "name": "Eden Prime",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A pastoral Alliance colony and a symbol of human expansion, famous for the Prothean beacon found in its soil.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.YZDgpBRqxkhBwxR7"
+    },
+    {
+      "_id": "4zdmjhUKk0oSTMkD",
+      "name": "Horizon, Mindoir and Elysium",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Human colonies in the Traverse with hard histories: slaver raids on Mindoir, the Skyllian Blitz on Elysium, and the colonists who vanished from Horizon. Good places for stories about the people who live at the edge.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.4zdmjhUKk0oSTMkD"
+    },
+    {
+      "_id": "lTx65c3HyQX0nkoR",
+      "name": "Akuze and Torfan",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Two names that every Alliance soldier knows. A unit was lost to a thresher maw on Akuze; Torfan was a brutal assault on a batarian-backed pirate base.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.lTx65c3HyQX0nkoR"
+    },
+    {
+      "_id": "WpinhZcP1sAziB7Y",
+      "name": "Ilos and Virmire",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Ilos hides a Prothean secret under its jungles. Virmire is a lush world of beaches and storms where a salarian strike team once made a costly stand.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GQ9Zo0zU0z39MWuc.WpinhZcP1sAziB7Y"
+    }
+  ]
+}

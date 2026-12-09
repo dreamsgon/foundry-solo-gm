@@ -1,0 +1,46 @@
+{
+  "_id": "qnfuvnD68CGQpd2L",
+  "name": "Biotic Split",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "rg5wtJXIEYShPSXU",
+  "system": {
+    "description": {
+      "value": "<p>At 11th level, when you cast a power that targets only one creature, you can target a second creature in range\nwith the same power. To be eligible, a power must be incapable of targeting more than one creature at the\npower’s current level. You can only use Biotic Split once on a power when you cast it.</p>\n<p>You may use this feature a number of times between short rests equal to your proficiency bonus.</p>",
+      "chat": ""
+    },
+    "identifier": "biotic-split",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Adept 11",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 11
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 11000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!qnfuvnD68CGQpd2L"
+}

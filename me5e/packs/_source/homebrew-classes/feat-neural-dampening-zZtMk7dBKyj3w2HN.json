@@ -1,0 +1,46 @@
+{
+  "_id": "zZtMk7dBKyj3w2HN",
+  "name": "Neural Dampening",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level, you gain resistance to Psychic, Necrotic and Force damage, and an enemy that deals Psychic, Necrotic or\nForce damage to you must make a saving throw vs your powercasting modifier or take half of the damage it dealt to you.\nThis return damage is not reduced by resistance, but it does not bypass immunities.</p>",
+      "chat": ""
+    },
+    "identifier": "neural-dampening",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of Eezo 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zZtMk7dBKyj3w2HN"
+}

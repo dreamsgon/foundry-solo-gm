@@ -1,0 +1,46 @@
+{
+  "_id": "k3noiDeFt3GD57L2",
+  "name": "Inspire the Masses",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 20th level, instead of using a bonus action to target an ally and grant them Inspiration, you can use an\naction to use this feature. Instead of one ally, every creature you consider an ally in a 25 ft.\nradius gains your Inspiration die. Using Inspiration this way consumes 2 uses of Inspiration per use.</p>",
+      "chat": ""
+    },
+    "identifier": "inspire-the-masses",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Tradition 20",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 20
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!k3noiDeFt3GD57L2"
+}

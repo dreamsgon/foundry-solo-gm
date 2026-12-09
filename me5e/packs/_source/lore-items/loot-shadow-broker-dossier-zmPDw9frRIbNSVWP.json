@@ -1,0 +1,57 @@
+{
+  "_id": "zmPDw9frRIbNSVWP",
+  "name": "Shadow Broker Dossier",
+  "type": "loot",
+  "img": "systems/dnd5e/icons/svg/items/renown.svg",
+  "folder": "1tLpfNkPTlzVAY9l",
+  "system": {
+    "description": {
+      "value": "<p>A complete file on one person: habits, debts, secrets. While you hold it, you have advantage on Charisma and Wisdom (Insight) checks against its subject.</p><p><em>Lore: the Shadow Broker's files from Lair of the Shadow Broker (Mass Effect 2).</em></p>",
+      "chat": ""
+    },
+    "identifier": "shadow-broker-dossier",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 10000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "treasure",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the Shadow Broker's files from Lair of the Shadow Broker (Mass Effect 2)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zmPDw9frRIbNSVWP"
+}

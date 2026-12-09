@@ -1,0 +1,314 @@
+{
+  "_id": "iqEXNCWxd2S10Tvl",
+  "name": "Amalgamates (Zxlth'rk)",
+  "folder": "CGYUKJDYs0Ez6fmI",
+  "sort": 0,
+  "flags": {
+    "me5e-dnd5e": {
+      "homebrew": true
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!iqEXNCWxd2S10Tvl",
+  "pages": [
+    {
+      "_id": "ixrQ2bTQnSyeDry2",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><em>Codex entry. Headcanon/homebrew species for this table.</em></p><p>The Amalgamates call themselves Zxlth'rk, a name that is really a pattern of light and sound. They are a people whose minds can join through resonance into a single shared consciousness, and whose ships, cities and tools are grown rather than built. Most of the galaxy knows them only as strange, polite visitors who flash light at each other and ask a great many questions.</p><p>Play them with @UUID[Compendium.me5e-dnd5e.homebrew-species.Item.bWixGIfwHiSMnP9g]{Amalgamate (Zxlth'rk)} or @UUID[Compendium.me5e-dnd5e.homebrew-species.Item.OqdKv0dxYNI40MeG]{Amalgamate (Synthmorph)}.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!iqEXNCWxd2S10Tvl.ixrQ2bTQnSyeDry2"
+    },
+    {
+      "_id": "jpVAYi7CW63LMDw1",
+      "name": "Biology",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>No two Amalgamates look quite alike. Most are loosely humanoid, with elongated heads sheathed in chitin, mottled gray skin, and eyes that track on their own, giving them nearly panoramic sight. Some walk on two legs, some on three; some have two eyes, some as many as seven. Nearly all have several mouths lined with sharp teeth, scattered across the head, torso or limbs, and they think nothing of eating with one while talking with another.</p><p>Bioluminescent veins under the skin help shed heat and double as a signaling system. The skin itself can change texture to blend in or harden, and an Amalgamate under threat can secrete temporary plates of chitin. Many have retractable sensory pads, and openings in the carapace where they keep small tools and devices.</p><p><strong>Synthmorphs.</strong> An Amalgamate with an especially large or imposing body is called a synthmorph. Some are born that way and some are grown into it, reinforced with chitin and bio-alloy for heavy cultivation work or defense.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!iqEXNCWxd2S10Tvl.jpVAYi7CW63LMDw1"
+    },
+    {
+      "_id": "Abi6roM1YMGtWEh8",
+      "name": "The Confluence",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The word <em>confluence</em> means two things. <strong>The</strong> Confluence is the whole: every Amalgamate society joined through resonance. <strong>A</strong> confluence is a small linked group, such as a work crew or a ship's company, sharing intention so that work proceeds without spoken orders or any visible chain of command.</p><p>Outsiders often describe them as a true hive mind with no individuals. That is only half right. An Amalgamate apart from the others acts as a singular person, with its own curiosity, attachments and habits, while still remembering the whole and belonging to it. Young Amalgamates go through an initial integration into the Confluence. Exactly how the Confluence decides things, and how it is governed, remains unclear to outsiders.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!iqEXNCWxd2S10Tvl.Abi6roM1YMGtWEh8"
+    },
+    {
+      "_id": "jnTF0gSIrR1S5em9",
+      "name": "Communication",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Among themselves, Amalgamates speak in complex pulses of bioluminescence and in direct neural resonance. With other species they speak aloud through several mouths at once, in layered harmonies, clicks and trills that translators flatten into ordinary speech.</p><p>Their perception does not map neatly onto humanoid language. An Amalgamate may recognize a person by scent and habit rather than by face, describe a building by how it feels, or call a comm network a \"quiet net\". What sounds cryptic is usually sincere: the oddness comes from translation and from a different way of sensing the world.</p><p>Deep resonance contact with a non-Amalgamate mind is possible but rare and taxing. It seems to work best with minds that think in mathematics, and it can carry memories, multiple viewpoints and even tastes. It is not safe for long.</p><h2>Words of Note</h2><ul><li><strong>Khy'trix'al</strong>, \"Mender of Paths\": a healer and bio-engineer role.</li><li><strong>Remembrance Archives</strong>: living repositories that hold knowledge and preserved minds across generations.</li><li><strong>Connection songs</strong>: their term for harmonic relationships within the relay network.</li><li><strong>Song-makers</strong>: their term for beings whose minds touch relay space.</li></ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!iqEXNCWxd2S10Tvl.jnTF0gSIrR1S5em9"
+    },
+    {
+      "_id": "i1rcVVNlyZKlNjwK",
+      "name": "Homeworld",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Amalgamates come from <strong>the Murmuring</strong>, a nebula in the Attican Traverse that spacers say hides Prothean ruins. Their homeworld, <strong>Nx'thar-3</strong>, lies within it.</p><ul><li>The upper atmosphere is partly ionized, so auroras wash across the sky most nights.</li><li>Cities of bio-crystal grow up from the ground like coral reefs.</li><li>Geometric fields cultivate K'thara pods and other fungal crops.</li><li>Three moons hang overhead. One shows electromagnetic interference and the scars of an ancient war.</li><li>The Murmuring itself fills the sky.</li><li>Memorials across the world remember the <strong>Thalaxian Incursions</strong>.</li></ul><p>Elsewhere in the system, shielded asteroid facilities provide stable chambers where ship components are grown.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!iqEXNCWxd2S10Tvl.i1rcVVNlyZKlNjwK"
+    },
+    {
+      "_id": "zeWtQpiqg7SWSBti",
+      "name": "Technology",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Amalgamate technology is cultivated. It mixes living tissue with crystal and inorganic structures, and much of it seems to think in a distributed way through bio-crystalline substrates.</p><ul><li>Living ships with glowing veins and crystalline optical sensors.</li><li>Grown ship parts, grown cities, and bio-alloys that reinforce both bodies and machines.</li><li>Walls that carry messages as patterns through crystal matrices.</li><li>Quantum resonance chambers in their FTL systems.</li><li>Navigation devices that join physically with an Amalgamate's body.</li></ul><p>They claim FTL travel and communication that don't depend on the mass relays, and speak of civilizations living in the spaces between relay networks. How far those claims reach has not been tested.</p><p>For grown vehicles, see the Amalgamate Seedship and Pollen Skiff in the Vehicles compendium, and the Amalgamate weapons in Signature Weapons (Headcanon).</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!iqEXNCWxd2S10Tvl.zeWtQpiqg7SWSBti"
+    },
+    {
+      "_id": "iY5nLhCQsbZxRp6x",
+      "name": "Food and Communion",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>K'thara pods</strong> are fungal growths with both practical and sacred weight. Molds inside them bring Amalgamate neural structures into harmony, so a shared pod lets thoughts touch across distance. Other species find them earthy and intensely savory, and sometimes overwhelming. See @UUID[Compendium.me5e-dnd5e.homebrew-species.Item.OzHd59Kf5XjmWZgb]{K'thara Pod}.</p><p>Amalgamates tend many other growths, and some give living plants as gifts. A well-kept one, they say, will sing when it is content.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!iqEXNCWxd2S10Tvl.iY5nLhCQsbZxRp6x"
+    },
+    {
+      "_id": "GGOK4aBBykC4qAaC",
+      "name": "History and Mysteries",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>The Thalaxian Incursions.</strong> Ancient wars that shaped Amalgamate biotechnology and their organic defenses. Who the Thalaxians were, why they came, and when, are all unknown.</p><p><strong>The apex civilization.</strong> The Amalgamates say they first learned from the technology of an older, greater civilization they call only an apex civilization. They have never said it was the Protheans.</p><h2>Open Questions for the GM</h2><ul><li>How many Amalgamates are there, and how many worlds do they hold?</li><li>How is the Confluence governed, if at all?</li><li>What do they really want from the wider galaxy?</li><li>Who was the apex civilization, and what did it leave behind?</li></ul><p>They come across as cooperative, curious and careful not to cause harm, but nothing guarantees that every Amalgamate is benevolent or fully truthful. Treat these as open hooks for your own table.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!iqEXNCWxd2S10Tvl.GGOK4aBBykC4qAaC"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "Kf34xjEPU4rsDIcs",
+  "name": "Nanite Apotheosis",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, your nanoamchines are so adapted to you you couldn't fathom living without them. In turn, they make you\nmore than superhuman in combat.</p>\n<ul>\n<li>Whenever you're conscious and below half your hit point maximum, regain 5 + Con hit points per turn until you are at or above half of your hit points.</li>\n<li>Your speed increases by 6 meters</li>\n<li>Your long jump and high jump distance triples</li>\n<li>Your unarmed attacks deal 1d8 extra damage. This extra damage is either Fire, Lightning or Force damage, and you can change it when you take a long rest.</li>\n<li>Your Nanite Armor's AC is now 16+ Con modifier.</li>\n</ul>",
+      "chat": ""
+    },
+    "identifier": "nanite-apotheosis",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Nanobreaker 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Kf34xjEPU4rsDIcs"
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "iW6V4XmG6EJida6P",
+  "name": "Big Game Hunter",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "cphmT9Y54BwS6RSL",
+  "system": {
+    "description": {
+      "value": "<p><em>+1 Strength, additional damage to larger, organic creatures</em></p><p>The bigger they are, the harder you take them down.</p>\n<ul>\n<li>Increase your Strength score by 1, to a maximum of 20.</li>\n<li>Gain +2 to damage rolls against non-sentient, organic creatures any size larger than yourself.</li>\n</ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "big-game-hunter",
+    "advancement": {
+      "lnxAyFUJMvKuryI4": {
+        "_id": "lnxAyFUJMvKuryI4",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "",
+    "enchant": {},
+    "cover": null,
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "big-game-hunter"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!iW6V4XmG6EJida6P"
+}

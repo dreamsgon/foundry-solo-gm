@@ -1,0 +1,324 @@
+{{!-- ME5e NPC sidebar: the character card (portrait, AC, initiative / speed / proficiency, hit points),
+      then the NPC's trait lists. --}}
+<div class="sidebar">
+
+    <div class="card me5e-npc-card">
+
+        <button type="button" class="sidebar-collapser collapser card-tab vertical unbutton always-interactive"
+            {{~#if sidebarCollapsed}} data-tooltip="JOURNAL.ViewExpand" aria-label="{{ localize 'JOURNAL.ViewExpand' }}"
+            {{~else}} data-tooltip="JOURNAL.ViewCollapse" aria-label="{{ localize 'JOURNAL.ViewCollapse' }}"{{/if}}
+            data-action="toggleSidebar">
+            <i class="fas fa-caret-{{#if sidebarCollapsed}}right{{else}}left{{/if}}" inert></i>
+        </button>
+
+        {{!-- Portrait --}}
+        <div class="portrait me5e-round {{#if portrait.token}}token{{/if}}">
+            {{#if editable}}
+            <label class="slide-toggle roboto-upper">
+                <input type="checkbox" name="flags.dnd5e.showTokenPortrait" {{ checked portrait.token }}>
+                {{#if portrait.token}}
+                <i class="fas fa-toggle-on" inert></i>
+                {{ localize "DOCUMENT.Token" }}
+                {{else}}
+                <i class="fas fa-toggle-off" inert></i>
+                {{ localize "DND5E.Portrait" }}
+                {{/if}}
+            </label>
+            {{/if}}
+
+            {{#with portrait}}
+            {{#if isVideo}}
+            <video src="{{ src }}" autoplay muted disablepictureinpicture loop playsinline
+                   {{#if @root.editable}}data-action="{{ action }}"{{else}}data-action="showArtwork"{{/if}}
+                   {{#if (and @root.editable path)}}data-edit="{{ path }}" data-type="{{ type }}"{{/if}}></video>
+            {{else}}
+            <img src="{{ src }}" alt="{{ @root.actor.name }}"
+                 {{#if @root.editable}}data-action="{{ action }}"{{else}}data-action="showArtwork"{{/if}}
+                 {{#if (and @root.editable path)}}data-edit="{{ path }}" data-type="{{ type }}"{{/if}}>
+            {{/if}}
+            {{/with}}
+
+            <div class="me5e-rep-arcs">
+                <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                    <circle class="me5e-ring" cx="100" cy="100" r="81"/>
+                    <circle class="me5e-ring-outer" cx="100" cy="100" r="93"/>
+                </svg>
+            </div>
+
+            {{#if showLoyalty}}
+            <div class="loyalty-badge badge me5e-npc-loyalty" aria-label="{{ localize 'DND5E.Loyalty' }}"
+                 {{#unless editable}}data-tooltip="DND5E.Loyalty"{{/unless}}>
+                {{#if editable}}
+                <input type="text" class="uninput" name="system.attributes.loyalty.value" inputmode="numeric"
+                       pattern="^[+=\-]?\d*" placeholder="—" value="{{ source.attributes.loyalty.value }}"
+                       data-dtype="Number">
+                {{else if system.attributes.loyalty.value includeZero=true}}
+                {{ system.attributes.loyalty.value }}
+                {{else}}
+                &mdash;
+                {{/if}}
+            </div>
+            {{/if}}
+        </div>
+
+        <div class="stats">
+
+            {{!-- AC, flanked by legendary resistances and legendary actions --}}
+            <div class="top">
+                <div class="pips me5e-legres" data-prop="system.resources.legres.spent">
+                    {{#unless editable}}
+                    {{#each legres}}
+                    <button type="button" class="{{ classes }}" data-action="togglePip" data-n="{{ n }}"
+                            data-tooltip="{{ tooltip }}" aria-label="{{ label }}" aria-pressed="{{ filled }}"></button>
+                    {{/each}}
+                    {{/unless}}
+                </div>
+
+                <div class="ac-badge badge" aria-label="{{ localize 'DND5E.ArmorClass' }}">
+                    {{#if editable}}
+                    <button type="button" class="config-button unbutton" data-action="showConfiguration"
+                            data-config="armorClass" data-tooltip
+                            aria-label="{{ localize 'DND5E.ARMORCLASS.Action.Configure' }}">
+                        <i class="fas fa-cog" inert></i>
+                    </button>
+                    {{else}}
+                    <div data-attribution="attributes.ac" data-attribution-caption="DND5E.ArmorClass"
+                         data-tooltip-direction="DOWN">
+                        {{{ ifThen system.attributes.ac.value system.attributes.ac.value "&mdash;" }}}
+                    </div>
+                    {{/if}}
+                </div>
+
+                <div class="pips me5e-legact" data-prop="system.resources.legact.spent">
+                    {{#unless editable}}
+                    {{#each legact}}
+                    <button type="button" class="{{ classes }}" data-action="togglePip" data-n="{{ n }}"
+                            data-tooltip="{{ tooltip }}" aria-label="{{ label }}" aria-pressed="{{ filled }}"></button>
+                    {{/each}}
+                    {{/unless}}
+                </div>
+            </div>
+
+            {{!-- Initiative, Speed, & Proficiency --}}
+            <div class="lozenges">
+                <div class="lozenge {{#unless editable}}{{ rollableClass }}{{/unless}}"
+                     data-action="roll" data-type="initiative">
+                    <div class="value">
+                        {{#if editable}}
+                        <button type="button" class="config-button unbutton" data-action="showConfiguration"
+                                data-config="initiative" data-tooltip="DND5E.InitiativeConfig"
+                                aria-label="{{ localize 'DND5E.InitiativeConfig' }}">
+                            <i class="fas fa-cog" inert></i>
+                        </button>
+                        {{else}}
+                        <span>{{ dnd5e-numberFormat system.attributes.init.total signDisplay="always" }}</span>
+                        {{/if}}
+                    </div>
+                    <div class="label roboto-condensed-upper">{{ localize "DND5E.Initiative" }}</div>
+                </div>
+
+                <div class="lozenge" data-attribution="attributes.movement">
+                    <div class="value">
+                        {{#if editable}}
+                        <button type="button" class="config-button unbutton" data-action="showConfiguration"
+                                data-config="movement" data-tooltip="DND5E.MOVEMENT.Action.Configure">
+                            <i class="fas fa-cog" inert></i>
+                        </button>
+                        {{else}}
+                        {{ ifThen me5eSpeed.value me5eSpeed.value "&mdash;" }}
+                        {{/if}}
+                    </div>
+                    <div class="label roboto-condensed-upper">{{ ifThen me5eSpeed.label me5eSpeed.label (localize "DND5E.Speed") }}</div>
+                </div>
+
+                <div class="lozenge">
+                    <div class="value">{{ dnd5e-numberFormat system.attributes.prof signDisplay="always" }}</div>
+                    <div class="label roboto-condensed-upper">{{ localize "DND5E.Proficiency" }}</div>
+                </div>
+            </div>
+
+            {{!-- Hit Points --}}
+            <div class="meter-group">
+                <div class="label roboto-condensed-upper">
+                    <span>{{ localize "DND5E.HitPoints" }}</span>
+                    {{#if editable}}
+                    <button type="button" class="config-button unbutton" data-action="showConfiguration"
+                            data-config="hitPoints" data-tooltip="DND5E.HitPointsConfig"
+                            aria-label="{{ localize 'DND5E.HitPointsConfig' }}">
+                        <i class="fas fa-cog" inert></i>
+                    </button>
+                    {{/if}}
+                </div>
+                {{#with system.attributes.hp}}
+                <div class="meter sectioned hit-points meter-lg">
+                    <div class="progress hit-points
+                         {{~#if (gt tempmax 0)}} temp-positive
+                         {{~else if (lt tempmax 0)}} temp-negative{{/if}}"
+                         role="meter" aria-valuemin="0" aria-valuenow="{{ value }}"
+                         aria-valuemax="{{ max }}" style="--bar-percentage: {{ pct }}%">
+                        <div class="label">
+                            <span class="value">{{ value }}</span>
+                            <span class="separator">&sol;</span>
+                            <span class="max">{{ effectiveMax }}</span>
+                            {{#if tempmax}}
+                            <span class="bonus">{{ dnd5e-numberFormat tempmax signDisplay="always" }}</span>
+                            {{/if}}
+                        </div>
+                        <input type="text" name="system.attributes.hp.value" data-dtype="Number"
+                               data-max="{{ ifThen effectiveMax effectiveMax max }}" inputmode="numeric"
+                               pattern="^[+=\-]?\d*" placeholder="0" value="{{ value }}" hidden>
+                    </div>
+                    <div class="tmp">
+                        <input type="text" name="system.attributes.hp.temp" data-dtype="Number" inputmode="numeric"
+                               pattern="^[+=\-]?\d*" placeholder="{{ localize 'DND5E.TMP' }}"
+                               value="{{#if temp}}{{ temp }}{{/if}}">
+                    </div>
+                </div>
+                {{/with}}
+                {{#if editable}}
+                {{#with system._source.attributes.hp}}
+                <div class="me5e-npc-tempmax">
+                    <input type="text" name="system.attributes.hp.tempmax" data-dtype="Number" inputmode="numeric"
+                           placeholder="+{{ localize 'DND5E.Max' }}" value="{{#if tempmax}}{{ tempmax }}{{/if}}"
+                           pattern="^[+=\-]?\d*" aria-label="{{ localize 'DND5E.HitPointsTempMax' }}">
+                </div>
+                {{/with}}
+                {{/if}}
+            </div>
+
+            {{!-- Death saves, for important NPCs at 0 HP --}}
+            {{#if showDeathSaves}}
+            <div class="me5e-npc-death">
+                <button type="button" class="{{ rollableClass }} death-save unbutton" data-action="roll"
+                        data-type="deathSave" data-tooltip="DND5E.DeathSaveRoll"
+                        aria-label="{{ localize 'DND5E.DeathSaveRoll' }}">
+                    <i class="fas fa-skull" inert></i>
+                    <span>{{ localize "DND5E.DeathSave" }}</span>
+                </button>
+                {{#with system.attributes.death}}
+                <label class="success" data-tooltip="DND5E.DeathSaveSuccesses">
+                    <i class="fa-solid fa-circle-check" inert></i>
+                    <input type="text" name="system.attributes.death.success" data-dtype="Number" inputmode="numeric"
+                           pattern="[+=\-]?\d*" placeholder="0" value="{{ success }}"
+                           aria-label="{{ localize 'DND5E.DeathSaveSuccessLabel' }}">
+                </label>
+                <label class="failure" data-tooltip="DND5E.DeathSaveFailures">
+                    <i class="fa-solid fa-circle-xmark" inert></i>
+                    <input type="text" name="system.attributes.death.failure" data-dtype="Number" inputmode="numeric"
+                           pattern="[+=\-]?\d*" placeholder="0" value="{{ failure }}"
+                           aria-label="{{ localize 'DND5E.DeathSaveFailureLabel' }}">
+                </label>
+                {{/with}}
+            </div>
+            {{/if}}
+
+            {{!-- Hit dice for NPCs with classes --}}
+            {{#if important}}
+            {{#with system.attributes.hd}}
+            {{#if max}}
+            <div class="meter-group">
+                <div class="label roboto-condensed-upper"><span>{{ localize "DND5E.HitDice" }}</span></div>
+                <div class="meter sectioned hit-dice progress" role="meter" aria-valuemin="0"
+                     aria-valuenow="{{ value }}" aria-valuemax="{{ max }}" style="--bar-percentage: {{ pct }}%">
+                    <div class="label">
+                        <span class="value">{{ value }}</span>
+                        <span class="separator">&sol;</span>
+                        <span class="max">{{ max }}</span>
+                    </div>
+                </div>
+            </div>
+            {{/if}}
+            {{/with}}
+            {{/if}}
+
+            {{!-- Legendary actions, resistances, and lair --}}
+            {{#if editable}}
+            <div class="me5e-npc-legendary">
+                <label class="legact">
+                    <span class="roboto-condensed-upper">{{ localize "DND5E.LegendaryAction.LabelPl" }}</span>
+                    <input type="number" name="system.resources.legact.max" value="{{ source.resources.legact.max }}"
+                           step="1" min="0">
+                </label>
+                <label class="legres">
+                    <span class="roboto-condensed-upper">{{ localize "DND5E.LegendaryResistance.LabelPl" }}</span>
+                    <input type="number" name="system.resources.legres.max" value="{{ source.resources.legres.max }}"
+                           step="1" min="0">
+                </label>
+                {{#if modernRules}}
+                <label class="lair">
+                    <span class="roboto-condensed-upper">{{ localize "DND5E.LAIR.HasLair" }}</span>
+                    <dnd5e-checkbox name="system.resources.lair.value" {{ checked source.resources.lair.value }}></dnd5e-checkbox>
+                </label>
+                {{else}}
+                <label class="lair">
+                    <span class="roboto-condensed-upper">{{ localize "DND5E.LAIR.Action.Label" }}</span>
+                    <input type="number" name="system.resources.lair.initiative"
+                           value="{{ source.resources.lair.initiative }}" placeholder="—" step="1" min="0">
+                </label>
+                {{/if}}
+            </div>
+            {{else if hasLegendaries}}
+            <div class="me5e-npc-legendary">
+                {{#if system.resources.legact.max}}
+                <div class="legact"><span class="roboto-condensed-upper">{{ localize "DND5E.LegendaryAction.LabelPl" }}</span>
+                    <span class="value">{{ system.resources.legact.value }} &sol; {{ system.resources.legact.max }}</span></div>
+                {{/if}}
+                {{#if system.resources.legres.max}}
+                <div class="legres"><span class="roboto-condensed-upper">{{ localize "DND5E.LegendaryResistance.LabelPl" }}</span>
+                    <span class="value">{{ system.resources.legres.value }} &sol; {{ system.resources.legres.max }}</span></div>
+                {{/if}}
+                {{#if modernRules}}
+                {{#if system.resources.lair.value}}
+                <label class="lair">
+                    <span class="roboto-condensed-upper">{{ localize "DND5E.LAIR.Inside" }}</span>
+                    <slide-toggle name="system.resources.lair.inside" {{ checked system.resources.lair.inside }}></slide-toggle>
+                </label>
+                {{/if}}
+                {{else if system.resources.lair.initiative}}
+                <div class="lair"><span class="roboto-condensed-upper">{{ localize "DND5E.LAIR.Action.Label" }}</span>
+                    <span class="value">{{ system.resources.lair.initiative }}</span></div>
+                {{/if}}
+            </div>
+            {{/if}}
+
+        </div>
+    </div>
+
+    {{!-- Classes (for NPCs built with class levels) --}}
+    {{#if hasClasses}}
+    <div class="me5e-npc-classes">{{> "dnd5e.actor-classes" }}</div>
+    {{/if}}
+
+    {{!-- Trait lists, as on the dnd5e NPC sidebar --}}
+    <div class="me5e-npc-traits">
+    {{> "dnd5e.actor-trait-pills" values=speed key="speed" icon="fas fa-shoe-prints"
+        label="DND5E.Speed" configAction="movement" }}
+    {{> "dnd5e.actor-trait-pills" values=skills key="skills" icon="fas fa-briefcase"
+        label="DND5E.Skills" configAction="skills" signDisplay="always" }}
+    {{> "dnd5e.actor-trait-pills" values=senses key="senses" icon="fas fa-eye"
+        label="DND5E.Senses" configAction="senses" }}
+    {{> "dnd5e.actor-trait-pills" values=traits.dr key="dr" color="green" icon="fas fa-shield-halved"
+        label="DND5E.Resistances" }}
+    {{#if editable}}
+        {{> "dnd5e.actor-trait-pills" values=traits.di key="di" color="green" icon="fas fa-shield"
+            label="DND5E.TRAIT.Damage.Immunity.title" }}
+    {{else}}
+        {{> "dnd5e.actor-trait-pills" values=traits.di key="di" color="green" icon="fas fa-shield"
+            label="DND5E.Immunities" }}
+    {{/if}}
+    {{> "dnd5e.actor-trait-pills" values=traits.ci key="ci" color="green" svg="rosa-shield"
+        label="DND5E.TRAIT.Condition.Immunity.title" }}
+    {{> "dnd5e.actor-trait-pills" values=traits.dv key="dv" color="maroon" icon="fas fa-heart-crack"
+        label="DND5E.Vulnerabilities" }}
+    {{> "dnd5e.actor-trait-pills" values=traits.dm key="dm" icon="fas fa-heart-circle-plus"
+        label="DND5E.DamageModification.Label" }}
+    {{> "dnd5e.actor-trait-pills" values=traits.languages key="languages" icon="fas fa-flag"
+        label="DND5E.Languages" }}
+    {{> "dnd5e.actor-trait-pills" values=habitat configAction="habitat" icon="fa-solid fa-mountain-sun"
+        label="DND5E.Habitat.Configuration.Label" }}
+    {{> "dnd5e.actor-trait-pills" values=gear icon="fa-solid fa-axe" label="DND5E.Gear.Label" }}
+    {{> "dnd5e.actor-trait-pills" values=treasure configAction="treasure" icon="fa-solid fa-gem"
+        label="DND5E.Treasure.Configuration.Label" }}
+    </div>
+
+</div>

@@ -1,0 +1,90 @@
+{
+  "_id": "gv6EEOt611H3yqpv",
+  "name": "HyperGuardian Helmet",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "rh9ICCslfc67ErEM",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Heavy head · Kassa Fabrication</em></p><blockquote>HyperGuardian hardsuits were built by Kassa Fabrication as a civilian-friendly alternative to the Colossus line intended for private security in heavy-fire situations or extreme environmental conditions. The Initiative considered the bulky and unbreakable HyperGuardian a perfect choice for protecting vulnerable new colonies.</blockquote><ul>\n<li>You are considered proficient with this armor even if you lack proficiency with heavy\narmor.</li>\n</ul><h3>Hyper Guardian Set (4 pieces)</h3><ul><li><strong>2 pieces:</strong> +1 AC.</li><li><strong>3 pieces:</strong> +10 Shields, +5 Shield Regen.</li><li><strong>4 pieces:</strong> Once per short rest, as a reaction to taking damage, you may jumpstart your shield regen and immediately gain shield points equal to your regen amount.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "hyper-guardian-helmet",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 12750,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eHead",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "head",
+        "weight": "heavy",
+        "bonus": 0
+      },
+      "set": "hyper-guardian"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!gv6EEOt611H3yqpv"
+}

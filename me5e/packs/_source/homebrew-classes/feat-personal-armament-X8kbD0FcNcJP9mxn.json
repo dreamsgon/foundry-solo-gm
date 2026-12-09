@@ -1,0 +1,46 @@
+{
+  "_id": "X8kbD0FcNcJP9mxn",
+  "name": "Personal Armament",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<p>While not as focused as a Soldier, your expertise in combat lends itself to expertly tweaking one of your armaments.\nAt level 2, you select one weapon you currently own. By spending eight hours preparing and tinkering with the weapon,\nyou gain a series of benefits, the first of which is the ability to use complex algorithms to help with aiming.\nYou use your Intelligence modifier in your To Hit and Damage rolls, instead of the usual modifier, and you ignore\nthe physical requirements to wield it.</p>",
+      "chat": ""
+    },
+    "identifier": "personal-armament",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!X8kbD0FcNcJP9mxn"
+}

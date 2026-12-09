@@ -1,0 +1,130 @@
+{
+  "_id": "5xgcPuOspPcQ5E4h",
+  "name": "Timeline",
+  "folder": null,
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!5xgcPuOspPcQ5E4h",
+  "pages": [
+    {
+      "_id": "dGMP8Y8YrAhDAO3T",
+      "name": "Ancient History",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul><li><strong>About 50,000 years ago:</strong> the Reapers end the Prothean empire.</li><li><strong>About 580 BCE:</strong> the asari find the Citadel; the salarians arrive soon after and the Council is formed.</li><li><strong>The Rachni Wars:</strong> an aggressive hive species pours out of an opened relay. The salarians uplift the krogan to fight them.</li><li><strong>The Krogan Rebellions:</strong> the krogan turn on the Council. The turians deploy the salarian-made genophage and earn a Council seat.</li><li><strong>About 1895 CE:</strong> the quarians' geth rise up in the Morning War; the quarians flee Rannoch.</li></ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!5xgcPuOspPcQ5E4h.dGMP8Y8YrAhDAO3T"
+    },
+    {
+      "_id": "e5pLDh5yZq37mEfP",
+      "name": "Humanity Arrives",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul><li><strong>2148:</strong> the Prothean archive is found on Mars.</li><li><strong>2149:</strong> the Charon relay is found off Pluto.</li><li><strong>2157:</strong> the First Contact War with the turians over a relay humans tried to open.</li><li><strong>2165:</strong> humanity gets an embassy on the Citadel.</li><li><strong>2176-2178:</strong> the Skyllian Blitz on Elysium, the Akuze incident and the assault on Torfan.</li></ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!5xgcPuOspPcQ5E4h.e5pLDh5yZq37mEfP"
+    },
+    {
+      "_id": "tronVmjhgcg3ucFv",
+      "name": "The Reaper Threat",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul><li><strong>2183:</strong> the Eden Prime beacon is found and the Citadel is attacked. Humanity's first Spectre is named.</li><li><strong>2185:</strong> human colonies vanish in the Terminus Systems. The Andromeda Initiative launches.</li><li><strong>2186:</strong> the Reapers invade the Milky Way.</li><li><strong>2819:</strong> the Initiative arks reach the Heleus Cluster.</li></ul><p><strong>Choosing an era:</strong> a game set before 2183 is about frontier politics and mercenaries; 2183-2185 is a growing conspiracy; 2186 is a desperate war; Andromeda is exploration and first contact.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!5xgcPuOspPcQ5E4h.tronVmjhgcg3ucFv"
+    }
+  ]
+}

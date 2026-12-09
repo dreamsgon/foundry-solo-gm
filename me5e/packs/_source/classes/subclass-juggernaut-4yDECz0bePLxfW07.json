@@ -1,0 +1,139 @@
+{
+  "_id": "4yDECz0bePLxfW07",
+  "name": "Juggernaut",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "EwseimRYGDxzLtHJ",
+  "system": {
+    "description": {
+      "value": "<p>Juggernauts are living tanks and nearly impossible to take down. Their tech armor upgrades make sure they can take a hit, or one hundred, without so much as a scratch.</p>",
+      "chat": ""
+    },
+    "identifier": "juggernaut",
+    "classIdentifier": "sentinel",
+    "advancement": {
+      "3mJqrMGws1KgEmBw": {
+        "_id": "3mJqrMGws1KgEmBw",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.UORW1cw3bXfDgEo6",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "F6V5MvE37t1Rs1DL": {
+        "_id": "F6V5MvE37t1Rs1DL",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.CGidFiJMqWJAr3GK",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "XMzyufiTBi8xI5ou": {
+        "_id": "XMzyufiTBi8xI5ou",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.vkAkXqkgQaiuQB0K",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "HFIZhswPB9QZbb4O": {
+        "_id": "HFIZhswPB9QZbb4O",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.JQsuVw6OpwdgwDFP",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "h2mJHsgFX9iLdMBU": {
+        "_id": "h2mJHsgFX9iLdMBU",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.LbPiY14ZfOwwzD7b",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4yDECz0bePLxfW07"
+}

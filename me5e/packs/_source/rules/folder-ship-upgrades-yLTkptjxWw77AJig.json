@@ -1,0 +1,274 @@
+{
+  "_id": "yLTkptjxWw77AJig",
+  "name": "Ship Upgrades",
+  "folder": "DvB9MfCa1Vf9gJBK",
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!yLTkptjxWw77AJig",
+  "pages": [
+    {
+      "_id": "0ubvGbDxyAZ6p5yU",
+      "name": "SSC",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table><thead><tr><th>Upgrade</th><th>Prerequisite</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>Advanced Mineral Scanner</td><td>-</td><td>150,000</td><td>+5 to Intelligence (Investigation) checks when scanning a celestial body for minerals</td></tr><tr><td>Advanced Ship Scanner I</td><td>-</td><td>50,000</td><td>+1 bonus to Scan rolls</td></tr><tr><td>Advanced Ship Scanner II</td><td>Advanced Ship Scanner I</td><td>50,000</td><td>+2 bonus to Scan rolls</td></tr><tr><td>Advanced Ship Scanner III</td><td>Advanced Ship Scanner II</td><td>50,000</td><td>+3 bonus to Scan rolls</td></tr><tr><td>Advanced Ship Scanner IV</td><td>Advanced Ship Scanner III</td><td>50,000</td><td>+4 bonus to Scan rolls</td></tr><tr><td>Advanced Ship Scanner V</td><td>Advanced Ship Scanner IV</td><td>50,000</td><td>+5 bonus to Scan rolls</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!yLTkptjxWw77AJig.0ubvGbDxyAZ6p5yU"
+    },
+    {
+      "_id": "cTZdwqm2WrWH9mMJ",
+      "name": "Weapons",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table><thead><tr><th>Upgrade</th><th>Prerequisite</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>Advanced Targeting System I</td><td>-</td><td>50,000</td><td>+1 bonus to weapon attack rolls</td></tr><tr><td>Advanced Targeting System II</td><td>Advanced Targeting System I</td><td>75,000</td><td>+2 bonus to weapon attack rolls</td></tr><tr><td>Advanced Targeting System III</td><td>Advanced Targeting System II</td><td>100,000</td><td>+3 bonus to weapon attack rolls</td></tr><tr><td>Advanced Targeting System IV</td><td>Advanced Targeting System III</td><td>125,000</td><td>+4 bonus to weapon attack rolls</td></tr><tr><td>Advanced Targeting System V</td><td>Advanced Targeting System IV</td><td>150,000</td><td>+5 bonus to weapon attack rolls</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!yLTkptjxWw77AJig.cTZdwqm2WrWH9mMJ"
+    },
+    {
+      "_id": "9Czwi9LjC12mlZ68",
+      "name": "Special",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table><thead><tr><th>Upgrade</th><th>Prerequisite</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>Armory</td><td>-</td><td>350,000</td><td>Acts as a Weapon and Armor workbench for the purposes of installing equipment mods (weapons and\narmor). Downtime Activity - Crafting, Training (armorsmith’s workbench, tailor’s tools, tinker’s\ntools, weaponsmith’s workbench)</td></tr><tr><td>Crash Couches</td><td>-</td><td>125,000</td><td>When you succeed on a Hard Maneuver, characters on board your ship have advantage on their\nConstitution saving throw.</td></tr><tr><td>Exonet Array</td><td>-</td><td>150,000</td><td>Advantage on Investigation and History checks made while onboard. Downtime Activity - Practice a\nProfession, Research, Training (hacking tools)</td></tr><tr><td>Extended Fuel Cells</td><td>-</td><td>150,000</td><td>Your fuel capacity is equal to your ship's range multiplied by 6.</td></tr><tr><td>Luxury Kitchen. </td><td>-</td><td>50,000</td><td>When you roll a d6 to determine how many crew become disgruntled, subtract 1 from the roll. Downtime\nActivity - Training (brewer’s supplies, chemist’s supplies, cook’s utensils)</td></tr><tr><td>Medbay</td><td>-</td><td>300,000</td><td>When onboard the ship, players that expend a hit die on a short rest gain the maximum possible hit\npoints. Downtime Activity - Practice a Profession, Training (medical kit)</td></tr><tr><td>Rec Room</td><td>-</td><td>100,000</td><td>When you roll a d6 to determine how many crew become disgruntled, subtract 2 from the roll. Downtime\nActivity - Training (disguise kit, gaming set, musical instrument, painter’s supplies)</td></tr><tr><td>VR Training</td><td>-</td><td>30,000</td><td>Downtime Activity - Training (any starship system, vehicles)</td></tr><tr><td>Weapon Range</td><td>-</td><td>75,000</td><td>Downtime Activity - Training in additional weapon proficiencies</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!yLTkptjxWw77AJig.9Czwi9LjC12mlZ68"
+    },
+    {
+      "_id": "kkFKsFuqTzeyCWmC",
+      "name": "Drive",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table><thead><tr><th>Upgrade</th><th>Prerequisite</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>Auxillary Power Cells I</td><td>-</td><td>500,000</td><td>+1 range and +1 bonus to Restore rolls</td></tr><tr><td>Auxillary Power Cells II</td><td>Auxillary Power Cells I</td><td>500,000</td><td>+2 range and +2 bonus to Restore rolls</td></tr><tr><td>Auxillary Power Cells III</td><td>Auxillary Power Cells II</td><td>500,000</td><td>+3 range and +3 bonus to Restore rolls</td></tr><tr><td>Auxillary Power Cells IV</td><td>Auxillary Power Cells III</td><td>500,000</td><td>+4 range and +4 bonus to Restore rolls</td></tr><tr><td>Auxillary Power Cells V</td><td>Auxillary Power Cells IV</td><td>500,000</td><td>+5 range and +5 bonus to Restore rolls</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!yLTkptjxWw77AJig.kkFKsFuqTzeyCWmC"
+    },
+    {
+      "_id": "dsLEGju27Y4mRjKl",
+      "name": "-",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table><thead><tr><th>Upgrade</th><th>Prerequisite</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>Experimental AI</td><td>-</td><td>1,000,000</td><td>Starts as a level 1 NPC with a proficiency bonus of +2. When you take the Defer action in starship\ncombat, add the AI's proficiency bonus to the roll. After a starship encounter, divvy up experience\namong all players and the AI. The AI's level and proficeincy bonus increases at the same rate of a\nplayer character.</td></tr><tr><td>GARDIAN</td><td>-</td><td>3,000,000</td><td>Once per round, the GARDIAN system targets up to 4 transports within range (~1 km), dealing 250\n(1d4[x100]) radiant damage to each target. This can also be used as a reaction to a torpedo or\nmissile attack, immediately nullifying the attack.</td></tr><tr><td>Heavy Ship Armor I</td><td>-</td><td>300,000</td><td>+1 AC</td></tr><tr><td>Heavy Ship Armor II</td><td>Heavy Ship Armor I</td><td>350,000</td><td>+2 AC</td></tr><tr><td>Heavy Ship Armor III</td><td>Heavy Ship Armor II</td><td>425,000</td><td>+3 AC</td></tr><tr><td>Heavy Ship Armor IV</td><td>Heavy Ship Armor III</td><td>525,000</td><td>+4 AC</td></tr><tr><td>Heavy Ship Armor V</td><td>Heavy Ship Armor IV</td><td>650,000</td><td>+5 AC</td></tr><tr><td>Multicore Shielding</td><td>-</td><td>175,000</td><td>+50 shields for each Milticore Shielding installed. Maximum 10.</td></tr><tr><td>Thanix Cannon</td><td>-</td><td>2,000,000</td><td>Recharge (4-6). 2600 (4d12[x100]) lightning damage</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!yLTkptjxWw77AJig.dsLEGju27Y4mRjKl"
+    },
+    {
+      "_id": "razIUl65KmzRpYh9",
+      "name": "EWS",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table><thead><tr><th>Upgrade</th><th>Prerequisite</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>GEB Mobius Algorithm</td><td>-</td><td>75,000</td><td>+1 to Harden and Sabotage rolls.</td></tr><tr><td>Quantum Computing Processor</td><td>GEB Mobius Algorithm</td><td>300,000</td><td>For each Quantum Computing Processor installed, gain an additional +1 to Harden and Sabotage rolls.\nYou can have up to 4 QCPs installed</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!yLTkptjxWw77AJig.razIUl65KmzRpYh9"
+    },
+    {
+      "_id": "spH71hxvcnz9HJGI",
+      "name": "Helm",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table><thead><tr><th>Upgrade</th><th>Prerequisite</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>Multi-directional Thrusters I</td><td>-</td><td>200,000</td><td>+1 Speed and +1 bonus to Maneuver and Hard Maneuver Rolls</td></tr><tr><td>Multi-directional Thrusters II</td><td>Multi-directional Thrusters I</td><td>40,000</td><td>+2 Speed and +2 bonus to Maneuver and Hard Maneuver Rolls</td></tr><tr><td>Multi-directional Thrusters III</td><td>Multi-directional Thrusters II</td><td>80,000</td><td>+3 Speed and +3 bonus to Maneuver and Hard Maneuver Rolls</td></tr><tr><td>Multi-directional Thrusters IV</td><td>Multi-directional Thrusters III</td><td>120,000</td><td>+4 Speed and +4 bonus to Maneuver and Hard Maneuver Rolls</td></tr><tr><td>Multi-directional Thrusters V</td><td>Multi-directional Thrusters IV</td><td>200,000</td><td>+5 Speed and +5 bonus to Maneuver and Hard Maneuver Rolls</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!yLTkptjxWw77AJig.spH71hxvcnz9HJGI"
+    }
+  ]
+}

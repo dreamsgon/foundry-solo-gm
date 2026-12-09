@@ -1,0 +1,30 @@
+name: Release Mass Effect 5e
+# Publishes the Mass Effect 5e module when me5e/module.json's version changes on main (or when run by hand).
+# Its releases are tagged me5e-dnd5e-v<version> and are never marked "latest", so the PF2e module's
+# manifest URL (releases/latest/download/module.json) keeps pointing at the PF2e release. The ME5e
+# manifest URL is me5e/module.json on main, served from raw.githubusercontent.com.
+on:
+  push:
+    branches: [main]
+    paths: [me5e/module.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the release if this version has none yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version me5e/module.json)
+          tag="me5e-dnd5e-v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then echo "$tag already released"; exit 0; fi
+          (cd me5e && zip -r ../me5e-dnd5e.zip module.json README.md scripts styles templates lang fonts icons packs \
+            -x 'packs/_source/*' -x 'packs/*/LOCK')
+          cp me5e/module.json me5e-dnd5e.json
+          gh release create "$tag" me5e-dnd5e.zip me5e-dnd5e.json --target "$GITHUB_SHA" --latest=false \
+            --title "Mass Effect 5e for dnd5e v$version" \
+            --notes "Mass Effect 5e module for dnd5e. Install in Foundry with the manifest URL https://raw.githubusercontent.com/${{ github.repository }}/main/me5e/module.json"

@@ -1,0 +1,55 @@
+{
+  "_id": "cHeCB2QnkimcbUN6",
+  "name": "Prothean Artifact",
+  "type": "loot",
+  "img": "systems/dnd5e/icons/svg/items/loot.svg",
+  "folder": "QPOjK2DoE3Qq4Z9E",
+  "system": {
+    "description": {
+      "value": "<p>A small relic recovered from a ruin. Hanar collectors may consider owning one a religious duty.</p>",
+      "chat": ""
+    },
+    "identifier": "prothean-artifact",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "kg"
+    },
+    "price": {
+      "value": 2500,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "treasure",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cHeCB2QnkimcbUN6"
+}

@@ -1,0 +1,187 @@
+{
+  "_id": "alDyuUHGJOH1zbZi",
+  "name": "Dark Sphere",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/bio.svg",
+  "folder": "C5I25pYtHeuTERlC",
+  "system": {
+    "description": {
+      "value": "<p>Launch a slow-moving, 10-foot wide sphere of dark energy in a straight line. It moves 10 ft. at the end of each of your turns.\nA creature caught in the sphere's path becomes primed (necrotic) until the end of its next turn and\nmust make a Constitution saving throw. On a failed save, a creature takes necrotic damage equal to 6d8, or half as much on a successful one.</p>\n<p>At the start of your turn, if the sphere has traveled 60 ft., it detonates and the power ends. Each creature within\na 15-foot radius must make a Constitution saving throw. On a failed save a creature takes necrotic damage equal to\n6d8 or half as much damage on a successful one. This damage detonates any primed targets.</p>\n<p>You can use an action to detonate the sphere before it travels 60 ft.. If you lose concentration while casting the power,\nit does not detonate.</p>\n<p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the damage increases by 2d8\nfor each slot level above 3rd.</p><p><strong>Primes (necrotic) · Detonates primed targets</strong></p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Control.</strong> Before the sphere moves, you may change its direction and speed. Its speed becomes 10 ft., 15 ft., or 20 ft..</li><li><strong>Amplify.</strong> Add 1d8 to the detonation damage for each 10 ft. the sphere travels.</li></ul><p><em>Classes: Adept</em></p>",
+      "chat": ""
+    },
+    "identifier": "dark-sphere",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "count": "",
+        "contiguous": false,
+        "type": "sphere",
+        "size": "10",
+        "width": "",
+        "height": "",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "value": "",
+      "units": "self",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 3,
+    "school": "bio",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [
+      "concentration"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "minute",
+          "concentration": true,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "save",
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 6,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 2,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "biotic",
+      "classes": [
+        "adept"
+      ],
+      "primes": "necrotic",
+      "detonates": true,
+      "tags": [
+        "damage"
+      ],
+      "author": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!alDyuUHGJOH1zbZi"
+}

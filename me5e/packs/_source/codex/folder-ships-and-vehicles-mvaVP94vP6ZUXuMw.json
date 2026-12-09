@@ -1,0 +1,202 @@
+{
+  "_id": "mvaVP94vP6ZUXuMw",
+  "name": "Ships and Vehicles",
+  "folder": null,
+  "sort": 300,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!mvaVP94vP6ZUXuMw",
+  "pages": [
+    {
+      "_id": "zTIxvbZXoDa7kHck",
+      "name": "Ship Classes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Fleets are built from dreadnoughts (huge main guns, capped by treaty), cruisers, frigates and fighters. Frigates are fast scouts and raiders; dreadnoughts decide battles. Carriers launch fighters to strike at close range, where big guns cannot track.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!mvaVP94vP6ZUXuMw.zTIxvbZXoDa7kHck"
+    },
+    {
+      "_id": "WeommMvg7cI4hYOO",
+      "name": "Stealth Frigates",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A joint human and turian design combined a heat-storing stealth system with an advanced drive core. For a short time the ship is invisible to sensors, as long as it keeps its heat inside. A perfect ship for missions that never happened.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!mvaVP94vP6ZUXuMw.WeommMvg7cI4hYOO"
+    },
+    {
+      "_id": "gXxnU39t1RMJeRlB",
+      "name": "Liveships",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Migrant Fleet's three great farming ships grow the food that keeps the quarians alive. Losing one would mean famine.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!mvaVP94vP6ZUXuMw.gXxnU39t1RMJeRlB"
+    },
+    {
+      "_id": "6U43SwL1Qv30tWH9",
+      "name": "Shuttles and Ground Vehicles",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Kodiak-style shuttles carry squads to the surface. Infantry fighting vehicles, wheeled scouts and hover tanks handle rough terrain. See the Vehicles &amp; Starships journal in the Rules compendium for stat blocks.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!mvaVP94vP6ZUXuMw.6U43SwL1Qv30tWH9"
+    },
+    {
+      "_id": "QBuGMAqjs84sln1o",
+      "name": "Arks and the Nexus",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Andromeda Initiative built one ark per species and a central station, the Nexus, to serve as their capital in a new galaxy.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!mvaVP94vP6ZUXuMw.QBuGMAqjs84sln1o"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "yPD62ipC4nDowPQh",
+  "name": "Boost Weapon",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<p>By channeling either power from your Omni-tool or from your biotic reserves, you can boost the damage of your Personal\nArmament. When you make an attack, you may spend a power slot. If you do, your shot deals an extra 1d8, plus 1d8\ndamage per power level spent. If you spent a Biotic power, you deal Necrotic Damage. If you spent a Tech Power,\nyou deal Lightning Damage. This damage can detonate primed targets.</p>",
+      "chat": ""
+    },
+    "identifier": "boost-weapon",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!yPD62ipC4nDowPQh"
+}

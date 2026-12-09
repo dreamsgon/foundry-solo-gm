@@ -1,0 +1,46 @@
+{
+  "_id": "WcLuTK4yL6Fwj91n",
+  "name": "Stroke of Luck",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "x4sYTpAyx9fD1LTN",
+  "system": {
+    "description": {
+      "value": "<p>At 20th level, you have an uncanny knack for succeeding when you need to. If your attack misses a target within\nrange, you can turn the miss into a hit. Alternatively, if you fail an ability check, you can treat the d20 roll as a 20.\nOnce you use this feature, you can't use it again until you finish a short or long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "stroke-of-luck",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Infiltrator 20",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 20
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!WcLuTK4yL6Fwj91n"
+}

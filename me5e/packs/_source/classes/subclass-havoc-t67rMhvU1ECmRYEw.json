@@ -1,0 +1,143 @@
+{
+  "_id": "t67rMhvU1ECmRYEw",
+  "name": "Havoc",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "Mm4THAuUqCM8p4Lw",
+  "system": {
+    "description": {
+      "value": "<p>GUNS!!! GRENADES!!! EXPLOSIONS!!!</p>",
+      "chat": ""
+    },
+    "identifier": "havoc",
+    "classIdentifier": "soldier",
+    "advancement": {
+      "GPIKRTlxpyxVkHsF": {
+        "_id": "GPIKRTlxpyxVkHsF",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.rxpilerHbaprKRN5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.ySFidUO0aKxVZmWK",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "PVk2XOnTNSRrZn0Q": {
+        "_id": "PVk2XOnTNSRrZn0Q",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.p66oJsyic9RXFGU3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "nlOKaIa4JjRMEFIU": {
+        "_id": "nlOKaIa4JjRMEFIU",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.cbtMbeGPiH26IVd4",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Z4hLarNGGgWsYf2D": {
+        "_id": "Z4hLarNGGgWsYf2D",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.1EpCzcqdnWsOXvV1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "8txG0tje40w503Mt": {
+        "_id": "8txG0tje40w503Mt",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.kuB4D2S86QR4hGnx",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!t67rMhvU1ECmRYEw"
+}

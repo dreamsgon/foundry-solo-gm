@@ -1,0 +1,151 @@
+{
+  "_id": "ovN4RtIPp2fBWmp0",
+  "name": "Battle Master",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "41wzlwe7QbK9LMD5",
+  "system": {
+    "description": {
+      "value": "<p>Battle masters use their barrier to execute unique maneuvers on the battlefield, controlling and harrying enemy forces.</p>",
+      "chat": ""
+    },
+    "identifier": "battle-master",
+    "classIdentifier": "vanguard",
+    "advancement": {
+      "mCFNFoxwcJ5klmSt": {
+        "_id": "mCFNFoxwcJ5klmSt",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.7DVRdlq3uV8MKGcV",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "6cG5ndmschTd6AxT": {
+        "_id": "6cG5ndmschTd6AxT",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.bl70om02hCEK1ley",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ynSWgeNoK94Llb9t": {
+        "_id": "ynSWgeNoK94Llb9t",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.zZelYd6LXwfE6Jsa",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.6YjeS99ddnxEjgSF",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "CtKb21LpzZN75hqs": {
+        "_id": "CtKb21LpzZN75hqs",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.vVLZy4KtxkjACWbQ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.IPDJEMahSwZPPR7D",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "hVY5LWpbEUOpvcsC": {
+        "_id": "hVY5LWpbEUOpvcsC",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.G6ttUMj1J1uZrJeg",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.Lrgubvxvyyh4NUhs",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ovN4RtIPp2fBWmp0"
+}

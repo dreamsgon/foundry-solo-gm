@@ -1,0 +1,159 @@
+{
+  "_id": "3ExRVSAFtebqSPZb",
+  "name": "Quarian",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The quarians are a nomadic species of humanoid aliens known for their skills with technology and synthetic intelligence.</em></p>\n<p>Forced out of their homeland by sapient constructs of their own creation, quarian are exiled nomads that now sail the\nseas in search of a new homeland.</p>\n<h3>Exotic Fashion</h3>\n<p>The enviro-suits have moved beyond function, however, and into their culture. A quarian is rarely, if ever, seen without\ntheir suit and helmet, and when they return from their Pilgrimage as adults, they are expected to modify their suit to\nfit their personal reflection of their status as a productive member of the Flotilla.</p>\n<h3>Exiles of their Own Creations</h3>\n<p>Quarians have a long and deep history with creating constructs known as &quot;Geth,&quot; meaning &quot;Servant of the People&quot;. These\nconstructs were built to serve and protect the quarians, and most quarian families had at least one servant, while the\nquarian military consisted of these autonomous beings.</p>\n<p>The quarians sought to constantly improve their creation with more advanced virtual intelligence so they could complete increasingly\ncomplex tasks. These improvements lead to the geth's sapience and they began to question their masters. The quarians\nattempted to exterminate them, but after forming so much dependence on the geth, the quarians were swiftly defeated.\nWith many exterminated, the remaining quarians fled their homeland of Rannoch.</p>\n<h3>Cybernetic Improvements</h3>\n<p>Though the quarians have abandoned their long history of construct and VI creation, they put their knowledge of engineering\nand technology into their own bodies to augment themselves. These augments are crafted by artisans who have descended\nfrom or studied under those who originally worked with or programmed the geth. The implants themselves are normally\nsmall, no larger than the size of a palm, and when properly inserted give the quarian enhanced ability compared to\nthose without. A quarian chooses an augment before they leave for the Pilgrimage, and the implantation of the device\nis part of their sending off ceremony.</p>\n<h3>Migrant Fleet</h3>\n<p>The nomads travel together in a collective of ships known as the Flotilla or the Migrant Fleet and consists of those\nwho escaped death by the geth. The Flotilla contains over fifty thousand vessels collectively that travel the galaxy\nstrip-mining and harvesting resource to keep the fleet afloat. Some ships decide to depart the fleet to pursue their\nown goals, but normally return to the fleet.</p>\n<p>When young quarians rejoin the Flotilla after their Pilgrimage, they are expected to join the crew of another vessel\nto ensure genetic diversity of an already small population.</p>\n<h3>The Pilgrimage</h3>\n<p>During quarian adolescence, they are subjected to a rite of passage known as the Pilgrimage. When young adulthood is\nreached, quarians are expected to leave the Migrant Fleet and experience life outside of their culture. To rejoin the\nFlotilla, the young quarians must bear a gift to the captain of a new vessel. This gift can be tangible, such as\nresources, or intangible such as information. Most quarian operatives are those on their pilgrimage, though there are\nthose who decide never to return to the Migrant Fleet or those who were rejected from rejoining.</p>\n<h3>Quarian Names</h3>\n<p>Quarian names are composed of three parts: the quarian's given name and family name separated by an apostrophe, and the\nname of their vessel preceeded by a title - &quot;nar&quot; to denote their birth ship and &quot;vas&quot; to denote their post-pilgrimage ship.\nFor example, nar Rayya or vas Neema.</p>\n<p><strong>Male Names</strong>: Golo, Han, Hilo, Kal, Kar, Keenah, Kenn, Lemm, Les, Prazza, Rael, Seeto, Shio, Veetor, Ysin, Zaal, Zer</p>\n<p><strong>Female Names</strong>: Ceni, Daro, Elan, Feda, Jura, Laele, Lia, Meeri, Minn, Reen, Saesa, Shala, Shuni, Tali, Yosi, Zohe,</p>\n<p><strong>Family Names</strong>: Breizah, Dannah, Gazu, Gerral, Hodda, Jaa, Koris, Leth, Mal, Mekk, Nara, Raan, Reegar, Shaal, Shiya, Vael, Xen, Zorah</p>\n<p><strong>Vessel Names</strong>: Honorata, Idenna, Moreh, Neema, Novarra, Qwib Qwib, Rayya, Tesleya, Tonbay, Ulnay, Usela</p>\n<p><me-source-reference pages=\"8-9\" source=\"races\" :additional=\"[{source: 'wiki', pages: 'Quarian'}]\"></me-source-reference></p>\n<p><strong>Age.</strong> Quarians have lifespans similar to humans.</p>\n<p><strong>Alignment.</strong> The proximity and longstanding traditions of the Migrant Fleet make Quarians very lawful as a species, occasionally drifting toward neutral. Morality can vary but tends towards neutral or good, as evil quarians are typically exiled from the Flotilla.</p>\n<p><strong>Size.</strong> Quarians have builds similar to humans. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Hermetic Suit.</strong> You have a weak immune system and dress, by necessity, in a highly sophisticated, skin-tight\nenviro-suit to protect you from disease or infection.</p>\n<p>While you are within your suit, you are immune to disease and you have resistance to poison and necrotic damage.</p>\n<p>However, you are always at risk. If you are the victim of a critical hit that deals piercing or slashing damage,\nyour suit becomes breached. For each hour in which you have a breach in your suit, you suffer one level of\nexhaustion. For each hour you spend outside of your suit if not in a compatible environment,\nsuffer 3 levels of exhaustion.</p>\n<p>As an action, you may spend 1 omni-gel to seal your suit. You have 3 omni-gel as part of your starting equipment.</p><h3>Cybernetic Augmentation</h3><p>Along with their suits, quarians also have extensive cybernetic augmentations integrated into their bodies. When receiving\nyour augmentations, you can choose from the following specializations.</p>",
+      "chat": ""
+    },
+    "identifier": "quarian",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "cxKAJxjRa45GQjb0": {
+        "_id": "cxKAJxjRa45GQjb0",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 1,
+            "int": 1,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "WUeDRIvXLz9I69en": {
+        "_id": "WUeDRIvXLz9I69en",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Quarians have builds similar to humans. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "lVSjVnljY6ABIgRr": {
+        "_id": "lVSjVnljY6ABIgRr",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.057VMT8hAnVGjMV8",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "mT1cLc7gllyQTZbK": {
+        "_id": "mT1cLc7gllyQTZbK",
+        "type": "ItemChoice",
+        "name": "Cybernetic Augmentation",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.qV95VO6hsmlpNBa1"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.OBhByQCr5bOEY3gu"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.uxsbILxr68eF5FRy"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.EYRD7vl0Z9yvPD8z"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Quarian",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!3ExRVSAFtebqSPZb"
+}

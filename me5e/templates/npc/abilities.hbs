@@ -1,0 +1,43 @@
+{{!-- ME5e NPC ability cards: the character sheet's row of six, with the saving throw under each score. --}}
+<section class="ability-scores me5e-npc-abilities optional-ability-0">
+    <div class="rows">
+        <div class="top">
+            {{#each abilities}}
+            <div class="ability-score {{#if source.proficient}}me5e-save-prof{{/if}}" data-ability="{{ key }}">
+                <a class="label {{ @root.rollableClass }} ability-check" data-action="roll" data-type="ability"
+                   data-tooltip="{{ localize 'DND5E.AbilityPromptTitle' ability=label }}">{{ abbr }}</a>
+                <div class="mod">
+                    {{#if @root.editable}}
+                    <button type="button" class="config-button unbutton" data-action="showConfiguration"
+                            data-config="ability" data-tooltip="{{ localize 'DND5E.AbilityConfigure' ability=label }}"
+                            aria-label="{{ localize 'DND5E.AbilityConfigure' ability=label }}">
+                        <i class="fas fa-cog" inert></i>
+                    </button>
+                    {{else}}
+                    {{ dnd5e-formatModifier mod }}
+                    {{/if}}
+                </div>
+                <div class="score">
+                    {{#if @root.editable}}
+                    <input type="text" name="system.abilities.{{ key }}.value" value="{{ source.value }}"
+                           placeholder="10" data-dtype="Number" class="uninput">
+                    <proficiency-cycle type="ability" name="{{ concat 'system.abilities.' key '.proficient' }}"
+                                       data-tooltip="{{ hover }}" aria-label="{{ localize hover }}"
+                                       value="{{ source.proficient }}"></proficiency-cycle>
+                    {{else}}
+                    <span>{{ value }}</span>
+                    <span class="separator">&middot;</span>
+                    <a class="saving-throw {{ @root.rollableClass }} me5e-save {{#if source.proficient}}proficient{{/if}}"
+                       data-action="roll" data-type="ability"
+                       data-tooltip="{{ localize 'DND5E.SavingThrowRoll' ability=label }}"
+                       aria-label="{{ localize 'DND5E.SavingThrowRoll' ability=label }}">
+                        {{ localize "ME5E.Sheet.SaveShort" value=(me5e-signed save.value) }}
+                    </a>
+                    {{/if}}
+                </div>
+                {{#if source.proficient}}<span class="me5e-prof-dot" data-tooltip="DND5E.Proficient"></span>{{/if}}
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>

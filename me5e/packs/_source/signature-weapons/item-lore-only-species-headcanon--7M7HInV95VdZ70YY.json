@@ -1,0 +1,20 @@
+{
+  "_id": "7M7HInV95VdZ70YY",
+  "name": "Lore-Only Species (Headcanon)",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "description": "<p>Weapons imagined for canon species and relics that are not playable. All headcanon.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!7M7HInV95VdZ70YY"
+}

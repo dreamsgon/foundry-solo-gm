@@ -1,0 +1,162 @@
+{
+  "_id": "IRLXR9MG1T8Sfkh2",
+  "name": "Armiger",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "Mm4THAuUqCM8p4Lw",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Trained by the Armiger Legion, your combat style revolves around staying in the air and raining down death to your enemies.</p>\n<p><strong>Restricted to Turians</strong>: This subclass is canonically only available to Turian characters. Consult with your GM about waiving this restriction.</p>",
+      "chat": ""
+    },
+    "identifier": "armiger",
+    "classIdentifier": "soldier",
+    "advancement": {
+      "qWmXB7p92GanJRpC": {
+        "_id": "qWmXB7p92GanJRpC",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.siHecuBpaiCLV3JT",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Jc6pHfW9PQowsrSn",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "qnJPxnXpxgoW7Q4Z": {
+        "_id": "qnJPxnXpxgoW7Q4Z",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.5vVaJb8O6LffhVDS",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "NqnWnLGdOq91txqn": {
+        "_id": "NqnWnLGdOq91txqn",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.s14hZjlP7rRrPev7",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "tjXbFuDHZDfKNWKb": {
+        "_id": "tjXbFuDHZDfKNWKb",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.zICgdrcdBKo5Wi4f",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "HvCjDFlTzkmHWoFL": {
+        "_id": "HvCjDFlTzkmHWoFL",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.JxBNdtMzbCnR1LCt",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Tw64DKOvNSjRhCj0": {
+        "_id": "Tw64DKOvNSjRhCj0",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "Armiger Rush: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.UZ6QbrRqry4lrIC3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!IRLXR9MG1T8Sfkh2"
+}

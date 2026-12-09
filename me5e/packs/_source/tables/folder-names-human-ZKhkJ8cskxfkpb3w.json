@@ -1,0 +1,486 @@
+{
+  "_id": "ZKhkJ8cskxfkpb3w",
+  "name": "Names: Human",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "ObUvm0HnrLSuNHVB",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!ZKhkJ8cskxfkpb3w",
+  "results": [
+    {
+      "_id": "gBfTbMQGkj6m41l5",
+      "type": "text",
+      "name": "Amara Okafor",
+      "description": "Amara Okafor",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.gBfTbMQGkj6m41l5"
+    },
+    {
+      "_id": "6RmGJu4nvkS80rsD",
+      "type": "text",
+      "name": "Ben Hollister",
+      "description": "Ben Hollister",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.6RmGJu4nvkS80rsD"
+    },
+    {
+      "_id": "toTWqCl7weWdvWhE",
+      "type": "text",
+      "name": "Chen Wei",
+      "description": "Chen Wei",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.toTWqCl7weWdvWhE"
+    },
+    {
+      "_id": "DRhZw3eaQXMg7m6a",
+      "type": "text",
+      "name": "Dana Ruiz",
+      "description": "Dana Ruiz",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.DRhZw3eaQXMg7m6a"
+    },
+    {
+      "_id": "aHLTcVQIwM8p17c9",
+      "type": "text",
+      "name": "Elias Brandt",
+      "description": "Elias Brandt",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.aHLTcVQIwM8p17c9"
+    },
+    {
+      "_id": "SgtUjS6Zb39OPlpc",
+      "type": "text",
+      "name": "Farah Nadeem",
+      "description": "Farah Nadeem",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.SgtUjS6Zb39OPlpc"
+    },
+    {
+      "_id": "5GRc7gYA5ysKraLk",
+      "type": "text",
+      "name": "Gabriel Costa",
+      "description": "Gabriel Costa",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.5GRc7gYA5ysKraLk"
+    },
+    {
+      "_id": "gp5gfwy6gIOvPDWK",
+      "type": "text",
+      "name": "Hana Sato",
+      "description": "Hana Sato",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.gp5gfwy6gIOvPDWK"
+    },
+    {
+      "_id": "LmPYka6ki0rui4N9",
+      "type": "text",
+      "name": "Ivan Petrov",
+      "description": "Ivan Petrov",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.LmPYka6ki0rui4N9"
+    },
+    {
+      "_id": "sIrH0hQP9piWyIYO",
+      "type": "text",
+      "name": "Jada Brooks",
+      "description": "Jada Brooks",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.sIrH0hQP9piWyIYO"
+    },
+    {
+      "_id": "UnWnUM5xukVLnKrH",
+      "type": "text",
+      "name": "Kofi Mensah",
+      "description": "Kofi Mensah",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.UnWnUM5xukVLnKrH"
+    },
+    {
+      "_id": "5IOdqkhkMd0QaMEp",
+      "type": "text",
+      "name": "Lena Fischer",
+      "description": "Lena Fischer",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.5IOdqkhkMd0QaMEp"
+    },
+    {
+      "_id": "qAN2W9d6v09UCDmz",
+      "type": "text",
+      "name": "Mateo Silva",
+      "description": "Mateo Silva",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.qAN2W9d6v09UCDmz"
+    },
+    {
+      "_id": "DORDbKA1WGp986Bs",
+      "type": "text",
+      "name": "Nia Thompson",
+      "description": "Nia Thompson",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.DORDbKA1WGp986Bs"
+    },
+    {
+      "_id": "Eek0K0qAKIXCSRUj",
+      "type": "text",
+      "name": "Omar Haddad",
+      "description": "Omar Haddad",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.Eek0K0qAKIXCSRUj"
+    },
+    {
+      "_id": "y9hganCr1KtC6Z2O",
+      "type": "text",
+      "name": "Priya Raman",
+      "description": "Priya Raman",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.y9hganCr1KtC6Z2O"
+    },
+    {
+      "_id": "0aRDIf97KyOxDiU2",
+      "type": "text",
+      "name": "Rafael Ortiz",
+      "description": "Rafael Ortiz",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.0aRDIf97KyOxDiU2"
+    },
+    {
+      "_id": "8VHn69y2jjGsrNau",
+      "type": "text",
+      "name": "Sofia Lindqvist",
+      "description": "Sofia Lindqvist",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.8VHn69y2jjGsrNau"
+    },
+    {
+      "_id": "IFvnFPhYwKptNMuy",
+      "type": "text",
+      "name": "Tomas Novak",
+      "description": "Tomas Novak",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.IFvnFPhYwKptNMuy"
+    },
+    {
+      "_id": "oAmIfyFJPhLMVqhn",
+      "type": "text",
+      "name": "Yara Haddad",
+      "description": "Yara Haddad",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!ZKhkJ8cskxfkpb3w.oAmIfyFJPhLMVqhn"
+    }
+  ]
+}

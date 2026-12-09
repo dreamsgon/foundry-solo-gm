@@ -1,0 +1,302 @@
+{
+  "_id": "kClH42OIm5CuLMIB",
+  "name": "Prothean Finds",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Ok02Hp1Yiq8sxrmN",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!kClH42OIm5CuLMIB",
+  "results": [
+    {
+      "_id": "xH42qCSEqrac02U8",
+      "type": "text",
+      "name": "A beacon, still active",
+      "description": "A beacon, still active",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.xH42qCSEqrac02U8"
+    },
+    {
+      "_id": "VAa2uJo5AlTbLCre",
+      "type": "text",
+      "name": "A data disk in an unknown format",
+      "description": "A data disk in an unknown format",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.VAa2uJo5AlTbLCre"
+    },
+    {
+      "_id": "BV1PszI2QZ5KfCqZ",
+      "type": "text",
+      "name": "A stasis pod, sealed",
+      "description": "A stasis pod, sealed",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.BV1PszI2QZ5KfCqZ"
+    },
+    {
+      "_id": "1N9lgeazY44YRFSX",
+      "type": "text",
+      "name": "A mural of a war against machines",
+      "description": "A mural of a war against machines",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.1N9lgeazY44YRFSX"
+    },
+    {
+      "_id": "e9eYne0bBv20slHV",
+      "type": "text",
+      "name": "A Cipher fragment",
+      "description": "A Cipher fragment",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.e9eYne0bBv20slHV"
+    },
+    {
+      "_id": "d6FRE2eaUpHOa02G",
+      "type": "text",
+      "name": "A weapon cache, mostly dust",
+      "description": "A weapon cache, mostly dust",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.d6FRE2eaUpHOa02G"
+    },
+    {
+      "_id": "sLTu5k22QXrb8FZc",
+      "type": "text",
+      "name": "A memory shard",
+      "description": "A memory shard",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.sLTu5k22QXrb8FZc"
+    },
+    {
+      "_id": "5pylRa6PD1WtAZQx",
+      "type": "text",
+      "name": "An archive terminal with a failing power cell",
+      "description": "An archive terminal with a failing power cell",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.5pylRa6PD1WtAZQx"
+    },
+    {
+      "_id": "1kRdGgYcc4qsdwVB",
+      "type": "text",
+      "name": "A Prothean VI that thinks it is still 50,000 years ago",
+      "description": "A Prothean VI that thinks it is still 50,000 years ago",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.1kRdGgYcc4qsdwVB"
+    },
+    {
+      "_id": "NUNM2Ai7Uj6KznNv",
+      "type": "text",
+      "name": "A tomb, and something in it is not dead",
+      "description": "A tomb, and something in it is not dead",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.NUNM2Ai7Uj6KznNv"
+    },
+    {
+      "_id": "wjAKdtkyX0LN4FiE",
+      "type": "text",
+      "name": "A star chart pointing to a dead relay",
+      "description": "A star chart pointing to a dead relay",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.wjAKdtkyX0LN4FiE"
+    },
+    {
+      "_id": "es60ylydmTFWHwh8",
+      "type": "text",
+      "name": "Nothing but an echo, and a voice",
+      "description": "Nothing but an echo, and a voice",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!kClH42OIm5CuLMIB.es60ylydmTFWHwh8"
+    }
+  ]
+}

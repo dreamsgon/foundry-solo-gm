@@ -1,0 +1,430 @@
+{
+  "_id": "QhDHy7B82YbEGyW4",
+  "name": "Amalgamate Pollen Skiff",
+  "type": "vehicle",
+  "img": "systems/dnd5e/icons/svg/actors/vehicle.svg",
+  "folder": "IOwAmMQt8IbBEh56",
+  "system": {
+    "attributes": {
+      "ac": {
+        "flat": 19,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 300,
+        "max": 300,
+        "temp": 0,
+        "tempmax": 0,
+        "dt": null
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true
+      },
+      "capacity": {
+        "cargo": {
+          "value": 3,
+          "units": "tn"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": null,
+        "denomination": "cr"
+      },
+      "movement": {
+        "speeds": {
+          "fly": 110
+        },
+        "units": "ft",
+        "hover": true
+      },
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {
+          "air": "66"
+        },
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "max": 1,
+      "value": []
+    },
+    "passengers": {
+      "max": 7,
+      "value": []
+    },
+    "details": {
+      "type": "space",
+      "biography": {
+        "value": "<p><em>Headcanon/homebrew: an Amalgamate (Zxlth'rk) living shuttle, not an official ME5e vessel.</em></p><p>A small grown craft shaped like a seed pod, used to ferry delegates and work crews between a seedship and the ground. Its pilot rests a hand on a sensory pad in the cockpit wall and flies it by feel. The skiff carries no real guns; its spore pods are meant to calm or disperse a crowd, not to kill.</p><p><strong>Living Hull.</strong> At the end of each hour of rest, the skiff regains 10 hit points while its crew tends it, up to its maximum.</p><h3>Statistics</h3><ul><li><strong>Armor Class:</strong> 19</li><li><strong>Hit Points:</strong> 300</li><li><strong>Shield Points:</strong> 60</li><li><strong>Speed:</strong> 11</li><li><strong>Range:</strong> 1,500 km</li><li><strong>Crew:</strong> 1 minimum, 8 maximum</li><li><strong>Cargo:</strong> 3</li><li><strong>Challenge:</strong> 6</li><li><strong>Cost:</strong> Not for sale</li></ul><p><strong>Shields.</strong> This vehicle has 60 shield points. Shields absorb damage before hit points and are tracked in the ME5e shield bar.</p><h3>Systems</h3><ul><li>Helm / SSC (1 crew)</li></ul><h3>Weapons</h3><ul><li><strong>Spore Dispersal Pods (6 charges)</strong>: Each creature in a 20-foot-radius sphere makes a DC 15 Constitution saving throw or is poisoned for 1 minute. A creature can repeat the save at the end of each of its turns.</li></ul>",
+        "public": ""
+      }
+    },
+    "traits": {
+      "size": "huge",
+      "dimensions": ""
+    },
+    "source": {
+      "custom": "Homebrew (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "JhiJ39ZRUphTxjbq",
+      "name": "Helm / SSC Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-0",
+        "description": {
+          "value": "<p>Handles the ship's Helm, SSC systems. Staffed by 1 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 1,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Helm",
+              "SSC"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QhDHy7B82YbEGyW4.JhiJ39ZRUphTxjbq"
+    },
+    {
+      "_id": "AtXFWpq63r4X4zwx",
+      "name": "Spore Dispersal Pods",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "spore-dispersal-pods",
+        "description": {
+          "value": "<p>Each creature in a 20-foot-radius sphere makes a DC 15 Constitution saving throw or is poisoned for 1 minute. A creature can repeat the save at the end of each of its turns.</p><p>Carries 6 charges.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "6",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 600,
+          "long": 2400,
+          "reach": null,
+          "units": "ft"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "DmfphksbH8H0SH7d": {
+            "_id": "DmfphksbH8H0SH7d",
+            "type": "save",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "Each creature in a 20-foot-radius sphere makes a DC 15 Constitution saving throw or is poisoned for 1 minute. A creature can repeat the save at the end of each of its turns."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "override": true,
+              "affects": {
+                "choice": false,
+                "type": "creature"
+              },
+              "template": {
+                "type": "sphere",
+                "size": "20",
+                "units": "ft",
+                "contiguous": false,
+                "count": ""
+              }
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "save": {
+              "ability": [
+                "con"
+              ],
+              "dc": {
+                "calculation": "",
+                "formula": "15"
+              }
+            },
+            "damage": {
+              "onSave": "none",
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QhDHy7B82YbEGyW4.AtXFWpq63r4X4zwx"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 60,
+        "regen": 0,
+        "value": 60
+      },
+      "vehicle": {
+        "class": "huge",
+        "kind": "transport",
+        "speed": 11,
+        "range": {
+          "distance": 1500,
+          "units": "km"
+        },
+        "challenge": "6",
+        "crewMaxText": "8",
+        "cargoText": "3"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Amalgamate Pollen Skiff",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 3,
+    "height": 3,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.shields"
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/vehicle.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!QhDHy7B82YbEGyW4"
+}

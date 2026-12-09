@@ -1,0 +1,94 @@
+{
+  "_id": "2R9dE9pdmDNCp7Oa",
+  "name": "Fusion Explosive III",
+  "type": "equipment",
+  "img": "icons/svg/hazard.svg",
+  "folder": "KlzoRa1rOoH7ONfD",
+  "system": {
+    "source": {
+      "custom": "ME1 Arsenal (homebrew)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Grenade upgrade · Tier III · equip it: it upgrades all your grenades</em></p><p>+1d4 poison damage.</p><p>Only one grenade upgrade works at a time.</p><p><em>ME1 Arsenal (homebrew).</em> The Mass Effect 1 armory converted to ME5e: every model comes in tiers I to X. As a guide, tiers I-II suit levels 1-4, III-IV levels 5-8, V-VII levels 9-14, VIII-IX levels 15-18 and X levels 19-20. Stats are derived from each model's ME1 damage, heat and accuracy.</p>",
+      "chat": ""
+    },
+    "identifier": "fusion-explosive-iii",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 2400,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eDevice",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "grenadeMod": {
+        "dice": [
+          {
+            "number": 1,
+            "denomination": 4,
+            "type": "poison"
+          }
+        ]
+      },
+      "tier": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!2R9dE9pdmDNCp7Oa"
+}

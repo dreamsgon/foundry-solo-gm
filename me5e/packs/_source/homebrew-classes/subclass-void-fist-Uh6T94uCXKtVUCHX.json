@@ -1,0 +1,139 @@
+{
+  "_id": "Uh6T94uCXKtVUCHX",
+  "name": "Void Fist",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "41wzlwe7QbK9LMD5",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Biotics have been a part of you since the beggining of your life. You have accepted that fact. However, now you've also trained with them enough that they are more powerfull than any other weapon. You have reached a point where you've accepted your gift, and it takes you to new heights, both spiritual and physical.</p>",
+      "chat": ""
+    },
+    "identifier": "void-fist",
+    "classIdentifier": "vanguard",
+    "advancement": {
+      "Tc8tQm3CwiX6NGAD": {
+        "_id": "Tc8tQm3CwiX6NGAD",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Vk1M8IY3nMTr6qY5",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "bxKKwHkfXTi1eyiA": {
+        "_id": "bxKKwHkfXTi1eyiA",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Y8DbdvQE4gKdsZeA",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "mI4clcVHWjLbRbCm": {
+        "_id": "mI4clcVHWjLbRbCm",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.8MwqvfFBfXHD4ohx",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "4T9NDuQvKJGnWanM": {
+        "_id": "4T9NDuQvKJGnWanM",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.JAwFTMEshVXGGihC",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "MwR2U5Svh9kdh807": {
+        "_id": "MwR2U5Svh9kdh807",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.8D3dvav7lOhW43VB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Uh6T94uCXKtVUCHX"
+}

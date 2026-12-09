@@ -1,0 +1,143 @@
+{
+  "_id": "Mpsmh3DBnHcqXAtG",
+  "name": "Nanobreaker",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "Mm4THAuUqCM8p4Lw",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Your body has been imrpoved by the use of nanotechnology. You can do things with your naked body people in power armor\ncarrying heavy weapons would only dream off. And when they ask what that power is, all you need to is say... &quot;Nanomachines, son.&quot;</p>\n<p><strong>Restricted to Organics</strong>: This subclass is thematically only available to organic species. Consult with your GM about waiving this restriction.</p>",
+      "chat": ""
+    },
+    "identifier": "nanobreaker",
+    "classIdentifier": "soldier",
+    "advancement": {
+      "auQN2d5NAbIXzNVl": {
+        "_id": "auQN2d5NAbIXzNVl",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Lj8EQ24xK47mV3He",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.dp2Q4K0E3dnj6W3L",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "a7KHgRl8MMnMXvi5": {
+        "_id": "a7KHgRl8MMnMXvi5",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.GuGU3rTcnW9hSXuO",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ZiRD5WeD0lVf9a6J": {
+        "_id": "ZiRD5WeD0lVf9a6J",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.dIxSuagcYqzHvaf8",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "I9oXaRIPBqh1nRF1": {
+        "_id": "I9oXaRIPBqh1nRF1",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.h1S1wwfowhHHGQoy",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "FUhOsebfGCsBwUwe": {
+        "_id": "FUhOsebfGCsBwUwe",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Kf34xjEPU4rsDIcs",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Mpsmh3DBnHcqXAtG"
+}

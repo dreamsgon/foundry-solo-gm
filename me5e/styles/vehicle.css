@@ -1,0 +1,553 @@
+/* ==========================================================================
+   Vehicle sheet (dnd5e VehicleActorSheet, themed by render hook).
+   Same family as the character / NPC sheets: round portrait with a glowing
+   ring, uppercase glowing name, chamfered framed trait lines, text tabs on
+   top of the content column.
+   The vehicle has no header, so the grid is: sidebar | (stations) | content,
+   with the tab row above the tab body in the content column.
+   ========================================================================== */
+
+.dnd5e2.me5e-sheet.vehicle {
+  --dnd5e-sheet-sidebar-width: 214px;
+  --me5e-chrome: 34px;
+}
+.dnd5e2.me5e-sheet.vehicle:not(.minimized, .minimizing, .maximizing) { min-inline-size: 720px; }
+.dnd5e2.me5e-sheet.vehicle.has-stations:not(.minimized, .minimizing, .maximizing) { min-inline-size: 1000px; }
+
+/* ---------- Grid: tabs row on top of the content column ---------- */
+.dnd5e2.me5e-sheet.vehicle .window-content {
+  display: grid;
+  grid-template-columns: calc(var(--sidebar-size) + var(--sidebar-margin)) minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  column-gap: 0;
+  padding-block: var(--me5e-chrome) var(--dnd5e-sheet-gutter);
+  padding-inline-end: var(--dnd5e-sheet-gutter);
+  container: me5e-sheet / inline-size;
+}
+.dnd5e2.me5e-sheet.vehicle.has-stations .window-content {
+  grid-template-columns: calc(var(--sidebar-size) + var(--sidebar-margin)) var(--stations-size) minmax(0, 1fr);
+}
+.dnd5e2.me5e-sheet.vehicle.sidebar-collapsed .window-content { grid-template-columns: var(--sidebar-margin) minmax(0, 1fr); }
+.dnd5e2.me5e-sheet.vehicle.sidebar-collapsed.has-stations .window-content {
+  grid-template-columns: var(--sidebar-margin) var(--stations-size) minmax(0, 1fr);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar { grid-column: 1; grid-row: 1 / -1; min-block-size: 0; }
+.dnd5e2.me5e-sheet.vehicle .sheet-stations { grid-column: 2; grid-row: 1 / -1; min-block-size: 0; }
+.dnd5e2.me5e-sheet.vehicle nav.tabs.tabs-right { grid-column: 2; grid-row: 1; }
+.dnd5e2.me5e-sheet.vehicle .tab-body { grid-column: 2; grid-row: 2; min-block-size: 0; }
+.dnd5e2.me5e-sheet.vehicle.has-stations nav.tabs.tabs-right,
+.dnd5e2.me5e-sheet.vehicle.has-stations .tab-body { grid-column: 3; }
+.dnd5e2.me5e-sheet.vehicle .sidebar-collapser { color: var(--me5e-primary-bright); }
+
+/* ---------- Tabs: text tabs, as on the character sheet ---------- */
+.dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs.tabs-right {
+  position: relative;
+  inset: auto;
+  inline-size: auto;
+  block-size: 34px;
+  margin-block-end: 6px;
+  z-index: 2;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 0;
+  padding: 0;
+  background: none;
+  border: none;
+  border-block-end: 1px solid var(--me5e-line);
+  border-radius: 0;
+  contain: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs > .item {
+  flex: 1 1 auto;
+  margin: 0;
+  padding: 0 8px;
+  gap: 4px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0;
+  border: none;
+  border-block-end: 2px solid transparent;
+  color: var(--me5e-muted);
+  background: none;
+  font-family: var(--me5e-font);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: none;
+  --icon-fill: currentColor;
+}
+.dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs > .item :is(i, dnd5e-icon) { display: none !important; }
+.dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs > .item::after { content: attr(aria-label); }
+.dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs > .item:hover {
+  color: var(--me5e-text);
+  background: linear-gradient(0deg, color-mix(in srgb, var(--me5e-primary) 18%, transparent), transparent);
+  text-shadow: none;
+}
+.dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs > .item.active {
+  color: var(--me5e-text);
+  background: linear-gradient(0deg, color-mix(in srgb, var(--me5e-secondary) 22%, transparent), transparent);
+  border-block-end-color: var(--me5e-secondary);
+  text-shadow: 0 0 6px color-mix(in srgb, var(--me5e-secondary) 60%, transparent);
+  box-shadow: none;
+}
+@container me5e-sheet (max-width: 640px) {
+  .dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs > .item:not(.active)::after { content: none; }
+  .dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs > .item:not(.active) :is(i, dnd5e-icon) { display: inline !important; }
+}
+
+/* ---------- Sidebar ---------- */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar {
+  gap: 6px;
+  padding-block-start: 0;
+  scrollbar-width: thin;
+}
+
+/* Round portrait with the glowing ring */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .portrait {
+  aspect-ratio: 1;
+  inline-size: 100%;
+  margin-block-end: 2px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--me5e-primary) 18%, transparent) 0 55%, rgb(0 0 0 / 0) 72%);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .portrait::before {
+  content: "";
+  position: absolute;
+  inset: 4%;
+  border-radius: 50%;
+  border: 1.5px solid var(--me5e-primary);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--me5e-primary) 60%, transparent),
+              inset 0 0 14px color-mix(in srgb, var(--me5e-primary) 35%, transparent);
+  pointer-events: none;
+  z-index: 1;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px dashed color-mix(in srgb, var(--me5e-primary) 45%, transparent);
+  pointer-events: none;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .portrait > img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  inline-size: 84%;
+  block-size: 84%;
+  aspect-ratio: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  background: linear-gradient(180deg, rgb(4 10 22), rgb(2 6 14));
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .portrait .initiative-wrapper,
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .portrait .loyalty-badge { z-index: 2; }
+
+/* Action pips: the diamonds from sidebar.css, centred under the portrait */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pips { justify-content: center; padding: 2px 0 4px; gap: 4px; }
+
+/* Name and type */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .name {
+  margin: 0 0 4px;
+  text-align: center;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .name .document-name {
+  font-family: var(--me5e-font);
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.15;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--me5e-text);
+  text-shadow: var(--me5e-glow);
+  --input-background-color: rgb(0 0 0 / 35%);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .name input.document-name { font-size: 18px; border-radius: 0; padding: 2px 6px; }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .name hr {
+  block-size: 1px;
+  margin: 5px 8px 4px;
+  border: none;
+  background: linear-gradient(90deg, transparent, var(--me5e-primary), transparent);
+  box-shadow: 0 0 6px color-mix(in srgb, var(--me5e-primary) 50%, transparent);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .name em {
+  font-family: var(--me5e-font);
+  font-style: normal;
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .name select {
+  border-radius: 0;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-text);
+  font-family: var(--me5e-font);
+}
+
+/* Display option toggles (edit mode) */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar label.slide-toggle {
+  margin: 0;
+  padding: 0 4px;
+  font-family: var(--me5e-font);
+  font-size: 11px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar label.slide-toggle i { color: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar label.slide-toggle:hover { color: var(--me5e-text); }
+
+/* Trait lines and pill groups: chamfered frames */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group,
+.dnd5e2.me5e-sheet.vehicle.editable .sheet-sidebar .pills-group {
+  --me5e-frame-line: var(--me5e-line);
+  --me5e-frame-accent: var(--me5e-primary);
+  --me5e-frame-accent-w: 2px;
+  --me5e-frame-shape: var(--me5e-chamfer-sm);
+  --me5e-frame-fill: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 9%, var(--me5e-bg-1)), var(--me5e-bg-0));
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  padding: 5px 8px 5px 10px;
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group::before,
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  clip-path: var(--me5e-frame-shape);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group::before {
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(90deg, var(--me5e-frame-accent) 0 var(--me5e-frame-accent-w), var(--me5e-frame-line) 0);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group::after {
+  inset: 1px 1px 1px var(--me5e-frame-accent-w);
+  z-index: -1;
+  background: var(--me5e-frame-fill);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group:is(.empty, .edit-inline) { --me5e-frame-accent: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group:has(.pill.green) { --me5e-frame-accent: var(--me5e-accent-green); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group:has(.pill.maroon) { --me5e-frame-accent: var(--me5e-danger); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group:hover { --me5e-frame-line: color-mix(in srgb, var(--me5e-primary) 60%, var(--me5e-line)); }
+
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  min-block-size: 20px;
+  font-family: var(--me5e-font);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .12em;
+  color: var(--me5e-muted);
+  text-shadow: none;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 > span.roboto-upper { font-size: 11px; font-weight: bold; color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 > i,
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 > dnd5e-icon {
+  font-size: 11px;
+  --icon-size: 12px;
+  --icon-fill: var(--me5e-secondary);
+  color: var(--me5e-secondary);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 .config-button { margin-inline-start: auto; color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 .config-button:hover { color: var(--me5e-primary-bright); text-shadow: var(--me5e-glow); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 .counter {
+  margin-inline-start: auto;
+  font-family: var(--me5e-font);
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: .04em;
+  text-transform: none;
+  color: var(--me5e-text);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 .counter :is(.value, .units, .unit) { font-family: inherit; }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 .counter .units,
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 .counter .unit { font-size: 11px; font-weight: normal; color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3 .text {
+  margin-inline-start: auto;
+  font-family: var(--me5e-font);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group.rollable:hover h3 .counter { color: var(--me5e-secondary-bright); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group h3.rollable:hover .counter { color: var(--me5e-secondary-bright); }
+
+/* Inputs in the trait lines (edit mode) */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group :is(input, select) {
+  border-radius: 0;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 40%);
+  color: var(--me5e-secondary-bright);
+  font-family: var(--me5e-font);
+  font-weight: bold;
+  block-size: 20px;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group select { color: var(--me5e-text); font-weight: normal; }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group :is(input, select):focus { border-color: var(--me5e-primary); }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group .form-fields { display: flex; flex-wrap: nowrap; gap: 4px; padding-block-start: 4px; align-items: center; }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group .form-fields input { flex: 1 1 0; inline-size: 0; min-inline-size: 0; text-align: center; }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group .form-fields .separator { color: var(--me5e-muted); }
+
+/* Pills */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 5px 0 1px;
+}
+
+/* Hit points: an ME5e meter. The bar is the group heading; its fill width comes from
+   --me5e-hp-pct, which the render hook in scripts/apps/sheets.mjs sets from the vehicle's HP. */
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group:has(> h3 > .fa-heart) {
+  padding: 3px 0 0;
+  --me5e-frame-accent: transparent;
+  --me5e-frame-accent-w: 0px;
+  --me5e-frame-fill: none;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group:has(> h3 > .fa-heart)::before,
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group:has(> h3 > .fa-heart)::after { display: none; }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group > h3:has(> .fa-heart) {
+  position: relative;
+  min-block-size: 26px;
+  padding: 0 8px;
+  border: 1px solid var(--me5e-line);
+  background:
+    repeating-linear-gradient(90deg, transparent 0 14px, rgb(0 0 0 / 40%) 14px 16px),
+    linear-gradient(90deg, #6e1414, #d8382f 75%, #ff5a47) 0 0 / var(--me5e-hp-pct, 100%) 100% no-repeat,
+    var(--me5e-bg-0);
+  box-shadow: inset 0 0 8px rgb(0 0 0 / 45%), 0 0 8px rgb(255 60 50 / 30%);
+  clip-path: var(--me5e-chamfer-sm);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group > h3:has(> .fa-heart) > i { color: #fff; text-shadow: 0 0 4px #000; }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group > h3:has(> .fa-heart) > span.roboto-upper {
+  color: #fff;
+  text-shadow: 0 0 3px #000, 0 0 6px #000;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group > h3:has(> .fa-heart) .counter {
+  color: #fff;
+  font-size: 15px;
+  text-shadow: 0 0 3px #000, 0 0 6px #000;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group > h3:has(> .fa-heart) .config-button { color: #fff; }
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group > h3:has(> .fa-heart) input.value {
+  inline-size: 55px;
+  text-align: center;
+  color: #fff;
+  background: rgb(0 0 0 / 40%);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-sidebar .pills-group:has(> h3 > .fa-heart) .pills { padding: 5px 0 0; }
+
+/* ---------- Content ---------- */
+.dnd5e2.me5e-sheet.vehicle .sheet-body .main-content .tab-body .tab,
+.dnd5e2.me5e-sheet.vehicle .tab-body > .tab {
+  scrollbar-width: thin;
+  scrollbar-color: var(--me5e-primary) transparent;
+}
+.dnd5e2.me5e-sheet.vehicle .tab-body .inventory-element,
+.dnd5e2.me5e-sheet.vehicle .tab-body .effects-element { padding-block-start: 2px; }
+
+/* Crew & passengers: framed panels */
+.dnd5e2.me5e-sheet.vehicle .sheet-crew { padding-block-start: 2px; gap: 8px; }
+.dnd5e2.me5e-sheet.vehicle .crew-area {
+  --me5e-frame-line: var(--me5e-line);
+  --me5e-frame-accent: var(--me5e-primary);
+  --me5e-frame-accent-w: 3px;
+  --me5e-frame-shape: var(--me5e-chamfer);
+  --me5e-frame-fill: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 7%, var(--me5e-bg-1)), var(--me5e-bg-0));
+  position: relative;
+  isolation: isolate;
+  padding: 8px 12px 8px 14px;
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area::before,
+.dnd5e2.me5e-sheet.vehicle .crew-area::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  clip-path: var(--me5e-frame-shape);
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area::before {
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(90deg, var(--me5e-frame-accent) 0 var(--me5e-frame-accent-w), var(--me5e-frame-line) 0);
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area::after {
+  inset: 1px 1px 1px var(--me5e-frame-accent-w);
+  z-index: -1;
+  background: var(--me5e-frame-fill);
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area.assigned { --me5e-frame-accent: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet.vehicle .crew-area header {
+  display: flex;
+  align-items: center;
+  margin-block-end: 4px;
+  padding-block-end: 4px;
+  border-block-end: 1px solid var(--me5e-line);
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  letter-spacing: .16em;
+  text-align: start;
+  color: var(--me5e-primary-bright);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area header .quantity {
+  margin-inline-start: auto;
+  float: none;
+  font-size: 14px;
+  color: var(--me5e-secondary-bright);
+  text-shadow: var(--me5e-glow-2);
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area .crew {
+  gap: 10px;
+  padding-block: 5px;
+  border-block-end: 1px solid color-mix(in srgb, var(--me5e-line) 60%, transparent);
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area .crew:last-child { border-block-end: none; }
+.dnd5e2.me5e-sheet.vehicle .crew-area .crew:hover { background: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 16%, transparent), transparent); }
+.dnd5e2.me5e-sheet.vehicle :is(.crew-area .crew, .station-header) .gold-icon {
+  inline-size: 34px;
+  block-size: 34px;
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background-color: rgb(0 0 0 / 40%);
+  clip-path: var(--me5e-chamfer-sm);
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area .crew img { border-radius: 0; }
+.dnd5e2.me5e-sheet.vehicle .crew-area .assigned .crew img, .dnd5e2.me5e-sheet.vehicle .crew-area.assigned .crew img { filter: grayscale(1); }
+.dnd5e2.me5e-sheet.vehicle :is(.crew-area .crew, .station, .items-section) .name-stacked .title {
+  font-family: var(--me5e-font);
+  font-size: 14px;
+  letter-spacing: .04em;
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet.vehicle :is(.crew-area .crew, .station) .name-stacked .subtitle { color: var(--me5e-muted); font-size: 11px; }
+.dnd5e2.me5e-sheet.vehicle :is(.crew-area .crew, .station) .name-stacked.rollable:hover .title { text-shadow: var(--me5e-glow); color: #fff; }
+.dnd5e2.me5e-sheet.vehicle .crew-area .crew .quantity { font-family: var(--me5e-font); color: var(--me5e-secondary-bright); }
+.dnd5e2.me5e-sheet.vehicle .crew-area .crew .quantity .sign { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.vehicle .crew-area .crew .quantity input {
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background: rgb(0 0 0 / 40%);
+  color: var(--me5e-secondary-bright);
+  font-weight: bold;
+}
+.dnd5e2.me5e-sheet.vehicle .crew-area .adjustment-button { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.vehicle .crew-area .adjustment-button:hover { color: var(--me5e-primary-bright); text-shadow: var(--me5e-glow); }
+
+/* Drop areas: dashed holo slots */
+.dnd5e2.me5e-sheet.vehicle .drop-area {
+  border: 1px dashed var(--me5e-line);
+  border-radius: 0;
+  background: rgb(0 0 0 / 25%);
+  color: var(--me5e-muted);
+  font-family: var(--me5e-font);
+  letter-spacing: .12em;
+}
+.dnd5e2.me5e-sheet.vehicle .drop-area:hover { border-color: var(--me5e-primary); color: var(--me5e-primary-bright); }
+
+/* Description */
+.dnd5e2.me5e-sheet.vehicle .sheet-description .editor-content,
+.dnd5e2.me5e-sheet.vehicle .sheet-description .editor {
+  color: var(--me5e-text);
+  font-family: var(--me5e-font);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-description .editor-content {
+  --me5e-frame-line: var(--me5e-line);
+  --me5e-frame-accent: var(--me5e-primary);
+  --me5e-frame-accent-w: 3px;
+  --me5e-frame-shape: var(--me5e-chamfer);
+  --me5e-frame-fill: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 7%, var(--me5e-bg-1)), var(--me5e-bg-0));
+  position: relative;
+  isolation: isolate;
+  padding: 10px 14px 10px 16px;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-description .editor-content::before,
+.dnd5e2.me5e-sheet.vehicle .sheet-description .editor-content::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  clip-path: var(--me5e-frame-shape);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-description .editor-content::before {
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(90deg, var(--me5e-frame-accent) 0 var(--me5e-frame-accent-w), var(--me5e-frame-line) 0);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-description .editor-content::after {
+  inset: 1px 1px 1px var(--me5e-frame-accent-w);
+  z-index: -1;
+  background: var(--me5e-frame-fill);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-description :is(h1, h2, h3, h4) { color: var(--me5e-primary-bright); text-shadow: var(--me5e-glow); letter-spacing: .08em; text-transform: uppercase; }
+.dnd5e2.me5e-sheet.vehicle .sheet-description a { color: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet.vehicle .sheet-description prose-mirror { --editor-background: rgb(0 0 0 / 30%); }
+
+/* Stations (vehicles with action stations) */
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .stations .station {
+  --me5e-frame-line: var(--me5e-line);
+  --me5e-frame-accent: var(--me5e-secondary);
+  --me5e-frame-accent-w: 3px;
+  --me5e-frame-shape: var(--me5e-chamfer);
+  --me5e-frame-fill: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 7%, var(--me5e-bg-1)), var(--me5e-bg-0));
+  isolation: isolate;
+  padding: 8px 10px 8px 14px;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .stations .station::before {
+  inset: 0;
+  z-index: -2;
+  opacity: 1;
+  transform: none;
+  mask-image: none;
+  border-radius: 0;
+  clip-path: var(--me5e-frame-shape);
+  background: linear-gradient(90deg, var(--me5e-frame-accent) 0 var(--me5e-frame-accent-w), var(--me5e-frame-line) 0);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .stations .station::after {
+  content: "";
+  position: absolute;
+  inset: 1px 1px 1px var(--me5e-frame-accent-w);
+  z-index: -1;
+  clip-path: var(--me5e-frame-shape);
+  background: var(--me5e-frame-fill);
+  pointer-events: none;
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .abilities :is(.score, .modifier, .saving-throw) {
+  border-radius: 0;
+  background: rgb(0 0 0 / 40%);
+  border-color: var(--me5e-line);
+  color: var(--me5e-text);
+  font-family: var(--me5e-font);
+}
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .abilities .name { color: var(--me5e-secondary); letter-spacing: .1em; }
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .abilities .header { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .bars .meter { block-size: 12px; }
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .bars label { color: var(--me5e-muted); letter-spacing: .1em; }
+.dnd5e2.me5e-sheet.vehicle .sheet-stations .bars .values { font-family: var(--me5e-font); color: var(--me5e-text); }

@@ -1,0 +1,46 @@
+{
+  "_id": "FFXhAbDR77YyCpD2",
+  "name": "Biotic Bullets",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, you have gained the ability to permeate the bullets of your thermal clip with biotic energies.\nEvery time you reload your weapon, and whenever you finish a short rest, half of your Heat from that reload (rounded up)\nis made of Biotic Bullets.</p>\n<p>The damage type of these bullets is Force instead of the normal damage type of your gun. Biotic Bullets can detonate primed targets.</p>",
+      "chat": ""
+    },
+    "identifier": "biotic-bullets",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Warp Gunner 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!FFXhAbDR77YyCpD2"
+}

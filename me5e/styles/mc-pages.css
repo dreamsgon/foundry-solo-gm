@@ -1,0 +1,215 @@
+/* ==========================================================================
+   Mission Computer pages: shared chrome, Character and Ship.
+   Everything sits on the fixed 1600x900 stage; colors come from the theme
+   variables on .mc-root (see mission-computer.css).
+   ========================================================================== */
+
+/* Page mode: dim the rings, page header in place of the menu title. */
+.me5e-mc .mc-root:not(.is-menu) .mc-rings { opacity: .35; transition: opacity .4s ease; }
+.me5e-mc .mc-page { position: absolute; inset: 0; animation: mc-fade .45s ease-out both; }
+.me5e-mc .mc-page-head {
+  position: absolute; top: 44px; left: 0; right: 0; text-align: center; pointer-events: none;
+  animation: mc-drop .6s var(--mc-ease) both;
+}
+.me5e-mc .mc-page-title {
+  margin: 0; border: 0; font: 600 34px/1 var(--mc-display); letter-spacing: .12em;
+  color: var(--mc-text-hot); text-shadow: 0 0 16px var(--mc-title-glow);
+}
+.me5e-mc .mc-page-sub {
+  margin: 12px 0 0; font: 500 13px/1 var(--mc-body); letter-spacing: .28em; text-transform: uppercase;
+  color: var(--mc-text-dim);
+}
+.me5e-mc .mc-page-sub .mc-sep { margin: 0 .6em; opacity: .5; }
+
+/* Panels */
+.me5e-mc .mc-panel {
+  position: absolute; box-sizing: border-box; padding: 16px 18px;
+  background: linear-gradient(180deg, var(--mc-fill-top), var(--mc-fill-bot));
+  border: 1px solid var(--mc-line-soft);
+  box-shadow: inset 3px 0 0 var(--mc-line), 0 6px 18px rgba(0, 8, 24, .35);
+  backdrop-filter: blur(3px);
+  overflow: hidden;
+  animation: mc-rise .55s calc(.05s + var(--d, 0) * .06s) var(--mc-ease) both;
+}
+.me5e-mc .mc-panel::after {
+  /* corner notch, top right */
+  content: ""; position: absolute; top: -1px; right: -1px; width: 22px; height: 22px;
+  background: linear-gradient(225deg, var(--mc-line) 0 2px, transparent 2px);
+  border-top: 1px solid var(--mc-line); border-right: 1px solid var(--mc-line); box-sizing: border-box;
+  pointer-events: none;
+}
+.me5e-mc .mc-panel-title {
+  margin: 0 0 12px; padding: 0 0 8px; border: 0; border-bottom: 1px solid var(--mc-line-soft);
+  font: 600 13px/1 var(--mc-display); letter-spacing: .18em; text-transform: uppercase; color: var(--mc-text-dim);
+}
+.me5e-mc .mc-muted { color: var(--mc-text-dim); font: 400 14px/1.45 var(--mc-body); margin: 0; }
+.me5e-mc .mc-scroll { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--mc-line) transparent; }
+
+/* Angled action button */
+.me5e-mc .mc-action {
+  appearance: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  box-sizing: border-box; height: 40px; min-height: 0; margin: 0; padding: 0 24px; border: 0; border-radius: 0;
+  font: 500 14px/1 var(--mc-display); letter-spacing: .1em; color: var(--mc-text); cursor: pointer;
+  background: linear-gradient(180deg, var(--mc-fill-top), var(--mc-fill-bot));
+  box-shadow: inset 0 0 0 1px var(--mc-line);
+  clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+  transition: background .18s ease, color .18s ease, box-shadow .18s ease;
+}
+.me5e-mc .mc-action.is-small { height: 30px; padding: 0 16px; font-size: 12px; clip-path: polygon(9px 0, 100% 0, calc(100% - 9px) 100%, 0 100%); }
+.me5e-mc .mc-action:is(:hover, :focus-visible, .is-active) {
+  outline: none; color: var(--mc-hover-text);
+  background: linear-gradient(180deg, var(--mc-hover-hi), var(--mc-hover) 55%, var(--mc-hover-lo));
+  box-shadow: inset 0 0 0 1px var(--mc-hover-rim);
+}
+.me5e-mc .mc-action:disabled { opacity: .4; pointer-events: none; }
+.me5e-mc .mc-action i { font-size: .95em; }
+
+/* Roster (left column on Character and Ship) */
+.me5e-mc .mc-roster { left: 60px; top: 140px; width: 300px; height: 640px; display: flex; flex-direction: column; }
+.me5e-mc .mc-roster-list { flex: 1; display: flex; flex-direction: column; gap: 8px; margin: 0 -6px; padding: 0 6px; }
+.me5e-mc .mc-pick {
+  appearance: none; position: relative; display: grid; grid-template: "img name" auto "img sub" auto / 48px 1fr;
+  column-gap: 12px; row-gap: 4px; align-items: center; text-align: left;
+  width: 100%; height: auto; min-height: 0; margin: 0; padding: 8px 12px 8px 8px; border: 0; border-radius: 0; flex: none;
+  background: var(--mc-fill-top); box-shadow: inset 0 0 0 1px var(--mc-line-soft);
+  color: var(--mc-text); cursor: pointer; transition: background .18s ease, color .18s ease;
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+}
+.me5e-mc .mc-pick img { grid-area: img; width: 48px; height: 48px; object-fit: cover; object-position: top; border: 1px solid var(--mc-line-soft); background: var(--mc-fill-deep); }
+.me5e-mc .mc-pick-name { grid-area: name; align-self: end; font: 500 15px/1.1 var(--mc-display); letter-spacing: .06em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me5e-mc .mc-pick-sub { grid-area: sub; align-self: start; font: 400 12px/1.2 var(--mc-body); color: var(--mc-text-dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me5e-mc .mc-pick:is(:hover, :focus-visible) { outline: none; background: color-mix(in srgb, var(--mc-hover) 22%, var(--mc-fill-top)); box-shadow: inset 0 0 0 1px var(--mc-hover); }
+.me5e-mc .mc-pick.is-active {
+  color: var(--mc-hover-text);
+  background: linear-gradient(180deg, var(--mc-hover-hi), var(--mc-hover) 55%, var(--mc-hover-lo));
+  box-shadow: inset 0 0 0 1px var(--mc-hover-rim);
+}
+.me5e-mc .mc-pick.is-active .mc-pick-sub { color: color-mix(in srgb, var(--mc-hover-text) 75%, transparent); }
+
+/* Portrait / ship image with nameplate */
+.me5e-mc .mc-portrait {
+  position: absolute; box-sizing: border-box; overflow: hidden;
+  border: 1px solid var(--mc-line); background: radial-gradient(80% 70% at 50% 35%, var(--mc-fill-top), var(--mc-fill-deep));
+  box-shadow: inset 3px 0 0 var(--mc-line), 0 6px 18px rgba(0, 8, 24, .35);
+  animation: mc-rise .6s .05s var(--mc-ease) both;
+}
+.me5e-mc .mc-portrait::after {
+  content: ""; position: absolute; top: -1px; right: -1px; width: 26px; height: 26px; z-index: 1;
+  border-top: 1px solid var(--mc-line-hot); border-right: 1px solid var(--mc-line-hot); box-sizing: border-box; pointer-events: none;
+}
+.me5e-mc .mc-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; border: 0; }
+.me5e-mc .mc-portrait.is-contain img { object-fit: contain; object-position: center; padding: 24px 24px 90px; box-sizing: border-box; }
+.me5e-mc .mc-nameplate {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 44px 22px 18px;
+  background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--mc-fill-deep) 92%, black) 55%);
+}
+.me5e-mc .mc-nameplate h2 { margin: 0; border: 0; font: 600 26px/1.1 var(--mc-display); letter-spacing: .06em; color: var(--mc-text-hot); }
+.me5e-mc .mc-nameplate p { margin: 8px 0 0; font: 500 14px/1.3 var(--mc-body); letter-spacing: .04em; color: var(--mc-text-dim); }
+.me5e-mc .mc-nameplate::before { content: ""; position: absolute; left: 22px; top: 30px; width: 46px; height: 3px; background: var(--mc-hover); box-shadow: 0 0 8px var(--mc-glow); }
+
+/* Meters */
+.me5e-mc .mc-meter { display: grid; grid-template-columns: 96px 1fr 110px; align-items: center; gap: 12px; margin: 0 0 12px; }
+.me5e-mc .mc-meter-label { font: 600 12px/1 var(--mc-display); letter-spacing: .14em; text-transform: uppercase; color: var(--mc-text-dim); }
+.me5e-mc .mc-meter-track {
+  position: relative; height: 14px; background: var(--mc-fill-deep); box-shadow: inset 0 0 0 1px var(--mc-line-soft);
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+}
+.me5e-mc .mc-meter-fill { position: absolute; inset: 0 auto 0 0; width: var(--pct, 0%); transition: width .5s var(--mc-ease); }
+.me5e-mc .mc-meter.is-hp .mc-meter-fill { background: linear-gradient(180deg, #8ff0bf, #3fd18a 50%, #1f9a5e); }
+.me5e-mc .mc-meter.is-shield .mc-meter-fill { background: linear-gradient(180deg, color-mix(in srgb, var(--mc-panel), white 60%), color-mix(in srgb, var(--mc-panel), white 20%) 50%, var(--mc-panel)); }
+.me5e-mc .mc-meter.is-xp .mc-meter-fill { background: linear-gradient(180deg, var(--mc-hover-hi), var(--mc-hover)); }
+.me5e-mc .mc-meter-value { font: 500 15px/1 var(--mc-display); letter-spacing: .04em; text-align: right; color: var(--mc-text); white-space: nowrap; }
+.me5e-mc .mc-meter-value small { color: var(--mc-text-dim); font-size: 12px; }
+
+/* Stat chips */
+.me5e-mc .mc-chips { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: 10px; }
+.me5e-mc .mc-chip {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-width: 0;
+  padding: 10px 6px; background: var(--mc-fill-deep); box-shadow: inset 0 0 0 1px var(--mc-line-soft);
+}
+.me5e-mc .mc-chip b { font: 600 22px/1 var(--mc-display); color: var(--mc-text-hot); letter-spacing: .02em; white-space: nowrap; }
+.me5e-mc .mc-chip b small { font-size: 12px; color: var(--mc-text-dim); margin-left: 2px; }
+.me5e-mc .mc-chip span { font: 600 11px/1 var(--mc-display); letter-spacing: .14em; text-transform: uppercase; color: var(--mc-text-dim); text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.me5e-mc .mc-chip.is-text b { font-size: 15px; letter-spacing: .04em; white-space: normal; text-align: center; line-height: 1.15; }
+
+/* Rows (skills, loadout, weapons) */
+.me5e-mc .mc-rows { list-style: none; margin: 0; padding: 0; }
+.me5e-mc .mc-rows li {
+  display: flex; align-items: baseline; gap: 10px; padding: 7px 2px; border-bottom: 1px solid var(--mc-line-soft);
+  font: 400 15px/1.25 var(--mc-body); color: var(--mc-text);
+}
+.me5e-mc .mc-rows li:last-child { border-bottom: 0; }
+.me5e-mc .mc-rows .mc-row-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me5e-mc .mc-rows .mc-row-val { font: 500 15px/1 var(--mc-display); color: var(--mc-text-hot); white-space: nowrap; }
+.me5e-mc .mc-rows .mc-row-note { display: block; font-size: 12.5px; color: var(--mc-text-dim); white-space: normal; margin-top: 3px; }
+.me5e-mc .mc-rows li.is-block { display: block; }
+.me5e-mc .mc-rows .mc-tag { font: 600 10px/1 var(--mc-display); letter-spacing: .12em; text-transform: uppercase; padding: 3px 6px; color: var(--mc-hover); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mc-hover) 60%, transparent); }
+.me5e-mc .mc-rows .mc-dot-prof { width: 8px; height: 8px; flex: none; align-self: center; transform: rotate(45deg); box-shadow: inset 0 0 0 1px var(--mc-line); }
+.me5e-mc .mc-rows .mc-dot-prof.is-1 { background: var(--mc-line); }
+.me5e-mc .mc-rows .mc-dot-prof.is-2 { background: var(--mc-hover); box-shadow: 0 0 6px var(--mc-glow); }
+.me5e-mc .mc-rows .mc-dot-prof.is-half { background: linear-gradient(90deg, var(--mc-line) 50%, transparent 50%); }
+
+/* ---------- Character page ---------- */
+.me5e-mc .mc-page-character .mc-portrait { left: 390px; top: 140px; width: 380px; height: 560px; }
+.me5e-mc .mc-page-character.no-actions .mc-portrait { height: 640px; }
+.me5e-mc .mc-page-character .mc-char-actions { position: absolute; left: 390px; top: 716px; width: 380px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; animation: mc-rise .6s .2s var(--mc-ease) both; }
+.me5e-mc .mc-page-character .mc-char-actions .mc-action { padding: 0 10px; font-size: 12px; height: 36px; }
+.me5e-mc .mc-page-character .mc-char-actions .mc-action:first-child { grid-column: 1 / -1; height: 40px; font-size: 14px; }
+
+/* Right column: panels stack and share the space; hidden panels leave no gaps. */
+.me5e-mc .mc-char-right { position: absolute; left: 800px; top: 140px; width: 740px; height: 640px; display: flex; flex-direction: column; gap: 14px; }
+.me5e-mc :is(.mc-char-right, .mc-ship-right, .mc-ship-center) .mc-panel { position: relative; left: auto; top: auto; width: auto; height: auto; }
+.me5e-mc .mc-char-bottom { flex: 1; min-height: 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 20px; }
+.me5e-mc .mc-char-bottom .mc-panel { display: flex; flex-direction: column; min-height: 0; }
+.me5e-mc .mc-vitals { flex: none; --d: 1; }
+.me5e-mc .mc-vitals .mc-vitals-grid { display: grid; grid-template-columns: 1fr 318px; gap: 20px; align-items: start; }
+.me5e-mc .mc-vitals .mc-meter { grid-template-columns: 84px 1fr 136px; margin-bottom: 14px; }
+.me5e-mc .mc-vitals .mc-chip span { font-size: 10px; letter-spacing: .06em; }
+.me5e-mc .mc-vitals .mc-chips { --cols: 3; gap: 8px; }
+.me5e-mc .mc-vitals .mc-chip { padding: 8px 4px; }
+.me5e-mc .mc-vitals .mc-chip b { font-size: 19px; }
+.me5e-mc .mc-abilities { flex: none; padding-top: 14px; --d: 2; }
+.me5e-mc .mc-abilities .mc-chips { --cols: 6; }
+.me5e-mc .mc-abilities .mc-chip { padding: 8px 4px; gap: 5px; }
+.me5e-mc .mc-abilities .mc-chip em { font: 400 12px/1 var(--mc-body); font-style: normal; color: var(--mc-text-dim); }
+.me5e-mc .mc-skills { --d: 3; }
+.me5e-mc .mc-loadout { --d: 4; }
+.me5e-mc :is(.mc-skills, .mc-loadout, .mc-weapons, .mc-systems) .mc-scroll { flex: 1; min-height: 0; margin-right: -8px; padding-right: 8px; }
+.me5e-mc .mc-limited { flex: none; --d: 1; }
+.me5e-mc .mc-empty-page { left: 390px; top: 140px; width: 1150px; height: 200px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.me5e-mc .mc-empty-page .mc-action { align-self: flex-start; }
+
+/* ---------- Ship page ---------- */
+.me5e-mc .mc-ship-center { position: absolute; left: 390px; top: 140px; width: 560px; height: 640px; display: flex; flex-direction: column; gap: 14px; }
+.me5e-mc .mc-ship-center .mc-portrait { position: relative; flex: 1; min-height: 0; }
+.me5e-mc .mc-ship-specs { flex: none; --d: 2; }
+.me5e-mc .mc-ship-specs .mc-chips { --cols: 4; gap: 8px; }
+.me5e-mc .mc-ship-specs .mc-chip { padding: 8px 4px; min-height: 54px; }
+.me5e-mc .mc-ship-actions { flex: none; display: flex; gap: 10px; animation: mc-rise .6s .2s var(--mc-ease) both; }
+.me5e-mc .mc-ship-right { position: absolute; left: 980px; top: 140px; width: 560px; height: 640px; display: flex; flex-direction: column; gap: 14px; }
+.me5e-mc .mc-ship-vitals { flex: none; --d: 1; }
+.me5e-mc .mc-ship-vitals .mc-meter { grid-template-columns: 86px 1fr 130px; }
+.me5e-mc .mc-ship-vitals .mc-ship-ac { display: flex; gap: 18px; font: 500 13px/1 var(--mc-body); color: var(--mc-text-dim); letter-spacing: .06em; }
+.me5e-mc .mc-ship-vitals .mc-ship-ac b { font: 600 15px/1 var(--mc-display); color: var(--mc-text-hot); margin-left: 6px; }
+.me5e-mc :is(.mc-weapons, .mc-systems) { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.me5e-mc .mc-weapons { --d: 3; }
+.me5e-mc .mc-systems { --d: 4; }
+
+/* ---------- Layout options (Customize > Look) ---------- */
+.me5e-mc .mc-root.no-rings .mc-rings :is(.mc-ring) { display: none; }
+.me5e-mc .mc-root.no-hub .mc-hub { display: none; }
+.me5e-mc .mc-root.no-tips .mc-hint { display: none; }
+.me5e-mc .mc-root.no-subtitle :is(.mc-subtitle, .mc-page-sub) { display: none; }
+.me5e-mc .mc-root.no-motion, .me5e-mc .mc-root.no-motion * { animation: none !important; transition-duration: 0s !important; }
+
+/* GM shortcut to the settings for the current screen. */
+.me5e-mc .mc-customize {
+  position: absolute; right: 60px; top: 56px; height: 34px; padding: 0 16px; font-size: 12px; gap: 8px;
+  animation: mc-fade .6s .3s ease-out both;
+}
+.me5e-mc .mc-root.is-menu .mc-customize { right: auto; left: 266px; top: 810px; width: 88px; height: 36px; padding: 0; clip-path: polygon(16px 0, 100% 0, calc(100% - 16px) 100%, 0 100%); }
+
+@media (prefers-reduced-motion: reduce) {
+  .me5e-mc :is(.mc-page, .mc-panel, .mc-portrait, .mc-page-head, .mc-char-actions) { animation: none !important; }
+}
+.me5e-mc .mc-root:focus { outline: none; }

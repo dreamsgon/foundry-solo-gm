@@ -1,0 +1,62 @@
+{
+  "_id": "IHIV9EcwODSPzCCv",
+  "name": "Painter's Supplies",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Proficiency with painter's supplies represents your ability to paint and draw, design decals and paint jobs for armor and vehicles,\nand create propaganda. You also acquire an understanding of art history, which can aid you in examining works of art.</p>\n<p><strong>Insight</strong>. Your expertise allows you to glimpse the emotional states of other artists by viewing their works of art.</p>\n<p><strong>Investigation, Perception</strong>. When you inspect a painting or a similar work of visual art,\nyour knowledge of the practices behind creating it can grant you additional insight.</p>\n<p><strong>Painting and Drawing</strong>.\nAs part of a short or long rest, you can produce a simple work of art or a design for a suit of armor or vehicle. Although\nyour work might lack precision, you can capture an image or a scene, or make a quick copy of a piece of art you saw.</p>\n<p><strong>Detailing</strong>.\nWith 8 hours of work, you can detail a suit of armor. With 20 hours of work, you can detail a vehicle.\nThe detailing can provide advantages to skill checks made by the wearer of the armor or user of the vehicle, such\nas a bonus to a stealth check for camouflage designs.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Paint an accurate portrait</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Create a painting with a hidden message</td>\n<td>20</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "painters-supplies",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "dex",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "art",
+      "baseItem": "painter"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!IHIV9EcwODSPzCCv"
+}

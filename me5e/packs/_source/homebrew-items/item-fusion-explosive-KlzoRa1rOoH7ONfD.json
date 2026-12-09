@@ -1,0 +1,20 @@
+{
+  "_id": "KlzoRa1rOoH7ONfD",
+  "name": "Fusion Explosive",
+  "type": "Item",
+  "folder": "2aWsSbtbNmgjH4Uv",
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!KlzoRa1rOoH7ONfD"
+}

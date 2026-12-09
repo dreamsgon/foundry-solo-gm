@@ -1,0 +1,46 @@
+{
+  "_id": "c4yXtBsFKuidIsRY",
+  "name": "Quick Reaction",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 5th level, when an enemy provokes an Opportunity Attack, instead of using a weapon attack, you may instead cast a biotic cantrip against it.</p>",
+      "chat": ""
+    },
+    "identifier": "quick-reaction",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of Eezo 5",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 5
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!c4yXtBsFKuidIsRY"
+}

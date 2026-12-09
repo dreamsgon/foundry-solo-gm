@@ -1,0 +1,167 @@
+{
+  "_id": "R2qNTRDnA2CbwhOt",
+  "name": "Asari (Ardat-Yakshi)",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "744jybheIdXbH6GH",
+  "system": {
+    "description": {
+      "value": "<p>A rare genetic condition in asari that affects about 1% of the population and is more common in &quot;purebloods&quot;\n(2 asari parents). The condition is impossible to identify until the asari reaches maturity, by which time it is too\nlate to correct. When diagnosed, the ardat-yakshi is given a choice to live in isolation or to be executed.\nThis is because ardat-yakshi develop an addiction to the power and feel intense compulsion to meld. The addiction only\ngrows stronger with each meld, and so a life of monastic celibacy allows asari to live in peace with a controllable desire.\nThose who are able to avoid isolation and execution, however, quickly become psychopathic in their intense lust for the\ndestructive melding.</p>\n<p>If you would like to play an ardat-yakshi, gain the Addiction trait and replace Life Stage with Disposition or the\nVariant: Growing Power.</p>\n<p><strong>Age.</strong> Asari are very long-lived and can reach ages of over 1000 years.</p>\n<p><strong>Alignment.</strong> Ardat-yakshi often develop psychopathy. Ardat-yakshi are normally evil, but can also be neutral.</p>\n<p><strong>Size.</strong> Asari have builds incredibly similar to female humans. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Addiction.</strong> All ardat-yakshi feel the urge to mate. Some choose to live in isolation to help reduce this urge, but it never truly abates.</p>\n<p>Addiction is measured in five levels. Once per day, you must make a DC 0 Constitution saving throw. Every day you do\nnot mate, the DC of this saving throw increases by 5. On a failed save, your addiction level increases by 1.</p>\n<p>You suffer the effect of your current addiction level as well as all lower levels. Mating with a creature removes\nall levels of addiction and resets the DC of your addiction saving throw to 0.</p>\n<h5>Addiction Levels</h5>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Level</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Disadvantage on initiative rolls</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Disadvantage on attack rolls</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Disadvantage on ability checks</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Disadvantage on saving throws</td>\n</tr>\n<tr>\n<td>5</td>\n<td>You can no longer distinguish friend from foe. Every creature is considered a hostile creature</td>\n</tr>\n</tbody>\n</template></v-simple-table><v-alert value type=\"info\"><h4>Ardat-Yakshi mating</h4>\n<p>Whether or not your Ardat-Yakshi can successfully mate is at your GMs discretion. A basic rule is that you must\nhave a viable mate (an organic creature with an Intelligence score of 3 or higher) and you must pass a\nCharisma (Persuasion) or Charisma (Performance) check contested by the creature’s Wisdom (Insight).</p>\n<p>Additionally, whether or not the target survives the mating is at the GMs discretion. GMs may have the mated\ntarget roll a Constitution saving throw, apply a flat “unconscious for 1d4 hours”, suffer 1 level of exhaustion,\nany combination, or adjudicate their own result.</p>\n</v-alert></p><p><strong>Innate Biotics.</strong> You learn two biotic cantrips of your choice. In addition, choose one 1st-level biotic power of your choice.\nYou learn that power and can cast it at 1st-level level. Once you cast it, you must finish a long rest before you can\ncast it again. Wisdom is your powercasting modifier for these powers.</p><p><strong>Mind Meld.</strong> As an action, you can attempt to transfer or receive thoughts from another organic creature within\n5 feet. If the creature is unwilling, it must make a Wisdom saving throw equal to\n8 + your proficiency bonus + your Wisdom modifier. If it fails, you can successfully begin the meld,\ninitially learning the surface thoughts of the creature -- what is most on its mind in that moment.\nIf you choose a creature that has an Intelligence of 3 or lower, the creature is unaffected.</p>\n<p>If you have an active mind meld, you can attempt to probe deeper into the creature's mind as an Action.\nIf you do, you gain insight into its reasoning (if any), its emotional state, and something that looms\nlarge in its mind (such as something it worries over, loves, or hates). Alternatively, you may use\nyour action to direct questions at the target creature to naturally shape the course of its thoughts.</p>\n<p>Mind meld lasts 1 minute. An unwilling creature makes another Wisdom saving throw at the start of\neach of its turns. On a successful save, the meld ends. Mind meld also ends if you attempt to mind\nmeld another creature or the creature is farther than 5 feet from you. You may also end the meld\nas a free action on your turn.</p>\n<p>You may use Mind Meld a number of times between long rests equal to your Wisdom modifier (minimum 1).</p><h3>Disposition</h3><p>As an Ardat-Yakshi, you choose your character's disposition about this condition. Your disposition affects the\nstrength of your addiction and the abilities you’ve gained from mating.</p>",
+      "chat": ""
+    },
+    "identifier": "ardat-yakshi",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "baMBFDZcaxmw0x5W": {
+        "_id": "baMBFDZcaxmw0x5W",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "qaOx2336PkX2xxB9": {
+        "_id": "qaOx2336PkX2xxB9",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Asari have builds incredibly similar to female humans. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Mt6BSD5iC1IL2d1B": {
+        "_id": "Mt6BSD5iC1IL2d1B",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.vqdn3Xx4B4vde30k",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.jAkmuCfDWpapruUI",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.MOiVxI28x1HD5dQN",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "3dPstLl7uqMoaWWL": {
+        "_id": "3dPstLl7uqMoaWWL",
+        "type": "ItemChoice",
+        "name": "Disposition",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.zWzNDHBv7elpbXwV"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.g46LzlKwn5HGxcID"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.EB9GU3xuWIDQvd50"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.kNidUrufoU9mIiZm"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Asari",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!R2qNTRDnA2CbwhOt"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "3f6hZO7wvQezclo1",
+  "name": "Banish",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>The prey could be hurt, it could be staggering, or it could be on its last legs, but you need to take it down now.\nThe teachings given to you have allowed you to temporarily overcharge your weapon to burst down the prey before\nit gets away or it calls for help.</p>\n<p>At 17th level, you may use this feature to Attack two additional times on top of your regular Attack(s)\nthis turn. You may use this ability three times per long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "banish",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Stalker 17",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 17
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!3f6hZO7wvQezclo1"
+}

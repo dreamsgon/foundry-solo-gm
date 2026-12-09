@@ -1,0 +1,46 @@
+{
+  "_id": "CXotullRqO0Cga9d",
+  "name": "Revel in Agony",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>You do not just kill your enemies, no. You eviscerate them, drawing out their screams of pain. But much more interesting\nthan the screams themselves, is the look on the face of that poor individual that you look dead in the eye as you do it.</p>\n<p>Also starting at 3rd level, whenever you score a critical hit or reduce a creature to 0 hit points, you can select one\ncreature within 30 ft. of you. That creature must make a Wisdom saving throw\n(DC 8 + your proficiency bonus + your Charisma modifier). On a fail, the creature is frightened of you for\n1 minute. The creature can retry the saving throw at the end of its turn, ending the effect on a success.</p>\n<p>Additionally, you gain proficiency in the Performance and Intimidation skills. If you already have proficiency\nin this skill, you add your proficiency bonus twice whenever you make an ability check with that skill.</p>",
+      "chat": ""
+    },
+    "identifier": "revel-in-agony",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Incubus 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!CXotullRqO0Cga9d"
+}

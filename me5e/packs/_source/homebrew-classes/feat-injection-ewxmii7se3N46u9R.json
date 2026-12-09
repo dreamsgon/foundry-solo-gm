@@ -1,0 +1,46 @@
+{
+  "_id": "ewxmii7se3N46u9R",
+  "name": "Injection",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level, instead of striking with your Sneak Attack, you can use your poisons by themselves. If you haven't used\nyour Sneak Attack this round, you can use your Cunning Action to fire off a dart of poison towards an enemy within\n30 feet. This dart deals damage equal to your sneak attack damage, is Poison damage, and applies a Toxin\nif you so chose. Targets hit by Injection have disadvantage on any saving throws against Toxin effects.</p>\n<p>You can use this feature a number of times equal to your Proficiency bonus per long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "injection",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Poisoner 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ewxmii7se3N46u9R"
+}

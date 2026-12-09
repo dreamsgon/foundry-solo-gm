@@ -1,0 +1,129 @@
+{
+  "_id": "INzoBf01zG0NyRdk",
+  "name": "Drell",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The drell are a reptile-like species that was rescued from their dying homeworld by the hanar following the first contact between the two. Since then, the drell have remained loyal to the hanar for their camaraderie and have fit comfortably into galactic civilization.</em></p>\n<p>Drell are omnivorous reptile-like humanoids with dense muscle tissue, giving them a wiry strength. Their skin is\ninfused with a venom mild enough to be served in drinks and may cause mild hallucinations on oral contact. Drell\nalso possess eidetic memory, an adaptation to a world where they must remember the location of every necessary resource\nacross vast distances. The memories are so strong that an external stimulus can trigger a powerful memory recall and\nthese recalls are so vivid and detailed that some drell may mistake it for reality.</p>\n<h3>Homeworld Lost</h3>\n<p>The drell ancestors emerged from dry, rocky deserts on the barren world of Rakhana. Eight centuries ago, the already-arid\ndrell homeworld began its swift descent into lifelessness due to disastrous industrial expansion. At the time, the drell\nlacked interstellar flight capacity, and with their population bursting at eleven billion, they faced certain doom.</p>\n<p>It was around the 1980s CE that the hanar made first contact with the drell species. In the following ten years, the hanar\nwould transport a total of 375,000 drell to the hanar homeworld, Kahje. The remaining billions left on Rakhana would\nperish on their dying planet, warring against each other for diminishing resources.</p>\n<h3>Servants of the Hanar</h3>\n<p>The debt of gratitude that the drell owe the hanar is referred to as the Compact, which the drell fulfill by taking on\ntasks that the hanar find difficult, such as combat. Any drell may refuse to serve, but as being requested to serve\nis a great honor, few turn down the offer. Some drell grow a close, personal relationship with the hanar, so much so\nthat the hanar will even tell the drell their &quot;soul name&quot;. Drell have adapted to communication with hanar by getting\nimplants in their eyes to allow them to observe the bioluminescence the hanar use for communication.</p>\n<h3>Devout</h3>\n<p>Most drell are deeply religious, believing that they have souls separate from their bodies. They see death as a\ndeparture from the body, and they also state that a person's body and soul form a Whole. When the soul is traumatized or\notherwise disrupted, or the body is ill or injured, a person is no longer Whole. They also believe that their body can be\ndirected as a separate entity from themselves, thus, some drell take no responsibility when executing an order given by\nthe hanar even if the order is an assassination.</p>\n<p>The religion includes at least three gods which drell often pray to for guidance and protection:</p>\n<ul>\n<li><strong>Amonkira</strong>, Lord of Hunters</li>\n<li><strong>Arashu</strong>, Goddess of Motherhood and Protection</li>\n<li><strong>Kalahira</strong>, Goddess of Oceans and Afterlife.</li>\n</ul>\n<br>\n<h3>Drell Names</h3>\n<p>Drell use given and family names.</p>\n<p><strong>Male Names</strong>: Chas, Drino, Hite, Hoskim, Lofo, Massa, Neta, Nitos, Ruyim, Tako, Tayu, Thane, Tumil, Yesit</p>\n<p><strong>Female Names</strong>: Ares, Arina, Ehanen, Ekire, Eshesnu, Inashe, Inukmel, Itheyl, Odrinne, Oshane, Ulanten, Uthoru</p>\n<p><strong>Family Names</strong>: Dreis, Feun, Futos, Keas, Krios, Kuun, Mout, Soas, Shuit, Suul, Thatos, Yeos</p>\n<p><me-source-reference pages=\"Drell\" source=\"wiki\"></me-source-reference></p>\n<p><strong>Age.</strong> Drell have slightly shorter lifespans of 85 years, on average. However, Kepral's Syndrome - a unique, incurable disease caused by long-term exposure to humid climates - is the leading cause of death.</p>\n<p><strong>Alignment.</strong> Their religious influences set the Drell firmly in a trend towards lawful neutral, but this is often dependent on their station in life and career.</p>\n<p><strong>Size.</strong> Drell range from under 150 to 180 cm tall and have slender builds. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Body and Soul.</strong> If you spend 10 minutes in prayer, you can mentally focus your body and soul into a true Whole. The next time you are\nreduced to 0 hit points but not killed outright, you gain advantage on all death saving throws until you are\nstabilized or regain hit points, at which point you cannot benefit from this feature again until you finish a long rest.</p><p><strong>Burst of Speed.</strong> When you move on your turn in combat, you can double your speed until the end of the turn. Once you use this trait,\nyou can’t use it again until you move  on one of your turns.</p><p><strong>Eidetic Memory.</strong> You can recall memories in intricate detail, including details from all your senses. Distant or inconsequential\nmemories require a DC 14 Wisdom check. On a failure, you can only recall details from one or two senses.</p><p><strong>Natural Hunters.</strong> You gain proficiency with two of the following skills of your choice: Athletics, Acrobatics, Perception, Stealth, and Survival.</p>",
+      "chat": ""
+    },
+    "identifier": "drell",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "Ejd87BsmLWO4czVw": {
+        "_id": "Ejd87BsmLWO4czVw",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "RFlpVzWCRPFShWiR": {
+        "_id": "RFlpVzWCRPFShWiR",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Drell range from under 150 to 180 cm tall and have slender builds. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ACieAb44Pn0a40EX": {
+        "_id": "ACieAb44Pn0a40EX",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yDQdksa31IvWSLVz",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.927ygXwxWbgxje72",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.c2a6BJDRL0qECDGA",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.izsa33Mgd6WkFYsG",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 35
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Drell",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!INzoBf01zG0NyRdk"
+}

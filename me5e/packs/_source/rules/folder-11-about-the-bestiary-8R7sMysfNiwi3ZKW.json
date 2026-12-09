@@ -1,0 +1,130 @@
+{
+  "_id": "8R7sMysfNiwi3ZKW",
+  "name": "11. About the Bestiary",
+  "folder": "mN1hROtkVu8PZc3e",
+  "sort": 1000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!8R7sMysfNiwi3ZKW",
+  "pages": [
+    {
+      "_id": "c1WNmJccEJjaFIfq",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A monster's statistics, sometimes referred to as its <strong>stat block</strong>, provide the essential information that you need to run\nthe monster. The majority of this section is unchanged from the rules in 5th Edition. You can read the official rules\nabout monsters in a number of places:</p>\n<ul>\n<li><a href=\"https://media.wizards.com/2016/downloads/DND/PlayerBasicRulesV03.pdf\" target=\"_blank\">SRD</a> (p. 254) (downloadable)</li>\n<li><a href=\"https://www.dndbeyond.com/compendium/rules/basic-rules/monsters#Monsters\" target=\"_blank\">D&amp;D Beyond</a> (electronic)</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!8R7sMysfNiwi3ZKW.c1WNmJccEJjaFIfq"
+    },
+    {
+      "_id": "JqDnYKsSE3guKZe6",
+      "name": "Monster Types",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>There aren't enough powers to justify making bonuses like &quot;double damage to beast&quot;. In addition, many of\nthe 5th Edition monster types don't make sense in the sci-fi setting (celestials, undead, fey, elemental, etc.). Instead,\nthere are only three monster types: <strong>Organic</strong>, <strong>Synthetic</strong>, and <strong>Synth-organic</strong>.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!8R7sMysfNiwi3ZKW.JqDnYKsSE3guKZe6"
+    },
+    {
+      "_id": "0vBsSji7j6G5WTbD",
+      "name": "Getting Monsters",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<h3>Mass Effect 5e Bestiary</h3>\n<p>There is a growing collection of unique Mass Effect monsters in the Bestiary,\nbut you might be at a loss when it comes to finding the perfect creature for part of a mission. Feel free to tweak an\nexisting creature to make it into something more useful for you, perhaps by borrowing a trait or two from a different\nmonster or by creating your own!</p>\n<h3>Using 5th Edition Monsters</h3>\n<p>You can also include any of the monsters from 5th Edition core rulebooks in any of your campaigns. However, some may require\n&quot;re-skinning,&quot; meaning you alter the monster's stat block, replacing 5th edition powers with biotics or tech, or\nre-conceptualize the animal into some newly-discovered alien.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!8R7sMysfNiwi3ZKW.0vBsSji7j6G5WTbD"
+    }
+  ]
+}

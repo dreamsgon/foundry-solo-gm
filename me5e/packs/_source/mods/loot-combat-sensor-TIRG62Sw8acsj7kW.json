@@ -1,0 +1,80 @@
+{
+  "_id": "TIRG62Sw8acsj7kW",
+  "name": "Combat Sensor",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "oxDwOZsWLQ7ZYGSo",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Body · </em></p><p><strong>Fits:</strong> Assault Rifle, Heavy Pistol, Smg, Shotgun, Sniper Rifle</p><blockquote>Scanning radar that alerts you when enemies are within your vicinity.</blockquote><p>While this weapon is equipped, you have advantage on initiative rolls. In addition, you and any of your companions\nwithin 30 feet of you can't be surprised, except when incapacitated. The sensor awakens you and your companions within range if any of you are sleeping naturally when combat begins.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "combat-sensor",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 20000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "weapon"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "body",
+        "availability": [
+          "assault_rifle",
+          "heavy_pistol",
+          "smg",
+          "shotgun",
+          "sniper_rifle"
+        ],
+        "fx": {
+          "changes": [
+            {
+              "key": "system.attributes.init.roll.mode",
+              "type": "add",
+              "value": "1",
+              "priority": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TIRG62Sw8acsj7kW"
+}

@@ -1,0 +1,137 @@
+{
+  "_id": "q7dZIaDbOOa92U1c",
+  "name": "Compel",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/renown.svg",
+  "folder": "DY8PTzKS2RcfhBi2",
+  "system": {
+    "description": {
+      "value": "<p><strong>Requires:</strong> 100 Paragon reputation.</p><p>You attempt to compel a sentient creature (Intelligence of 4 or more) that you can see and that can hear you.\nIt must succeed on a Wisdom saving throw or be charmed by you for the next hour. If you or creatures that are friendly\nto you are fighting it, it has advantage on the saving throw.</p>\n<p>While the creature is charmed, you can issue commands to it while you are conscious (no action required), which it\ndoes its best to obey. You can specify a simple and general course of action, such as &quot;Attack that creature,&quot;\n&quot;Run over there,&quot; or &quot;Fetch that object.&quot; If the creature completes the order and doesn't receive further direction\nfrom you, it defends and preserves itself to the best of its ability.</p>\n<p>Each time the target takes damage, it makes a new Wisdom saving throw. If the saving throw succeeds, it is no longer charmed.</p>\n<p>You may use this benefit once per long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "REP_compel",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {
+      "vfQ6nAcTio7tgyrB": {
+        "_id": "vfQ6nAcTio7tgyrB",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "A sentient creature that can see or hear you must succeed on a DC {{ dc }} WIS saving throw or be charmed by you for the next hour. If you or your allies are fighting the creature, it has advantage of this save. While charmed, the creature does its best to obey your commands. Whenever it takes damage, it makes a new saving throw."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Reputation Benefit",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "benefits"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!q7dZIaDbOOa92U1c"
+}

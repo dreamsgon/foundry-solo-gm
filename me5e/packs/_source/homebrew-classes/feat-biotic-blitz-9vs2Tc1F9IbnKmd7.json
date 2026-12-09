@@ -1,0 +1,46 @@
+{
+  "_id": "9vs2Tc1F9IbnKmd7",
+  "name": "Biotic Blitz",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/experiment.svg",
+  "folder": "tIr3UndwVS336JP6",
+  "system": {
+    "description": {
+      "value": "<p>At 14th level, whenever you use a cantrip as part of your Attack action, you can chose to target a second\ntarget within range of the cantrip. This target must be different from the one you cast your cantrip against.\nAs a bonus action, you can cast the cantrip against that target, but the target does not take any damage\nfrom Exploit: Edge that you may apply normally.</p>",
+      "chat": ""
+    },
+    "identifier": "biotic-blitz",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Biotic 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!9vs2Tc1F9IbnKmd7"
+}

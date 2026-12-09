@@ -1,0 +1,54 @@
+/* ==========================================================================
+   Small fixes on top of the theme (loaded last).
+   ========================================================================== */
+
+/* Replace dnd5e's gold ampersand divider with a holo rule. */
+.dnd5e2.me5e-sheet hr.ampersand {
+  background: none;
+  border: none;
+  height: 10px;
+  position: relative;
+  overflow: visible;
+}
+.dnd5e2.me5e-sheet hr.ampersand::before {
+  content: "";
+  position: absolute;
+  inset: 50% 0 auto;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--me5e-primary, #2b9bff) 20%, var(--me5e-primary, #2b9bff) 80%, transparent);
+  box-shadow: 0 0 6px color-mix(in srgb, var(--me5e-primary, #2b9bff) 60%, transparent);
+}
+.dnd5e2.me5e-sheet hr.ampersand::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background: var(--me5e-bg-1, #0a1320);
+  border: 1px solid var(--me5e-secondary, #ff8a1f);
+  box-shadow: 0 0 6px color-mix(in srgb, var(--me5e-secondary, #ff8a1f) 60%, transparent);
+}
+
+/* Tables in descriptions (class tables, item tables): blue headers instead of dnd5e's crimson. */
+.dnd5e2.me5e-sheet {
+  --dnd5e-color-table-header-1: color-mix(in srgb, var(--me5e-primary, #2b9bff) 45%, var(--me5e-bg-2, #0f1c2d));
+  --dnd5e-color-table-header-2: var(--me5e-bg-3, #16283d);
+  --dnd5e-color-table-border: var(--me5e-line, #1f3a57);
+}
+.dnd5e2.me5e-sheet table thead {
+  background: linear-gradient(to right,
+    color-mix(in srgb, var(--me5e-primary, #2b9bff) 45%, var(--me5e-bg-2, #0f1c2d)),
+    var(--me5e-bg-3, #16283d));
+  color: var(--me5e-text, #d6e6f5);
+  border-color: var(--me5e-line, #1f3a57);
+  font-family: var(--me5e-font, sans-serif);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.dnd5e2.me5e-sheet table tbody tr:nth-child(even) { background: color-mix(in srgb, var(--me5e-primary, #2b9bff) 6%, transparent); }
+.dnd5e2.me5e-sheet table :is(td, th) { border-color: var(--me5e-line, #1f3a57); }
+
+/* Ability score save labels: keep them inside their cards. */
+.dnd5e2.me5e-sheet .me5e-save { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }

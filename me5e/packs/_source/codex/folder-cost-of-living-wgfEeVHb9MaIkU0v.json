@@ -1,0 +1,58 @@
+{
+  "_id": "wgfEeVHb9MaIkU0v",
+  "name": "Cost of Living",
+  "folder": null,
+  "sort": 700,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!wgfEeVHb9MaIkU0v",
+  "pages": [
+    {
+      "_id": "ta5xjIrCQ8mffqCd",
+      "name": "Lodging and Services",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Daily costs in credits (from the ME5e commonplace items list). Food, drinks and street drugs are items in the Lore Items compendium.</p><table><thead><tr><th>Item</th><th>Cost (credits)</th></tr></thead><tbody><tr><td>Lodging, Poor</td><td>25 per day</td></tr><tr><td>Lodging, Modest</td><td>100 per day</td></tr><tr><td>Lodging, Comfortable</td><td>300 per day</td></tr><tr><td>Lodging, Upscale</td><td>750 per day</td></tr><tr><td>Lodging, Lavish</td><td>1,500 per day</td></tr><tr><td>Taxi, within town or city</td><td>1 per kilometer</td></tr><tr><td>Shuttle, within a planet</td><td>50</td></tr><tr><td>Interplanetary shuttle</td><td>500</td></tr><tr><td>Starship's passage</td><td>100 per day</td></tr><tr><td>Hireling, unskilled</td><td>200 per day</td></tr><tr><td>Hireling, skilled</td><td>500 per day, minimum</td></tr><tr><td>Weapon or armor detailing</td><td>100 to 500</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!wgfEeVHb9MaIkU0v.ta5xjIrCQ8mffqCd"
+    }
+  ]
+}

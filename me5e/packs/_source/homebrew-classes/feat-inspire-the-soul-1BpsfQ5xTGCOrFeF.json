@@ -1,0 +1,46 @@
+{
+  "_id": "1BpsfQ5xTGCOrFeF",
+  "name": "Inspire the Soul",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 20th level, instead of using a bonus action to target an ally and grant them inspiration, you can use an action to\nuse this feature. For number of rounds equal to one roll of your Inspiration die, your allies are bolstered:\nat the beginning of their turn, they gain temporary hit points equal to one roll of your Inspiration die + your\nCharisma Modifier. Additionally, they can add your Charisma to their damage rolls if they are made within\n50 ft. of you. Using Inspiration this way consumes 2 uses of Inspiration per use.</p>",
+      "chat": ""
+    },
+    "identifier": "inspire-the-soul",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Operatic 20",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 20
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1BpsfQ5xTGCOrFeF"
+}

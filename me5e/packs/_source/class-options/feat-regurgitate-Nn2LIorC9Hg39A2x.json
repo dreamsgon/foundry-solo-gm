@@ -1,0 +1,60 @@
+{
+  "_id": "Nn2LIorC9Hg39A2x",
+  "name": "Regurgitate",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p>Your beast becomes able to use the acidic juices in its stomach to attack foes at range. Your beast gains the following\nnatural weapon, which it can use in addition to the standard attack it has.</p>\n<v-card class=\"blockquote-card\"><v-card-text><p>Acid Spit\nRanged Weapon Attack\nDex + Proficiency bonus to hit, on hit, 1d6+dex acid damage, Range, 35 feet/105 feet meters.</p>\n</v-card-text></v-card>",
+      "chat": ""
+    },
+    "identifier": "TR_regurgitate",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Nn2LIorC9Hg39A2x"
+}

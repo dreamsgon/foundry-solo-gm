@@ -1,0 +1,46 @@
+{
+  "_id": "cr1LHuTsThxwbdq0",
+  "name": "Intangible",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level, your molecules are so loose you gain some measure of protection even when you stop. Whenever you're the\ntarget of an attack and you moved at least half your speed on your last turn, you can use your reaction to roll a d6.\nOn a 3 or lower, the attack misses you. You can use this feature after the attack has been rolled.</p>",
+      "chat": ""
+    },
+    "identifier": "intangible",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of the Voidhopper 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cr1LHuTsThxwbdq0"
+}

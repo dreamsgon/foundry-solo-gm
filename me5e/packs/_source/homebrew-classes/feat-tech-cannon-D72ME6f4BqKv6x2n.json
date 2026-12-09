@@ -1,0 +1,46 @@
+{
+  "_id": "D72ME6f4BqKv6x2n",
+  "name": "Tech Cannon",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, you can choose to create a Tech Cannon instead of Tech Armor. When you chose to do so, you don't gain the\nTemporary Hit Points your armor would give you. Instead, your power slots are treated as one level higher when you\ncast them for the duration of Tech Armor. When you cast a Cantrip while Tech Canon is active,\nyou roll one more damage die of equal size and add that to the damage.</p>\n<p>Maintaining Tech Canon is difficult. Whenever it's on, you can't\nconcentrate on a power for more than 1 turn, and when you take health damage, you must roll a DC 10 concentration\ncheck to avoid a preemptive shut off. The DC grows by 1 each time you succeed the save, and resets when Tech Cannon ends.</p>",
+      "chat": ""
+    },
+    "identifier": "tech-cannon",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Artillerist 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!D72ME6f4BqKv6x2n"
+}

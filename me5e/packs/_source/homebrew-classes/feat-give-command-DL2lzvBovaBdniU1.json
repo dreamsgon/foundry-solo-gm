@@ -1,0 +1,127 @@
+{
+  "_id": "DL2lzvBovaBdniU1",
+  "name": "Give Command",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "5K3Glcmwz3n5Phl1",
+  "system": {
+    "description": {
+      "value": "<p>As a commander of man and beast, you are able to give orders to not only your beast, but also your allies.</p>\n<p>Starting at 3rd level, you gain 4 Command Dice, which are d8s. Choose 3 Commands from the options below. You learn\nthese Commands, and you can use them if the described trigger occurs during combat.</p>\n<p>If a command requires a saving throw from the target, the DC is 8 + your proficiency bonus + your Intelligence modifier\n(Synthetic Only) or your Charisma modifier (Organic).</p>\n<p>You regain all Command dice at the end of a short rest.</p>",
+      "chat": ""
+    },
+    "identifier": "give-command",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Beast Master 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "uo3C48rtz9dk3S8s": {
+        "_id": "uo3C48rtz9dk3S8s",
+        "type": "ItemChoice",
+        "name": "Commands",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.1fs8e8iDnXzE5Arv"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.iZ2LEV74aLuMEBHL"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.4RZsQOMI36eYGPmv"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.DElG3WNCreFY76Mi"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.DS0irPKtsJ0WukoT"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.XIixDI1h7cV4s0f0"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.AAHy9vaQixOo9h0D"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.lTG042TDgGMOMaKX"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.UJspAisJFAcmx57D"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.e7DqgL4ojclBLlzb"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.gbUp0dAqGFDeL9Si"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.j0vua2jT11TuNVzx"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.ARjl9MoUQ77XeagL"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.54XnNi3Z6o1ruzbD"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.LxDUdVzSA4OLwl9L"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!DL2lzvBovaBdniU1"
+}

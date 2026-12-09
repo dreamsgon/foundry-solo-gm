@@ -1,0 +1,133 @@
+{
+  "_id": "M7x8K93c2BBppbbK",
+  "name": "Hanar",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The hanar are a species resembling Earth's jellyfish and are one of the few non-bipedal Citadel species. Hanar are known for their intense politeness when speaking and their strong religious beliefs.</em></p>\n<p>The hanar are a genderless species resembling Earth's jellyfish and are one of the few non-bipedal Citadel species.\nThe hanar homeworld, Kahje, has 90% ocean cover and orbits an energetic white star, resulting in a permanent blanket of\nclouds. Hanar are known for their strong religious beliefs regarding the Protheans, whom they call &quot;the Enkindlers&quot;.\nHanar are extremely polite, almost to a fault. They never refer to themselves in the first person with someone they know\non a face name basis: to do so is considered egotistical. Instead, they refer to themselves as &quot;this one,&quot; or the\nimpersonal &quot;it.&quot; Even when flustered or angry, a hanar will still maintain exquisite poise and will remain formal even\nwith those it wishes dead.</p>\n<h3>Enkindlers</h3>\n<p>Due to the presence of Prothean ruins on Kahje, the hanar have developed a religion centered on the ancient\nspecies, calling them the &quot;Enkindlers&quot;. The hanar practice a religious holiday called Nyahir or &quot;First Cresting Bloom&quot; which\nlasts a full thirteen days and revolves around celebrating the gift of speech, which they attribute to\nhaving come from the Enkindlers. It is a mixture of contemplation and competition, with the faithful engaged in stylized\ndebates, poetry duels, and other traditional hanar art forms. The winners of these events have their names inscribed in\nbio-luminescence on the side of Mount Vassla, an underwater volcano at the heart of one of the oldest Prothean ruins on Kahje.</p>\n<h3>The Compact</h3>\n<p>Several hundred years ago, the hanar made contact with the drell on their nearby homeworld of Rakhana. Drell society\nwas quickly collapsing due to overpopulation and warring over scarce resources, so the hanar rescued several\nhundred thousand drell and brought them to Kahje, where they integrated into hanar society with the remaining\ndrell dying out. Now the drell serve as a client species of the hanar, and although to outside observers the\nrelationship can be construed as a form of slavery, the reality is very different. Drell have integrated with every\nlevel of hanar society, and most consider it an honor to serve a hanar family in a tradition referred to as the Compact.\nMany drell become unofficial members of the family, and some even earn the privilege to learn their masters' &quot;soul names&quot;.</p>\n<h3>Language of Lights</h3>\n<p>The hanar communicate using sophisticated patterns of bioluminescence and speak with scrupulous precision and extreme politeness.\nOther species need machine assistance to translate, though many drell apply genetic modification to their eyes in order\nto perceive higher frequency flashes which allows them to understand the hanar. Most hanar take offense at improper\nlanguage and must take special courses to unlearn this tendency if they expect to deal with other species.</p>\n<h3>Hanar Names</h3>\n<p>The hanar have two names, a &quot;face name&quot; and a &quot;soul name.&quot; The face name is used as a general label for use by\nstrangers and acquaintances. The soul name is kept for use among close friends and relations and tends to be poetic.</p>\n<p><strong>Face Names</strong>: Anrynder, Delanynder, Ellanpo, Hymydwhyn, Lopyldis, Malvyll, Opold, Sedlyner, Tolystoyl, Wynold, Zymandis</p>\n<p><strong>Soul Names</strong>: Burns Brightest when the Foam Blooms, Casts Shadow on the Sun Flower, Emancipates the Tide from those that Pull,\nHeeds only to the Inner Lights, Illuminates the Folly of the Dancers, Regards the Works of the Enkindlers in Despair,\nTransforms the Stone into Water</p>\n<p><me-source-reference pages=\"Hanar\" source=\"wiki\"></me-source-reference></p>\n<p><strong>Age.</strong> Hanar usually reach maturity around 40 years and typically live to be 180 years old.</p>\n<p><strong>Alignment.</strong> Most hanar are lawful due to the religious influence on their society.</p>\n<p><strong>Size.</strong> Due to their long tentacles, hanar \"stand\" about as tall as humans. Their bodies are around 1.5 meters long (4-5'). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Amphibious.</strong> Can breathe both air and water.</p><p><strong>Bioluminescence.</strong> You can shed dim light in a 30 feet radius.</p><p><strong>Contra-Gravitic Levitation.</strong> When not in water, you use a contra-gravitic levitation pack to move. It provides a\nwalking speed of 12 meters and you hover 1 meter from the ground, providing the following benefits:</p>\n<ul>\n<li>You are immune to becoming prone</li>\n<li>You reduce falling damage by 4d6</li>\n<li>You ignore any penalties caused by difficult terrain.</li>\n</ul>\n<p>However, when you suffer a critical hit, you must roll a d20. On a 1 or a 2, the device malfunctions and you fall\nto the ground. Your walking speed becomes 0 and you are considered prone. You or another creature can use\nan Action to repair the pack with a successful DC 15 Intelligence (Engineering) check.</p><p><strong>Tentacle Bind.</strong> When you attack a target with three or more tentacles simultaneously and hit, you can attempt to grapple the target as\na bonus action. You gain a +1 bonus to your Strength (Athletics) check for each tentacle used.</p>\n<p>If you successfully grapple a creature with all six tentacles it becomes restrained until the grapple ends.</p><p><strong>Tentacles.</strong> You have six tentacles instead of arms that can grip tightly but can't lift anything heavier than a few kilograms.\nYou can only wield weapons with the <em>light</em> property.</p>\n<p>In addition, your tentacles are natural weapons, which you can use to make unarmed strikes. When you attack\nwith multiple tentacles simultaneously, gain a +1 bonus to the attack roll for each additional tentacle used.</p>\n<p>When you hit with your tentacles, you deal 1d8 poison damage and the target must succeed on a\nConstitution saving throw or become poisoned for one minute. The DC of this saving throw is equal to\n10 + your proficiency bonus + the number of tentacles used on this attack.</p>",
+      "chat": ""
+    },
+    "identifier": "hanar",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "MsyECK6gmOg0t7Ji": {
+        "_id": "MsyECK6gmOg0t7Ji",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 1,
+            "wis": 2,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Q63roIXRZSB1ZnjO": {
+        "_id": "Q63roIXRZSB1ZnjO",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Due to their long tentacles, hanar \"stand\" about as tall as humans. Their bodies are around 1.5 meters long (4-5'). Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "52SnGS7QaJbY73kH": {
+        "_id": "52SnGS7QaJbY73kH",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.8pFDPGL0o5soxaw9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.iisSLNYbGmyyUUoG",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.h8qlXTfUw1ZZZOOF",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.OsqTJlDQkILsjEWQ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.caMXt79OIGpY88Ry",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "swim": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Hanar",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "lesser_known",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!M7x8K93c2BBppbbK"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "sVSDBsLLsfg6I9Qe",
+  "name": "Diagnostic Drone",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<p>Your skill with using VI's and tech allow you to recharge a few of your powers. At 10th level, whenever you take a\nshort rest, you can choose spend a few minutes tinkering with your Omni-tool and focusing to recover half your expended\npower slots. These recovered power slots must be split evenly between Biotic and Tech.\nOnce you use this feature, you must complete a long rest before using it again.</p>\n<p>At 20th level, you can use this feature twice per long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "diagnostic-drone",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!sVSDBsLLsfg6I9Qe"
+}

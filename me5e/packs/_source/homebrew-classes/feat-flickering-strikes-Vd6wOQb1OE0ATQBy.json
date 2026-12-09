@@ -1,0 +1,46 @@
+{
+  "_id": "Vd6wOQb1OE0ATQBy",
+  "name": "Flickering Strikes",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 15th level, your fine tuned control of your Blink allows you to drop in and out of your movement to\nbetter hit your targets. When you use Blink during your turns, if you use your Momentum feature to attack two\ndifferent targets, you can make a third attack against a different target as part of that same attack action.</p>",
+      "chat": ""
+    },
+    "identifier": "flickering-strikes",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of the Voidhopper 15",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 15
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Vd6wOQb1OE0ATQBy"
+}

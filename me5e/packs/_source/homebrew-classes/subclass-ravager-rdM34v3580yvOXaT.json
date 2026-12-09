@@ -1,0 +1,143 @@
+{
+  "_id": "rdM34v3580yvOXaT",
+  "name": "Ravager",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "41wzlwe7QbK9LMD5",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Tech Knight</em></p><p>Maybe it was an accident, maybe it was due to messing with their L3 implants. Whatever the reason, their implants have\nbeen damaged at some point in their life and has caused some strange side effects with their powers that can only be\nmatched by their ferocity in battle. Ravagers are unpredictable once they power up for the bloodbath ahead.</p>",
+      "chat": ""
+    },
+    "identifier": "ravager",
+    "classIdentifier": "vanguard",
+    "advancement": {
+      "m2JRc9WfdOm9qYSP": {
+        "_id": "m2JRc9WfdOm9qYSP",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.OYLVrWs14Qhyqejw",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Eyn2Ri3RGWvxm6OB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "a6IDxmdnYzEIswow": {
+        "_id": "a6IDxmdnYzEIswow",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.sWlrIKt2bMxbZa4L",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "syqXjbK0wH6iVx2g": {
+        "_id": "syqXjbK0wH6iVx2g",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.XeEMcPofvqIiSMpt",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Kx19Sl2qthZF5m26": {
+        "_id": "Kx19Sl2qthZF5m26",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.oAQAqYibVnkTx99F",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "cVEUSgSEGFQ2HRdF": {
+        "_id": "cVEUSgSEGFQ2HRdF",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.TAx4vcbybz205iyT",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!rdM34v3580yvOXaT"
+}

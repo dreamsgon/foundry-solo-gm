@@ -1,0 +1,160 @@
+{
+  "_id": "Vv53FL1qJpzBo7Kt",
+  "name": "Recon Scan",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/cmb.svg",
+  "folder": "DJbmu6wnT2pupvvN",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Helios</em></p><p>Using a specially built radar, you sent a powered sonar pulse out in an area around you. When you do so, you learn the\nexact location of all Small and larger creatures and their numbers. Creatures that are revealed by the scan appear as\nmoving blips on you and your allies' radars, continuing to reveal their location for 1 minute after being scanned. Enemies\nscanned this way have disadvantage on Dexterity (Stealth) checks, while you and your allies have advantage on Wisdom (Perception) checks to find them.</p>\n<p>You can use this ability 3 times. After that, the radar needs time to recharge, and it cannot be used until the end of a long rest.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Combat Scan.</strong> You tweak your radar to be more precise. You may still use Recon Scan in the standard way. Alternatively, you may use this advancement to target 1 creature within range. On a success, you learn up to three of the following things of your choice about the creature: damage Vulnerabilities it has, if any; damage Resistances, if it has any; its Armor Class, whether it can cast biotic, tech or combat powers, its movement speed, and the types it has.</li><li><strong>Tracker's Senses.</strong> After scanning the area, the pulse doesn't only scan living creatures, but will highlight footprints, no matter how faint, and reveal them to the caster. When they do, you have advantage on Wisdom (Survival) checks to follow creatures whose footprints are revealed by this, and you are able to identify any known species' footprints among them, sentient or not, synthetic or organic.</li></ul><p><em>Classes: Tracker</em></p>",
+      "chat": ""
+    },
+    "identifier": "recon-scan",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "special",
+      "value": 1,
+      "condition": "In place of one attack"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "count": "",
+        "contiguous": false,
+        "type": "sphere",
+        "size": "150",
+        "width": "",
+        "height": "",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "value": "",
+      "units": "self",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 0,
+    "school": "cmb",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": false,
+          "condition": "In place of one attack"
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "utility",
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "combat",
+      "classes": [
+        "tracker"
+      ],
+      "primes": null,
+      "detonates": false,
+      "tags": [
+        "debuff"
+      ],
+      "author": "Helios"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Vv53FL1qJpzBo7Kt"
+}

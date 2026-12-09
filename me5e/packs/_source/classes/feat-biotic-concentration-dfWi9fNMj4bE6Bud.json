@@ -1,0 +1,46 @@
+{
+  "_id": "dfWi9fNMj4bE6Bud",
+  "name": "Biotic Concentration",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>Starting at 14th level, you can push your biotics to the limit. If you are already maintaining a concentration power,\nyou can cast another power that requires concentration and maintain it. If you take damage you must make a separate\nConstitution saving throw to maintain each power.</p>\n<p>Once you use this feature, you can't use it again until you finish a short or long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "biotic-concentration",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Disruptor 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!dfWi9fNMj4bE6Bud"
+}

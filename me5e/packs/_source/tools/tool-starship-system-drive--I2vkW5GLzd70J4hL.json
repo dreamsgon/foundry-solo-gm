@@ -1,0 +1,62 @@
+{
+  "_id": "I2vkW5GLzd70J4hL",
+  "name": "Starship System (Drive)",
+  "type": "tool",
+  "img": "icons/svg/clockwork.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Proficiency with a starship's drive core represents your ability to maintain, repair, and improve the drive of a starship.</p>\n<p><strong>Engineering</strong>. Gain additional insight when taking the Repair, Advanced Repair, System Repair, or Restore actions\nduring starship combat.</p>\n<p><strong>Investigation</strong>. Gain additional insight when investigating power sources and engines, even if the source is alien.</p>\n<p><strong>History</strong>. Gain additional insight when recalling information about ancient or groundbreaking starship drives.</p>\n<p><strong>Repair Engine</strong>.\nWith 8 hours of work and the necessary materials, you can patch a vehicle engine. The patched engine\ncan power the vehicle for 2 days worth of range. With 20 hours of work and the necessary materials, you can\ncompletely repair a vehicle engine to a working state.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Boost starship speed by 1 for 24 hours</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Boost starship range by 1 for 24 hours</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Boost starship shields by 50 for 24 hours</td>\n<td>20</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "starship-system-drive",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "int",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "starship",
+      "baseItem": "shipDrive"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!I2vkW5GLzd70J4hL"
+}

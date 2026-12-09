@@ -1,0 +1,46 @@
+{
+  "_id": "eBnm4YZcwGQSzzPb",
+  "name": "Furycasting",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 2nd level, you can focus your biotic abilities to make them more powerful, but you sacrifice distance to your\ntarget to do it. When you cast a power that deals damage, if it isn't already a melee power attack, you may chose to\nturn it into a melee power attack. If you do so, the attack bypasses shields, and you gain +1 to the damage\nroll of the power per damage die rolled.</p>",
+      "chat": ""
+    },
+    "identifier": "furycasting",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Fury 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!eBnm4YZcwGQSzzPb"
+}

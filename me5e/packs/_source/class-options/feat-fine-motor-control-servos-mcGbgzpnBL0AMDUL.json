@@ -1,0 +1,60 @@
+{
+  "_id": "mcGbgzpnBL0AMDUL",
+  "name": "Fine Motor Control Servos",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite: 5th-level</strong></p>\n<p>Whether your beast has gotten a set of omni-hands, a flexible and mobile tail with tiny servos at the end, been given opposable thumbs on its forelegs, or a set of fully humanoid looking hands, your beast has become capable of more capably interacting with physical objects.</p>\n<p>It has the same flexibility and capabilities any sentient organic species has with their hands and opposable thumbs. As such, they can wield weapons the same way organics can. Despite the number of limbs increasing, your beast does not gain additional action.</p>\n<p>With these hands, the beast can perform actions such as reloading and firing ranged weapons, maneuver objects, interact with terminals and keyboards, as well as grappling.</p>\n<p>Finally, your beast becomes proficient with Melee Weapons, is able to equip omni-weapons, and gains proficiency in one ranged weapon which you are proficient.</p>",
+      "chat": ""
+    },
+    "identifier": "TR_fmcs",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!mcGbgzpnBL0AMDUL"
+}

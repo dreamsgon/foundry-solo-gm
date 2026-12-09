@@ -1,0 +1,486 @@
+{
+  "_id": "WeTXCZomYBiRD9qp",
+  "name": "Extranet Headlines, 2185",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Zu4QCHvnxkWzHfFr",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!WeTXCZomYBiRD9qp",
+  "results": [
+    {
+      "_id": "4HXNv4VppRbGy6Vz",
+      "type": "text",
+      "name": "Sonax Industries denies chemical weapons use on Garvug.",
+      "description": "Sonax Industries denies chemical weapons use on Garvug.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.4HXNv4VppRbGy6Vz"
+    },
+    {
+      "_id": "iaEt4PJKAp3FyxY8",
+      "type": "text",
+      "name": "Guerrillas on Garvug claim another corporate gunship.",
+      "description": "Guerrillas on Garvug claim another corporate gunship.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.iaEt4PJKAp3FyxY8"
+    },
+    {
+      "_id": "fs2uGYtPzy3i7Acq",
+      "type": "text",
+      "name": "Hierarchy general defends fortress bombing on Taetrus.",
+      "description": "Hierarchy general defends fortress bombing on Taetrus.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.fs2uGYtPzy3i7Acq"
+    },
+    {
+      "_id": "lqGrAvIpNywCSUbw",
+      "type": "text",
+      "name": "Separatist video on Taetrus found to carry a virus.",
+      "description": "Separatist video on Taetrus found to carry a virus.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.lqGrAvIpNywCSUbw"
+    },
+    {
+      "_id": "Y18OMN37fupUKJMP",
+      "type": "text",
+      "name": "Omega dock bombing kills dozens in gang war.",
+      "description": "Omega dock bombing kills dozens in gang war.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.Y18OMN37fupUKJMP"
+    },
+    {
+      "_id": "pVftIfnEgxQhF1to",
+      "type": "text",
+      "name": "Passenger liner stranded on Omega during fighting.",
+      "description": "Passenger liner stranded on Omega during fighting.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.pVftIfnEgxQhF1to"
+    },
+    {
+      "_id": "s8VHWB2KUQyE6Vhk",
+      "type": "text",
+      "name": "Reversal treatment lets dextro and levo diners share a table.",
+      "description": "Reversal treatment lets dextro and levo diners share a table.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.s8VHWB2KUQyE6Vhk"
+    },
+    {
+      "_id": "s8QfqJG0AIl7MjdV",
+      "type": "text",
+      "name": "Volus inventor found dead; patent dispute continues.",
+      "description": "Volus inventor found dead; patent dispute continues.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.s8QfqJG0AIl7MjdV"
+    },
+    {
+      "_id": "a98X5CIFbcTGcq0y",
+      "type": "text",
+      "name": "Gene therapy for vorcha lifespan sparks outrage.",
+      "description": "Gene therapy for vorcha lifespan sparks outrage.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.a98X5CIFbcTGcq0y"
+    },
+    {
+      "_id": "rpRcf79Ut50MVWdG",
+      "type": "text",
+      "name": "Council classifies all data on the Antilin derelict.",
+      "description": "Council classifies all data on the Antilin derelict.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.rpRcf79Ut50MVWdG"
+    },
+    {
+      "_id": "IUb9o5e3seOQUodI",
+      "type": "text",
+      "name": "Ownership of Europa microbes heads to court.",
+      "description": "Ownership of Europa microbes heads to court.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.IUb9o5e3seOQUodI"
+    },
+    {
+      "_id": "zNB37mHWDRRcSgsE",
+      "type": "text",
+      "name": "Strata Pact claims attack on Kopanis tech hub.",
+      "description": "Strata Pact claims attack on Kopanis tech hub.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.zNB37mHWDRRcSgsE"
+    },
+    {
+      "_id": "DkHeleWLNSCwaEJH",
+      "type": "text",
+      "name": "Belan refugee camps still overcrowded months after the comet.",
+      "description": "Belan refugee camps still overcrowded months after the comet.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.DkHeleWLNSCwaEJH"
+    },
+    {
+      "_id": "WanJv5Wg8utEETgF",
+      "type": "text",
+      "name": "Lucky-88 winner donates to Belan relief.",
+      "description": "Lucky-88 winner donates to Belan relief.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.WanJv5Wg8utEETgF"
+    },
+    {
+      "_id": "hRMabYnQpAaxcb1u",
+      "type": "text",
+      "name": "Nekyia Corridor breaks simulstim sales records.",
+      "description": "Nekyia Corridor breaks simulstim sales records.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.hRMabYnQpAaxcb1u"
+    },
+    {
+      "_id": "rNGrnAQ34Ad5HdTF",
+      "type": "text",
+      "name": "New Blasto vid announced; hanar groups object to the trailer.",
+      "description": "New Blasto vid announced; hanar groups object to the trailer.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.rNGrnAQ34Ad5HdTF"
+    },
+    {
+      "_id": "8v9VtVYiseG69Ox0",
+      "type": "text",
+      "name": "Krogan warlord storms off stage at Rebellions history debate.",
+      "description": "Krogan warlord storms off stage at Rebellions history debate.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.8v9VtVYiseG69Ox0"
+    },
+    {
+      "_id": "lYbfgNH20yFGoupJ",
+      "type": "text",
+      "name": "Human colony goes silent in the Terminus Systems; Alliance has no comment.",
+      "description": "Human colony goes silent in the Terminus Systems; Alliance has no comment.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.lYbfgNH20yFGoupJ"
+    },
+    {
+      "_id": "Kjf83nPVKAorbTij",
+      "type": "text",
+      "name": "Eden Prime memorial opens to the public.",
+      "description": "Eden Prime memorial opens to the public.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.Kjf83nPVKAorbTij"
+    },
+    {
+      "_id": "xd8FJ3Shf5rfQzKw",
+      "type": "text",
+      "name": "Salarian museum exposed as an intelligence front.",
+      "description": "Salarian museum exposed as an intelligence front.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!WeTXCZomYBiRD9qp.xd8FJ3Shf5rfQzKw"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "V4ggQP9LKO3DSS7V",
+  "name": "Starship System (SSC)",
+  "type": "tool",
+  "img": "icons/svg/clockwork.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Proficiency with a ships SSC equipment represents your ability to quickly analyze scanning logs and make long distance telemetry\ncommunications.</p>\n<p><strong>Investigation</strong>. You can parse additional details when scanning other ships. You gain additional insight when taking\nthe Scan action during starship combat.</p>\n<p><strong>Deception, Persuasion</strong>. You have an expansive knowledge of the etiquette required to communicate with other starships.\nGain additional insight when trying to persuade or deceive other starships or space stations through comms.</p>\n<p><strong>Science</strong>. Gain additional insight when scanning unknown celestial objects for threats or valuable materials.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Recognize a sensor anomaly</td>\n<td>varies</td>\n</tr>\n<tr>\n<td>Boost communications signal</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Scramble a signal</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Improvise a communications array</td>\n<td>25</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "starship-system-ssc",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "int",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "starship",
+      "baseItem": "shipSsc"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!V4ggQP9LKO3DSS7V"
+}

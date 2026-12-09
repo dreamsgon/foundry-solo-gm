@@ -1,0 +1,104 @@
+{
+  "_id": "EB9GU3xuWIDQvd50",
+  "name": "Disposition: Embrace",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>Being diagnosed with the condition was a blessing, not a curse. You mate with as many beings as possible,\ngaining as much power as you possibly can.</p>\n<p><strong>Alignment.</strong> Ardat-yakshi often develop psychopathy. Ardat-yakshi are normally evil, but can also be neutral.</p>\n<h3>Traits</h3><p><strong>Dominate.</strong> You learn the dominate power. Wisdom is your powercasting modifier for this power and it does not count toward your\npowers known or prepared. You can cast a 3rd-level version of this power once per long rest.</p><p><strong>Hunger.</strong> You have disadvantage on your Addiction saving throws.</p>",
+      "chat": ""
+    },
+    "identifier": "ay-disposition-embrace",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "6WjxwLge4VNY3dNP": {
+        "_id": "6WjxwLge4VNY3dNP",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 1,
+            "dex": 1,
+            "con": 1,
+            "int": 1,
+            "wis": 1,
+            "cha": 1
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "v11TfqPSWZ2CvfBU": {
+        "_id": "v11TfqPSWZ2CvfBU",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.8Qgq3LQS65bcS1CO",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.lNAIVFoIOlzzAp3u",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Ardat-Yakshi",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!EB9GU3xuWIDQvd50"
+}

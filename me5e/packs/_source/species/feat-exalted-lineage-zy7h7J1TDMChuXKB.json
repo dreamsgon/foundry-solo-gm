@@ -1,0 +1,263 @@
+{
+  "_id": "zy7h7J1TDMChuXKB",
+  "name": "Exalted Lineage",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "2jtmmcdO0sJXfu8H",
+  "system": {
+    "description": {
+      "value": "<p>You are an exalted version of another species. Pick an organic species (or synthetic at you\nGM's discretion) and gain the following elements from it: any ability score increases, any resistances,\nany immunities, any senses, and any climbing, flying, or swimming speed.</p>\n<p>If you are not using an exalted version, you may instead gain +2 Constitution,\n+1 to another ability score of your choice, and proficiency in two skills of\nyour choice.</p>",
+      "chat": ""
+    },
+    "identifier": "exalted-lineage",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "TdzWOK8FGHdCISX2": {
+        "_id": "TdzWOK8FGHdCISX2",
+        "type": "ItemChoice",
+        "name": "Exalted Lineage",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.StNSy7btmLyEie3y"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.28ELEfrFtna3fyCV"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.8cKJmaHKxNaQqCPU"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.taU6gGT6x1fa9aHm"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.VZpwBtkloa6wFtKW"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yH1dTiaM9gJhC2Bi"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.NxEAfOPSfCc4HG3a"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yITcGncMr2ybezxF"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yfY20CqGVUu1pHQM"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.2YYUM355RiYHVulO"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.rOvm9OUCYrJPVZBq"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.5Z16lmpfJOeHB6vT"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.jnbPUo05bXqHKthA"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.EqNqn9lLB4EeYLfB"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.j6FoTA0KXqakJQFi"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.e8mZVIxL9R1rE9Yx"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.drN0v7sIopT2WwXt"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yDNpdZCkoDatjVzB"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.usf7Y30peOJvNHqN"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.hgcSfX0uVWx6ETwa"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.5SMsia7n52LEvoVW"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.ZLI3V238LeU51w60"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.s1p6Wp1VPxPI5MH5"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.DeZrr2vIlzo5Aude"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.SMCjFD50YRH44PPc"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.kqOFcppUkAjMLC3v"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.kdRz2HYzdBy1vfwA"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.6SVTOCox27PF6ysT"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.PnyeVXlUzM9akxNt"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.DCO618Jbiq6z7WwX"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.OVxSnMhH577OwJpe"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.vKhvQYmR8RR9JwaR"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.N5bwo1ELmGk2ndl2"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.WJgErzbejZxceD20"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.BMfhzI3XK16QlxiQ"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.ngzaStTjWhDCIGyE"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.EPPgZiXYa7ORxgOk"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.G23wrVpzduA2kvKa"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.9dRtMQM1mjqv9pUU"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.moMGOsppi86Zghof"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.SRIzeupIQgjAvQhO"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.AqiX1fXDYyvGKVoV"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.3O98TmUBtmVAm8la"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.ZcxoEVJozjsevTB4"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Ufc4OHB6NUVTXPYh"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.MCu6YhIqBwLhvz5o"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.uEtQJ6QtR0oeNohv"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.obS67dVL9IIgquXq"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.ozWV6a6kEvKTvr5n"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.P3qM6naAYzKEZ8uG"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.RTyn15WFDiQxem6o"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.G7o0M0MasAHmUPH6"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Nhp4xmr6A4NlImB8"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.pykeOGJzESwAOJ3J"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.k6ObPbUcUoQ4J3S5"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.YPuWL3c0z8qPqTCd"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.YT33RSe20RCgCgkE"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.3rMWcCNuTruDA0jB"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Kett",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zy7h7J1TDMChuXKB"
+}

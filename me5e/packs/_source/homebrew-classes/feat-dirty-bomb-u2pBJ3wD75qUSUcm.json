@@ -1,0 +1,46 @@
+{
+  "_id": "u2pBJ3wD75qUSUcm",
+  "name": "Dirty Bomb",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>You devise a recipe and blueprint for an explosive full of all your best ideas, as well a special launcher for it.\nStarting at 18th level, you have created 1 Dirty Bomb, and gain the knowledge and capabilities to create more\nwith time and resources.</p>\n<p>As an action, you fire off a heavy charge full of toxins at a point within 100 ft. of you. It\nexplodes upon impact, creating a large cloud of toxic gas and raining down acidic rain upon all creatures in a\ncylinder with a radius of 30 ft., and a height of 50 ft..</p>\n<p>All creatures inside the area upon impact must make a Dexterity saving throw, taking 12d6 acid damage on a fail,\nor half as much on a success. Creatures starting their turn inside the cloud must make a Constitution saving throw.\nOn a failure, they gain a level of exhaustion and take 5d6 poison damage.</p>\n<p>Once you use this ability, you can create another Dirty Bomb at using 20 omni-gel and 24 hours of downtime. You may only\ncarry one Dirty Bomb on you at a time.</p>\n<p>If authorities catch you with the Dirty Bomb, you will be arrested for crimes against sentient life.</p>",
+      "chat": ""
+    },
+    "identifier": "dirty-bomb",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Chemist 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!u2pBJ3wD75qUSUcm"
+}

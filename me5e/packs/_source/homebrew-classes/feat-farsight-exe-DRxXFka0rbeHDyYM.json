@@ -1,0 +1,46 @@
+{
+  "_id": "DRxXFka0rbeHDyYM",
+  "name": "Farsight.exe",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, your hologram is advanced enough to send you an image feed of what it can see. While you have your\nhologram out, your omni-tool displays to you a feed of what your hologram is seeing, allowing you to\nobserve the world through it's &quot;senses&quot;.</p>\n<p>You can also use an action to focus your senses and improve you hologram. When you do this, you are blinded and\ndeafened, but can see and hear normally from your hologram's position. In addition, when you do this,\nyour hologram can move up to 750 ft. from your position, instead of 25 ft..</p>",
+      "chat": ""
+    },
+    "identifier": "farsight-exe",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Holo-Operative 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!DRxXFka0rbeHDyYM"
+}

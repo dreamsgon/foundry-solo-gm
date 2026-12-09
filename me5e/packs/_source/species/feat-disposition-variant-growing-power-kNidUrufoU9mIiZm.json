@@ -1,0 +1,104 @@
+{
+  "_id": "kNidUrufoU9mIiZm",
+  "name": "Disposition: Variant: Growing Power",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>GMs can use the Variant: Growing Power instead of the Disposition. If the GM choses to use this rule, any Ardat-Yakshi\nplayers do not choose a Disposition and gains the following instead.</p>\n<p><strong>Alignment.</strong> Ardat-yakshi often develop psychopathy. Ardat-yakshi are normally evil, but can also be neutral.</p>\n<h3>Traits</h3><p><strong>Dominate.</strong> You learn the dominate power. Wisdom is your powercasting modifier for this power and it does not count toward your\npowers known or prepared. You can cast a 3rd-level version of this power once per long rest.</p><p><strong>Mating.</strong> Each time an Ardat-Yakshi mates it becomes stronger, smarter, and deadlier. The Mating table below shows how many\ndifferent additional mates the Ardat-Yakshi needs to feed upon (after 1st level) in order to obtain their\nnewfound strengths.</p>\n<p>Each time you reach the required number of mates, you may either gain +1 to an ability score of your\nchoice or gain proficiency in a skill or tool of your choice. You may also gain expertise if you are already\nproficient in the skill.</p>\n<h5>Mating Table</h5>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Level requirement</th>\n<th>Mates required</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Level 1-4</td>\n<td>25</td>\n</tr>\n<tr>\n<td>Level 5-10</td>\n<td>50</td>\n</tr>\n<tr>\n<td>Level 11-16</td>\n<td>100</td>\n</tr>\n<tr>\n<td>Level 17-20</td>\n<td>200</td>\n</tr>\n</tbody>\n</template></v-simple-table></p>",
+      "chat": ""
+    },
+    "identifier": "ay-disposition-growing-power",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "1SImK5wSSoB9qt6h": {
+        "_id": "1SImK5wSSoB9qt6h",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 2
+        },
+        "value": {},
+        "flags": {}
+      },
+      "bBb78NvbSTxyGrv4": {
+        "_id": "bBb78NvbSTxyGrv4",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.8Qgq3LQS65bcS1CO",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.d6fvYaLs5gXcLdFu",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Ardat-Yakshi",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!kNidUrufoU9mIiZm"
+}

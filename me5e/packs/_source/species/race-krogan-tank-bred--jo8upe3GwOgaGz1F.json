@@ -1,0 +1,141 @@
+{
+  "_id": "jo8upe3GwOgaGz1F",
+  "name": "Krogan (Tank-Bred)",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "744jybheIdXbH6GH",
+  "system": {
+    "description": {
+      "value": "<p>Tank-bred krogan were developed by the warlord Okeer, who was originally investigating the genophage. However,\nOkeer gradually became obsessed with his work and realized that surviving the genophage had become the only\nbenchmark for a good krogan, which was weakening the species as a whole. He decided to produce a genetically pure,\nsuperior krogan—a super soldier—and poured all his efforts into his experiments, even seeking help from the Collectors.</p>\n<p>As a tank-bred krogan, you may be a prototype from Okeer’s research or developed in another lab setting that\nbranched off of Okeer’s research.</p>\n<p>If you would like to play a Tankbred Krogan, gain the following traits in addition to all Krogan traits.</p>\n<p><strong>Age.</strong> Krogan can live well over a thousand years due to their natural hardiness.</p>\n<p><strong>Alignment.</strong> Krogan are highly predisposed towards chaos, as their culture is violent, selfish, and brutal. While evil is more common among krogan, those of good and neutral alignments do exist among them. Good krogan especially find it difficult to thrive in Tuchanka and krogan society.</p>\n<p><strong>Size.</strong> Krogan stand at over 2 meters tall (~7') and weigh close to 400 pounds. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Blind Rage.</strong> Whenever you have less than half your hit points remaining and suffer damage to your hit points, you must succeed on a\nDC 15 Wisdom saving throw or enter a blind rage, immediately losing concentration on any powers you are maintaining.\nYou must also make the saving throw whenever you choose to enter your blood rage.</p>\n<p>While in a blind rage, you must use your action and any potential bonus actions or reactions each round to attack the\ncreature nearest to you. If you can make extra attacks as part of the Attack action, you use those extra attacks,\nmoving to attack the next nearest creature after you kill your current target. If you have multiple possible targets,\nyou attack one at random.</p>\n<p>You are in a blind range until you die, are incapacitated, or start your turn with no creatures within\n60 feet of you that you can see or hear.</p><p><strong>Blood Rage.</strong> When you are reduced to 0 hit points but not killed outright, you can choose to not fall unconscious and enter a\nblood rage instead. When you enter your blood rage, you lose concentration on any powers you are maintaining.</p>\n<p>The blood rage lasts for 1 minute. It ends early if you regain hit points or if your turn ends and\nyou haven’t attacked a hostile creature or taken damage since the end of your last turn.</p>\n<p>For the duration, you are immune to being charmed or frightened and the only Action you may take is\neither Attack or Dash. You continue to make death saving throws as normal and damage causes death saving throw\nfailures. However, no amount of success or failures cause you to stabilize or die until blood rage ends.\nAdditionally, when you would receive a death saving throw success you may, instead, remove a death saving throw\nfailure, or vice versa.</p>\n<p>When blood rage ends, if you have four or more death saving throw failures, you die. Otherwise,\nyou fall unconscious.</p>\n<p>Once you use this feature, you can’t use it again until you finish a long rest.</p><p><strong>Imprinted Enemies.</strong> Your tank imprints have also imparted tactics and knowledge against specific species. Choose two species to be\nyour imprinted enemies.</p>\n<p>You have advantage on Intelligence checks to recall information about your imprinted enemies.</p>\n<p>The first time on each of your turns that you hit a creature of your imprinted enemies’ species with a weapon attack,\nyou can roll one of the weapon’s damage dice an additional time and add it as extra damage of the weapon’s damage type.</p><p><strong>Natural Armor.</strong> When you aren’t wearing armor, your AC is 12 + your Constitution modifier. You can use your natural armor to\ndetermine your AC if the armor you wear would leave you with a lower AC. A held shield’s benefits apply\nas normal while you use your natural armor.</p><p><strong>Tank Imprints.</strong> The tank has imparted knowledge into you via imprints. You gain proficiency with one weapon of your choice, one skill\nof your choice, and one tool of your choice.</p><p><strong>Thick Frontal Plate.</strong> Your frontal plate is a natural weapon, which you can use to make unarmed strikes. If you hit with it, you deal\nbludgeoning damage equal to 1d6 + your Constitution modifier, instead of the damage normal for an unarmed strike.</p><p><strong>Toughness.</strong> Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.</p>",
+      "chat": ""
+    },
+    "identifier": "tankbred",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "kXTlmggSfCgmil8q": {
+        "_id": "kXTlmggSfCgmil8q",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "W8Jat7Tq022cb5Ta": {
+        "_id": "W8Jat7Tq022cb5Ta",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Krogan stand at over 2 meters tall (~7') and weigh close to 400 pounds. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ni4jbHDUQKLUt0Vq": {
+        "_id": "ni4jbHDUQKLUt0Vq",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.NvFaefZvnBP3iBjo",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.SbAPkdp8TU3P8PMr",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.gMLO8zcG96XS3sNe",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.QsYHUdY646EZObOs",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.wfch7ljXpqc9PSGT",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.MBb46jhNJ1llUJ8u",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.OUMobITE3IcmSL27",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Krogan",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!jo8upe3GwOgaGz1F"
+}

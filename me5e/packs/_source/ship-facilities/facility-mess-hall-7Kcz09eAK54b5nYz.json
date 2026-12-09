@@ -1,0 +1,90 @@
+{
+  "_id": "7Kcz09eAK54b5nYz",
+  "name": "Mess Hall",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/build.svg",
+  "folder": "PqchKNC2AjfnrmnA",
+  "system": {
+    "description": {
+      "value": "<p>Long tables, a serving counter and a wall screen that is always on a news feed. This is where the crew becomes a crew. <strong>Ship effect.</strong> When the whole party shares a meal in the Mess Hall at the start of a long rest, each character gains Temporary Hit Points equal to their proficiency bonus when the rest ends, and you subtract 1 from the d6 rolled to see how many crew become disgruntled.</p><p><em>Roomy: about 16 squares of deck space. Install cost 1,000 cr and 45 days (basic facilities and special facilities share the dnd5e size table). Available to the first Bastion basic slots at level 5.</em></p>",
+      "chat": ""
+    },
+    "identifier": "mess-hall",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "roomy"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": null
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": null
+    },
+    "level": 5,
+    "order": "",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "roomy",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "basic",
+      "subtype": "diningRoom"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!7Kcz09eAK54b5nYz"
+}

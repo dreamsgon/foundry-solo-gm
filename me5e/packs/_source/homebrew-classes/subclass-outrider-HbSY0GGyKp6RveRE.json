@@ -1,0 +1,136 @@
+{
+  "_id": "HbSY0GGyKp6RveRE",
+  "name": "Outrider",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "Hv2yH6n4evZoNBvi",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Helios</em></p><p>Your favourite place during battle is on the back of a powerful beast. You rush through underbrush covered jungles and dangerous slippery ice fields with ease and you're always the first into the fray. You and your beast share this ideology of 'Get in, bring the pain, get out.'</p>",
+      "chat": ""
+    },
+    "identifier": "outrider",
+    "classIdentifier": "tracker",
+    "advancement": {
+      "AjDzCGEGl8yWSLQp": {
+        "_id": "AjDzCGEGl8yWSLQp",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.a9FHPZgegZudgnSk",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.7WmchYSrezIFVqHS",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "F7yrwYCwTJXaZzqA": {
+        "_id": "F7yrwYCwTJXaZzqA",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.dnMXT6Y9c5cTFMpl",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.0aW8LhSxzPcB8tH9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.a4Sdgtg1RQRlZTi9",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "uOLyjBq65rWIN96v": {
+        "_id": "uOLyjBq65rWIN96v",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.jDQeOzz05NjEmHm6",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "1L616T1fZYfYkjcP": {
+        "_id": "1L616T1fZYfYkjcP",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.gszzdBLTYKIY7uas",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.C17fG5Gjn0LIJLDD",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!HbSY0GGyKp6RveRE"
+}

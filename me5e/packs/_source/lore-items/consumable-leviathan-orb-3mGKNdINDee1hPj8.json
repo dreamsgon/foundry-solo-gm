@@ -1,0 +1,193 @@
+{
+  "_id": "3mGKNdINDee1hPj8",
+  "name": "Leviathan Orb",
+  "type": "consumable",
+  "img": "systems/dnd5e/icons/svg/items/renown.svg",
+  "folder": "1tLpfNkPTlzVAY9l",
+  "system": {
+    "description": {
+      "value": "<p>A polished, glassy sphere from the deep. Once per day, as an action, a creature you can see within 30 feet makes a DC 15 Wisdom saving throw or is charmed by you for 1 minute. The orb watches back.</p><p><em>Lore: the Leviathans' mind-control artifacts (Leviathan, Mass Effect 3).</em></p>",
+      "chat": ""
+    },
+    "identifier": "leviathan-orb",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "day",
+          "type": "recoverAll"
+        }
+      ],
+      "autoDestroy": false
+    },
+    "activities": {
+      "rYZU1pFgUXjhbWRL": {
+        "_id": "rYZU1pFgUXjhbWRL",
+        "type": "save",
+        "name": "",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "6OTu0FThstHhmQY2",
+            "onSave": false
+          }
+        ],
+        "range": {
+          "value": "30",
+          "units": "ft",
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "override": false,
+          "affects": {
+            "choice": false,
+            "type": "creature",
+            "count": "1"
+          },
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "15"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        }
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "6OTu0FThstHhmQY2",
+      "name": "Leviathan Orb: charmed",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "seconds": 60,
+        "units": "seconds",
+        "value": 60,
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>A polished, glassy sphere from the deep. Once per day, as an action, a creature you can see within 30 feet makes a DC 15 Wisdom saving throw or is charmed by you for 1 minute. The orb watches back.</p><p><em>Lore: the Leviathans' mind-control artifacts (Leviathan, Mass Effect 3).</em></p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [
+        "charmed"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!3mGKNdINDee1hPj8.6OTu0FThstHhmQY2"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the Leviathans' mind-control artifacts (Leviathan, Mass Effect 3)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!3mGKNdINDee1hPj8"
+}

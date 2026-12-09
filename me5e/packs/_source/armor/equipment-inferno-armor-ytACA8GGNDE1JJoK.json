@@ -1,0 +1,94 @@
+{
+  "_id": "ytACA8GGNDE1JJoK",
+  "name": "Inferno Armor",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "luDefcImHhNFORXe",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Medium body armor · Cerberus Skunkworks</em></p><blockquote>Built specifically for Cerberus field officers, the Inferno armor has a VI dedicated to recognizing signs of stress and medical trauma. This application helps assess soldiers but can be useful in any high-risk situations. The Inferno's microframe computer also manages biotic amp and omni-tool power, and microservos help the wearer's movements to counteract the armor's weight.</blockquote><ul>\n<li>+1 bonus to power attack rolls and power saving throw DCs.</li>\n</ul><h3>Inferno Set (2 pieces)</h3><ul><li><strong>2 pieces:</strong> When you lose hit points, as a reaction, you may expend a charge of medi-gel.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "inferno-armor",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 31600,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eBody",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "body",
+        "weight": "medium",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 5,
+        "regen": 5
+      },
+      "set": "inferno"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ytACA8GGNDE1JJoK"
+}

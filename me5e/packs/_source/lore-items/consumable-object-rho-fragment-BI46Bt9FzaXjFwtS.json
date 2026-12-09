@@ -1,0 +1,177 @@
+{
+  "_id": "BI46Bt9FzaXjFwtS",
+  "name": "Object Rho Fragment",
+  "type": "consumable",
+  "img": "systems/dnd5e/icons/svg/items/renown.svg",
+  "folder": "1tLpfNkPTlzVAY9l",
+  "system": {
+    "description": {
+      "value": "<p>A shard of a Reaper artifact. It hums when no one is listening. At the end of each long rest while you carry it, make a DC 13 Wisdom saving throw or become indoctrinated.</p><p><em>Lore: the Reaper artifact found in the Bahak system in Arrival (Mass Effect 2).</em></p>",
+      "chat": ""
+    },
+    "identifier": "object-rho-fragment",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": false
+    },
+    "activities": {
+      "Zqfe15IbVhB4dhnL": {
+        "_id": "Zqfe15IbVhB4dhnL",
+        "type": "save",
+        "name": "",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "3yGdDaHITi96Cu2Z",
+            "onSave": false
+          }
+        ],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "prompt": false,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false,
+            "type": "self",
+            "count": "1"
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "13"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        }
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "3yGdDaHITi96Cu2Z",
+      "name": "Object Rho Fragment: indoctrinated",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "seconds": 86400,
+        "units": "seconds",
+        "value": 86400,
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>A shard of a Reaper artifact. It hums when no one is listening. At the end of each long rest while you carry it, make a DC 13 Wisdom saving throw or become indoctrinated.</p><p><em>Lore: the Reaper artifact found in the Bahak system in Arrival (Mass Effect 2).</em></p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [
+        "indoctrinated"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!BI46Bt9FzaXjFwtS.3yGdDaHITi96Cu2Z"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the Reaper artifact found in the Bahak system in Arrival (Mass Effect 2)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!BI46Bt9FzaXjFwtS"
+}

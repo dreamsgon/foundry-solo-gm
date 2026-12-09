@@ -1,0 +1,60 @@
+{
+  "_id": "eWeEkmwAiCJkz7sa",
+  "name": "Cold",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "yiS4AjkYPCmnpQfr",
+  "system": {
+    "description": {
+      "value": "<p>Each creature within a 10-foot radius, including the primed target, must pass a\nDC 15 Strength saving throw. On a failed save a creature is frozen until the end of its next turn. The DC of the saving\nthrow increases by 1 at 5th (16), 11th (17), and 17th (18) level.</p>",
+      "chat": ""
+    },
+    "identifier": "PRIME_cold",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Primer",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "primers"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!eWeEkmwAiCJkz7sa"
+}

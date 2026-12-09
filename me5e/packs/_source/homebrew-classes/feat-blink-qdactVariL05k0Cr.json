@@ -1,0 +1,46 @@
+{
+  "_id": "qdactVariL05k0Cr",
+  "name": "Blink",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<p>You learn how to use your biotic power to blink short distances. At 6th level you can use your movement action to\nblink. If you do, you only move half of your movement rate, but your movement does not provoke attack of opportunities\nduring your turn. In addition, you may phase through 2 meters of solid matter per movement. If you end your\nmovement inside of a solid structure, you are shunted to the nearest open space and suffer 1d10 damage per\n2 meters you had to move to be out of the surface.</p>\n<p>You can blink your entire movement rate at 18th level</p>",
+      "chat": ""
+    },
+    "identifier": "blink",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 6",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!qdactVariL05k0Cr"
+}

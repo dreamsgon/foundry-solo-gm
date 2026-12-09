@@ -1,0 +1,177 @@
+{
+  "_id": "L9MnpCC73xZZibFx",
+  "name": "Krogan",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The krogan are a species of large reptilian bipeds native to the planet Tuchanka, a world known for its harsh environments, scarce resources, and an overabundance of vicious predators.</em></p>\n<p>The krogan are a species of large reptilian bipeds native to the planet Tuchanka, a world known for its harsh\nenvironments, scarce resources, and an overabundance of vicious predators. The krogan managed to not only survive on their\nunforgiving homeworld but actually thrived in the extreme conditions. Unfortunately, as krogan society became more\ntechnologically advanced, so did their weaponry. The end result is that they destroyed their homeworld in a nuclear war\nthat reduced their species into primitive warring tribes.</p>\n<h3>Biologically Impervious</h3>\n<p>Krogan biology reflects the conditions from where they come. The krogan are armored nearly head to toe in thick, chitinous\nplates which protect the krogan from the hazards of their homeland. They possess a hump which can store water and nutrients,\nfor the resources in Tuchanka are scarce.</p>\n<p>Curiously, the krogan also possess redundant organs; a second set of major organs in case of failure or injury. These\ntraits make krogan exceptionally difficult to kill, but perhaps what makes krogan so dangerous is an adaptation known as &quot;Blood Rage.&quot;</p>\n<h3>Blood Rage</h3>\n<p>The blood rage is a legendary state of pure violence. When krogan enter a blood rage, they become nearly mindless\nkilling machines, fighting through all injury and even death. Blood rage is due to an enormous flood of adrenaline and\nsuppression of serotonin, which numbs the krogan to all pain. This state, combined with their plated hide, and redundant\norgans, allows the krogan to defeat creatures many times his size or power.</p>\n<h3>Climb Atop the Dead</h3>\n<p>Krogan's value one thing above all else: strength. Krogan society is built upon this hierarchy, where the strong rule\nand the weak perish. They live in clans lead by a Warlord, and those clans constantly war for resources and for power.\nEven within these clans, treachery and distrust run rampant. Krogan often fight for dominance within these clans and\nwill sacrifice their clan for personal gain without a second thought. Females are considered prizes and trophies and\nlive in clans separate from the males.</p>\n<h3>Rites and Rituals</h3>\n<p>The krogan culture is steeped in rituals. When a krogan is born, he suffers the Rite of Life. When he wishes to join his\nfirst clan, he undergoes the Rite of Passage. If he wishes to be considered for breeding, he must take the Rite of\nHonor. When facing a new enemy, the Rite of Firsts is invoked.</p>\n<p>A krogan clan also has a shaman, who has endured the Rite of Insight. The rituals endured by a shaman are lengthy and\ntorturous; most krogan who attempt the rite perish. Those who survive become the most respected member of their clan\nand are rarely challenged. The shaman is a clan's spiritual leader and guide and is believed to see into the spirit world itself.</p>\n<h3>Krogan Names</h3>\n<p>Krogan names are fairly simple: a clan name followed by a given name, which is normally bestowed upon them by their father.</p>\n<p><strong>Male Names</strong>: Archuk, Brood, Charr, Drax, Fortak, Grunt, Guld, Jarrod Nax, Okeer, Skarr, Strux, Uvenk, Wreav, Wrex</p>\n<p><strong>Female Names</strong>: Bakara, Chormi, Derge, Hazka, Jonde Kesh, Khorga, Kherake, Morda, Tegash, Vruxa, Zrogoga</p>\n<p><strong>Clan Names</strong>: Garbon, Gatatog, Jorgal, Khutarum, Nakmor, Srarkan, Traash, Urdnot, Verbok, Weryloc, Wudark</p>\n<p><me-source-reference pages=\"6-7\" source=\"races\" :additional=\"[{source: 'wiki', pages: 'Krogan'}]\"></me-source-reference></p>\n<p><strong>Age.</strong> Krogan can live well over a thousand years due to their natural hardiness.</p>\n<p><strong>Alignment.</strong> Krogan are highly predisposed towards chaos, as their culture is violent, selfish, and brutal. While evil is more common among krogan, those of good and neutral alignments do exist among them. Good krogan especially find it difficult to thrive in Tuchanka and krogan society.</p>\n<p><strong>Size.</strong> Krogan stand at over 2 meters tall (~7') and weigh close to 400 pounds. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Blood Rage.</strong> When you are reduced to 0 hit points but not killed outright, you can choose to not fall unconscious and enter a\nblood rage instead. When you enter your blood rage, you lose concentration on any powers you are maintaining.</p>\n<p>The blood rage lasts for 1 minute. It ends early if you regain hit points or if your turn ends and\nyou haven’t attacked a hostile creature or taken damage since the end of your last turn.</p>\n<p>For the duration, you are immune to being charmed or frightened and the only Action you may take is\neither Attack or Dash. You continue to make death saving throws as normal and damage causes death saving throw\nfailures. However, no amount of success or failures cause you to stabilize or die until blood rage ends.\nAdditionally, when you would receive a death saving throw success you may, instead, remove a death saving throw\nfailure, or vice versa.</p>\n<p>When blood rage ends, if you have four or more death saving throw failures, you die. Otherwise,\nyou fall unconscious.</p>\n<p>Once you use this feature, you can’t use it again until you finish a long rest.</p><p><strong>Natural Armor.</strong> When you aren’t wearing armor, your AC is 12 + your Constitution modifier. You can use your natural armor to\ndetermine your AC if the armor you wear would leave you with a lower AC. A held shield’s benefits apply\nas normal while you use your natural armor.</p><p><strong>Nutrient Hump.</strong> Your large shoulder humps store fluids and nutrients, enabling you to survive extended periods without food or water.\nYou can go twice as long without food or water before you suffer exhaustion.</p><p><strong>Powerful Build.</strong> You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.</p><p><strong>Thick Frontal Plate.</strong> Your frontal plate is a natural weapon, which you can use to make unarmed strikes. If you hit with it, you deal\nbludgeoning damage equal to 1d6 + your Constitution modifier, instead of the damage normal for an unarmed strike.</p><p><strong>Toughness.</strong> Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.</p>",
+      "chat": ""
+    },
+    "identifier": "krogan",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "b1DZYYgS8HjQw7Da": {
+        "_id": "b1DZYYgS8HjQw7Da",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "tAOqlf2v1cVzo7gd": {
+        "_id": "tAOqlf2v1cVzo7gd",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Krogan stand at over 2 meters tall (~7') and weigh close to 400 pounds. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "rmSSrkREVKg1CwRa": {
+        "_id": "rmSSrkREVKg1CwRa",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.SbAPkdp8TU3P8PMr",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.QsYHUdY646EZObOs",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.pCNohOkRSlyZv1rr",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.tzVA2KE8AJ4NoPVD",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.MBb46jhNJ1llUJ8u",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.OUMobITE3IcmSL27",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Krogan",
+      "custom": ""
+    }
+  },
+  "effects": [
+    {
+      "_id": "TdAURcajfBwAqUO3",
+      "name": "Ignore Armor Strength",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.me5e-dnd5e.ignoreArmorStrength",
+            "type": "override",
+            "value": "1",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!L9MnpCC73xZZibFx.TdAURcajfBwAqUO3"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!L9MnpCC73xZZibFx"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "5FQ8aOeULEkxIO0U",
+  "name": "Hardboiled",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, your constant brushes with death have honed your instincts. You gain Expertise in Insight and\nInvestigation, allowing you to add double your proficiency modifier to skill checks.</p>",
+      "chat": ""
+    },
+    "identifier": "hardboiled",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Painkiller 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!5FQ8aOeULEkxIO0U"
+}

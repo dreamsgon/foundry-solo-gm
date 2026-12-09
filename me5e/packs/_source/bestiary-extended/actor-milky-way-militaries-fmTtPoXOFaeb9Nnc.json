@@ -1,0 +1,20 @@
+{
+  "_id": "fmTtPoXOFaeb9Nnc",
+  "name": "Milky Way Militaries",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 400,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!fmTtPoXOFaeb9Nnc"
+}

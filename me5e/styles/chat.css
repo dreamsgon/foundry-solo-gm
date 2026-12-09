@@ -1,0 +1,55 @@
+/* ==========================================================================
+   Chat cards: primer / detonation combos
+   ========================================================================== */
+
+.me5e-combo-card {
+  --combo-accent: #2b9bff;
+  border: 1px solid color-mix(in srgb, var(--combo-accent) 60%, transparent);
+  border-left-width: 4px;
+  border-radius: 4px;
+  padding: 4px 8px 6px;
+  background: color-mix(in srgb, var(--combo-accent) 8%, transparent);
+}
+.me5e-combo-card header {
+  font-family: "Roboto Condensed", "Arial Narrow", sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+  color: var(--combo-accent);
+}
+.me5e-combo-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.me5e-combo-card li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.me5e-combo-card li .name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me5e-combo-card li .buttons { display: flex; gap: 4px; }
+.me5e-combo-card button {
+  flex: none;
+  width: auto;
+  line-height: 22px;
+  padding: 0 8px;
+  font-size: var(--font-size-12, 12px);
+}
+.me5e-combo-card .hint {
+  margin: 4px 0 0;
+  font-size: var(--font-size-11, 11px);
+  opacity: 0.75;
+  font-style: italic;
+}
+.me5e-combo-card.detonation p { margin: 2px 0; }
+.me5e-combo-card.force     { --combo-accent: #6f7dff; }
+.me5e-combo-card.necrotic  { --combo-accent: #8bd450; }
+.me5e-combo-card.fire      { --combo-accent: #ff6a2b; }
+.me5e-combo-card.cold      { --combo-accent: #5fd3ff; }
+.me5e-combo-card.lightning { --combo-accent: #f3d03a; }
+.me5e-combo-card.radiant   { --combo-accent: #ffb066; }

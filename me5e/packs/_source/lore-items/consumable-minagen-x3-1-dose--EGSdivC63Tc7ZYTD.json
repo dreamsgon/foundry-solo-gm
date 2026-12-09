@@ -1,0 +1,175 @@
+{
+  "_id": "EGSdivC63Tc7ZYTD",
+  "name": "Minagen X3 (1 dose)",
+  "type": "consumable",
+  "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+  "folder": "fhqQ4XWqzPxz8T9H",
+  "system": {
+    "description": {
+      "value": "<p>A potent street stimulant. Homebrew effect: for 1 minute you have advantage on initiative and Strength checks; then you gain 1 level of exhaustion.</p>",
+      "chat": ""
+    },
+    "identifier": "minagen-x3-1-dose",
+    "source": {
+      "custom": "Mass Effect 5e v1.30 (commonplace items)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 100,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "poison",
+      "subtype": ""
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "activities": {
+      "ke7ZAREMPsrfeGAC": {
+        "_id": "ke7ZAREMPsrfeGAC",
+        "type": "utility",
+        "name": "",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "Y9OoQi8aqu9ySri6"
+          }
+        ],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "prompt": false,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false,
+            "type": "self"
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "Y9OoQi8aqu9ySri6",
+      "name": "Minagen X3",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.initiativeAdv",
+            "type": "override",
+            "value": "1",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "seconds": 60,
+        "units": "seconds",
+        "value": 60,
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>A potent street stimulant. Homebrew effect: for 1 minute you have advantage on initiative and Strength checks; then you gain 1 level of exhaustion.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!EGSdivC63Tc7ZYTD.Y9OoQi8aqu9ySri6"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!EGSdivC63Tc7ZYTD"
+}

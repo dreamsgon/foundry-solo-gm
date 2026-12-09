@@ -1,0 +1,67 @@
+{
+  "_id": "qMEw3ijXahegMrcB",
+  "name": "Cranial Trauma System",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "wBY7EmybIR4Lym3C",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Barrel · </em></p><p><strong>Fits:</strong> Heavy Pistol</p><blockquote>Increase headshot lethality by balancing barrel calibration so that ammunition pierces bone and explodes in soft tissue.</blockquote><p>Roll one additional weapon damage die when determining the extra damage for a critical hit with a ranged attack made with this weapon.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "cranial-trauma-system",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 8000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "weapon"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "barrel",
+        "availability": [
+          "heavy_pistol"
+        ],
+        "fx": {}
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!qMEw3ijXahegMrcB"
+}

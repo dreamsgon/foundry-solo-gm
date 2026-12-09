@@ -1,0 +1,62 @@
+{
+  "_id": "BLRoHpKNPg3NzGbs",
+  "name": "Chemist's Supplies",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Chemists can create helpful drugs such as NSAIDs but can also create powerful concoctions of mind-altering drugs and even poisons.</p>\n<p><strong>History</strong>. Your training in chemistry can help you when you try to recall facts about drug -elated events, medical breakthroughs,\nand infamous poisonings.</p>\n<p><strong>Medicine</strong>.\nWhen you treat the victim of a disease, sickness, or poison, your knowledge grants you added insight into how to provide\nthe best care to your patient.</p>\n<p><strong>Sleight of Hand</strong>. You've learned to handle chemicals carefully, giving you an edge when interacting with\nvolatile substances.</p>\n<p><strong>Immunity</strong>. Your prolonged exposure to a variety of chemical allows you to handle and apply poisons and mind-altering drugs\nwithout risk of exposing yourself to its effects.</p>\n<p><strong>Create Drug</strong>. As part of a long rest, you may create a single poison, drug, or medicine.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Spot a poisoned object</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Identify a drug</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Know which drug caused a creature's condition</td>\n<td>15</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "chemists-supplies",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "int",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "art",
+      "baseItem": "chemist"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!BLRoHpKNPg3NzGbs"
+}

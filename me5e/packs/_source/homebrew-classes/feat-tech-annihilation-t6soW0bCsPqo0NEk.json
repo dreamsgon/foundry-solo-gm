@@ -1,0 +1,46 @@
+{
+  "_id": "t6soW0bCsPqo0NEk",
+  "name": "Tech Annihilation",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, your Tech Strike and Tech Avenger damage dice increases from d8s to d10s, this includes the Blazing\nStrike's extra damage after the attack.</p>\n<p>Additionally, you recover 1 Tech Point whenever your Melee Weapon attack results on a critical hit on any\ncreature or a killing blow on a creature that is medium sized or larger.</p>",
+      "chat": ""
+    },
+    "identifier": "tech-annihilation",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Engi Knight 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!t6soW0bCsPqo0NEk"
+}

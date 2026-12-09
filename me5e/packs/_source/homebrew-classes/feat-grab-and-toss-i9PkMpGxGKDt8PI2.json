@@ -1,0 +1,46 @@
+{
+  "_id": "i9PkMpGxGKDt8PI2",
+  "name": "Grab and Toss",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level, you can use your reaction when an enemy moves within your threatened area to try and throw them to the\nground. Make an attack roll against the target: on a hit, deal damage to it equal to half of your Sneak Attack dice,\nand the target must succeed a Dexterity saving throw equal to your Save DC or be knocked prone. You can also use\nthis reaction if a stunned or paralyzed enemy is adjacent to you at the end of your turn.</p>\n<p>Instead of knocking your target prone, you can instead chose to deafen them or blind them. In this case, the\nsave changes to a constitution saving throw, and they are blind or deaf for 1 minute if they fail.</p>",
+      "chat": ""
+    },
+    "identifier": "grab-and-toss",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Brawler 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!i9PkMpGxGKDt8PI2"
+}

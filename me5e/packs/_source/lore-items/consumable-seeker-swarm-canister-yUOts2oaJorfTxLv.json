@@ -1,0 +1,190 @@
+{
+  "_id": "yUOts2oaJorfTxLv",
+  "name": "Seeker Swarm Canister",
+  "type": "consumable",
+  "img": "systems/dnd5e/icons/svg/items/renown.svg",
+  "folder": "1tLpfNkPTlzVAY9l",
+  "system": {
+    "description": {
+      "value": "<p>A sealed canister of Collector seeker insects. As an action, throw it up to 30 feet: each creature in a 10-foot radius makes a DC 14 Constitution saving throw or is paralyzed for 1 minute (save again at the end of each turn). Single use.</p><p><em>Lore: the Collectors' paralyzing seeker swarms (Mass Effect 2).</em></p>",
+      "chat": ""
+    },
+    "identifier": "seeker-swarm-canister",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 2500,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": false
+    },
+    "activities": {
+      "2P4CVlRm8Artg24G": {
+        "_id": "2P4CVlRm8Artg24G",
+        "type": "save",
+        "name": "",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "dkk25LnshTkQSpfE",
+            "onSave": false
+          }
+        ],
+        "range": {
+          "value": "30",
+          "units": "ft",
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "override": false,
+          "affects": {
+            "choice": false,
+            "type": "creature"
+          },
+          "template": {
+            "type": "radius",
+            "size": "10",
+            "units": "ft",
+            "contiguous": false,
+            "count": ""
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "14"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        }
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "dkk25LnshTkQSpfE",
+      "name": "Seeker Swarm Canister: paralyzed",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "seconds": 60,
+        "units": "seconds",
+        "value": 60,
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>A sealed canister of Collector seeker insects. As an action, throw it up to 30 feet: each creature in a 10-foot radius makes a DC 14 Constitution saving throw or is paralyzed for 1 minute (save again at the end of each turn). Single use.</p><p><em>Lore: the Collectors' paralyzing seeker swarms (Mass Effect 2).</em></p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [
+        "paralyzed"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!yUOts2oaJorfTxLv.dkk25LnshTkQSpfE"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the Collectors' paralyzing seeker swarms (Mass Effect 2)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!yUOts2oaJorfTxLv"
+}

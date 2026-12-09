@@ -1,0 +1,46 @@
+{
+  "_id": "q5LRtOBsxcGe9vRy",
+  "name": "Trauma Suite",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>Your omni-tool's software is calibrated for first aid actions. At 3rd level, you gain access to the First Aid\nSentinel Power. This power doesn't count against your powers known, and you can cast it as you would any Sentinel power.</p>\n<p>You can also spend a use of your Tech Armor to create a Trauma Suite on a willing ally within 75 ft.\nof you. The trauma suite doesn't grant your ally the usual benefits of Tech Armor, but it provides them with other benefits.</p>\n<ul>\n<li>You can cast First Aid on that ally as a Bonus Action instead of a normal action.</li>\n<li>If your ally reaches zero hit points, the Trauma Suite shuts off and your ally is stabilized.</li>\n</ul>\n<p>In standard circumstances, Trauma Suite lasts for one minute.</p>",
+      "chat": ""
+    },
+    "identifier": "trauma-suite",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Field Medic 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!q5LRtOBsxcGe9vRy"
+}

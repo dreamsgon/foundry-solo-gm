@@ -1,0 +1,60 @@
+{
+  "_id": "zt4oiI6aOIM5iA1Y",
+  "name": "Eezo Charged",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite: Organic Beasts only</strong></p>\n<p>Your creature was exposed to element zero during its conception, and has developed biotic nodes inside it,\nallowing it to use biotics to a limited degree.</p>\n<p>Choose 2 biotic cantrips and 2 biotic powers. Your beast gains the abilty to cast the cantrips at will. To cast the\nleveled powers, it must use a power slot it has a available. When taking this Regimen, it gains 2 1st-level power slots.\nIt must complete a long rest before it can cast the leveled powers again.</p>\n<p>The Beast's Wisdom is used as the powercasting modifier for attack rolls and saving throws.</p>\n<p>Instead of a second power, you may choose an advancement for the one power instead.</p>",
+      "chat": ""
+    },
+    "identifier": "TR_eezo-charged",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zt4oiI6aOIM5iA1Y"
+}

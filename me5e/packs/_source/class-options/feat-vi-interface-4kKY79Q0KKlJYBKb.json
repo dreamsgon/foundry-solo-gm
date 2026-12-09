@@ -1,0 +1,60 @@
+{
+  "_id": "4kKY79Q0KKlJYBKb",
+  "name": "VI Interface",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite: Synthetic Beast</strong></p>\n<p>You install a VI interface on your synthetic beast, which improves its processing speed and communicative abilities.\nWhen you select this Regimen, your beast's Intelligence increases by 2. Furthermore, it becomes capable of speech\nand is able to relay messages through this vocal system.</p>\n<p>With this interface, your synthetic beast also becomes able to receive A.I. packets (See Andromeda, The After Story Chapter X, Special Equipment).</p>",
+      "chat": ""
+    },
+    "identifier": "TR_vi-interface",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4kKY79Q0KKlJYBKb"
+}

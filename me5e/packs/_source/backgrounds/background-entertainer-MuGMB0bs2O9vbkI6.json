@@ -1,0 +1,76 @@
+{
+  "_id": "MuGMB0bs2O9vbkI6",
+  "name": "Entertainer",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Acrobatics, Performance</p>\n<p><strong>Tool Proficiencies</strong>. Disguise kit, one type of musical instrument</p>\n<p><strong>Equipment</strong>. A musical instrument (one of your choice), the favor of an admirer (love letter, lock of hair, or trinket),\na costume, and 2,000 credits</p>\n<p><strong>Feature: By Popular Demand</strong>. You can always find a place to perform, from the slums of Omega to the grand theatres of\nthe Citadel. You receive free lodging and food of a modest or comfortable standard (depending\non the quality of the establishment), as long as you perform each night. In addition, your performance makes you\nsomething of a local figure. When strangers recognize you in a city district or colony where you have performed, they typically\ntake a liking to you.</p>\n<p><strong>Specialty</strong>. A good entertainer is versatile, spicing up every performance with a variety of different routines. Choose\none to three routines or roll on the table below to define your expertise as an entertainer.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Routines</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Comedian</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Dancer</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Mentalist</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Musician</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Poet</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Pyrotechnics</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Singer</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Storyteller</td>\n</tr>\n</tbody>\n</template></v-simple-table><hr>\n<h3>Suggested Characteristics</h3>\n<p>Use the Entertainer background's suggested characteristics in the D&amp;D Player's Handbook, pg. 130-131</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "entertainer",
+    "advancement": {
+      "URdBwHL7KiroZlh8": {
+        "_id": "URdBwHL7KiroZlh8",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:acr",
+            "skills:prf",
+            "tool:disg",
+            "tool:music:instrument"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "6HUhd59ITCJAKS2N",
+        "type": "currency",
+        "count": 2000,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "entertainer"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!MuGMB0bs2O9vbkI6"
+}

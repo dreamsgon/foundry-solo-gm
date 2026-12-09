@@ -1,0 +1,46 @@
+{
+  "_id": "urFpSWwJEfYCLH6j",
+  "name": "Elemental Quiver",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>At 10th level, you can blend other powers into your arrows. The power with which you have selected your\nEngineer's Eficiency now affects some properties of your arrows. These choices are made per arrow,\nand can be taken after the arrow hits (no action required).</p>\n<p><strong>Incinerate</strong>: You can spend 1 tech point to Prime (Fire) your target, 1 tech point to give your a -2 to any to hit rolls it makes until the end of it's next turn, or 1 tech point to detonate the Prime (Fire) condition</p>\n<p><strong>Cryo Blast</strong>: You can spend 1 tech point to Prime (Cold) your target, 1 tech point to halve your target's movement speed, or 3 to give your target the Frozen condition</p>\n<p><strong>Overload</strong>: You can spend 1 tech point to Prime (Lightning) your target, 1 tech point to deal minimum damage to an adjacent target, or 3 to do both and Prime (Lightning) both targets.</p>",
+      "chat": ""
+    },
+    "identifier": "elemental-quiver",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Bowman 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!urFpSWwJEfYCLH6j"
+}

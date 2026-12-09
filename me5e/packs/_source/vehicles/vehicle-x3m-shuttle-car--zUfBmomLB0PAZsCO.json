@@ -1,0 +1,226 @@
+{
+  "_id": "zUfBmomLB0PAZsCO",
+  "name": "X3M (shuttle car)",
+  "type": "vehicle",
+  "img": "systems/dnd5e/icons/svg/actors/vehicle.svg",
+  "folder": "X4BOYCiDu37UenyF",
+  "system": {
+    "attributes": {
+      "ac": {
+        "flat": 12,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 100,
+        "max": 100,
+        "temp": 0,
+        "tempmax": 0,
+        "dt": null
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true
+      },
+      "capacity": {
+        "cargo": {
+          "value": 1,
+          "units": "tn"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": 35000,
+        "denomination": "cr"
+      },
+      "movement": {
+        "speeds": {
+          "fly": 40
+        },
+        "units": "ft",
+        "hover": true
+      },
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {
+          "air": "24"
+        },
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "max": 1,
+      "value": []
+    },
+    "passengers": {
+      "max": 3,
+      "value": []
+    },
+    "details": {
+      "type": "air",
+      "biography": {
+        "value": "<p>Referred to colloquially as a &quot;shuttle&quot;, &quot;skycar&quot;, or &quot;aircar&quot;, the X3M is a contragravity speeder designed for\ntransporting individuals in metropolises and space stations. Shuttles are compartmentalized into a pilot/passenger\ncompartment and a propulsive drive compartment. In the pilot/passenger compartment, there are four seats with one of\nthem reserved for the pilot. From either the forward left or right seat, a pilot controls the shuttle's movements\nthrough the use of a haptic adaptive interface. The canopy of the shuttle is divided into two sections - a central\nsection which lifts up, and a clamshell door. The windows of the vehicle can be darkened for the privacy of the\npassengers. Due to the limited storage space, passengers are limited to what they can carry or store on their bodies.\nTo the rear of this compartment, there is the propulsive drive powered by a mass effect field.</p>\n<p>X3Ms come in a variety of models. Some are smaller with only 1 or 2 seats like the Tess Auburn 2166 aircar. Models\nlike the C-111 Skyline Shuttle are meant for public transportation and can carry up to 10 passengers. Some models\nare meant for driving enthusiasts with increased handling and acceleration, like the Mark II Blackout or Esquiran\nSporting Shuttle.</p><h3>Statistics</h3><ul><li><strong>Armor Class:</strong> 12</li><li><strong>Hit Points:</strong> 100</li><li><strong>Shield Points:</strong> None</li><li><strong>Speed:</strong> 4</li><li><strong>Range:</strong> 1,000 km</li><li><strong>Crew:</strong> 1 minimum, 4 maximum</li><li><strong>Cargo:</strong> 1</li><li><strong>Challenge:</strong> 1</li><li><strong>Cost:</strong> 35,000 cr</li></ul><h3>Systems</h3><ul><li>Helm (1 crew)</li></ul>",
+        "public": ""
+      }
+    },
+    "traits": {
+      "size": "lg",
+      "dimensions": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "zLCdjGBwEZzU3tdv",
+      "name": "Helm Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-0",
+        "description": {
+          "value": "<p>Handles the ship's Helm system. Staffed by 1 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 1,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Helm"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!zUfBmomLB0PAZsCO.zLCdjGBwEZzU3tdv"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 0,
+        "regen": 0,
+        "value": 0
+      },
+      "vehicle": {
+        "class": "large",
+        "kind": "transport",
+        "speed": 4,
+        "range": {
+          "distance": 1000,
+          "units": "km"
+        },
+        "challenge": "1",
+        "crewMaxText": "4",
+        "cargoText": "1"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "X3M (shuttle car)",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 2,
+    "height": 2,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/vehicle.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!zUfBmomLB0PAZsCO"
+}

@@ -1,0 +1,351 @@
+{
+  "_id": "WR0PTK729w2wokjC",
+  "name": "Engi Knight",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "Mm4THAuUqCM8p4Lw",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Tech Knight</em></p><p>After the Morning War, the Geth were feared as the monsters in the darkness to Quarian children. One Quarian, during\nhis pilgrimage was exposed to a video game called Galaxy of Fantasy, and was inspired to become the hero that defended\nthe helpless against the Geth and beyond. He tinkered with his omni-tool for years to try and make his bladed weapons\nbetter than anything ever seen before, but two things were holding him back from realising the true potential of his\nvision; Power Optimisation and Stabilty.</p>\n<p>It was impossible for a creature of flesh and bone to be able to master the fast corrections needed to stop his Omni-tool\nfrom overloading from extensive use, and a VI didn't seem to be enough for the task. In order to fix this problem, he\nhad to turn to the most forbidden practices among his people; designing a new Artificial Intelligence for his armor and\nomni-tool.</p>\n<p>&quot;While you were looking for gifts on your pilgrimage, I was studying the convergence of the blade and the Omni-tool.&quot;</p>\n<p>You can work with your GM to give your AI a personality if you wish, but given the amount of processing power required\nto optimise and stabilise your Omni-tool, it won't be any real assistance to tasks outside of combat, it'll just be an\nAI that can perform VI-level tasks or to simply talk to.</p>",
+      "chat": ""
+    },
+    "identifier": "engi-knight",
+    "classIdentifier": "soldier",
+    "advancement": {
+      "dgc6b8ZLMYSWHirC": {
+        "_id": "dgc6b8ZLMYSWHirC",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.QjQ5asObUqAzba2Y",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.QgUQctq9sPkbUPLL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Ofs5rQcDlCVvcIMt": {
+        "_id": "Ofs5rQcDlCVvcIMt",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.dekE4O4LqB7ip2BG",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.HX9nzVcOnruMezZp",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "PHtvyolru78LF2sJ": {
+        "_id": "PHtvyolru78LF2sJ",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.IXcSZU7MzU432HXW",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "y26TxnVu4wuLMGh3": {
+        "_id": "y26TxnVu4wuLMGh3",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.4qxGekZQ00gFbMuS",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "uJEH89il5IcQSMEv": {
+        "_id": "uJEH89il5IcQSMEv",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.t6soW0bCsPqo0NEk",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "c0ZzN9qesZHQolB0": {
+        "_id": "c0ZzN9qesZHQolB0",
+        "type": "ItemChoice",
+        "level": 0,
+        "name": "Powers Known",
+        "hint": "",
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "3": {
+              "count": 2,
+              "replacement": false
+            },
+            "4": {
+              "count": 1,
+              "replacement": true
+            },
+            "7": {
+              "count": 1,
+              "replacement": true
+            },
+            "8": {
+              "count": 1,
+              "replacement": true
+            },
+            "10": {
+              "count": 1,
+              "replacement": true
+            },
+            "11": {
+              "count": 1,
+              "replacement": true
+            },
+            "13": {
+              "count": 1,
+              "replacement": true
+            },
+            "14": {
+              "count": 1,
+              "replacement": true
+            },
+            "16": {
+              "count": 1,
+              "replacement": true
+            },
+            "19": {
+              "count": 1,
+              "replacement": true
+            },
+            "20": {
+              "count": 1,
+              "replacement": true
+            }
+          },
+          "type": "spell",
+          "sorting": "a",
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.BFUuY2M3ia5RAl1f",
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.UZS2HSMjB67VVqN2",
+              "sort": 1
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.L0ow0W4LwoNJypXI",
+              "sort": 2
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.4pU5pnSjej57Nm6E",
+              "sort": 3
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.RporBleBpCmbRs6q",
+              "sort": 4
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.QTO8PyTkp2qs2Oe0",
+              "sort": 5
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.wTY6vTvS6GtvOoAW",
+              "sort": 6
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.tHbry4OetExzHP2y",
+              "sort": 7
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.bPXt2h63dxRHNpjJ",
+              "sort": 8
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.2gGGpHfTok7jjM4d",
+              "sort": 9
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.o8tep41csFNYehno",
+              "sort": 10
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.OmGijfO62caA8tpq",
+              "sort": 11
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-powers.Item.LeOTRKRDnHAOfoKT",
+              "sort": 12
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.0t6THe1V2JrDKUp6",
+              "sort": 13
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.sxyKByfraGic608L",
+              "sort": 14
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.NDesTEsRVoThUDw8",
+              "sort": 15
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.3b4c0tpNzkJtGizT",
+              "sort": 16
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.zFmpSlQASo3yKhyT",
+              "sort": 17
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-powers.Item.2ZQtcQJqkQnzaJYG",
+              "sort": 18
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.JXNYHROLlf00e3iL",
+              "sort": 19
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.gj5SF7h6upVQ99nh",
+              "sort": 20
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.zdCjOtFzDcKyMrTi",
+              "sort": 21
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.JQvcNCZcpfhxfriY",
+              "sort": 22
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.sSUbb6TbN9Lw0wXm",
+              "sort": 23
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.GH1VJ8Wlsq28fIWA",
+              "sort": 24
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.c8ddMbERn5aJr19O",
+              "sort": 25
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.hTOasKI1al4PxnMg",
+              "sort": 26
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.0KXWSAXebKVmec1k",
+              "sort": 27
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.Z1csmCQ9awiErYK3",
+              "sort": 28
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.SEXrcR179o95oOek",
+              "sort": 29
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "spell",
+            "prepared": 1,
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            }
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "int"
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!WR0PTK729w2wokjC"
+}

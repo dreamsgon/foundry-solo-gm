@@ -1,0 +1,46 @@
+{
+  "_id": "sb1DZc8YnFmUpPPe",
+  "name": "War Chanter",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, you and your allies can use Inspiration to add to the damage of an attack roll.</p>",
+      "chat": ""
+    },
+    "identifier": "war-chanter",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Tradition 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!sb1DZc8YnFmUpPPe"
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "g5J0aYrWyex1vcIz",
+  "name": "Force",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "yiS4AjkYPCmnpQfr",
+  "system": {
+    "description": {
+      "value": "<p>When a creature that is primed: force detonates, it suffers 2d6 force damage, is knocked back\n15 feet and becomes prone. The force damage increases by 1d6 at 5th (3d6), 11th (4d6), and 17th (5d6) level.</p>",
+      "chat": ""
+    },
+    "identifier": "PRIME_force",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Primer",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "primers"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!g5J0aYrWyex1vcIz"
+}

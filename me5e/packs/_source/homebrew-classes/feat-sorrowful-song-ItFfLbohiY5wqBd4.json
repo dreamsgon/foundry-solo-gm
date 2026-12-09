@@ -1,0 +1,46 @@
+{
+  "_id": "ItFfLbohiY5wqBd4",
+  "name": "Sorrowful Song",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 17th level, you can spend one use of Inspiration as an action to target an enemy. Do not roll the Inspiration die.\nWhen you use this ability, the enemy must succeed a Charisma saving throw of DC equal to your Powercasting DC or be\nstunned until the end of your next round.</p>",
+      "chat": ""
+    },
+    "identifier": "sorrowful-song",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Operatic 17",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 17
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ItFfLbohiY5wqBd4"
+}

@@ -22,6 +22,16 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dnd5e/module.js
 
 See [dnd5e/README.md](dnd5e/README.md) for what it does and how it is released.
 
+## Mass Effect 5e for dnd5e
+
+This repository also holds **Mass Effect 5e for dnd5e** (module id `me5e-dnd5e`), a personal-use module that layers the Mass Effect 5e rules, sheets, gear, ships and compendiums onto the dnd5e system, in the [`me5e`](me5e/) folder. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/me5e/module.json
+```
+
+See [me5e/README.md](me5e/README.md) for what it does and how it is released.
+
 ## Releasing a new version
 
 Bump `version` and the `download` URL in `module.json`, then create a GitHub release tagged `v<version>` with two assets: `module.json` and `solo-gm.zip` (the module's files at the zip's root).

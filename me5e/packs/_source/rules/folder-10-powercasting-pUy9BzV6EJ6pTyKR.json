@@ -1,0 +1,274 @@
+{
+  "_id": "pUy9BzV6EJ6pTyKR",
+  "name": "10. Powercasting",
+  "folder": "mN1hROtkVu8PZc3e",
+  "sort": 900,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!pUy9BzV6EJ6pTyKR",
+  "pages": [
+    {
+      "_id": "Hjs3dcm09GL5TED7",
+      "name": "What is a Power?",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>There isn't any traditional fantasy &quot;magic&quot; in Mass Effect 5e but there are super-powered abilities, advanced technology,\nand fantastic items. Mass Effect 5e retains the word &quot;power&quot; as a catch-all to describe special powers that are available\nto the game's classes.</p>\n<p>Powers can be versatile tools, weapons, or protective wards. They can deal damage or undo it, impose or remove conditions,\ndrain life energy away, and restore health to the injured.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!pUy9BzV6EJ6pTyKR.Hjs3dcm09GL5TED7"
+    },
+    {
+      "_id": "umSqsNDRnDEaGibU",
+      "name": "Power Types",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Mass Effect divided powers into 3 distinct categories:</p>\n<h3>Biotics</h3>\n<p>Biotics is the ability of some lifeforms to create mass effect fields using element zero nodules embedded in body\ntissues. These powers are accessed and augmented by using bio-amps. Biotic individuals can knock enemies over from a\ndistance, lift them into the air, generate gravitational vortices to tear obstacles or enemies apart, or create\nprotective barriers. Biotic powers are available for Adepts, Sentinels, and Vanguards.</p>\n<h3>Tech</h3>\n<p>Tech powers rely on the character's omni-tool: a multipurpose diagnostic and manufacturing tool as well as a computer used\nfor a variety of civilian and battlefield tasks, such as hacking, decryption, or repair. Higher-end omni-tools are\nequipped by Engineers, Sentinels, and Infiltrators to make use of their tech talents and powers. When activated, an\nomni-tool can appear over either of a person's forearms and/or hands, and occasionally both, as an orange hologram.</p>\n<h3>Combat Powers</h3>\n<p>Combat powers rely on gadgets, physical devices, special equipment or even overriding safety protocols on armor or weapons.\nCombat powers have no casting cost, as they are generally instantiated by some sort of gadget or device. Instead of a\ncasting cost, combat powers recharge on a short or long rest.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!pUy9BzV6EJ6pTyKR.umSqsNDRnDEaGibU"
+    },
+    {
+      "_id": "9YY17KqJVjgNX1hv",
+      "name": "Power Level",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<h3>Power Level</h3>\n<p>Every power has a level from 0 to 5. A power's level is a general indicator of how powerful it is, with the\nlowly (but still impressive) lance at 1st level and the earth-shaking Storm at 4th. <strong>Cantrips</strong> - simple but powerful powers\nthat characters can cast almost by rote - are level 0. The higher a power's level, the higher level a powercaster must\nbe to use that power. All combat powers are considered cantrips.</p>\n<p>Power level and character level don't correspond directly. Typically, a character has to be at least 17th level,\nnot 5th level, to cast a 5th-level power.</p>\n<h3>Combat Cantrips <v-chip color=\"info\" small>new</v-chip></h3>\n<p>Combat powers are a special type of cantrip, that are more powerful than biotic cantrips. Combat powers have limitations\nin the number of times you can use them per short and long rest. Certain classes (infiltrators and vanguards) have the\noption of learning combat powers instead of cantrips, as indicated in their class descriptions.</p>\n<p>Many Combat powers have an action cost of Attack. This means you must use the Attack combat action to cast the power. If\na power or effect prevents you from taking the Attack action, you cannot cast the power.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!pUy9BzV6EJ6pTyKR.9YY17KqJVjgNX1hv"
+    },
+    {
+      "_id": "uOnk74BzorjKoAib",
+      "name": "Learning Powers",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<h3>Known Powers</h3>\n<p>Biotics rely on physical mnemonics and a biotic implant to harness the power of mass effect fields. Learning the mnemonics\ntakes years of practice. Once mastered, biotic users can learn new varieties of controlling the fields. As biotic characters\nprogress in levels, they learn new varieties of biotic powers or can augment the power or utility of an existing one.\nIn any case, once a biotic user learns a power, it is always at their disposal.</p>\n<h3>Prepared Powers</h3>\n<p>Tech powers utilize technological assistance and micro-fabricators that are built into the operative's omni-tool.\nUnlike biotic users, tech users can program new powers into their omni-tool\nlike loading software onto a computer. However, the mental load required to access these powers in the heat of combat\ntakes a superior intellect. More programs cause more confusion, and without the mental training and years of practice,\ntech users are limited in the number of powers they can bring into combat. This limit increases as tech users level, detailed\nin the class's description.</p>\n<h3>Advancing Powers <v-chip color=\"info\" small>new</v-chip></h3>\n<p>The class progression tables indicate when a class learns a new power. In Mass Effect 5e, characters can choose\nto augment a power they've already learned rather than learning a new one. You may only have one advancement of a power at a time.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!pUy9BzV6EJ6pTyKR.uOnk74BzorjKoAib"
+    },
+    {
+      "_id": "9VraGU9UHSnyXYAF",
+      "name": "Power Slots",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Regardless of how many biotic powers knows or prepares, he or she can cast only a limited number of powers before resting.\nManipulating the gravitational forces into even a simple power is physically and mentally taxing, and higher-level powers\nare even more so. Thus, each biotic class's description includes a table showing how many power slots of each power level\na character can use at each character level.</p>\n<p>When a character casts a power, he or she expends a slot of that power's level or higher, effectively &quot;filling&quot; a slot\nwith the power. You can think of a power slot as a groove of a certain size - small for a 1st-level slot, larger for a\npower of higher level. A 1st-level power fits into a slot of any size, but a 4th-level power fits only in a 4th-level slot.\nSo when an adept casts lance, a 1st-level power, he or she spends one 1st-level slot.</p>\n<p>Finishing a long rest restores any expended power slots.</p>\n<h3>Casting at a Higher Level</h3>\n<p>When a powercaster casts a power using a slot that is of a higher level than the power, the power assumes the higher level\nfor that casting. For instance, if an operative casts lance using one of their 2nd-level slots, that lance is 2nd level.</p>\n<p>Effectively, the power expands to fill the slot it is put into.</p>\n<p>Some powers, such as lance and first aid, have more powerful effects when cast at a higher level, as detailed in a\npower's description.</p>\n<h3>Tech Points <v-chip color=\"info\" small>new</v-chip></h3>\n<p>In Mass Effect 5e, certain classes can use tech points to cast powers. Tech points represent the internal power of\nthe operative's omni-tool. As the operative levels, the gain more tech points, representing the time they spend\nmodifying their omni-tool and optimizing subroutines.</p>\n<p>When a character casts a power with tech points, he or she expends, at minimum, one tech point per power's level:\n1 tech point for 1st-level, 2 tech points for 2nd level, etc. You can think of a tech point as a 1st-level power slot that\ncan be added to other tech points to create a power slot of a higher level. The number of tech points you can spend\non a power is limited by your class's level, indicated in the class's progression table.</p>\n<p>Finishing a long rest restores any expended tech points.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!pUy9BzV6EJ6pTyKR.9VraGU9UHSnyXYAF"
+    },
+    {
+      "_id": "4faTiR3PmigNpqWp",
+      "name": "Casting a Power",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>When a character casts any power, the same basic rules are followed, regardless of the character's class, the type of power,\nor the power's effects.</p>\n<p>Each power description begins with a block of information, including the power's name, casting time, range, and duration.\nLevel and load are provided for biotic and tech powers, respectively.</p>\n<p>The rest of a power entry describes the power's effect.</p>\n<h3>Casting Time</h3>\n<p>Most powers require a single action to cast, but some powers require a bonus action, a reaction, or even longer to cast.\nCombat powers can require an Attack action to cast.</p>\n<h4>Bonus Action</h4>\n<p>A power cast with a bonus action is especially swift. You must use a bonus action on your turn to cast the power,\nprovided that you haven't already taken a bonus action this turn.</p>\n<h4>Reactions</h4>\n<p>Some powers can be cast as reactions. These powers take a fraction of a second to bring about and are cast in response\nto some event. If a power can be cast as a reaction, the power description tells you exactly when you can do so.</p>\n<h4>Attack action</h4>\n<p>Many Combat powers have an action cost of Attack. This means you must use the Attack combat action to cast the power. If\na power or effect prevents you from taking the Attack action, you cannot cast the power.</p>\n<h4>Longer Casting Times</h4>\n<p>Certain powers require more time to cast: minutes or even hours. When you cast a power with a casting time longer than\na single action or reaction, you must spend your action each turn casting the power, and you must maintain your\nconcentration while you do so. If your concentration is broken, the power fails, but you don't expend a power slot or\nspend tech points. If you want to try casting the power again, you must start over.</p>\n<h3>Range</h3>\n<p>The target of a power must be within the power's range. For a power like lance, the target is a creature. For a power\nlike havoc strike, the target is the point in space where your character lands emitting a violent shockwave.</p>\n<p>Most powers have ranges expressed in 0 feet. Some powers can target only a creature (including you) that you touch.\nOther powers, such as the fortification power, affect only you. These powers have a range of self.</p>\n<p>Powers that create cones or lines of effect that originate from you also have a range of self, indicating that the origin\npoint of the power's effect must be you.</p>\n<p>Once a power is cast, its effects aren't limited by its range, unless the power's description says otherwise.</p>\n<h3>Components <v-chip color=\"warning\" text-color=\"black\" small>change</v-chip></h3>\n<p>In Mass Effect 5e, all powers are Somatic, meaning they require some amount of gesturing. To cast any of the power types\na caster must have free use of at least one hand to perform these gestures.</p>\n<p>There are no other power components (such as verbal or material, as in D&amp;D).</p>\n<h3>Duration</h3>\n<p>A power's duration is the length of time the power persists. A duration can be expressed in rounds, minutes, hours, or\neven years. Some powers specify that their effects last until the powers are dispelled or destroyed.</p>\n<h4>Instantaneous</h4>\n<p>Many powers are instantaneous. The power harms, heals, creates, or alters a creature or an object in a way that can't\nbe dispelled, because its effect exists only for an instant.</p>\n<h4>Concentration</h4>\n<p>Some powers require you to maintain concentration in order to keep the effect going. This is the case with many biotics.\nIf you lose concentration, such a power ends.</p>\n<p>If a power must be maintained with concentration, that fact appears in its Duration entry, and the power specifies how long\nyou can concentrate on it. You can end concentration at any time (no action required).</p>\n<p>Normal activity, such as moving and attacking, doesn't interfere with concentration. The following factors can break concentration:</p>\n<ul>\n<li><strong>Casting another power that requires concentration</strong>. You lose concentration on a power if you cast another power that\nrequires concentration. You can't concentrate on two powers at once.</li>\n<li><strong>Taking damage</strong>. Whenever you take damage while you are concentrating on a power, you must make a Constitution saving\nthrow to maintain your concentration. The DC equals 10 or half the damage you take, whichever number is higher. If you take\ndamage from multiple sources, such as a bullet and an engineer's salvo, you make a separate saving throw for each source of damage.</li>\n<li><strong>Being incapacitated or killed</strong>. You lose concentration on a power if you are incapacitated or if you die.</li>\n<li>The GM might also decide that certain environmental phenomena, such as getting sucked out of an airlock, require you\nto succeed on a DC 10 Constitution saving throw to maintain concentration on a power.</li>\n</ul>\n<h3>Targets</h3>\n<p>A typical power requires you to pick one or more targets to be affected by the power's magic. A power's description\ntells you whether the power targets creatures, objects, or a point of origin for an area of effect (described below).</p>\n<h4>A Clear Path to the Target</h4>\n<p>To target something, you must have a clear path to it, so it can't be behind total cover. If you place an area of effect\nat a point that you can't see and an obstruction, such as a wall, is between you and that point, the point of origin comes\ninto being on the near side of that obstruction.</p>\n<h4>Targeting Yourself</h4>\n<p>If a power targets a creature of your choice, you can choose yourself, unless the creature must be hostile or specifically\na creature other than you. If you are in the area of effect of a power you cast, you can target yourself. Areas of Effect\nPowers such as singularity and snap freeze cover an area, allowing them to affect multiple creatures at once.</p>\n<h3>Areas of Effect</h3>\n<p>Powers such as singularity and snap freeze cover an area, allowing them to affect multiple creatures at once.\nA power's description specifies its area of effect, which typically has one of five different shapes: cone, cube,\ncylinder, line, or sphere. Every area of effect has a point of origin, a location from which the power's energy erupts.\nThe rules for each shape specify how you position its point of origin. Typically, a point of origin is a point in\nspace, but some powers have an area whose origin is a creature or an object.</p>\n<p>A power's effect expands in straight lines from the point of origin. If no unblocked straight line extends from the point\nof origin to a location within the area of effect, that location isn't included in the power's area. To block one of\nthese imaginary lines, an obstruction must provide total cover.</p>\n<h4>Cone</h4>\n<p>A cone extends in a direction you choose from its point of origin. A cone's width at a given point along its length is equal\nto that point's distance from the point of origin. A cone's area of effect specifies its maximum length.</p>\n<p>A cone's point of origin is not included in the cone's area of effect, unless you decide otherwise.</p>\n<h4>Cube</h4>\n<p>You select a cube's point of origin, which lies anywhere on a face of the cubic effect. The cube's size is expressed as\nthe length of each side.</p>\n<p>A cube's point of origin is not included in the cube's area of effect, unless you decide otherwise.</p>\n<h4>Cylinder</h4>\n<p>A cylinder's point of origin is the center of a circle of a particular radius, as given in the power description.\nThe circle must either be on the ground or at the height of the power effect. The energy in a cylinder expands in straight\nlines from the point of origin to the perimeter of the circle, forming the base of the cylinder. The power's effect then\nshoots up from the base or down from the top, to a distance equal to the height of the cylinder.</p>\n<p>A cylinder's point of origin is included in the cylinder's area of effect.</p>\n<h4>Line</h4>\n<p>A line extends from its point of origin in a straight path up to its length and covers an area defined by its width.</p>\n<p>A line's point of origin is not included in the line's area of effect, unless you decide otherwise.</p>\n<h4>Sphere</h4>\n<p>You select a sphere's point of origin, and the sphere extends outward from that point. The sphere's size is expressed as\na radius in 0 feet that extends from the point.</p>\n<p>A sphere's point of origin is included in the sphere's area of effect.</p>\n<h3>Saving Throws</h3>\n<p>Many powers specify that a target can make a saving throw to avoid some or all of a power's effects. The power specifies\nthe ability that the target uses for the save and what happens on a success or failure.</p>\n<p>The DC to resist one of your powers equals 8 + your powercasting ability modifier + your proficiency bonus + any special modifiers.</p>\n<h3>Attack Rolls</h3>\n<p>Some powers require the caster to make an attack roll to determine whether the power effect hits the intended target.\nYour attack bonus with a power attack equals your powercasting ability modifier + your proficiency bonus.</p>\n<p>Most powers that require attack rolls involve ranged attacks. Remember that you have disadvantage on a ranged attack roll\nif you are within 5 feet of a hostile creature that can see you and that isn't incapacitated.</p>\n<h3>Casting in Armor</h3>\n<p>Because of the mental focus and precise gestures required for powercasting, you must be proficient with the\narmor you are wearing to cast a power. You are otherwise too distracted and physically hampered by your armor for powercasting.</p>\n<p><me-source-reference pages=\"101-104\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!pUy9BzV6EJ6pTyKR.4faTiR3PmigNpqWp"
+    },
+    {
+      "_id": "A3RRKOLh0Jjx6KwQ",
+      "name": "Primers and Detonators",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Primers and Detonators add a combo-based mechanic to combat. However, they can also add an unwanted level of complexity\nas tracking which creatures are primed at any given moment can become cumbersome. Therefore you may forego this rule\nand ignore any mention of the Primed condition or detonation effects.</p>\n<p>Some powers and attacks cause the target to become <strong>primed</strong> as indicated in its power text. Some powers can detonate\nprimed targets. These powers are marked so on their power cards. When a primed target is hit with a detonating power or\nattack the primed condition ends and the detonation causes an explosive effect outlined in the Primed Condition below.</p>\n<p>There are five primed types: Force, Necrotic, Fire, Cold, or Lightning each with its own unique detonating effect.</p>\n<p>A creature can suffer from multiple primed types simultaneously as long as each type is different. When detonated, all\nexplosions happen at once centered on the location of the primed target. The GM decides which effects happen in which order.</p>\n<p>See: Appendix &gt; Conditions &gt; Primed</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!pUy9BzV6EJ6pTyKR.A3RRKOLh0Jjx6KwQ"
+    }
+  ]
+}

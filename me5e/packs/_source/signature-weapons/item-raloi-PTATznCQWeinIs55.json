@@ -1,0 +1,20 @@
+{
+  "_id": "PTATznCQWeinIs55",
+  "name": "Raloi",
+  "type": "Item",
+  "folder": "7M7HInV95VdZ70YY",
+  "sorting": "a",
+  "sort": 1000,
+  "color": null,
+  "description": "<p>Canon says very little about the raloi, so everything here is headcanon: treat them however fits your table. These weapons assume a quick, sleek people who favour precise, quiet technology and low-profile tactics.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!PTATznCQWeinIs55"
+}

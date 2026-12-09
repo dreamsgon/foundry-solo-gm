@@ -1,0 +1,46 @@
+{
+  "_id": "E9FsJGpf5YI7GTBE",
+  "name": "Venom Training",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>You are trained in the Cabal's signature style of biotics. When you gain this feature at 3rd level, you integrate a\nspecial melee weapon onto your armor: the Cabal Venom Gauntlets. These weapons have the Special and Finesse tags, and\ndeal 1d8 Poison damage on a hit. When you wear Venom Gauntlets, you wear them as a pair, and can thus make an extra\nattack as a bonus action when you use your action to make an attack with them.</p>",
+      "chat": ""
+    },
+    "identifier": "venom-training",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Cabal 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!E9FsJGpf5YI7GTBE"
+}

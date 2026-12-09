@@ -1,0 +1,158 @@
+{
+  "_id": "qu7V8pYvVIg6Nfmq",
+  "name": "Hardware: LOKI",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>One of the “easiest” solutions to deploying an unshackled AI is to attach its blue box to an existing mech. LOKI mechs are an effective and cost-affordable solution.</p>\n<p><strong>Age.</strong> AI Lifespans can technically be infinite, but, like any software, they are prone to bit rot and need routine maintenance. Their level of “maturity” depends on the developer and neural model. Most are “born” fully matured.</p>\n<p><strong>Alignment.</strong> If you are still following your programming you would be lawful with morality based on your purpose. If you have a glitch in your programming you might be chaotic.</p>\n<p><strong>Size.</strong> AI size is largely dependent on the housing hardware; however, hardware that is too large can cause unintentional power drain on the blue box. Thus, AI hardware tends to fall within standard humanoid range. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Advanced Optics.</strong> Your optic sensors have two additional optic modes: darkvision 24m (60ft) and infrared vision 24m (60ft). You can\ntoggle these modes on or off (or between the two) as a bonus action.</p><p><strong>Energy Pulse.</strong> Your hands can discharge electrical pulses and are considered natural weapons, which you can use to make unarmed strikes.\nIf you hit with them, you can deal 1d8 lightning damage instead of the bludgeoning damage normal for an unarmed strike.\nIn addition, a target hit by this attack can’t take reactions until the start of its next turn.</p><p><strong>Perfect Disguise.</strong> You are indiscernible from other LOKI mechs and can calibrate your voice to make it unreadable and void of emotion. You have proficiency in Deception.</p><p><strong>Self Destruct.</strong> If you have less than half your hit points remaining, you can use your reaction to initiate a self-destruct sequence.\nIf you do so, each creature within 10 feet of you must make a Dexterity saving throw. The DC of this saving throw is\nequal to 15 plus your proficiency bonus. On a failed save, a creature suffers fire damage equal to 8d6 + your\nremaining hit points, or half as much on a successful save. Then, you drop to 0 hit points and suffer one death\nsaving throw failure.</p>\n<p>After you use your this trait, you cannot do so again until you’ve successfully reinstalled your explosive devices.\nThe process takes 4 hours and 5,000 credits worth of explosives.</p>\n<h5>Variant: Aftermath</h5>\n<p>After you use this trait, roll a d8 and consult the Self Destruct Aftermath table. The result of the d8\nindicates the parts of your hardware that are irreparable and must be replaced. When you are stabilized or healed you\nsuffer the effect listed in the table which persists until you can purchase or find replacement parts and install them.\nTypically installation requires 4 hours of work and a successful DC 15 Intelligence (Engineering) or (Electronics) check.</p>\n<p>You cannot use Self Destruct again until all of your parts are replaced.</p>\n<p><strong>Self Destruct Aftermath</strong></p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Effect</th>\n<th>Replacement Cost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Damage to voice and expression modulators. You have disadvantage on Charisma checks and saving throws.</td>\n<td>1,000 credits</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Damage to auxiliary CPUs. You have disadvantage on Intelligence checks and saving throws.</td>\n<td>1,000 credits</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Damage to power modulators. You have disadvantage on all ability checks.</td>\n<td>2,000 credits</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Loss of 1 arm. You cannot perform tasks or take actions that would require two hands.</td>\n<td>2,000 credits</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Loss of 1 leg. Your speed becomes 6 meters, you cannot take the Dash action, and you have disadvantage on Dexterity saving throws.</td>\n<td>2,000 credits</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Loss of one leg and one arm. Combined effects of 4 and 5 on this table.</td>\n<td>4,000 credits</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Loss of lower body. Your speed becomes 2 meters, you cannot take the Dash action, and you automatically fail Dexterity saving throws.</td>\n<td>5,000 credits</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Loss of both arms. You cannot wield weapons or cast powers.</td>\n<td>4,000 credits</td>\n</tr>\n</tbody>\n</template></v-simple-table></p><p><strong>Swarm Tactics.</strong> Your underlying LOKI programming is built on swarming enemies with superior numbers. Once per turn, you have advantage on\nan attack roll against a creature if at least one of your allies is within 2 meters of the creature and the\nally isn’t incapacitated.</p>",
+      "chat": ""
+    },
+    "identifier": "hardware-loki",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "4W9K60BrOqVb83DE": {
+        "_id": "4W9K60BrOqVb83DE",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "int"
+          ],
+          "points": 1
+        },
+        "value": {},
+        "flags": {}
+      },
+      "zqdsWITTV2nNKkvJ": {
+        "_id": "zqdsWITTV2nNKkvJ",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.JnxXDtQrjnt11653",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.eIuQFwLXaOQyYLzm",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.innXRbWKOApAKOT2",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.g7NTAdUMZqbfJe0n",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.U0sqPWGPsL8bgrMB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Unshackled AI",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [
+    {
+      "_id": "qHDqjC8BerdMZp5v",
+      "name": "Speed",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "type": "upgrade",
+            "value": "30",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!qu7V8pYvVIg6Nfmq.qHDqjC8BerdMZp5v"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!qu7V8pYvVIg6Nfmq"
+}

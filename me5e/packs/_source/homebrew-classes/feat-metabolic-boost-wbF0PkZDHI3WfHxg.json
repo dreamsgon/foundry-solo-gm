@@ -1,0 +1,46 @@
+{
+  "_id": "wbF0PkZDHI3WfHxg",
+  "name": "Metabolic Boost",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>At 2nd level, your body has been implanted with machines that help your survival. You gain 2 extra hit points,\nand every time you gain an engineer level, you receive 1 extra hit point.</p>",
+      "chat": ""
+    },
+    "identifier": "metabolic-boost",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Biohacker 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wbF0PkZDHI3WfHxg"
+}

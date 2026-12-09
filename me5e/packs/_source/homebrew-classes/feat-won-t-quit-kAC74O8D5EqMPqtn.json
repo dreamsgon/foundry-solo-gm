@@ -1,0 +1,46 @@
+{
+  "_id": "kAC74O8D5EqMPqtn",
+  "name": "Won't Quit",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>You just don’t know when to quit. At 15th level, if you have less than half of your hit points remaining and have at\nleast 1 hit point, at the beginning of your turn you regenerate 1d10+half of your Soldier level.\nYou also gain proficiency in Wisdom saving throws.</p>",
+      "chat": ""
+    },
+    "identifier": "wont-quit",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Painkiller 15",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 15
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!kAC74O8D5EqMPqtn"
+}

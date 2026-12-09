@@ -1,0 +1,20 @@
+{
+  "_id": "bPAJ1vrIZV951dk4",
+  "name": "Jardaan-Derived Remnant Arms",
+  "type": "Item",
+  "folder": "7M7HInV95VdZ70YY",
+  "sorting": "a",
+  "sort": 4000,
+  "color": null,
+  "description": "<p>The Remnant machines of Andromeda are the heirs of the Jardaan's vanished tech. This headcanon imagines smaller, hand-carried weapons that the Remnant could have built, drawing on the Jardaan style: vented, clip-free and tuned to ancient frequencies.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!bPAJ1vrIZV951dk4"
+}

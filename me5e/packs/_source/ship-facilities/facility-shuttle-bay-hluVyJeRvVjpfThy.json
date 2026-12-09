@@ -1,0 +1,90 @@
+{
+  "_id": "hluVyJeRvVjpfThy",
+  "name": "Shuttle Bay",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/trade.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>A pressurized bay with docking arms, a launch rail and room for a Kodiak drop shuttle, a Mako or two and a pilot who does not like being called a taxi driver. <strong>Ship effect.</strong> The bay can hold two small transports (such as a UT-47 Kodiak and an M35 Mako). Ground teams deploy and extract through it in a single action. <strong>Order: Trade.</strong> The shuttle crews run courier contracts and short-haul cargo for local customers, turning a 10% margin on up to 2,500 cr of goods.</p><p><em>Vast: about 36 squares of deck space (a hangar-sized compartment). Install cost 3,000 cr and 125 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 9+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "shuttle-bay",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "vast"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": null
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 2
+    },
+    "level": 9,
+    "order": "trade",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "vast",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": 10,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": 2500
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "stable"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!hluVyJeRvVjpfThy"
+}

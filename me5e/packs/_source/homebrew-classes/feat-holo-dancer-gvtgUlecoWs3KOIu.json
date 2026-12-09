@@ -1,0 +1,46 @@
+{
+  "_id": "gvtgUlecoWs3KOIu",
+  "name": "Holo-Dancer",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, you can use you Omni-tool to create a holographic copy of yourself to enhance your performances. You can\nspend a use of Inspiration to activate this feature as a bonus action. You create one clone at 3rd level,\nanother one at 11th level and a third one at 20th level.\nIn combat, the clones occupy the same space you do, but their movements are offset just enough\nto confuse attackers.</p>\n<p>When an attacker targets you, before they roll an attack, they must roll a dX, where X is the number of\nHolo-Dancers currently active +1. If the attacker rolls a 1, they have targeted your actual body, and the\nattack proceeds as normal. If they roll any other number, they targeted one of\nyour Holo Dancers. The Dancer absorbs the attack and vanishes.</p>",
+      "chat": ""
+    },
+    "identifier": "holo-dancer",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Techno 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!gvtgUlecoWs3KOIu"
+}

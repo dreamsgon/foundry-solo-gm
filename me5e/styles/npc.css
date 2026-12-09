@@ -1,0 +1,306 @@
+/* ==========================================================================
+   NPC sheet: the character layout (templates/npc/*.hbs), with dnd5e's
+   NPC-only rules undone where they fight it.
+   ========================================================================== */
+
+.dnd5e2.me5e-sheet.npc {
+  --dnd5e-sheet-sidebar-width: 236px;
+  min-inline-size: 760px;
+}
+.dnd5e2.me5e-sheet.npc:not(.minimized, .minimizing, .maximizing) .window-content {
+  padding-block: 1px 0;
+  gap: 0;
+  overflow: visible;
+}
+.dnd5e2.me5e-sheet.npc .sheet-body {
+  display: block;
+  overflow: visible;
+  margin: 0;
+  padding: 0;
+  scrollbar-gutter: auto;
+}
+.dnd5e2.me5e-sheet.npc .sheet-body .main-content { min-block-size: 0; }
+.dnd5e2.me5e-sheet.npc .sheet-body .main-content .sidebar { flex: none; padding-block-start: 0; }
+.dnd5e2.me5e-sheet.npc .sheet-body .main-content .tab-body .tab { padding: 10px 12px 16px; }
+.dnd5e2.me5e-sheet.npc.sidebar-collapsed .sidebar { margin-inline-start: calc(var(--dnd5e-sheet-sidebar-width) * -1); }
+
+/* ---------- Header: name, size / type / alignment, CR ---------- */
+.dnd5e2.me5e-sheet.npc .sheet-header { padding: 0; gap: 0; }
+.dnd5e2.me5e-sheet.npc .sheet-header > .left { flex: none; }
+.dnd5e2.me5e-sheet.npc .sheet-header .labels {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet.npc .sheet-header .labels li { display: flex; align-items: center; gap: 6px; color: var(--me5e-text); }
+.dnd5e2.me5e-sheet.npc .sheet-header .labels li + li::before {
+  content: "";
+  inline-size: 5px;
+  block-size: 5px;
+  transform: rotate(45deg);
+  background: var(--me5e-primary);
+}
+.dnd5e2.me5e-sheet.npc .sheet-header .labels li:has(> span:empty) { display: none; }
+.dnd5e2.me5e-sheet.npc .sheet-header .labels :is(select, input) {
+  block-size: 22px;
+  padding: 0 4px;
+  border-radius: 0;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-text);
+  font: inherit;
+}
+.dnd5e2.me5e-sheet.npc .sheet-header .labels input { inline-size: 130px; }
+.dnd5e2.me5e-sheet.npc .sheet-header .labels .config-button { display: flex; gap: 4px; color: var(--me5e-text); font: inherit; }
+.dnd5e2.me5e-sheet.npc .sheet-header .labels .config-button i { font-size: 10px; color: var(--me5e-muted); }
+
+/* CR in the level hex */
+.dnd5e2.me5e-sheet.npc .me5e-cr-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  line-height: 1;
+}
+.dnd5e2.me5e-sheet.npc .me5e-cr-badge .me5e-badge-label {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: .12em;
+  color: var(--me5e-secondary);
+}
+.dnd5e2.me5e-sheet.npc .me5e-cr-badge .me5e-badge-value { font-size: 22px; }
+.dnd5e2.me5e-sheet.npc .me5e-cr-badge input {
+  inline-size: 40px;
+  block-size: 24px;
+  padding: 0;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 0;
+  background: rgb(0 0 0 / 45%);
+  color: var(--me5e-text);
+}
+/* The NPC's bar is decoration under the name; the label shows the XP it is worth. */
+.dnd5e2.me5e-sheet.npc .sheet-header .me5e-npc-bar::after { inline-size: 100%; }
+
+/* ---------- Ability cards: saves are rollable, proficiency toggles in edit mode ---------- */
+.dnd5e2.me5e-sheet.npc .ability-scores .ability-score { position: relative; }
+.dnd5e2.me5e-sheet.npc .ability-scores .ability-score .score .separator { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.npc .ability-scores .ability-score .score .me5e-save.rollable { cursor: var(--cursor-pointer, pointer); }
+.dnd5e2.me5e-sheet.npc .ability-scores .ability-score .score .me5e-save.rollable:hover {
+  color: var(--me5e-text);
+  text-shadow: 0 0 6px var(--me5e-primary);
+}
+.dnd5e2.me5e-sheet.npc .ability-scores .ability-score .score proficiency-cycle {
+  --size: 14px;
+  inline-size: 14px;
+  block-size: 14px;
+}
+
+/* ---------- Sidebar card ---------- */
+.me5e-sheet .me5e-ring-outer {
+  fill: none;
+  stroke: color-mix(in srgb, var(--me5e-primary) 45%, transparent);
+  stroke-width: 1;
+  stroke-dasharray: 2 5;
+}
+.dnd5e2.me5e-sheet.npc .sidebar .card .stats .top .pips { padding: 6px 4px; gap: 4px; flex: 1; }
+.dnd5e2.me5e-sheet.npc .sidebar .card .stats .top .pips:first-child { justify-content: end; }
+.dnd5e2.me5e-sheet.npc .sidebar .card .stats .top .pips:last-child { justify-content: start; }
+.dnd5e2.me5e-sheet.npc .sidebar .card .stats .top .me5e-legres .pip { --pip-color: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet.npc .me5e-npc-loyalty {
+  position: absolute;
+  inset: auto 6px 6px auto;
+  z-index: 2;
+}
+.dnd5e2.me5e-sheet.npc .me5e-npc-tempmax {
+  display: flex;
+  justify-content: end;
+  margin-block-start: 4px;
+}
+.dnd5e2.me5e-sheet.npc .me5e-npc-tempmax input,
+.dnd5e2.me5e-sheet.npc .me5e-npc-legendary input[type=number] {
+  inline-size: 56px;
+  block-size: 20px;
+  padding: 0 4px;
+  border-radius: 0;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-text);
+  text-align: center;
+}
+
+/* Death saves (important NPCs at 0 HP) */
+.dnd5e2.me5e-sheet.npc .me5e-npc-death {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block-start: 8px;
+  padding: 4px 6px;
+  border: 1px solid color-mix(in srgb, var(--me5e-danger) 60%, transparent);
+  background: color-mix(in srgb, var(--me5e-danger) 12%, transparent);
+}
+.dnd5e2.me5e-sheet.npc .me5e-npc-death .death-save {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-inline-end: auto;
+  color: var(--me5e-danger);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.dnd5e2.me5e-sheet.npc .me5e-npc-death label { display: flex; align-items: center; gap: 3px; }
+.dnd5e2.me5e-sheet.npc .me5e-npc-death .success i { color: var(--me5e-primary-bright); }
+.dnd5e2.me5e-sheet.npc .me5e-npc-death .failure i { color: var(--me5e-danger); }
+.dnd5e2.me5e-sheet.npc .me5e-npc-death input {
+  inline-size: 22px;
+  block-size: 18px;
+  padding: 0;
+  border-radius: 0;
+  background: rgb(0 0 0 / 35%);
+  text-align: center;
+}
+
+/* Legendary actions and resistances */
+.dnd5e2.me5e-sheet.npc .me5e-npc-legendary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-block-start: 10px;
+  padding-block-start: 8px;
+  border-block-start: 1px solid var(--me5e-line);
+}
+.dnd5e2.me5e-sheet.npc .me5e-npc-legendary > * {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.dnd5e2.me5e-sheet.npc .me5e-npc-legendary > * > span:first-child {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .08em;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet.npc .me5e-npc-legendary .value {
+  font-family: var(--me5e-font);
+  font-weight: bold;
+  color: var(--me5e-secondary-bright);
+}
+
+/* ---------- Trait lists under the card ---------- */
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-traits,
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-classes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 8px;
+}
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-traits .pills-group h3.icon {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 4px;
+  padding: 0 0 3px;
+  border-block-end: 1px solid var(--me5e-line);
+}
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-traits .pills-group h3.icon > i,
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-traits .pills-group h3.icon > dnd5e-icon {
+  font-size: 10px;
+  --icon-size: 12px;
+  --icon-fill: var(--me5e-secondary);
+  color: var(--me5e-secondary);
+}
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-traits .pills-group h3.icon > span {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .1em;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-traits .pills-group h3.icon .config-button { margin-inline-start: auto; color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-traits .pills { display: flex; flex-wrap: wrap; gap: 4px; }
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-npc-traits .pill .value { color: var(--me5e-secondary-bright); font-weight: bold; }
+
+/* Shields bar for NPCs, used only if the sheet ever renders without the character-style card */
+.dnd5e2.me5e-sheet .me5e-npc-shields {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 18px;
+  margin-top: 2px;
+  position: relative;
+  background: var(--me5e-bg-0);
+  border: 1px solid var(--me5e-primary);
+  font-size: 11px;
+  font-weight: bold;
+  overflow: hidden;
+}
+.dnd5e2.me5e-sheet .me5e-npc-shields .fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--pct);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 55%, black), var(--me5e-primary-bright));
+}
+.dnd5e2.me5e-sheet .me5e-npc-shields > :not(.fill) { position: relative; }
+.dnd5e2.me5e-sheet .me5e-npc-shields .tag {
+  padding: 0 4px 0 8px;
+  font-size: 9px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #fff;
+}
+.dnd5e2.me5e-sheet .me5e-npc-shields input {
+  width: 28px;
+  height: 14px;
+  padding: 0;
+  border: none;
+  background: rgb(0 0 0 / 35%);
+  color: #fff;
+  font-weight: bold;
+  font-size: 11px;
+  text-align: center;
+}
+.dnd5e2.me5e-sheet .me5e-npc-shields .regen { margin-left: auto; padding-right: 4px; font-size: 9px; color: #fff; }
+.dnd5e2.me5e-sheet .me5e-npc-shields button {
+  width: auto;
+  height: 14px;
+  line-height: 14px;
+  padding: 0 4px;
+  margin-right: 2px;
+  font-size: 10px;
+  color: #fff;
+  background: transparent;
+  border: none;
+}
+
+/* Sidebar pills */
+.dnd5e2.me5e-sheet.npc .sidebar .pills-group h3,
+.dnd5e2.me5e-sheet .pills-group h3 {
+  color: var(--me5e-primary-bright);
+  letter-spacing: .08em;
+}
+.dnd5e2.me5e-sheet .pill {
+  border-radius: 0;
+  border-color: var(--me5e-line);
+  background: rgb(0 0 0 / 30%);
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+  padding-inline: 10px;
+}
+
+/* NPC sidebar resource meters (barrier / tech) */
+.dnd5e2.me5e-sheet.npc .sidebar .me5e-resources {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+

@@ -1,0 +1,190 @@
+{
+  "_id": "W5G8DjXhx6OfwXYd",
+  "name": "Husk-Control Emitter",
+  "type": "consumable",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "sCgsLi0e6igbS0gd",
+  "system": {
+    "description": {
+      "value": "<p>A Cerberus signal emitter. As an action, each husk within 60 feet makes a DC 14 Wisdom saving throw or is stunned until the end of your next turn. 3 charges.</p><p><em>Lore: the husk-control research at Sanctuary (Mass Effect 3).</em></p>",
+      "chat": ""
+    },
+    "identifier": "husk-control-emitter",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 6000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "activities": {
+      "RWztu7cabxfxfEm0": {
+        "_id": "RWztu7cabxfxfEm0",
+        "type": "save",
+        "name": "",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "gjj5gPlxIIEPmiUo",
+            "onSave": false
+          }
+        ],
+        "range": {
+          "value": "",
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "override": false,
+          "affects": {
+            "choice": false,
+            "type": "creature"
+          },
+          "template": {
+            "type": "radius",
+            "size": "60",
+            "units": "ft",
+            "contiguous": false,
+            "count": ""
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "14"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        }
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "gjj5gPlxIIEPmiUo",
+      "name": "Husk-Control Emitter: stunned",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "seconds": 6,
+        "units": "seconds",
+        "value": 6,
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>A Cerberus signal emitter. As an action, each husk within 60 feet makes a DC 14 Wisdom saving throw or is stunned until the end of your next turn. 3 charges.</p><p><em>Lore: the husk-control research at Sanctuary (Mass Effect 3).</em></p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [
+        "stunned"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!W5G8DjXhx6OfwXYd.gjj5gPlxIIEPmiUo"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the husk-control research at Sanctuary (Mass Effect 3)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!W5G8DjXhx6OfwXYd"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "jkScfSA4JeNlte1Q",
+  "name": "Up Close and Personal",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, when you apply your sneak attack damage from an attack made with a melee weapon, increase the damage die to d8.</p>",
+      "chat": ""
+    },
+    "identifier": "up-close-and-personal",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Shadow 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!jkScfSA4JeNlte1Q"
+}
