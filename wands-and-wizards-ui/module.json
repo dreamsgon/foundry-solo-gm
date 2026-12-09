@@ -1,0 +1,31 @@
+{
+  "id": "wands-and-wizards-ui",
+  "title": "Wands & Wizards UI Theme",
+  "description": "A wizarding look for the whole Foundry interface: parchment in light mode, leather in dark mode, in your house's colours. Themes the sidebar, chat and dnd5e chat cards, windows, dialogs, the hotbar, scene controls, tooltips, and notifications. Works on its own or alongside the Wands & Wizards character sheet.",
+  "version": "0.1.1",
+  "authors": [
+    {
+      "name": "Dreams"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/ui.mjs"
+  ],
+  "styles": [
+    "styles/ui.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/dreamsgon/foundry-solo-gm",
+  "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizards-ui/module.json",
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/wands-and-wizards-ui-v0.1.1/wands-and-wizards-ui.zip"
+}

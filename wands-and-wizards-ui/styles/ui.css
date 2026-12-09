@@ -1,0 +1,284 @@
+/* ================================================================== */
+/*  Wands & Wizards UI Theme                                           */
+/*  Light mode = parchment, dark mode = leather, trimmed in house      */
+/*  colours. Light/dark follows Foundry's Color Scheme setting via the */
+/*  theme-light / theme-dark classes Foundry puts on the page.         */
+/* ================================================================== */
+
+@font-face { font-family: "WUI Cinzel"; src: url("../fonts/Cinzel-Variable.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "WUI Cinzel Decorative"; src: url("../fonts/CinzelDecorative-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "WUI Garamond"; src: url("../fonts/EBGaramond-Variable.ttf") format("truetype"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "WUI Garamond"; src: url("../fonts/EBGaramond-Italic-Variable.ttf") format("truetype"); font-weight: 400 800; font-style: italic; font-display: swap; }
+
+/* ------------------------------------------------------------------ */
+/*  Palette                                                            */
+/* ------------------------------------------------------------------ */
+
+:root {
+  --wui-house-primary: #4a3420;
+  --wui-house-secondary: #c9a45c;
+  --wui-house-ink: #f5e9cf;
+  --wui-house-text: #5a3a1a;
+  --wui-font-display: "WUI Cinzel Decorative", "WUI Cinzel", serif;
+  --wui-font-caps: "WUI Cinzel", serif;
+  --wui-font-book: "WUI Garamond", Georgia, serif;
+  --wui-noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .1  0 0 0 .18 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* The two modes. Everything below reads these variables. */
+.wui, .wui .theme-light, .wui.theme-light {
+  --wui-bg-1: #f3e7c9;
+  --wui-bg-2: #e2cfa2;
+  --wui-panel: rgb(255 250 236 / 62%);
+  --wui-panel-solid: #f7eed6;
+  --wui-fg: #2b1d10;
+  --wui-fg-soft: #5f4a32;
+  --wui-border: color-mix(in srgb, #a8843f 75%, transparent);
+  --wui-accent: var(--wui-house-text);
+  --wui-input: rgb(255 252 242 / 80%);
+  --wui-hover: color-mix(in srgb, var(--wui-house-secondary) 22%, transparent);
+  --wui-shadow: rgb(70 45 15 / 35%);
+  --wui-surface: var(--wui-noise),
+    radial-gradient(ellipse at 20% 0%, rgb(255 250 230 / 70%), transparent 60%),
+    linear-gradient(180deg, var(--wui-bg-1), var(--wui-bg-2));
+}
+.wui.theme-dark, .wui .theme-dark {
+  --wui-bg-1: #2c2219;
+  --wui-bg-2: #16110c;
+  --wui-panel: rgb(52 41 30 / 72%);
+  --wui-panel-solid: #2a2018;
+  --wui-fg: #eee0c4;
+  --wui-fg-soft: #bba98a;
+  --wui-border: color-mix(in srgb, #b8944c 60%, transparent);
+  --wui-accent: oklch(from var(--wui-house-glow, var(--wui-house-secondary)) 0.84 clamp(0.02, c, 0.12) h);
+  --wui-input: rgb(0 0 0 / 30%);
+  --wui-hover: color-mix(in srgb, var(--wui-house-secondary) 18%, transparent);
+  --wui-shadow: rgb(0 0 0 / 60%);
+  --wui-surface: var(--wui-noise),
+    radial-gradient(ellipse at 20% 0%, rgb(255 220 160 / 7%), transparent 60%),
+    linear-gradient(180deg, var(--wui-bg-1), var(--wui-bg-2));
+}
+/* A window that picks its own scheme resets the variables for its contents. */
+.wui .themed.theme-light { color-scheme: light; }
+.wui .themed.theme-dark { color-scheme: dark; }
+
+/* Foundry's and dnd5e's own variables, pointed at the palette so core controls follow along. */
+.wui :is(#interface, .application, #tooltip, #context-menu, .chat-popout),
+.wui .theme-light, .wui .theme-dark {
+  --color-text-primary: var(--wui-fg);
+  --color-text-secondary: var(--wui-fg-soft);
+  --color-text-emphatic: var(--wui-accent);
+  --color-border: var(--wui-border);
+  --color-border-highlight: var(--wui-house-secondary);
+  --color-warm-1: var(--wui-house-secondary);
+  --color-warm-2: var(--wui-house-secondary);
+  --button-background-color: color-mix(in srgb, var(--wui-house-primary) 12%, var(--wui-panel-solid));
+  --button-border-color: var(--wui-border);
+  --button-text-color: var(--wui-fg);
+  --button-hover-background-color: var(--wui-house-primary);
+  --button-hover-border-color: var(--wui-house-secondary);
+  --button-hover-text-color: var(--wui-house-ink);
+  --input-background-color: var(--wui-input);
+  --input-border-color: var(--wui-border);
+  --input-text-color: var(--wui-fg);
+  --input-focus-outline-color: var(--wui-house-secondary);
+
+  /* dnd5e chat cards and roll results */
+  --dnd5e-chat-background: var(--wui-surface);
+  --dnd5e-border-gold: 1px solid var(--wui-border);
+  --dnd5e-background-card: var(--wui-panel);
+  --dnd5e-chat-button-background: var(--wui-panel);
+  --dnd5e-chat-button-border: var(--wui-border);
+  --dnd5e-card-header-1: var(--wui-house-primary);
+  --dnd5e-card-header-2: color-mix(in srgb, var(--wui-house-primary) 60%, black);
+  --dnd5e-color-gold: var(--wui-house-secondary);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Fonts                                                              */
+/* ------------------------------------------------------------------ */
+
+body.wui.wui-fonts {
+  --font-primary: var(--wui-font-book);
+  --font-body: var(--wui-font-book);
+  --font-sans: var(--wui-font-book);
+  --font-h1: var(--wui-font-display);
+  --font-h2: var(--wui-font-caps);
+  --font-h3: var(--wui-font-caps);
+  --font-header: var(--wui-font-caps);
+  --dnd5e-font-roboto: var(--wui-font-book);
+  --dnd5e-font-roboto-slab: var(--wui-font-caps);
+  --dnd5e-font-roboto-condensed: var(--wui-font-caps);
+  font-variant-numeric: lining-nums;
+}
+body.wui.wui-fonts :is(.window-title, .directory-header h2, #sidebar .tab-header, .message .message-sender .title, .chat-card .card-header .title) {
+  font-family: var(--wui-font-caps);
+  letter-spacing: .3px;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Windows and dialogs                                                */
+/* ------------------------------------------------------------------ */
+
+.wui .application:not(.dnd5e2.sheet, .chat-popout) {
+  background: var(--wui-surface);
+  color: var(--wui-fg);
+  border: 1px solid var(--wui-house-secondary);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--wui-house-primary) 70%, black), 0 8px 28px var(--wui-shadow);
+}
+.wui .application:not(.dnd5e2.sheet, .chat-popout) > .window-content { background: transparent; color: var(--wui-fg); }
+.wui .application:not(.chat-popout) > .window-header {
+  background:
+    var(--wui-noise),
+    linear-gradient(90deg, var(--wui-house-primary), color-mix(in srgb, var(--wui-house-primary) 65%, black));
+  color: var(--wui-house-ink);
+  border-bottom: 1px solid var(--wui-house-secondary);
+}
+.wui .application > .window-header :is(.window-title, .header-control, button) { color: var(--wui-house-ink); }
+.wui .application:not(.dnd5e2.sheet) :is(h1, h2, h3, h4):not(.window-title) { color: var(--wui-accent); border-color: var(--wui-border); }
+
+/* Form controls in windows and the sidebar */
+.wui :is(.application, #sidebar) :is(input[type="text"], input[type="number"], input[type="search"], input:not([type]), select, textarea):not(.uninput) {
+  background: var(--wui-input);
+  color: var(--wui-fg);
+  border-color: var(--wui-border);
+}
+.wui :is(.application, #sidebar) :is(input, select, textarea):focus { outline-color: var(--wui-house-secondary); box-shadow: 0 0 0 1px var(--wui-house-secondary); }
+.wui :is(.application:not(.dnd5e2), #sidebar) button:not(.unbutton, .header-control, .ui-control, .icon, [class*="fa-"]) {
+  font-family: var(--wui-font-caps);
+}
+.wui .application .form-footer button[type="submit"],
+.wui .application button.default,
+.wui .application button.bright {
+  background: linear-gradient(180deg, var(--wui-house-primary), color-mix(in srgb, var(--wui-house-primary) 60%, black));
+  color: var(--wui-house-ink);
+  border-color: var(--wui-house-secondary);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Sidebar                                                            */
+/* ------------------------------------------------------------------ */
+
+.wui #sidebar :is(#sidebar-content, .sidebar-content, .tab, section.sidebar-tab) { color: var(--wui-fg); }
+.wui #sidebar #sidebar-content,
+.wui #sidebar .sidebar-content {
+  background: var(--wui-surface);
+  border: 1px solid var(--wui-house-secondary);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--wui-house-primary) 70%, black), 0 4px 18px var(--wui-shadow);
+}
+.wui #sidebar-tabs, .wui #sidebar nav.tabs {
+  --tab-color: var(--wui-house-ink);
+}
+.wui #sidebar-tabs :is(button, a).ui-control,
+.wui #sidebar nav.tabs :is(button, a) {
+  background: linear-gradient(180deg, var(--wui-house-primary), color-mix(in srgb, var(--wui-house-primary) 60%, black));
+  color: var(--wui-house-ink);
+  border-color: color-mix(in srgb, var(--wui-house-secondary) 55%, transparent);
+}
+.wui #sidebar-tabs :is(button, a).ui-control:is(.active, [aria-pressed="true"]),
+.wui #sidebar nav.tabs :is(button, a).active {
+  color: var(--wui-house-primary);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--wui-house-secondary) 85%, white), var(--wui-house-secondary));
+  border-color: var(--wui-house-secondary);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--wui-house-secondary) 60%, transparent);
+}
+.wui #sidebar .directory-header { border-color: var(--wui-border); }
+.wui #sidebar .directory-list :is(.directory-item.entry, .directory-item.document):hover { background: var(--wui-hover); }
+.wui #sidebar .directory-list .directory-item .entry-name,
+.wui #sidebar .directory-list .directory-item .document-name { color: var(--wui-fg); }
+.wui #sidebar .directory-list .directory-item { border-color: color-mix(in srgb, var(--wui-border) 50%, transparent); }
+
+/* ------------------------------------------------------------------ */
+/*  Chat                                                               */
+/* ------------------------------------------------------------------ */
+
+.wui :is(#chat-log, .chat-log, .chat-popout, #chat-notifications) .message {
+  background: var(--wui-surface);
+  color: var(--wui-fg);
+  border: 1px solid var(--wui-border);
+  border-block-end: 2px solid var(--wui-house-secondary);
+  border-radius: 6px;
+  box-shadow: 0 2px 6px var(--wui-shadow);
+}
+.wui :is(#chat-log, .chat-log, .chat-popout, #chat-notifications) .message .message-header :is(.message-sender, .title) { color: var(--wui-accent); }
+.wui :is(#chat-log, .chat-log, .chat-popout, #chat-notifications) .message .message-header .message-metadata { color: var(--wui-fg-soft); }
+.wui :is(#chat-log, .chat-log, .chat-popout, #chat-notifications) .message.whisper { border-block-end-color: #7d7df1; }
+.wui :is(#chat-log, .chat-log, .chat-popout, #chat-notifications) .message.blind { border-block-end-color: #c12fc1; }
+.wui :is(#chat-log, .chat-log, .chat-popout, #chat-notifications) .message.emote { border-block-end-color: #e5af29; }
+
+/* dnd5e item and activity cards */
+.wui .chat-card .description { background: var(--wui-panel); border-color: var(--wui-border); }
+.wui .chat-card .description .summary .title { color: var(--wui-accent); font-family: var(--wui-font-caps); }
+.wui .chat-card .description .summary .subtitle { color: var(--wui-fg-soft); }
+.wui .chat-card .card-buttons button,
+.wui .chat-card .card-buttons .button {
+  background: linear-gradient(180deg, var(--wui-house-primary), color-mix(in srgb, var(--wui-house-primary) 60%, black));
+  color: var(--wui-house-ink);
+  border: 1px solid var(--wui-house-secondary);
+  font-family: var(--wui-font-caps);
+}
+.wui .chat-card .card-buttons :is(button, .button):hover {
+  box-shadow: 0 0 8px color-mix(in srgb, var(--wui-house-secondary) 70%, transparent);
+}
+.wui .chat-card .pills .pill { background: var(--wui-panel); border-color: var(--wui-border); color: var(--wui-fg); }
+.wui .message .card-tray { border-color: var(--wui-border); }
+.wui .message .card-tray > label,
+.wui .message .card-tray summary { color: var(--wui-accent); }
+
+/* Rolls */
+.wui .message .dice-result :is(.dice-formula, .dice-total) {
+  background: var(--wui-panel);
+  border-color: var(--wui-border);
+  color: var(--wui-fg);
+}
+.wui .message .dice-result .dice-total { font-family: var(--wui-font-caps); font-size: 1.15em; }
+
+/* Chat box */
+.wui :is(#chat-message, .chat-form textarea, #chat-form textarea) {
+  background: var(--wui-input);
+  color: var(--wui-fg);
+  border: 1px solid var(--wui-border);
+  font-family: var(--wui-font-book);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Hotbar, players, scene controls, navigation                        */
+/* ------------------------------------------------------------------ */
+
+.wui :is(#players, #hotbar #action-bar, #scene-navigation .scene, #hotbar .slot, #controls .ui-control, #scene-controls .ui-control) {
+  border-color: color-mix(in srgb, var(--wui-house-secondary) 60%, transparent);
+}
+.wui :is(#players, #scene-navigation .scene, #hotbar .slot, #scene-controls .ui-control) {
+  background-color: color-mix(in srgb, var(--wui-house-primary) 70%, black);
+  color: var(--wui-house-ink);
+}
+.wui #scene-controls .ui-control:is(.active, [aria-pressed="true"]),
+.wui #scene-navigation .scene.active {
+  background: var(--wui-house-secondary);
+  color: var(--wui-house-primary);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--wui-house-secondary) 60%, transparent);
+}
+.wui #hotbar .slot:hover,
+.wui #scene-controls .ui-control:hover { box-shadow: 0 0 8px var(--wui-house-secondary); }
+
+/* ------------------------------------------------------------------ */
+/*  Tooltips, menus, notifications                                     */
+/* ------------------------------------------------------------------ */
+
+.wui #tooltip, .wui .locked-tooltip, .wui #context-menu, .wui .context-menu {
+  background: var(--wui-panel-solid);
+  color: var(--wui-fg);
+  border: 1px solid var(--wui-house-secondary);
+  box-shadow: 0 4px 14px var(--wui-shadow);
+}
+.wui :is(#context-menu, .context-menu) .context-item:hover { background: var(--wui-hover); color: var(--wui-fg); }
+.wui #notifications .notification {
+  background: linear-gradient(90deg, var(--wui-house-primary), color-mix(in srgb, var(--wui-house-primary) 60%, black));
+  color: var(--wui-house-ink);
+  border: 1px solid var(--wui-house-secondary);
+  font-family: var(--wui-font-book);
+}
+.wui #notifications .notification.warning { border-color: #e0a030; }
+.wui #notifications .notification.error { border-color: #d04040; }
+
+/* Journals keep their own page styling; only the frame is themed. */

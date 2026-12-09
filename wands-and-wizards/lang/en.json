@@ -1,0 +1,239 @@
+{
+  "WNW": {
+    "SheetLabel": "Wands & Wizards Character Sheet",
+    "Tab": {
+      "Wizard": "Witch or Wizard",
+      "Studies": "Studies (Skills & Traits)",
+      "Trunk": "School Trunk (Inventory)",
+      "Talents": "Talents (Features)",
+      "Spellbook": "Spellbook",
+      "Enchantments": "Enchantments (Effects)",
+      "Chronicle": "Chronicle (Biography)",
+      "Favorites": "Favorites",
+      "SpellBook": "Spell Book (Every Spell)"
+    },
+    "Skill": {
+      "Herbology": "Herbology",
+      "MagicalTheory": "Magical Theory",
+      "MuggleStudies": "Muggle Studies",
+      "MagicalCreatures": "Magical Creatures",
+      "PotionMaking": "Potion-Making",
+      "HistoryOfMagic": "History of Magic"
+    },
+    "House": {
+      "Title": "The Sorting",
+      "Label": "House",
+      "Unsorted": "Not yet sorted",
+      "ASI": "Ability Scores:",
+      "Hint": "Choose the house that would make your character proudest, if they were strong enough to live up to it.",
+      "Drop": "Drag a house onto the sheet from the Houses compendium.",
+      "Legacy": "Chosen with the old house picker. Drag the house item onto the sheet to get its traits and ability scores."
+    },
+    "Wand": {
+      "Title": "Wand",
+      "Wood": "Wood",
+      "Core": "Core",
+      "CoreOther": "Uncommon core",
+      "Length": "Length (in.)",
+      "Flexibility": "Flexibility",
+      "RollWood": "Let the wand choose: roll d100 for the wood",
+      "WoodRolled": "The wand chooses the wizard: {wood}",
+      "Drop": "Drag a wand onto the sheet, or make one here.",
+      "Create": "Make a wand",
+      "Convert": "Make this into a wand item",
+      "NamedWith": "Wand ({core})",
+      "NotEquipped": "not equipped",
+      "State": "Bond",
+      "Trait": "Trait",
+      "TraitHint": "The wand's personality. The Headmaster assigns it when the wand awakens."
+    },
+    "Style": {
+      "Title": "Casting Style",
+      "Label": "Casting Style",
+      "Auto": "From class item",
+      "Hint": "Add a class item named Willpower, Technique, or Intellect, or pick a casting style above.",
+      "Level": "Level",
+      "HitDie": "Hit Die",
+      "Ability": "Spellcasting",
+      "Metamagic": "Metamagic",
+      "Cantrips": "Cantrips",
+      "Spells": "Spells",
+      "Saves": "Saving Throws:",
+      "KnownHint": "Spells on this sheet / spells known at this level",
+      "Progression": "Casting style progression",
+      "PipTooltip": "Level {level} ({sp} SP)",
+      "Next": "Next at level {level}: {feature}",
+      "Drop": "Drag a casting style (class) onto the sheet. Its school of magic is picked when you reach that level.",
+      "ASI": "Ability Score Improvement"
+    },
+    "School": {
+      "Label": "School of Magic",
+      "Auto": "From subclass item",
+      "None": "No school of magic yet",
+      "Charms": "Charms",
+      "Curses": "Jinxes, Hexes & Curses",
+      "Transfiguration": "Transfiguration",
+      "Healing": "Healing"
+    },
+    "Sorcery": {
+      "Label": "Sorcery Points",
+      "Abbr": "SP",
+      "Spend": "Spend a sorcery point",
+      "Gain": "Regain a sorcery point",
+      "Restore": "Restore all sorcery points",
+      "Bonus": "Bonus sorcery points (added to the max)",
+      "Locked": "Sorcery points arrive with Font of Magic at 2nd level."
+    },
+    "Corruption": {
+      "Title": "Dark Magic Corruption",
+      "Points": "Corruption",
+      "Add": "Gain a corruption point",
+      "Remove": "Remove a corruption point (true remorse)",
+      "Alignment": "Alignment shifts toward",
+      "Save": "Save (WIS DC {dc})",
+      "NoSaveShort": "No save",
+      "NoSave": "At the Vile tier there is no corruption saving throw.",
+      "Gained": "{name} failed the corruption save and now has {points} corruption points.",
+      "Boons": "Corruption Boons",
+      "Effects": "Corruption Effects",
+      "Mild": "Mild",
+      "Severe": "Severe",
+      "RollEffect": "Roll {die} for this effect",
+      "EffectRolled": "Dark magic takes its toll: {effect}",
+      "Restricted": "Restricted Dark Spells",
+      "RequiresPoints": "Requires {points} corruption points to learn"
+    },
+    "Pet": {
+      "Title": "Magical Creature",
+      "Name": "Name",
+      "Kind": "Role",
+      "Breed": "Breed or species",
+      "Role": {
+        "Companion": "Companion",
+        "Familiar": "Familiar",
+        "Pet": "Pet"
+      },
+      "Size": "Size",
+      "Drop": "Drag a creature here from the Actors sidebar to link its stats.",
+      "Open": "Open the creature's sheet",
+      "Unlink": "Unlink this creature",
+      "Missing": "The linked creature can't be found.",
+      "AC": "AC",
+      "HP": "HP",
+      "CR": "CR",
+      "Init": "Init",
+      "Speed": "Speed"
+    },
+    "Settings": {
+      "HideSkills": {
+        "Name": "Hide retired 5e skills",
+        "Hint": "Hide Arcana, Nature, Religion, and Animal Handling on the Wands & Wizards sheet. The wizarding skills replace them. History shows as History of Magic."
+      },
+      "AutoCorruption": {
+        "Name": "Failed corruption saves add a point",
+        "Hint": "When a Corruption Save made from the sheet fails, add one corruption point automatically."
+      },
+      "Scheme": {
+        "Name": "Sheet light or dark mode",
+        "Hint": "Light parchment or dark leather for the Wands & Wizards sheets. Follow Foundry uses Foundry's own Color Scheme setting.",
+        "Follow": "Follow Foundry",
+        "Light": "Light (parchment)",
+        "Dark": "Dark (leather)"
+      },
+      "WitchesSnitches": {
+        "Name": "Enable Witches & Snitches",
+        "Hint": "Let players open the optional Witches & Snitches compendiums (houses from other schools, casting styles, schools of magic, backgrounds, and feats). Game Masters always see them. Characters built with its items work either way."
+      },
+      "ThemeAll": {
+        "Name": "Wizarding look on all sheets",
+        "Hint": "Give item, NPC, vehicle, group, and encounter sheets the parchment and house-colour look too. Items owned by a sorted character use that character's house colours."
+      },
+      "SpellMarks": {
+        "Name": "Spell Book marks",
+        "Hint": "Names for the three marks beside each spell in the Spell Book, separated by commas. Leave empty for Learned, Practised, Mastered."
+      },
+      "Coinage": {
+        "Name": "Wizarding coins",
+        "Hint": "Use Knuts, Sickles, Galleons, and Rubies in place of copper, silver, gold, and platinum (29 Knuts to a Sickle, 17 Sickles to a Galleon, 20 Galleons to a Ruby). Electrum stays as it is."
+      }
+    },
+    "Book": {
+      "Title": "Spell Book",
+      "Search": "Search spells",
+      "MarkedOnly": "Only marked spells",
+      "Cantrips": "Cantrips",
+      "Other": "Other spells",
+      "MarkedOff": "Marked, not on the sheet",
+      "MarkedOffHint": "add with +, or untick to clear",
+      "Learned": "{spell} added to {name}.",
+      "Learn": "Add this spell to the character",
+      "Open": "Open spell",
+      "Have": "On this character",
+      "SchoolOnly": "School of magic only",
+      "Ritual": "Ritual",
+      "Dark": "Dark",
+      "Unforgivable": "Unforgivable",
+      "MarksDefault": "Learned, Practised, Mastered",
+      "Hint": "The spells on this character, by discipline and level. Tick the marks to track your progress; click a name to read it.",
+      "Empty": "No spells yet. Drag spells from the Spells compendium onto the sheet and they will appear here.",
+      "Count": "{n} on the sheet",
+      "Known": "{known} of {total} on the sheet",
+      "PackMissing": "The Spells compendium is missing.",
+      "WsOther": "Witches & Snitches",
+      "WsTag": "Witches & Snitches"
+    },
+    "Pack": {
+      "Houses": "Houses",
+      "Equipment": "Wands",
+      "Classes": "Casting Styles",
+      "Spells": "Spells",
+      "Potions": "Potions",
+      "WnwFeats": "Feats & Corruption"
+    },
+    "More": "More to drag in:",
+    "OpenItem": "Open",
+    "PackMissing": "That compendium isn't available in this world.",
+    "FavoritesHint": "Drag spells, items, features, effects, or skills here to keep them at hand. Click one to use it.",
+    "Casting": {
+      "Title": "Casting by Discipline",
+      "Wand": "Wand",
+      "Stat": "Stat",
+      "Total": "Total",
+      "Hint": "Each discipline's casting total is your wand bonus for it plus one ability modifier. Click a total to roll.",
+      "Rolled": "{discipline} casting check ({ability})",
+      "Roll": "Roll a casting check"
+    },
+    "Blood": {
+      "Label": "Blood Status",
+      "Pure": "Pure-blood",
+      "Half": "Half-blood",
+      "Muggleborn": "Muggle-born",
+      "Squib": "Squib",
+      "Unknown": "Unknown"
+    },
+    "Tracker": {
+      "Title": "Trackers",
+      "Add": "Add a tracker",
+      "Delete": "Remove this tracker",
+      "New": "New tracker",
+      "Name": "Name",
+      "Value": "Current",
+      "Max": "Max",
+      "Recovery": "Refills on",
+      "NoRecovery": "Never",
+      "Short": "Short rest",
+      "Long": "Long rest",
+      "Empty": "Track anything with uses: ammunition, potions brewed, favours owed."
+    },
+    "Coin": {
+      "Knut": "Knuts",
+      "KnutAbbr": "Kn",
+      "Sickle": "Sickles",
+      "SickleAbbr": "Sk",
+      "Galleon": "Galleons",
+      "GalleonAbbr": "G",
+      "Ruby": "Rubies",
+      "RubyAbbr": "Rb"
+    }
+  }
+}

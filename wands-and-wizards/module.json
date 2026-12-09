@@ -1,0 +1,295 @@
+{
+  "id": "wands-and-wizards",
+  "title": "Wands & Wizards",
+  "description": "A custom character sheet and compendiums for the Wands & Wizards homebrew and its Witches & Snitches supplement: houses, wands, casting styles, and schools of magic as drag-in items, plus sorcery points, Dark magic corruption, and wizarding skills, built on the dnd5e character sheet.",
+  "version": "0.8.0",
+  "authors": [
+    {
+      "name": "Dreams"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.367",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0",
+          "verified": "6.1.2"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/module.mjs"
+  ],
+  "styles": [
+    "styles/wands-wizards.css",
+    "styles/wnw-theme.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "flags": {},
+  "packs": [
+    {
+      "name": "wnw-houses",
+      "label": "Houses (W&W)",
+      "path": "packs/wnw-houses",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-classes",
+      "label": "Casting Styles & Schools (W&W)",
+      "path": "packs/wnw-classes",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-equipment",
+      "label": "Wands & Equipment (W&W)",
+      "path": "packs/wnw-equipment",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-feats",
+      "label": "Feats & Corruption (W&W)",
+      "path": "packs/wnw-feats",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-spells",
+      "label": "Spells (W&W)",
+      "path": "packs/wnw-spells",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-potions",
+      "label": "Potions & Ingredients (W&W)",
+      "path": "packs/wnw-potions",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-creatures",
+      "label": "Magical Pets (W&W)",
+      "path": "packs/wnw-creatures",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-rules",
+      "label": "Headmaster's Guide Rules (W&W)",
+      "path": "packs/wnw-rules",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ws-houses",
+      "label": "Houses (Witches & Snitches)",
+      "path": "packs/ws-houses",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE"
+      }
+    },
+    {
+      "name": "ws-classes",
+      "label": "Casting Styles & Schools (Witches & Snitches)",
+      "path": "packs/ws-classes",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE"
+      }
+    },
+    {
+      "name": "ws-backgrounds",
+      "label": "Backgrounds (Witches & Snitches)",
+      "path": "packs/ws-backgrounds",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE"
+      }
+    },
+    {
+      "name": "ws-feats",
+      "label": "Feats (Witches & Snitches)",
+      "path": "packs/ws-feats",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE"
+      }
+    },
+    {
+      "name": "ws-spells",
+      "label": "Spells (Witches & Snitches)",
+      "path": "packs/ws-spells",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE"
+      }
+    },
+    {
+      "name": "wnw-homebrew",
+      "label": "Homebrew Items, Feats & Spells (W&W)",
+      "path": "packs/wnw-homebrew",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e"
+    },
+    {
+      "name": "wnw-homebrew-foes",
+      "label": "Homebrew Foes (W&W)",
+      "path": "packs/wnw-homebrew-foes",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e"
+    },
+    {
+      "name": "wnw-homebrew-guide",
+      "label": "Homebrew: Lore & Legends (W&W)",
+      "path": "packs/wnw-homebrew-guide",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-campaign",
+      "label": "The Seven Years: Campaign & Lore (W&W)",
+      "path": "packs/wnw-campaign",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "wnw-campaign-npcs",
+      "label": "The Seven Years: NPCs (W&W)",
+      "path": "packs/wnw-campaign-npcs",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Wands & Wizards",
+      "sorting": "m",
+      "color": "#7a5a1e",
+      "packs": [
+        "wnw-houses",
+        "wnw-classes",
+        "wnw-equipment",
+        "wnw-feats",
+        "wnw-spells",
+        "wnw-potions",
+        "wnw-creatures",
+        "wnw-rules"
+      ]
+    },
+    {
+      "name": "The Seven Years (Campaign)",
+      "sorting": "m",
+      "color": "#6b1f1f",
+      "packs": [
+        "wnw-campaign",
+        "wnw-campaign-npcs"
+      ]
+    },
+    {
+      "name": "Homebrew: Lore & Legends",
+      "sorting": "m",
+      "color": "#4a1f3a",
+      "packs": [
+        "wnw-homebrew",
+        "wnw-homebrew-foes",
+        "wnw-homebrew-guide"
+      ]
+    },
+    {
+      "name": "Witches & Snitches",
+      "sorting": "m",
+      "color": "#2d4f80",
+      "packs": [
+        "ws-houses",
+        "ws-classes",
+        "ws-backgrounds",
+        "ws-feats",
+        "ws-spells"
+      ]
+    }
+  ],
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/wands-and-wizards-v0.8.0/wands-and-wizards.zip",
+  "url": "https://github.com/dreamsgon/foundry-solo-gm",
+  "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizards/module.json"
+}

@@ -58,6 +58,24 @@ See [delvebound/README.md](delvebound/README.md) for what it does and how it is 
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound-ui/module.json
 ```
 
+## Wands & Wizards for dnd5e
+
+**Wands & Wizards** (module id `wands-and-wizards`) is a wizarding character sheet for dnd5e with the Wands & Wizards houses, casting styles, schools, spells, potions, wand traits and pets, an optional Witches & Snitches set, homebrew, and *The Seven Years*, a levels 1-20 campaign with its NPCs and lore, in the [`wands-and-wizards`](wands-and-wizards/) folder. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizards/module.json
+```
+
+See [wands-and-wizards/README.md](wands-and-wizards/README.md) for what it does and how it is released.
+
+## Wands & Wizards UI
+
+**Wands & Wizards UI** (module id `wands-and-wizards-ui`) gives Foundry's interface and dnd5e chat cards a parchment or dark-leather look in house colours, in the [`wands-and-wizards-ui`](wands-and-wizards-ui/) folder. It works alone or with the sheet module. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizards-ui/module.json
+```
+
 ## Releasing a new version
 
 Bump `version` and the `download` URL in `module.json`, then create a GitHub release tagged `v<version>` with two assets: `module.json` and `solo-gm.zip` (the module's files at the zip's root).

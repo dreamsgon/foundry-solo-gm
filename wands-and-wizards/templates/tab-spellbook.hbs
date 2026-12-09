@@ -1,0 +1,61 @@
+<section class="tab wnw-spellbook-tab {{ tab.cssClass }}" data-tab="{{ tab.id }}" data-group="{{ tab.group }}">
+{{#with book}}
+    <header class="wnw-book-tools">
+        <input type="search" class="wnw-book-search" value="{{ filter.text }}" placeholder="{{ localize 'WNW.Book.Search' }}"
+               aria-label="{{ localize 'WNW.Book.Search' }}">
+        <label class="wnw-book-toggle"><input type="checkbox" class="wnw-book-mine" {{ checked filter.mine }}>
+            {{ localize "WNW.Book.MarkedOnly" }}</label>
+        <p class="wnw-book-legend">
+            <span class="marks-legend">{{#each legend}}<span class="mark on" aria-hidden="true">{{ n }}</span> {{ label }}{{#unless @last}} · {{/unless}}{{/each}}</span>
+            <span><b>✱</b> {{ localize "WNW.Book.SchoolOnly" }}</span>
+            <span><b>R</b> {{ localize "WNW.Book.Ritual" }}</span>
+            <span><i class="fas fa-skull" inert></i> {{ localize "WNW.Book.Dark" }}</span>
+        </p>
+    </header>
+    <div class="wnw-book-scroll">
+    {{#if empty}}<p class="wnw-hint wnw-book-empty"><i class="fas fa-book-open" inert></i> {{ localize "WNW.Book.Empty" }}</p>{{/if}}
+    {{#each disciplines}}
+    <details class="wnw-book-discipline {{#if offSheet}}off-sheet{{/if}}" data-discipline="{{ key }}" open>
+        <summary>
+            {{#if icon}}<dnd5e-icon src="{{ icon }}"></dnd5e-icon>{{/if}}
+            <span class="title">{{ label }}</span>
+            {{#if ws}}<span class="ws-tag">{{ localize "WNW.Book.WsTag" }}</span>{{/if}}
+            <span class="count">{{#if offSheet}}{{ localize "WNW.Book.MarkedOffHint" }}{{else}}{{ localize "WNW.Book.Count" n=total }}{{/if}}</span>
+        </summary>
+        <div class="wnw-book-levels">
+        {{#each levels}}
+            <section class="wnw-book-level">
+                <h4>{{ label }}</h4>
+                <ul>
+                {{#each spells}}
+                    <li class="wnw-book-spell {{#unless offSheet}}owned{{/unless}} {{#if marked}}marked{{/if}}" data-search="{{ search }}">
+                        <span class="marks">
+                            {{#each marks}}
+                            <button type="button" class="mark {{#if on}}on{{/if}}" data-action="wnwSpellMark" data-key="{{ ../key }}"
+                                    data-index="{{ index }}" data-tooltip="{{ label }}" aria-label="{{ label }}" aria-pressed="{{ on }}"
+                                    {{ disabled (not @root.book.canEdit) }}>{{ n }}</button>
+                            {{/each}}
+                        </span>
+                        <a class="name" data-action="wnwSpellOpen" data-uuid="{{ uuid }}" {{#if itemId}}data-item-id="{{ itemId }}"{{/if}}
+                           data-tooltip="WNW.Book.Open">{{ name }}</a>
+                        <span class="tags">
+                            {{#if schoolOnly}}<b data-tooltip="WNW.Book.SchoolOnly">✱</b>{{/if}}
+                            {{#if ritual}}<b data-tooltip="WNW.Book.Ritual">R</b>{{/if}}
+                            {{#if dark}}<i class="fas fa-skull {{#if unforgivable}}unforgivable{{/if}}"
+                                data-tooltip="{{#if unforgivable}}WNW.Book.Unforgivable{{else}}WNW.Book.Dark{{/if}}" inert></i>{{/if}}
+                        </span>
+                        {{#if offSheet}}{{#if @root.book.canEdit}}
+                        <button type="button" class="learn" data-action="wnwSpellLearn" data-uuid="{{ uuid }}"
+                                data-tooltip="WNW.Book.Learn" aria-label="{{ localize 'WNW.Book.Learn' }}"><i class="fas fa-plus" inert></i></button>
+                        {{/if}}{{/if}}
+                    </li>
+                {{/each}}
+                </ul>
+            </section>
+        {{/each}}
+        </div>
+    </details>
+    {{/each}}
+    </div>
+{{/with}}
+</section>

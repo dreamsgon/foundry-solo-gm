@@ -1,0 +1,445 @@
+<section class="tab wnw-tab {{ tab.cssClass }}" data-tab="{{ tab.id }}" data-group="{{ tab.group }}">
+{{#with wnw}}
+
+    {{!-- ============================ House ============================ --}}
+    <article class="wnw-card wnw-sorting">
+        <h3 class="wnw-card-title"><i class="fas fa-hat-wizard" inert></i> {{ localize "WNW.House.Label" }}
+            {{#if house.school}}<span class="wnw-title-note">{{ house.school }}</span>{{/if}}</h3>
+        <div class="wnw-sorting-body">
+            <div class="wnw-crest small">
+                <svg viewBox="0 0 100 112" aria-hidden="true">
+                    <defs>
+                        <clipPath id="wnw-shield-clip-tab-{{ @root.actor.id }}">
+                            <path d="M50 4 L94 16 V54 C94 82 74 98 50 108 C26 98 6 82 6 54 V16 Z"/>
+                        </clipPath>
+                    </defs>
+                    <g clip-path="url(#wnw-shield-clip-tab-{{ @root.actor.id }})">
+                        <rect x="0" y="0" width="100" height="112" class="field-a"/>
+                        <path d="M0 112 L100 0 L100 112 Z" class="field-b"/>
+                    </g>
+                    <path d="M50 4 L94 16 V54 C94 82 74 98 50 108 C26 98 6 82 6 54 V16 Z" class="rim"/>
+                    <circle cx="50" cy="54" r="22" class="medallion"/>
+                    <text x="50" y="63" class="initial">{{ house.initial }}</text>
+                    <path d="M50 14 l2 5 5 0 -4 3 2 5 -5 -3 -5 3 2 -5 -4 -3 5 0 Z" class="star"/>
+                </svg>
+            </div>
+            <div class="wnw-sorting-detail">
+                {{#if house.itemId}}
+                <a class="wnw-item-link" data-action="wnwOpenItem" data-item-id="{{ house.itemId }}"
+                   data-tooltip="WNW.OpenItem">{{ house.label }}</a>
+                {{else if house.legacy}}
+                <span class="wnw-item-link">{{ house.label }}</span>
+                {{/if}}
+                {{#if house.motto}}<p class="wnw-motto">{{ house.motto }}</p>{{/if}}
+            </div>
+        </div>
+        {{#if house.traits.length}}
+        <ul class="wnw-chips">
+            {{#each house.traits}}<li data-tooltip="{{ text }}">{{ name }}</li>{{/each}}
+        </ul>
+        {{/if}}
+        {{#if house.legacy}}<p class="wnw-hint">{{ localize "WNW.House.Legacy" }}</p>{{/if}}
+        <label class="wnw-blood">
+            <span class="roboto-upper">{{ localize "WNW.Blood.Label" }}</span>
+            <select name="{{ flagPath }}.bloodStatus" class="wnw-select" {{ disabled (not canEdit) }}>
+                {{ selectOptions blood.options selected=blood.value blank="—" }}
+            </select>
+        </label>
+        {{#unless house.itemId}}
+        <div class="wnw-drop">
+            {{#unless house.legacy}}<p>{{ localize "WNW.House.Drop" }}</p>{{/unless}}
+            {{#each house.packs}}
+            <button type="button" class="wnw-chip-button" data-action="wnwOpenPack" data-pack="{{ pack }}">
+                <i class="fas fa-book-atlas" inert></i> {{ label }}
+            </button>
+            {{/each}}
+        </div>
+        {{/unless}}
+    </article>
+
+    {{!-- ============================ Wand ============================ --}}
+    <article class="wnw-card wnw-wand">
+        <h3 class="wnw-card-title"><i class="fas fa-wand-magic" inert></i> {{ localize "WNW.Wand.Title" }}
+            {{#if (and wand.itemId (not wand.equipped))}}<span class="wnw-title-note">{{ localize "WNW.Wand.NotEquipped" }}</span>{{/if}}</h3>
+        {{#if wand.itemId}}
+        <a class="wnw-item-link" data-action="wnwOpenItem" data-item-id="{{ wand.itemId }}" data-tooltip="WNW.OpenItem">{{ wand.name }}</a>
+        {{#if wand.summary}}<p class="wnw-wand-summary">{{ wand.summary }}</p>{{/if}}
+        <div class="wnw-fields two">
+            <label class="wnw-field">
+                <span>{{ localize "WNW.Wand.Wood" }}</span>
+                <span class="wnw-inline">
+                    <select data-wnw-wand="wood" class="wnw-select" {{ disabled (not wand.canEdit) }}>
+                        {{ selectOptions wand.woodOptions selected=wand.wood blank="—" }}
+                    </select>
+                    {{#if wand.canEdit}}
+                    <button type="button" class="wnw-die unbutton" data-action="wnwRollWood"
+                            data-tooltip="WNW.Wand.RollWood" aria-label="{{ localize 'WNW.Wand.RollWood' }}">
+                        <i class="fas fa-dice-d20" inert></i>
+                    </button>
+                    {{/if}}
+                </span>
+            </label>
+            <label class="wnw-field" {{#if wand.coreLore}}data-tooltip="{{ wand.coreLore }}"{{/if}}>
+                <span>{{ localize "WNW.Wand.Core" }}</span>
+                <select data-wnw-wand="core" class="wnw-select" {{ disabled (not wand.canEdit) }}>
+                    {{ selectOptions wand.coreOptions selected=wand.core blank="—" }}
+                </select>
+            </label>
+            {{#if (eq wand.core "other")}}
+            <label class="wnw-field span-2">
+                <span>{{ localize "WNW.Wand.CoreOther" }}</span>
+                <input type="text" data-wnw-wand="coreOther" value="{{ wand.coreOther }}"
+                       placeholder="Kelpie hair" {{ disabled (not wand.canEdit) }}>
+            </label>
+            {{/if}}
+            <label class="wnw-field">
+                <span>{{ localize "WNW.Wand.Length" }}</span>
+                <input type="number" data-wnw-wand="length" value="{{ wand.length }}" min="5" max="20"
+                       step="0.25" placeholder="11" {{ disabled (not wand.canEdit) }}>
+            </label>
+            <label class="wnw-field">
+                <span>{{ localize "WNW.Wand.Flexibility" }}</span>
+                <select data-wnw-wand="flexibility" class="wnw-select" {{ disabled (not wand.canEdit) }}>
+                    {{ selectOptions wand.flexOptions selected=wand.flexibility blank="—" }}
+                </select>
+            </label>
+            <label class="wnw-field" data-tooltip="{{ wand.stateHint }}">
+                <span>{{ localize "WNW.Wand.State" }}</span>
+                <select data-wnw-wand="state" class="wnw-select" {{ disabled (not wand.canEdit) }}>
+                    {{ selectOptions wand.stateOptions selected=wand.state blank="Dormant" }}
+                </select>
+            </label>
+            <label class="wnw-field" data-tooltip="WNW.Wand.TraitHint">
+                <span>{{ localize "WNW.Wand.Trait" }}</span>
+                <select data-wnw-wand="trait" class="wnw-select" {{ disabled (not wand.canEdit) }}>
+                    {{ selectOptions wand.traitOptions selected=wand.trait blank="—" }}
+                </select>
+            </label>
+        </div>
+        {{#if wand.bond}}
+        <p class="wnw-wand-bond"><b>{{ wand.bond.trait }} ({{ wand.bond.state }}).</b> {{ wand.bond.text }}</p>
+        {{/if}}
+        {{else}}
+        {{#if wand.summary}}<p class="wnw-wand-summary">{{ wand.summary }}</p>{{/if}}
+        <div class="wnw-drop">
+            <p>{{ localize "WNW.Wand.Drop" }}</p>
+            {{#each wand.packs}}
+            <button type="button" class="wnw-chip-button" data-action="wnwOpenPack" data-pack="{{ pack }}">
+                <i class="fas fa-book-atlas" inert></i> {{ label }}
+            </button>
+            {{/each}}
+            {{#if canEdit}}
+            <button type="button" class="wnw-chip-button" data-action="wnwCreateWand">
+                <i class="fas fa-plus" inert></i> {{#if wand.hasLegacy}}{{ localize "WNW.Wand.Convert" }}{{else}}{{ localize "WNW.Wand.Create" }}{{/if}}
+            </button>
+            {{/if}}
+        </div>
+        {{/if}}
+    </article>
+
+    {{!-- ============================ Casting Style ============================ --}}
+    <article class="wnw-card wnw-style wide">
+        <h3 class="wnw-card-title"><i class="fas fa-hand-sparkles" inert></i> {{ localize "WNW.Style.Title" }}</h3>
+
+        {{#if style}}
+        <div class="wnw-style-names">
+            {{#if style.itemId}}
+            <a class="wnw-item-link" data-action="wnwOpenItem" data-item-id="{{ style.itemId }}" data-tooltip="WNW.OpenItem">{{ style.label }}</a>
+            {{else}}<span class="wnw-item-link">{{ style.label }}</span>{{/if}}
+            {{#if school}}
+            <span class="sep">✦</span>
+            <a class="wnw-item-link" data-action="wnwOpenItem" data-item-id="{{ school.itemId }}"
+               data-tooltip="{{ school.blurb }}">{{ school.label }}</a>
+            {{else}}
+            <span class="sep">✦</span>
+            <span class="wnw-hint">{{ localize "WNW.School.None" }}</span>
+            {{/if}}
+        </div>
+        {{#if style.blurb}}<p class="wnw-blurb">{{ style.blurb }}</p>{{/if}}
+
+        <div class="wnw-stats">
+            <div class="wnw-stat"><span class="v">{{ style.level }}</span><span class="l">{{ localize "WNW.Style.Level" }}</span></div>
+            <div class="wnw-stat"><span class="v">{{ style.hitDie }}</span><span class="l">{{ localize "WNW.Style.HitDie" }}</span></div>
+            <div class="wnw-stat" data-tooltip="{{ style.abilityLabel }}"><span class="v">{{ style.abilityAbbr }}</span><span class="l">{{ localize "WNW.Style.Ability" }}</span></div>
+            <div class="wnw-stat"><span class="v">{{ style.metamagicCount }}</span><span class="l">{{ localize "WNW.Style.Metamagic" }}</span></div>
+            {{#if style.showKnown}}
+            <div class="wnw-stat {{#if (gt style.cantripsOnSheet style.cantripsKnown)}}over{{/if}}"
+                 data-tooltip="WNW.Style.KnownHint">
+                <span class="v">{{ style.cantripsOnSheet }}/{{ style.cantripsKnown }}</span><span class="l">{{ localize "WNW.Style.Cantrips" }}</span>
+            </div>
+            <div class="wnw-stat {{#if (gt style.spellsOnSheet style.spellsKnown)}}over{{/if}}"
+                 data-tooltip="WNW.Style.KnownHint">
+                <span class="v">{{ style.spellsOnSheet }}/{{ style.spellsKnown }}</span><span class="l">{{ localize "WNW.Style.Spells" }}</span>
+            </div>
+            {{else}}
+            <div class="wnw-stat"><span class="v">{{ style.cantripsOnSheet }}</span><span class="l">{{ localize "WNW.Style.Cantrips" }}</span></div>
+            <div class="wnw-stat"><span class="v">{{ style.spellsOnSheet }}</span><span class="l">{{ localize "WNW.Style.Spells" }}</span></div>
+            {{/if}}
+        </div>
+        {{#if style.savesLabel}}<p class="wnw-saves"><strong>{{ localize "WNW.Style.Saves" }}</strong> {{ style.savesLabel }}</p>{{/if}}
+
+        {{!-- Sorcery points --}}
+        <div class="wnw-sorcery {{#unless sorcery.unlocked}}locked{{/unless}}">
+            <span class="roboto-upper">{{ localize "WNW.Sorcery.Label" }}</span>
+            {{#if sorcery.unlocked}}
+            <div class="wnw-bar" role="meter" aria-valuemin="0" aria-valuemax="{{ sorcery.max }}"
+                 aria-valuenow="{{ sorcery.value }}" style="--pct: {{ sorcery.pct }}%"></div>
+            <span class="wnw-sp-controls">
+                {{#if canEdit}}
+                <button type="button" class="unbutton" data-action="wnwAdjust" data-key="sorcery.value" data-delta="-1"
+                        aria-label="{{ localize 'WNW.Sorcery.Spend' }}" data-tooltip="WNW.Sorcery.Spend">
+                    <i class="fas fa-minus" inert></i>
+                </button>
+                {{/if}}
+                <span class="wnw-sp-value">{{ sorcery.value }}/{{ sorcery.max }}</span>
+                {{#if canEdit}}
+                <button type="button" class="unbutton" data-action="wnwAdjust" data-key="sorcery.value" data-delta="1"
+                        aria-label="{{ localize 'WNW.Sorcery.Gain' }}" data-tooltip="WNW.Sorcery.Gain">
+                    <i class="fas fa-plus" inert></i>
+                </button>
+                <button type="button" class="unbutton" data-action="wnwRestoreSorcery"
+                        aria-label="{{ localize 'WNW.Sorcery.Restore' }}" data-tooltip="WNW.Sorcery.Restore">
+                    <i class="fas fa-rotate-left" inert></i>
+                </button>
+                {{/if}}
+            </span>
+            {{else}}
+            <span class="wnw-hint">{{ localize "WNW.Sorcery.Locked" }}</span>
+            {{/if}}
+            {{#if canEdit}}
+            <label class="wnw-bonus" data-tooltip="WNW.Sorcery.Bonus">
+                <i class="fas fa-plus-minus" inert></i>
+                <input type="number" name="{{ flagPath }}.sorcery.bonus" value="{{ sorcery.bonus }}" step="1"
+                       aria-label="{{ localize 'WNW.Sorcery.Bonus' }}">
+            </label>
+            {{/if}}
+        </div>
+
+        {{!-- Progression --}}
+        <div class="wnw-progression" aria-label="{{ localize 'WNW.Style.Progression' }}">
+            {{#each style.progression}}
+            <span class="pip {{#if reached}}reached{{/if}} {{#if current}}current{{/if}} {{#if feature}}feature{{/if}}"
+                  data-tooltip="{{ localize 'WNW.Style.PipTooltip' level=level sp=sp }}{{#if feature}}: {{ feature }}{{/if}}">{{ level }}</span>
+            {{/each}}
+        </div>
+        {{#if style.nextFeature}}
+        <p class="wnw-hint">{{ localize "WNW.Style.Next" level=style.nextFeature.level feature=style.nextFeature.feature }}</p>
+        {{/if}}
+        {{else}}
+        <div class="wnw-drop">
+            <p>{{ localize "WNW.Style.Drop" }}</p>
+            {{#each stylePacks}}
+            <button type="button" class="wnw-chip-button" data-action="wnwOpenPack" data-pack="{{ pack }}">
+                <i class="fas fa-book-atlas" inert></i> {{ label }}
+            </button>
+            {{/each}}
+        </div>
+        {{/if}}
+        {{#if extraPacks.length}}
+        <div class="wnw-more">
+            <span class="roboto-upper">{{ localize "WNW.More" }}</span>
+            {{#each extraPacks}}
+            <button type="button" class="wnw-chip-button small" data-action="wnwOpenPack" data-pack="{{ pack }}">{{ label }}</button>
+            {{/each}}
+        </div>
+        {{/if}}
+    </article>
+
+    {{!-- ============================ Casting by Discipline ============================ --}}
+    <article class="wnw-card wnw-casting wide">
+        <h3 class="wnw-card-title"><i class="fas fa-wand-sparkles" inert></i> {{ localize "WNW.Casting.Title" }}</h3>
+        <div class="wnw-casting-grid">
+            {{#each casting}}
+            <div class="wnw-casting-cell">
+                <span class="label">{{#if icon}}<dnd5e-icon src="{{ icon }}"></dnd5e-icon>{{/if}} {{ label }}</span>
+                <button type="button" class="wnw-casting-total" data-action="wnwCastingRoll" data-discipline="{{ key }}"
+                        data-tooltip="WNW.Casting.Roll">{{ total }}</button>
+                <span class="parts">
+                    <label data-tooltip="WNW.Casting.Wand"><i class="fas fa-wand-magic" inert></i>
+                        <input type="number" name="{{ ../flagPath }}.casting.{{ key }}" value="{{ bonus }}" step="1"
+                               aria-label="{{ label }} {{ localize 'WNW.Casting.Wand' }}" {{ disabled (not ../canEdit) }}></label>
+                    <span class="stat">+ {{ abilityAbbr }} {{ mod }}</span>
+                </span>
+            </div>
+            {{/each}}
+        </div>
+    </article>
+
+    {{!-- ============================ Trackers ============================ --}}
+    <article class="wnw-card wnw-trackers wide">
+        <h3 class="wnw-card-title"><i class="fas fa-list-check" inert></i> {{ localize "WNW.Tracker.Title" }}
+            {{#if canEdit}}<button type="button" class="wnw-icon-button" data-action="wnwTrackerAdd"
+                    data-tooltip="WNW.Tracker.Add" aria-label="{{ localize 'WNW.Tracker.Add' }}"><i class="fas fa-plus" inert></i></button>{{/if}}
+        </h3>
+        {{#if trackers.length}}
+        <ul class="wnw-tracker-list">
+            {{#each trackers}}
+            <li>
+                <input type="text" class="name" name="{{ ../flagPath }}.trackers.{{ id }}.name" value="{{ name }}"
+                       aria-label="{{ localize 'WNW.Tracker.Name' }}" {{ disabled (not ../canEdit) }}>
+                <span class="count">
+                    <button type="button" class="wnw-step" data-action="wnwAdjust" data-key="trackers.{{ id }}.value" data-delta="-1"
+                            {{ disabled (not ../canEdit) }}>−</button>
+                    <input type="number" name="{{ ../flagPath }}.trackers.{{ id }}.value" value="{{ value }}" min="0"
+                           aria-label="{{ localize 'WNW.Tracker.Value' }}" {{ disabled (not ../canEdit) }}>
+                    <span class="sep">/</span>
+                    <input type="number" name="{{ ../flagPath }}.trackers.{{ id }}.max" value="{{ max }}" min="0"
+                           aria-label="{{ localize 'WNW.Tracker.Max' }}" {{ disabled (not ../canEdit) }}>
+                    <button type="button" class="wnw-step" data-action="wnwAdjust" data-key="trackers.{{ id }}.value" data-delta="1"
+                            {{ disabled (not ../canEdit) }}>+</button>
+                </span>
+                <select name="{{ ../flagPath }}.trackers.{{ id }}.recovery" class="wnw-select"
+                        aria-label="{{ localize 'WNW.Tracker.Recovery' }}" data-tooltip="WNW.Tracker.Recovery" {{ disabled (not ../canEdit) }}>
+                    {{ selectOptions recoveryOptions selected=recovery }}
+                </select>
+                {{#if ../canEdit}}<button type="button" class="wnw-icon-button" data-action="wnwTrackerDelete" data-id="{{ id }}"
+                        data-tooltip="WNW.Tracker.Delete" aria-label="{{ localize 'WNW.Tracker.Delete' }}"><i class="fas fa-trash" inert></i></button>{{/if}}
+            </li>
+            {{/each}}
+        </ul>
+        {{else}}
+        <p class="wnw-hint">{{ localize "WNW.Tracker.Empty" }}</p>
+        {{/if}}
+    </article>
+
+    {{!-- ============================ Dark Magic ============================ --}}
+    <article class="wnw-card wnw-corruption wide tier-{{ corruption.tier.key }}">
+        <h3 class="wnw-card-title"><i class="fas fa-skull" inert></i> {{ localize "WNW.Corruption.Title" }}</h3>
+
+        <div class="wnw-corruption-head">
+            <div class="wnw-corruption-points">
+                {{#if canEdit}}
+                <button type="button" class="unbutton" data-action="wnwAdjust" data-key="corruption.points" data-delta="-1"
+                        aria-label="{{ localize 'WNW.Corruption.Remove' }}" data-tooltip="WNW.Corruption.Remove">
+                    <i class="fas fa-minus" inert></i>
+                </button>
+                {{/if}}
+                <span class="v">{{ corruption.points }}</span>
+                {{#if canEdit}}
+                <button type="button" class="unbutton" data-action="wnwAdjust" data-key="corruption.points" data-delta="1"
+                        aria-label="{{ localize 'WNW.Corruption.Add' }}" data-tooltip="WNW.Corruption.Add">
+                    <i class="fas fa-plus" inert></i>
+                </button>
+                {{/if}}
+                <span class="l">{{ localize "WNW.Corruption.Points" }}</span>
+            </div>
+            <div class="wnw-corruption-summary">
+                <div class="tier-name">{{ corruption.tier.label }}</div>
+                {{#if corruption.alignment}}<div class="wnw-hint">{{ localize "WNW.Corruption.Alignment" }} {{ corruption.alignment }}</div>{{/if}}
+            </div>
+            <button type="button" class="wnw-button" data-action="wnwCorruptionSave" {{ disabled (not corruption.tier.dc) }}>
+                <i class="fas fa-dice-d20" inert></i>
+                {{#if corruption.tier.dc}}{{ localize "WNW.Corruption.Save" dc=corruption.tier.dc }}{{else}}{{ localize "WNW.Corruption.NoSaveShort" }}{{/if}}
+            </button>
+        </div>
+
+        <ol class="wnw-tiers">
+            {{#each corruption.tiers}}
+            <li class="{{#if reached}}reached{{/if}} {{#if current}}current{{/if}}">
+                <span class="name">{{ label }}</span>
+                <span class="range">{{ range }}</span>
+                <span class="dc">{{#if dc}}DC {{ dc }}{{else}}—{{/if}}</span>
+            </li>
+            {{/each}}
+        </ol>
+
+        {{#if corruption.boons.length}}
+        <h4 class="wnw-sub">{{ localize "WNW.Corruption.Boons" }}</h4>
+        <ul class="wnw-traits">
+            {{#each corruption.boons}}<li><strong>{{ label }}.</strong> {{ text }}</li>{{/each}}
+        </ul>
+        {{/if}}
+
+        {{#if corruption.slots.length}}
+        <h4 class="wnw-sub">{{ localize "WNW.Corruption.Effects" }}</h4>
+        {{#each corruption.slots}}
+        <div class="wnw-effect {{ severity }}">
+            <span class="wnw-inline">
+                <span class="badge-sev">{{#if (eq severity "mild")}}{{ localize "WNW.Corruption.Mild" }}{{else}}{{ localize "WNW.Corruption.Severe" }}{{/if}}</span>
+                <select name="{{ ../flagPath }}.corruption.{{ id }}" class="wnw-select" {{ disabled (not ../canEdit) }}>
+                    {{ selectOptions options selected=key blank="—" }}
+                </select>
+                {{#if ../canEdit}}
+                <button type="button" class="wnw-die unbutton" data-action="wnwRollEffect" data-slot="{{ id }}"
+                        data-severity="{{ severity }}" data-tooltip="{{ localize 'WNW.Corruption.RollEffect' die=die }}"
+                        aria-label="{{ localize 'WNW.Corruption.RollEffect' die=die }}">
+                    <i class="fas fa-dice" inert></i>
+                </button>
+                {{/if}}
+            </span>
+            {{#if effect}}<p>{{ effect.text }}</p>{{/if}}
+        </div>
+        {{/each}}
+        {{/if}}
+
+        <h4 class="wnw-sub">{{ localize "WNW.Corruption.Restricted" }}</h4>
+        <ul class="wnw-restricted">
+            {{#each corruption.restricted}}
+            <li class="{{#if unlocked}}unlocked{{/if}}"
+                data-tooltip="{{ localize 'WNW.Corruption.RequiresPoints' points=points }}">
+                <i class="fas {{#if unlocked}}fa-lock-open{{else}}fa-lock{{/if}}" inert></i>
+                <em>{{ label }}</em> <span class="req">{{ points }}</span>
+            </li>
+            {{/each}}
+        </ul>
+    </article>
+
+    {{!-- ============================ Magical Creature ============================ --}}
+    <article class="wnw-card wnw-pet wide">
+        <h3 class="wnw-card-title"><i class="fas fa-crow" inert></i> {{ localize "WNW.Pet.Title" }}</h3>
+        <div class="wnw-fields four">
+            <label class="wnw-field">
+                <span>{{ localize "WNW.Pet.Name" }}</span>
+                <input type="text" name="{{ flagPath }}.pet.name" value="{{ pet.name }}" placeholder="{{ localize 'WNW.Pet.Name' }}"
+                       {{ disabled (not canEdit) }}>
+            </label>
+            <label class="wnw-field">
+                <span>{{ localize "WNW.Pet.Kind" }}</span>
+                <select name="{{ flagPath }}.pet.kind" class="wnw-select" {{ disabled (not canEdit) }}>
+                    {{ selectOptions pet.options selected=pet.kind blank="—" }}
+                </select>
+            </label>
+            <label class="wnw-field">
+                <span>{{ localize "WNW.Pet.Breed" }}</span>
+                <input type="text" name="{{ flagPath }}.pet.breed" value="{{ pet.breed }}" placeholder="{{ localize 'WNW.Pet.Breed' }}"
+                       {{ disabled (not canEdit) }}>
+            </label>
+            <label class="wnw-field">
+                <span>{{ localize "WNW.Pet.Size" }}</span>
+                <select name="{{ flagPath }}.pet.size" class="wnw-select" {{ disabled (not canEdit) }}>
+                    {{ selectOptions pet.sizeOptions selected=pet.size blank="—" }}
+                </select>
+            </label>
+        </div>
+        {{#if pet.linked}}
+        <div class="wnw-creature">
+            <img src="{{ pet.linked.img }}" alt="" data-action="wnwPetOpen" data-tooltip="WNW.Pet.Open">
+            <div class="wnw-creature-body">
+                <div class="wnw-creature-name">
+                    <a data-action="wnwPetOpen" data-tooltip="WNW.Pet.Open">{{ pet.linked.name }}</a>
+                    {{#if canEdit}}<button type="button" class="wnw-icon-button" data-action="wnwPetUnlink"
+                            data-tooltip="WNW.Pet.Unlink" aria-label="{{ localize 'WNW.Pet.Unlink' }}"><i class="fas fa-link-slash" inert></i></button>{{/if}}
+                </div>
+                <div class="wnw-creature-stats">
+                    <span><b>{{ localize "WNW.Pet.AC" }}</b> {{ pet.linked.ac }}</span>
+                    <span class="hp"><b>{{ localize "WNW.Pet.HP" }}</b>
+                        <input type="text" data-wnw-pet-hp value="{{ pet.linked.hp }}" aria-label="{{ localize 'WNW.Pet.HP' }}"
+                               {{ disabled (not pet.linked.canEdit) }}> / {{ pet.linked.hpMax }}</span>
+                    <span><b>{{ localize "WNW.Pet.Init" }}</b> {{ pet.linked.init }}</span>
+                    {{#if pet.linked.cr}}<span><b>{{ localize "WNW.Pet.CR" }}</b> {{ pet.linked.cr }}</span>{{/if}}
+                </div>
+                {{#if pet.linked.speeds}}<div class="wnw-creature-speed"><b>{{ localize "WNW.Pet.Speed" }}</b> {{ pet.linked.speeds }}</div>{{/if}}
+                <ul class="wnw-creature-abilities">
+                    {{#each pet.linked.abilities}}<li><span>{{ label }}</span><b>{{ value }}</b><em>{{ mod }}</em></li>{{/each}}
+                </ul>
+            </div>
+        </div>
+        {{else}}
+        <div class="wnw-drop small">
+            <p>{{#if pet.missing}}{{ localize "WNW.Pet.Missing" }} {{/if}}{{ localize "WNW.Pet.Drop" }}</p>
+        </div>
+        {{/if}}
+    </article>
+
+{{/with}}
+</section>

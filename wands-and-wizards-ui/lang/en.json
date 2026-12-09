@@ -1,0 +1,32 @@
+{
+  "WUI": {
+    "Palette": {
+      "Name": "Interface colours",
+      "Hint": "Colour the interface in a house's colours. My character's house follows the house item on your assigned character.",
+      "Auto": "My character's house",
+      "Parchment": "Parchment (no house)",
+      "Gryffindor": "Gryffindor",
+      "Hufflepuff": "Hufflepuff",
+      "Ravenclaw": "Ravenclaw",
+      "Slytherin": "Slytherin",
+      "HornedSerpent": "Horned Serpent",
+      "Wampus": "Wampus",
+      "Thunderbird": "Thunderbird",
+      "Pukwudgie": "Pukwudgie"
+    },
+    "Mode": {
+      "Name": "Light or dark mode",
+      "Hint": "Sets Foundry's own Color Scheme for windows and the interface. Follow Foundry leaves Foundry's setting as it is.",
+      "Follow": "Follow Foundry",
+      "Light": "Light (parchment)",
+      "Dark": "Dark (leather)",
+      "Toggle": "Switch between light and dark mode",
+      "Now": "Interface switched to {mode} mode.",
+      "Failed": "Couldn't change the colour scheme here. Use Settings > Core > Color Scheme instead."
+    },
+    "Fonts": {
+      "Name": "Wizarding fonts",
+      "Hint": "Use EB Garamond and Cinzel across the interface, chat, and windows."
+    }
+  }
+}

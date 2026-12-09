@@ -1,0 +1,29 @@
+name: Release Wands & Wizards
+# Publishes the Wands & Wizards module when wands-and-wizards/module.json's version changes on main (or when run by hand).
+# Its releases are tagged wands-and-wizards-v<version> and are never marked "latest", so the PF2e module's
+# manifest URL (releases/latest/download/module.json) keeps pointing at the PF2e release. This
+# module's manifest URL is wands-and-wizards/module.json on main, served from raw.githubusercontent.com.
+on:
+  push:
+    branches: [main]
+    paths: [wands-and-wizards/module.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the release if this version has none yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version wands-and-wizards/module.json)
+          tag="wands-and-wizards-v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then echo "$tag already released"; exit 0; fi
+          (cd wands-and-wizards && zip -r ../wands-and-wizards.zip module.json README.md scripts styles templates lang fonts packs -x 'packs/*/LOCK' -x 'packs/*/LOG*')
+          cp wands-and-wizards/module.json wands-and-wizards.json
+          gh release create "$tag" wands-and-wizards.zip wands-and-wizards.json --target "$GITHUB_SHA" --latest=false \
+            --title "Wands & Wizards v$version" \
+            --notes "Wands & Wizards module. Install in Foundry with the manifest URL https://raw.githubusercontent.com/${{ github.repository }}/main/wands-and-wizards/module.json"

@@ -1,0 +1,6 @@
+__pycache__/
+build/src/
+*.DS_Store
+packs/*/LOCK
+packs/*/LOG
+packs/*/LOG.old

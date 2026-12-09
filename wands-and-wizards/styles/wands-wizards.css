@@ -1,0 +1,1057 @@
+/* ================================================================== */
+/*  Wands & Wizards character sheet                                    */
+/*  Original styling: parchment, house colours, and old-book type.     */
+/* ================================================================== */
+
+@font-face {
+  font-family: "WNW Cinzel Decorative";
+  src: url("../fonts/CinzelDecorative-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "WNW Fell";
+  src: url("../fonts/IMFellEnglish-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "WNW Fell";
+  src: url("../fonts/IMFellEnglish-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "WNW Fell SC";
+  src: url("../fonts/IMFellEnglishSC-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WNW Cinzel";
+  src: url("../fonts/Cinzel-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "WNW Garamond";
+  src: url("../fonts/EBGaramond-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "WNW Garamond";
+  src: url("../fonts/EBGaramond-Italic-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Google fonts in place of the system's Roboto, Modesto, and Signika, on the
+   character sheet and on every sheet that takes the wizarding theme. */
+.dnd5e2.sheet.actor.character.wands-wizards,
+.dnd5e2.sheet.wnw-themed {
+  --dnd5e-font-roboto: "WNW Garamond", "EB Garamond", Georgia, serif;
+  --dnd5e-font-roboto-condensed: "WNW Cinzel", "Cinzel", "Palatino Linotype", serif;
+  --dnd5e-font-roboto-slab: "WNW Cinzel", "Cinzel", "Palatino Linotype", serif;
+  --dnd5e-font-modesto: "WNW Cinzel Decorative", "Cinzel Decorative", serif;
+  --font-primary: "WNW Garamond", "EB Garamond", Georgia, serif;
+  --font-sans: "WNW Garamond", "EB Garamond", Georgia, serif;
+  --font-body: "WNW Garamond", "EB Garamond", Georgia, serif;
+  --wnw-font-numbers: "WNW Cinzel", "Cinzel", serif;
+  font-variant-numeric: lining-nums;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .roboto-upper,
+.dnd5e2.sheet.wnw-themed .roboto-upper {
+  font-family: "WNW Cinzel", "Cinzel", serif;
+  font-weight: 600;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .sidebar .stats .lozenge .value,
+.dnd5e2.sheet.actor.character.wands-wizards .ac-badge .value,
+.dnd5e2.sheet.actor.character.wands-wizards .meter .label .value,
+.dnd5e2.sheet.actor.character.wands-wizards .ability-score .score,
+.dnd5e2.sheet.actor.character.wands-wizards .ability-score .mod,
+.dnd5e2.sheet.wnw-themed .ac-badge .value {
+  font-family: var(--wnw-font-numbers);
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards {
+  /* House colours are set per actor from the sheet script. */
+  --wnw-house-primary: #3b2a1a;
+  --wnw-house-secondary: #c9a45c;
+  --wnw-house-ink: #f5e9cf;
+  --wnw-house-text: #3b2a1a;
+  --wnw-accent: var(--wnw-house-text);
+  --wnw-paper-rgb: 255 250 236;
+  --wnw-shade-rgb: 70 45 15;
+  --wnw-card-top: #f8efd9;
+  --wnw-card-bottom: #eadbb6;
+  --wnw-alt: #f6ecd2;
+
+  /* A tighter frame than the stock sheet: shorter header, narrower sidebar. */
+  --dnd5e-sheet-header-height: 132px;
+  --dnd5e-sheet-header-right-width: 230px;
+  --dnd5e-sheet-sidebar-width: 230px; /* the stock width: AC, initiative, speed, and proficiency need it */
+
+  --wnw-ink: #2b1d10;
+  --wnw-ink-soft: #5a4630;
+  --wnw-brass: #a8843f;
+  --wnw-parchment: #efe0bd;
+  --wnw-parchment-deep: #dcc597;
+  --wnw-font-display: "WNW Cinzel Decorative", "Cinzel", "Palatino Linotype", serif;
+  --wnw-font-book: "WNW Fell", "IM Fell English", "Palatino Linotype", Georgia, serif;
+  --wnw-font-caps: "WNW Fell SC", "IM Fell English SC", "Palatino Linotype", Georgia, serif;
+  --wnw-noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .1  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+
+  /* Re-point the system's palette at our parchment and brass. */
+  --dnd5e-color-gold: var(--wnw-brass);
+  --dnd5e-color-parchment: var(--wnw-parchment);
+  --dnd5e-character-background-content: none;
+  --dnd5e-character-header-image:
+    var(--wnw-noise),
+    radial-gradient(ellipse at 30% 0%, rgb(var(--wnw-paper-rgb) / 18%), transparent 60%),
+    repeating-linear-gradient(135deg, rgb(var(--wnw-paper-rgb) / 3%) 0 6px, transparent 6px 14px),
+    linear-gradient(160deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 55%, black));
+  --dnd5e-character-body-image: var(--wnw-noise),
+    radial-gradient(ellipse at 20% 10%, rgb(var(--wnw-paper-rgb) / 70%), transparent 60%),
+    radial-gradient(ellipse at 85% 90%, rgb(var(--wnw-shade-rgb) / 25%), transparent 55%),
+    linear-gradient(180deg, var(--wnw-parchment), var(--wnw-parchment-deep));
+  --dnd5e-background-card: rgb(var(--wnw-paper-rgb) / 55%);
+  --dnd5e-background-alt-2: var(--wnw-alt);
+  --dnd5e-border-gold: 1px solid var(--wnw-brass);
+
+  color: var(--wnw-ink);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Frame                                                              */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards:not(.minimized, .minimizing, .maximizing) {
+  min-width: 700px;
+  min-height: 560px;
+}
+
+/* Ability scores ride up with the shorter header. */
+.dnd5e2.sheet.actor.character.wands-wizards .ability-scores .rows { padding-top: 38px; }
+.dnd5e2.sheet.actor.character.wands-wizards .ability-scores .rows > div { gap: 12px; }
+.dnd5e2.sheet.actor.character.wands-wizards .ability-scores .top { padding-right: calc(var(--dnd5e-sheet-header-right-width) + 30px); }
+
+.dnd5e2.sheet.actor.character.wands-wizards.vertical-tabs::after {
+  border: 2px solid var(--wnw-house-secondary);
+  box-shadow: 0 0 0 1px var(--wnw-house-primary), 0 0 24px rgb(0 0 0 / 55%);
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .window-content {
+  background: var(--dnd5e-character-body-image);
+  font-family: var(--wnw-font-book);
+  font-size: var(--font-size-13);
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .roboto-upper,
+.dnd5e2.sheet.actor.character.wands-wizards .roboto-condensed-upper {
+  font-family: var(--wnw-font-caps);
+  font-weight: normal;
+  letter-spacing: .04em;
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards filigree-box h3,
+.dnd5e2.sheet.actor.character.wands-wizards .items-section .items-header h3 {
+  font-family: var(--wnw-font-caps);
+  color: var(--wnw-accent);
+}
+
+/* Tabs become ribbon bookmarks in the house colours. */
+.dnd5e2.sheet.actor.character.wands-wizards.vertical-tabs nav.tabs {
+  background: linear-gradient(90deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 70%, black));
+  border-color: var(--wnw-house-secondary);
+}
+.dnd5e2.sheet.actor.character.wands-wizards.vertical-tabs nav.tabs > .item {
+  color: var(--wnw-house-secondary);
+  --icon-fill: var(--wnw-house-secondary);
+}
+.dnd5e2.sheet.actor.character.wands-wizards.vertical-tabs nav.tabs > .item.active,
+.dnd5e2.sheet.actor.character.wands-wizards.vertical-tabs nav.tabs > .item:hover {
+  background: var(--wnw-house-secondary);
+  color: var(--wnw-house-primary);
+  --icon-fill: var(--wnw-house-primary);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Header                                                             */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards .sheet-header.wnw-header {
+  background: var(--dnd5e-character-header-image);
+  background-size: auto;
+  background-repeat: repeat;
+  border-bottom: 3px double var(--wnw-house-secondary);
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header > .left {
+  flex-direction: row;
+  align-items: center;
+  gap: .75rem;
+  padding-left: 1rem;
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-name-block {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0;
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header .document-name {
+  font-family: var(--wnw-font-display);
+  color: var(--wnw-house-ink);
+  font-size: 26px;
+  letter-spacing: .5px;
+  text-shadow: 0 2px 3px rgb(0 0 0 / 60%);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header > .left.optional-ability-1 .document-name { font-size: 24px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header > .left.optional-ability-2 .document-name { font-size: 22px; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header .class {
+  color: var(--wnw-house-secondary);
+  font-size: var(--font-size-13);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .5rem;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header .class > span + span::before {
+  content: "✦";
+  margin-right: .5rem;
+  font-size: .7em;
+  opacity: .8;
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-wand-line {
+  font-style: italic;
+  color: var(--wnw-house-ink);
+  opacity: .9;
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-wand-line i { color: var(--wnw-house-secondary); font-size: .85em; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header .xp-label,
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header-sp { color: var(--wnw-house-secondary); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header .xp-bar { border-color: var(--wnw-house-secondary); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header .xp-bar::after { background: var(--wnw-house-secondary); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header-sp {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  font-size: var(--font-size-12);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header-sp .value { font-size: var(--font-size-14); color: var(--wnw-house-ink); }
+
+/* ------------------------------------------------------------------ */
+/*  House crest                                                        */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest {
+  flex: 0 0 60px;
+  width: 60px;
+  filter: drop-shadow(0 3px 4px rgb(0 0 0 / 55%));
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest.small { flex-basis: 46px; width: 46px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest svg { width: 100%; height: auto; display: block; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest .field-a { fill: var(--wnw-house-primary); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest .field-b { fill: color-mix(in srgb, var(--wnw-house-primary) 75%, black); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest .rim { fill: none; stroke: var(--wnw-house-secondary); stroke-width: 4; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest .medallion { fill: var(--wnw-house-secondary); stroke: var(--wnw-house-primary); stroke-width: 2; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest .initial {
+  font-family: var(--wnw-font-display);
+  font-size: 28px;
+  text-anchor: middle;
+  fill: var(--wnw-house-primary);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-crest .star { fill: var(--wnw-house-secondary); }
+
+/* ------------------------------------------------------------------ */
+/*  Sidebar & ability scores                                           */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards .sheet-body .sidebar .card {
+  background: linear-gradient(180deg, var(--wnw-card-top), var(--wnw-card-bottom));
+  box-shadow: 0 0 0 1px var(--wnw-brass), 0 3px 10px rgb(var(--wnw-shade-rgb) / 35%);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .sheet-body .sidebar .card .portrait > img,
+.dnd5e2.sheet.actor.character.wands-wizards .sheet-body .sidebar .card .portrait > video {
+  border-bottom-color: var(--wnw-house-secondary);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .sheet-body .sidebar .card .portrait::after {
+  border-color: var(--wnw-house-secondary);
+  border-radius: 50% 50% 4px 4px / 22% 22% 4px 4px;
+}
+
+/* Ability scores as wax seals */
+.dnd5e2.sheet.actor.character.wands-wizards .ability-scores .ability-score .label { font-family: var(--wnw-font-caps); }
+
+/* ------------------------------------------------------------------ */
+/*  Witch or Wizard tab                                                */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tab.active {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  align-content: start;
+  padding: 2px 2px 12px;
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card {
+  position: relative;
+  padding: 7px 10px 8px;
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 70%, transparent);
+  border-radius: 4px;
+  background:
+    linear-gradient(rgb(var(--wnw-paper-rgb) / 55%), rgb(var(--wnw-paper-rgb) / 35%));
+  box-shadow: inset 0 0 0 3px rgb(var(--wnw-paper-rgb) / 50%), inset 0 0 0 4px color-mix(in srgb, var(--wnw-brass) 35%, transparent),
+    0 2px 6px rgb(var(--wnw-shade-rgb) / 18%);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card.wide { grid-column: 1 / -1; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card-title {
+  margin: 0 0 5px;
+  padding-bottom: 2px;
+  font-family: var(--wnw-font-display);
+  font-size: var(--font-size-14);
+  color: var(--wnw-accent);
+  border-bottom: 1px solid color-mix(in srgb, var(--wnw-house-secondary) 70%, var(--wnw-brass));
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card-title i { color: var(--wnw-accent); opacity: .85; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sub {
+  margin: 6px 0 3px;
+  font-family: var(--wnw-font-caps);
+  font-size: var(--font-size-13);
+  color: var(--wnw-accent);
+  border: none;
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-hint { color: var(--wnw-ink-soft); font-style: italic; margin: 3px 0; font-size: var(--font-size-12); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-motto { font-style: italic; margin: 1px 0 0; color: var(--wnw-ink-soft); font-size: var(--font-size-12); line-height: 1.25; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-asi, .dnd5e2.sheet.actor.character.wands-wizards .wnw-saves, .dnd5e2.sheet.actor.character.wands-wizards .wnw-blurb { margin: 2px 0; font-size: var(--font-size-12); line-height: 1.3; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-lore { margin: 8px 0 0; font-style: italic; color: var(--wnw-ink-soft); font-size: var(--font-size-13); }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-traits { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 3px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-traits li { padding-left: 14px; position: relative; line-height: 1.3; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-traits li::before { content: "✦"; position: absolute; left: 0; color: var(--wnw-brass); font-size: .75em; top: .15em; }
+
+/* Sorting */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sorting-body { display: flex; gap: 8px; align-items: center; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sorting-detail { flex: 1; min-width: 0; }
+
+/* Form fields */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-traits.two-col { grid-template-columns: 1fr 1fr; column-gap: 14px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header input.document-name { color: var(--wnw-house-ink); background: transparent; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fields { display: grid; gap: 4px 6px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fields.two { grid-template-columns: 1fr 1fr; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fields.three { grid-template-columns: repeat(3, 1fr); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-field { display: flex; flex-direction: column; gap: 2px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-field > span:first-child {
+  font-family: var(--wnw-font-caps);
+  color: var(--wnw-ink-soft);
+  font-size: var(--font-size-11);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-field.span-2 { grid-column: 1 / -1; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-field.compact { flex-direction: row; align-items: center; gap: 6px; margin-top: 6px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-field.compact input { width: 56px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-inline { display: flex; align-items: center; gap: 6px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-inline select { flex: 1; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card select,
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card input[type="text"],
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card input[type="number"] {
+  font-family: var(--wnw-font-book);
+  font-size: var(--font-size-13);
+  color: var(--wnw-ink);
+  background: rgb(var(--wnw-paper-rgb) / 70%);
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 60%, transparent);
+  border-radius: 3px;
+  min-height: 22px;
+  height: 22px;
+  padding: 0 3px;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card select:disabled,
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card input:disabled { background: transparent; border-color: transparent; opacity: 1; color: var(--wnw-ink); }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-wand-summary {
+  font-family: var(--wnw-font-book);
+  font-style: italic;
+  font-size: var(--font-size-13);
+  margin: 0 0 4px;
+  color: var(--wnw-accent);
+}
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-die {
+  width: 22px; height: 22px; flex: 0 0 22px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  color: var(--wnw-house-ink);
+  background: var(--wnw-house-primary);
+  border: 1px solid var(--wnw-house-secondary);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-die:hover { box-shadow: 0 0 6px var(--wnw-house-secondary); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-die i { margin: 0; font-size: 11px; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-button {
+  font-family: var(--wnw-font-caps);
+  color: var(--wnw-house-ink);
+  background: linear-gradient(180deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 65%, black));
+  border: 1px solid var(--wnw-house-secondary);
+  border-radius: 3px;
+  padding: 2px 8px;
+  font-size: var(--font-size-12);
+  width: auto;
+  white-space: nowrap;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-button:disabled { opacity: .6; }
+
+/* Casting style stats */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 4px;
+  margin: 5px 0 3px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-stat {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 2px 2px 1px;
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 55%, transparent);
+  border-radius: 3px;
+  background: rgb(var(--wnw-paper-rgb) / 50%);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-stat .v { font-family: var(--wnw-font-display); font-size: 15px; line-height: 1.2; color: var(--wnw-accent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-stat .l { font-family: var(--wnw-font-caps); font-size: 10px; color: var(--wnw-ink-soft); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-stat.over .v { color: #8b1a1a; }
+
+/* Sorcery points */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sorcery { margin: 5px 0 0; display: flex; align-items: center; gap: 8px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sorcery > .roboto-upper { white-space: nowrap; font-size: var(--font-size-12); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sorcery .wnw-bar { flex: 1; margin: 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sorcery .wnw-hint { flex: 1; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-bonus { display: flex; align-items: center; gap: 3px; color: var(--wnw-ink-soft); font-size: 11px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card .wnw-bonus input { width: 36px; text-align: center; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sp-controls { display: flex; align-items: center; gap: 2px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sp-controls button { width: 22px; height: 22px; display: grid; place-items: center; color: var(--wnw-accent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sp-controls button i { margin: 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-sp-value { font-family: var(--wnw-font-display); color: var(--wnw-accent); min-width: 42px; text-align: center; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-bar {
+  --pct: 0%;
+  height: 10px;
+  margin-top: 4px;
+  border-radius: 5px;
+  border: 1px solid var(--wnw-brass);
+  background: rgb(var(--wnw-shade-rgb) / 15%);
+  overflow: hidden;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-bar::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: var(--pct);
+  background: linear-gradient(90deg, var(--wnw-house-primary), var(--wnw-house-secondary));
+  box-shadow: 0 0 6px var(--wnw-house-secondary);
+  transition: width 300ms ease;
+}
+
+/* Progression pips */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 2px;
+  margin-top: 6px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression .pip {
+  text-align: center;
+  font-size: 10px;
+  padding: 1px 0;
+  border-radius: 2px;
+  color: var(--wnw-ink-soft);
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 40%, transparent);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression .pip.feature { border-color: var(--wnw-brass); font-weight: bold; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression .pip.reached {
+  background: color-mix(in srgb, var(--wnw-house-text) 80%, transparent);
+  color: #fbf3df;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression .pip.current {
+  background: var(--wnw-house-text);
+  color: #fbf3df;
+  box-shadow: 0 0 0 2px var(--wnw-house-secondary), 0 0 6px var(--wnw-house-secondary);
+}
+
+/* Corruption */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-head .wnw-button { margin-left: auto; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-points { display: flex; align-items: center; gap: 6px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-points .v {
+  font-family: var(--wnw-font-display);
+  font-size: 22px;
+  min-width: 30px;
+  text-align: center;
+  color: #4a1010;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-points .l { font-family: var(--wnw-font-caps); color: var(--wnw-ink-soft); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-points button { width: 22px; height: 22px; display: grid; place-items: center; color: #4a1010; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-points button i { margin: 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-summary { flex: 1; min-width: 120px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption-summary .tier-name { font-family: var(--wnw-font-display); font-size: 15px; white-space: nowrap; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption .wnw-button { background: linear-gradient(180deg, #3a1d2a, #160a10); border-color: #7e5a6b; color: #f0e2e8; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers { list-style: none; padding: 0; margin: 6px 0 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers li {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 1px 2px;
+  border-radius: 3px;
+  background: rgb(var(--wnw-paper-rgb) / 45%);
+  border: 1px solid rgb(var(--wnw-shade-rgb) / 20%);
+  font-size: 11px;
+  color: var(--wnw-ink-soft);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers li .name { font-family: var(--wnw-font-caps); font-size: var(--font-size-12); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers li.reached { background: linear-gradient(180deg, #6b4a5a, #3a1d2a); color: #f3e5ea; border-color: #2a1018; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers li.current { box-shadow: 0 0 0 2px #b0485f, 0 0 10px rgb(176 72 95 / 60%); }
+
+.dnd5e2.sheet.actor.character.wands-wizards .tier-pure .tier-name { color: #2f5d3a; }
+.dnd5e2.sheet.actor.character.wands-wizards .tier-pragmatic .tier-name { color: #6b5a24; }
+.dnd5e2.sheet.actor.character.wands-wizards .tier-devious .tier-name { color: #7a3b1c; }
+.dnd5e2.sheet.actor.character.wands-wizards .tier-vicious .tier-name { color: #7a1a2a; }
+.dnd5e2.sheet.actor.character.wands-wizards .tier-vile .tier-name { color: #2a0a12; text-shadow: 0 0 6px rgb(120 0 30 / 50%); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption.tier-vile { box-shadow: inset 0 0 40px rgb(60 0 20 / 25%), 0 2px 6px rgb(var(--wnw-shade-rgb) / 18%); }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-effect { margin: 4px 0 8px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-effect p { margin: 4px 0 0 4px; font-style: italic; color: var(--wnw-ink-soft); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-effect .badge-sev {
+  font-family: var(--wnw-font-caps);
+  font-size: var(--font-size-12);
+  padding: 1px 6px;
+  border-radius: 8px;
+  color: #fff4f6;
+  background: #8a5a2a;
+  min-width: 52px;
+  text-align: center;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-effect.severe .badge-sev { background: #7a1a2a; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-restricted { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-restricted li {
+  display: flex; align-items: center; gap: 5px;
+  padding: 1px 5px;
+  font-size: var(--font-size-12);
+  border-radius: 3px;
+  border: 1px dashed rgb(var(--wnw-shade-rgb) / 35%);
+  color: var(--wnw-ink-soft);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-restricted li .req {
+  margin-left: auto;
+  font-family: var(--wnw-font-display);
+  font-size: var(--font-size-12);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-restricted li.unlocked { border-style: solid; border-color: #7a1a2a; color: #4a1010; background: rgb(122 26 42 / 8%); }
+
+/* Item links, chips, and drop hints */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-title-note {
+  margin-left: auto;
+  font-family: var(--wnw-font-book);
+  font-style: italic;
+  font-size: var(--font-size-12);
+  color: var(--wnw-ink-soft);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-item-link {
+  font-family: var(--wnw-font-display);
+  font-size: var(--font-size-14);
+  color: var(--wnw-accent);
+  cursor: pointer;
+}
+.dnd5e2.sheet.actor.character.wands-wizards span.wnw-item-link { cursor: default; }
+.dnd5e2.sheet.actor.character.wands-wizards a.wnw-item-link:hover { text-shadow: 0 0 6px var(--wnw-house-secondary); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-wand > .wnw-item-link { display: block; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-style-names { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-style-names .sep { color: var(--wnw-brass); font-size: .7em; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-chips { list-style: none; margin: 5px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 3px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-chips li {
+  padding: 0 6px;
+  border-radius: 9px;
+  font-size: var(--font-size-12);
+  border: 1px solid color-mix(in srgb, var(--wnw-accent) 45%, transparent);
+  background: color-mix(in srgb, var(--wnw-house-secondary) 14%, transparent);
+  cursor: help;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-drop {
+  margin-top: 5px;
+  padding: 5px 6px;
+  border: 1px dashed color-mix(in srgb, var(--wnw-brass) 80%, transparent);
+  border-radius: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-drop p { margin: 0 0 2px; flex: 1 0 100%; font-style: italic; font-size: var(--font-size-12); color: var(--wnw-ink-soft); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-chip-button {
+  width: auto;
+  height: auto;
+  line-height: 1.4;
+  padding: 1px 8px;
+  font-family: var(--wnw-font-caps);
+  font-size: var(--font-size-12);
+  color: var(--wnw-house-ink);
+  background: linear-gradient(180deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 70%, black));
+  border: 1px solid var(--wnw-house-secondary);
+  border-radius: 10px;
+  white-space: nowrap;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-chip-button i { margin-right: 2px; font-size: .9em; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-chip-button.small { font-size: 11px; padding: 0 6px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-more { margin-top: 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-more > .roboto-upper { font-size: 11px; color: var(--wnw-ink-soft); margin-right: 2px; }
+
+/* Pet on one line */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-pet.compact { display: flex; align-items: center; gap: 10px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-pet.compact .wnw-card-title { margin: 0; padding: 0; border: none; white-space: nowrap; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-pet.compact .wnw-fields { flex: 1; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-pet.compact .wnw-field > span:first-child { display: none; }
+
+/* Narrow windows */
+@container (max-width: 560px) {
+  .dnd5e2.sheet.actor.character.wands-wizards .wnw-stats { grid-template-columns: repeat(3, 1fr); }
+  .dnd5e2.sheet.actor.character.wands-wizards .wnw-restricted { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Favorites tab                                                      */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-favorites-tab.active {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 4px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fav-host { gap: 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fav-host .favorites > h3 {
+  font-family: var(--wnw-font-caps);
+  color: var(--wnw-accent);
+  border-bottom: 1px solid var(--wnw-brass);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fav-host .favorites > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  column-gap: 14px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fav-host .favorites > ul li:first-child:not(.drop) {
+  border-top: var(--dnd5e-border-separator-faint);
+  padding-top: 0.375rem;
+  margin-top: 0.375rem;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fav-hint {
+  font-family: var(--wnw-font-book);
+  font-style: italic;
+  color: var(--wnw-ink-soft);
+  margin: 0;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Blood status, casting by discipline, trackers, magical creature    */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-fields.four { grid-template-columns: 1.2fr 1fr 1.2fr .8fr; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-blood {
+  display: flex; align-items: center; gap: 6px; margin-top: 6px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-blood > span { font-size: 11px; color: var(--wnw-ink-soft); white-space: nowrap; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-blood select { flex: 1; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-icon-button {
+  width: 20px; height: 20px; min-height: 0; padding: 0; margin-left: auto; flex: none;
+  display: inline-grid; place-items: center; line-height: 1;
+  font-size: 11px; color: var(--wnw-accent);
+  background: transparent; border: 1px solid color-mix(in srgb, var(--wnw-brass) 70%, transparent); border-radius: 50%;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-icon-button:hover { background: color-mix(in srgb, var(--wnw-house-secondary) 25%, transparent); }
+
+/* Casting by discipline */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell {
+  display: grid; justify-items: center; gap: 3px; padding: 4px 0;
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 55%, transparent); border-radius: 4px;
+  background: rgb(var(--wnw-paper-rgb) / 40%);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell .label {
+  font-family: var(--wnw-font-caps); font-size: 10px; letter-spacing: -.03em; line-height: 1.1; color: var(--wnw-accent);
+  text-align: center; min-height: 2.2em; max-width: 100%; overflow-wrap: anywhere; display: flex; align-items: center; justify-content: center; gap: 3px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell dnd5e-icon { --icon-fill: var(--wnw-accent); width: 13px; height: 13px; flex: none; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell .parts { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 11px; color: var(--wnw-ink-soft); white-space: nowrap; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell .parts label { display: flex; align-items: center; gap: 2px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell .parts i { font-size: 9px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell input { width: 38px !important; flex: none; height: 18px; text-align: center; padding: 0; font-family: var(--wnw-font-numbers); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell .stat { font-family: var(--wnw-font-numbers); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-total {
+  width: 46px; height: 26px; min-height: 0; padding: 0; line-height: 1;
+  font-family: var(--wnw-font-numbers); font-weight: 700; font-size: var(--font-size-16, 16px);
+  color: var(--wnw-house-ink);
+  background: linear-gradient(180deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 70%, black));
+  border: 1px solid var(--wnw-house-secondary); border-radius: 13px;
+}
+
+/* Trackers */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tracker-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 14px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tracker-list li {
+  display: grid; grid-template-columns: 1fr auto; gap: 2px 4px; align-items: center;
+  padding: 3px 0; border-bottom: 1px dotted color-mix(in srgb, var(--wnw-brass) 50%, transparent);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tracker-list .name { grid-column: 1; height: 22px; font-family: var(--wnw-font-caps); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tracker-list .count { grid-column: 2; display: flex; align-items: center; gap: 2px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tracker-list .count input { width: 30px; height: 20px; text-align: center; padding: 0; font-family: var(--wnw-font-numbers); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tracker-list .count .sep { color: var(--wnw-ink-soft); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tracker-list select { grid-column: 1; height: 20px; font-size: 11px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tracker-list .wnw-icon-button { grid-column: 2; justify-self: end; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-step {
+  width: 18px; height: 18px; min-height: 0; padding: 0; line-height: 1; font-size: 13px;
+  color: var(--wnw-accent); background: none; border: none;
+}
+
+/* Magical creature */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature { display: flex; gap: 10px; margin-top: 6px; align-items: flex-start; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature > img {
+  width: 64px; height: 64px; object-fit: cover; border-radius: 50%; cursor: pointer;
+  border: 2px solid var(--wnw-house-secondary); box-shadow: 0 0 0 1px var(--wnw-brass);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-body { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-name { display: flex; align-items: center; gap: 6px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-name a { font-family: var(--wnw-font-caps); font-size: var(--font-size-14); color: var(--wnw-accent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-stats { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: var(--font-size-12); align-items: center; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-stats b,
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-speed b { font-family: var(--wnw-font-caps); font-weight: normal; color: var(--wnw-ink-soft); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-stats .hp input { width: 40px; height: 20px; text-align: center; padding: 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-speed { font-size: var(--font-size-12); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-abilities { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 3px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-abilities li {
+  display: grid; justify-items: center; line-height: 1.1; padding: 1px 0;
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 55%, transparent); border-radius: 3px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-abilities span { font-size: 10px; color: var(--wnw-ink-soft); font-family: var(--wnw-font-caps); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-abilities b { font-family: var(--wnw-font-numbers); font-size: var(--font-size-13); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-abilities em { font-style: normal; font-size: 11px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-drop.small { padding: 4px 6px; }
+
+/* ------------------------------------------------------------------ */
+/*  Spell Book tab                                                     */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-spellbook-tab.active {
+  display: flex; flex-direction: column; gap: 6px; padding: 0 2px 8px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; flex: none;
+  position: sticky; top: 0; z-index: 2; padding: 4px 0;
+  background: color-mix(in srgb, var(--wnw-parchment) 92%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--wnw-brass) 60%, transparent);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-search { flex: 1 1 180px; height: 24px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-toggle { display: flex; align-items: center; gap: 4px; font-size: var(--font-size-12); white-space: nowrap; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-legend {
+  flex: 1 0 100%; margin: 0; display: flex; flex-wrap: wrap; gap: 2px 12px;
+  font-size: 11px; color: var(--wnw-ink-soft);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-legend .mark { width: 14px; height: 14px; font-size: 9px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-scroll { display: grid; gap: 6px; align-content: start; }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline {
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 70%, transparent); border-radius: 4px;
+  background: linear-gradient(rgb(var(--wnw-paper-rgb) / 55%), rgb(var(--wnw-paper-rgb) / 35%));
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline > summary {
+  display: flex; align-items: center; gap: 6px; cursor: pointer; padding: 4px 8px;
+  font-family: var(--wnw-font-display); font-size: var(--font-size-14); color: var(--wnw-house-ink);
+  background: linear-gradient(90deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 70%, black));
+  border-radius: 3px 3px 0 0; list-style: none;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline > summary::-webkit-details-marker { display: none; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline > summary::before {
+  content: "\f054"; font-family: var(--font-awesome); font-weight: 900; font-size: 10px; transition: transform 150ms;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline[open] > summary::before { transform: rotate(90deg); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline > summary dnd5e-icon { --icon-fill: var(--wnw-house-secondary); width: 16px; height: 16px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline > summary .count {
+  margin-left: auto; font-family: var(--wnw-font-book); font-size: var(--font-size-12); color: var(--wnw-house-secondary);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-levels {
+  padding: 6px 8px 8px; columns: 2 220px; column-gap: 16px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-level { break-inside: avoid; margin-bottom: 6px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-level h4 {
+  margin: 0 0 2px; font-family: var(--wnw-font-caps); font-weight: normal; font-size: var(--font-size-13);
+  color: var(--wnw-accent); border-bottom: 1px solid color-mix(in srgb, var(--wnw-house-secondary) 60%, var(--wnw-brass));
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-level ul { list-style: none; margin: 0; padding: 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell {
+  display: flex; align-items: center; gap: 5px; padding: 1px 0; font-size: var(--font-size-13); line-height: 1.3;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell[hidden],
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-level[hidden],
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline[hidden] { display: none; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .marks { display: flex; gap: 2px; flex: none; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-spellbook-tab .mark {
+  width: 15px; height: 15px; min-height: 0; padding: 0; line-height: 1; flex: none;
+  display: inline-grid; place-items: center;
+  font-family: var(--wnw-font-numbers); font-size: 9px; font-weight: 700;
+  color: transparent; background: rgb(var(--wnw-paper-rgb) / 70%);
+  border: 1px solid color-mix(in srgb, var(--wnw-accent) 55%, transparent); border-radius: 50%;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-spellbook-tab .mark:hover:not(:disabled) { color: var(--wnw-accent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-spellbook-tab .mark.on {
+  color: var(--wnw-house-ink); background: var(--wnw-house-primary); border-color: var(--wnw-house-secondary);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--wnw-ink); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell.owned .name { font-weight: 600; color: var(--wnw-accent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .tags { display: flex; gap: 3px; flex: none; font-size: 11px; color: var(--wnw-ink-soft); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .tags .fa-skull { color: #6b1d1d; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .tags .fa-skull.unforgivable { color: #2a0a0a; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .have { color: #3c6b2a; font-size: 11px; width: 18px; text-align: center; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .learn {
+  width: 18px; height: 18px; min-height: 0; padding: 0; line-height: 1; font-size: 10px; flex: none;
+  color: var(--wnw-accent); background: none; border: 1px dashed color-mix(in srgb, var(--wnw-brass) 80%, transparent); border-radius: 50%;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .learn:hover { background: color-mix(in srgb, var(--wnw-house-secondary) 30%, transparent); }
+
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tab input[type="number"],
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-creature-stats input { font-family: var(--wnw-font-numbers); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline > summary .ws-tag {
+  font-family: var(--wnw-font-caps); font-size: 10px; padding: 0 6px; border-radius: 8px;
+  border: 1px solid var(--wnw-house-secondary); color: var(--wnw-house-secondary);
+}
+
+/* Header inputs (name, XP) sit on the house banner: no white boxes */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header input.uninput,
+.dnd5e2.sheet.wnw-themed .sheet-header input.uninput {
+  background: transparent;
+  border: none;
+  border-bottom: 1px dashed transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header input.uninput:hover,
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header input.uninput:focus,
+.dnd5e2.sheet.wnw-themed .sheet-header input.uninput:hover,
+.dnd5e2.sheet.wnw-themed .sheet-header input.uninput:focus {
+  border-bottom-color: var(--wnw-house-secondary, #c9a24a);
+  background: rgb(0 0 0 / 18%);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header input.document-name { color: var(--wnw-house-ink); width: 100%; padding-left: 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header .xp-label input.uninput {
+  color: var(--wnw-house-ink);
+  font-family: var(--wnw-font-numbers);
+  width: 5.5ch;
+  text-align: right;
+}
+
+/* ================================================================== */
+/*  Polish: house colour for accents, ink for structure                */
+/* ================================================================== */
+.dnd5e2.sheet.actor.character.wands-wizards {
+  --wnw-label-font: var(--wnw-font-numbers);
+  --wnw-rule: linear-gradient(90deg, color-mix(in srgb, var(--wnw-brass) 85%, transparent), color-mix(in srgb, var(--wnw-brass) 25%, transparent) 70%, transparent);
+  --wnw-leather-1: #3a2c26;
+  --wnw-leather-2: #1f1714;
+}
+
+/* Cards: one quiet brass frame with bookbinding corners instead of a double inset. */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card {
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 45%, transparent);
+  border-radius: 3px;
+  background: linear-gradient(180deg, rgb(var(--wnw-paper-rgb) / 60%), rgb(var(--wnw-paper-rgb) / 30%));
+  box-shadow: inset 0 1px 0 rgb(var(--wnw-paper-rgb) / 70%), 0 1px 2px rgb(var(--wnw-shade-rgb) / 14%), 0 4px 12px rgb(var(--wnw-shade-rgb) / 8%);
+  padding: 8px 11px 9px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card::before,
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card::after {
+  content: "";
+  position: absolute;
+  width: 9px; height: 9px;
+  pointer-events: none;
+  border-color: color-mix(in srgb, var(--wnw-house-secondary) 75%, var(--wnw-brass));
+  border-style: solid;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card::before { top: 3px; left: 3px; border-width: 1.5px 0 0 1.5px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card::after { bottom: 3px; right: 3px; border-width: 0 1.5px 1.5px 0; }
+
+/* Card titles in ink; the house colour stays on the icon. A fading brass rule replaces the hard line. */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card-title {
+  color: var(--wnw-ink);
+  font-size: 13.5px;
+  letter-spacing: .02em;
+  border-bottom: none;
+  padding-bottom: 4px;
+  margin-bottom: 7px;
+  position: relative;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card-title::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--wnw-rule);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card-title i { color: var(--wnw-accent); opacity: 1; font-size: .9em; }
+
+/* One label style everywhere: small spaced capitals in soft ink. */
+.dnd5e2.sheet.actor.character.wands-wizards :is(.wnw-field > span:first-child, .wnw-blood > span, .wnw-sorcery > .roboto-upper, .wnw-more > .roboto-upper,
+  .wnw-corruption-points .l, .wnw-stat .l) {
+  font-family: var(--wnw-label-font);
+  font-weight: 600;
+  font-size: 9.5px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--wnw-ink-soft);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell .label { color: var(--wnw-ink-soft); font-weight: 600; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-casting-cell dnd5e-icon { --icon-fill: var(--wnw-ink-soft); }
+
+/* Inputs sit into the page instead of floating on it. */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card :is(select, input[type="text"], input[type="number"]) {
+  background: rgb(var(--wnw-paper-rgb) / 35%);
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 35%, transparent);
+  box-shadow: inset 0 1px 2px rgb(var(--wnw-shade-rgb) / 12%);
+  border-radius: 2px;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card :is(select, input[type="text"], input[type="number"]):hover { border-color: color-mix(in srgb, var(--wnw-brass) 70%, transparent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-card :is(select, input, button):focus-visible {
+  outline: none;
+  border-color: var(--wnw-house-secondary);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--wnw-house-secondary) 45%, transparent);
+}
+
+/* Casting style numbers: ink values, one accent for the level. */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-stat { background: transparent; border-color: color-mix(in srgb, var(--wnw-brass) 35%, transparent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-stat .v { color: var(--wnw-ink); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-stat:first-child .v { color: var(--wnw-accent); }
+
+/* Level track: quiet numbers, brass for levels reached, one marked current level. */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression { gap: 3px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression .pip {
+  border: none;
+  border-bottom: 2px solid color-mix(in srgb, var(--wnw-brass) 25%, transparent);
+  border-radius: 0;
+  font-family: var(--wnw-font-numbers);
+  font-size: 9.5px;
+  color: color-mix(in srgb, var(--wnw-ink-soft) 75%, transparent);
+  padding: 2px 0 1px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression .pip.feature { color: var(--wnw-ink); font-weight: 700; border-bottom-style: double; border-bottom-width: 3px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression .pip.reached { background: none; color: var(--wnw-ink); border-bottom-color: var(--wnw-brass); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-progression .pip.current {
+  background: var(--wnw-house-primary);
+  color: var(--wnw-house-ink);
+  border-radius: 2px 2px 0 0;
+  border-bottom-color: var(--wnw-house-secondary);
+  box-shadow: none;
+}
+
+/* Corruption: dark leather and brass, not plum. */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption .wnw-button {
+  background: linear-gradient(180deg, var(--wnw-leather-1), var(--wnw-leather-2));
+  border: 1px solid color-mix(in srgb, var(--wnw-brass) 80%, transparent);
+  color: #f1e3c4;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-corruption .wnw-button:hover { box-shadow: 0 0 6px color-mix(in srgb, var(--wnw-brass) 60%, transparent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers li { font-size: 11px; background: transparent; border-color: color-mix(in srgb, var(--wnw-brass) 30%, transparent); padding: 2px 2px 3px; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers li .name { font-family: var(--wnw-label-font); font-weight: 600; font-size: 9.5px; letter-spacing: .06em; text-transform: uppercase; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers li.reached {
+  background: linear-gradient(180deg, var(--wnw-leather-1), var(--wnw-leather-2));
+  color: #e9d9b8;
+  border-color: var(--wnw-leather-2);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-tiers li.current { box-shadow: 0 0 0 1.5px var(--wnw-brass), 0 0 8px color-mix(in srgb, var(--wnw-brass) 55%, transparent); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-restricted li { border-style: solid; border-color: color-mix(in srgb, var(--wnw-brass) 25%, transparent); }
+
+/* Header: the XP bar fills in the house trim colour instead of stock red. */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-header .xp-bar { --dnd5e-color-red: var(--wnw-house-secondary); border-color: color-mix(in srgb, var(--wnw-house-secondary) 70%, transparent); background: rgb(0 0 0 / 45%); }
+
+/* Drop hints: softer dashes. */
+.dnd5e2.sheet.actor.character.wands-wizards :is(.wnw-drop, .wnw-hint-box, .wnw-empty) { border-color: color-mix(in srgb, var(--wnw-brass) 40%, transparent); }
+
+/* Spell Book: spells ticked earlier but no longer on the character */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline.off-sheet { opacity: .9; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline.off-sheet > summary { background: linear-gradient(90deg, var(--wnw-leather-1), var(--wnw-leather-2)); }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-book-discipline.off-sheet .wnw-book-spell .name { font-style: italic; color: var(--wnw-ink-soft); }
+
+/* Wand bond: the awakened or exalted trait's benefit */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-wand-bond {
+  margin: 7px 0 0; padding: 5px 8px;
+  font-size: var(--font-size-12); line-height: 1.35;
+  border-left: 2px solid var(--wnw-house-secondary);
+  background: rgb(var(--wnw-paper-rgb) / 40%);
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-wand-bond b { color: var(--wnw-accent); font-family: var(--wnw-font-caps); }
+
+/* ================================================================== */
+/*  Dark mode: follows Foundry's colour scheme (Settings > Core >      */
+/*  Color Scheme), or the per-sheet override in this module's settings */
+/* ================================================================== */
+@scope (.theme-dark) to (.themed) {
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards,
+  .dnd5e2.sheet.actor.character.wands-wizards,
+  :where(:scope).dnd5e2.sheet.wnw-themed.wnw-themed.wnw-themed,
+  .dnd5e2.sheet.wnw-themed.wnw-themed.wnw-themed {
+    --wnw-ink: #eee0c4;
+    --wnw-ink-soft: #bfae8f;
+    --wnw-brass: #b8944c;
+    --wnw-parchment: #2a2119;
+    --wnw-parchment-deep: #17120d;
+    --wnw-accent: oklch(from var(--wnw-house-glow, var(--wnw-house-secondary)) 0.84 clamp(0.02, c, 0.12) h);
+    --wnw-paper-rgb: 48 38 28;
+    --wnw-shade-rgb: 0 0 0;
+    --wnw-card-top: #342920;
+    --wnw-card-bottom: #241c15;
+    --wnw-alt: #2f251c;
+    --wnw-noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .7  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    --dnd5e-character-body-image: var(--wnw-noise),
+      radial-gradient(ellipse at 20% 10%, rgb(255 220 160 / 7%), transparent 60%),
+      linear-gradient(180deg, var(--wnw-parchment), var(--wnw-parchment-deep));
+    --wnw-body: var(--dnd5e-character-body-image);
+    --dnd5e-application-background: var(--dnd5e-character-body-image);
+    --dnd5e-background-card: rgb(48 38 28 / 70%);
+    --dnd5e-background-parchment: var(--wnw-parchment);
+    --dnd5e-color-parchment: var(--wnw-parchment);
+    --color-text-primary: var(--wnw-ink);
+    color-scheme: dark;
+  }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards :is(.tier-vicious .tier-name, .wnw-restricted li.unlocked, .wnw-corruption-points button, .wnw-corruption-points .v, .wnw-stat.over .v),
+  .dnd5e2.sheet.actor.character.wands-wizards :is(.tier-vicious .tier-name, .wnw-restricted li.unlocked, .wnw-corruption-points button, .wnw-corruption-points .v, .wnw-stat.over .v) { color: #f08a8a; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards .tier-vile .tier-name,
+  .dnd5e2.sheet.actor.character.wands-wizards .tier-vile .tier-name { color: #ff9cb0; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards .tier-pure .tier-name,
+  .dnd5e2.sheet.actor.character.wands-wizards .tier-pure .tier-name { color: #8fd19c; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards .tier-pragmatic .tier-name,
+  .dnd5e2.sheet.actor.character.wands-wizards .tier-pragmatic .tier-name { color: #e0cf7a; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards .tier-devious .tier-name,
+  .dnd5e2.sheet.actor.character.wands-wizards .tier-devious .tier-name { color: #e7a272; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .tags .fa-skull,
+  .dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .tags .fa-skull { color: #e07070; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .tags .fa-skull.unforgivable,
+  .dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .tags .fa-skull.unforgivable { color: #ff4d6a; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .have,
+  .dnd5e2.sheet.actor.character.wands-wizards .wnw-book-spell .have { color: #8fd19c; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards .wnw-restricted li.unlocked,
+  .dnd5e2.sheet.actor.character.wands-wizards .wnw-restricted li.unlocked { background: rgb(240 138 138 / 10%); border-color: #c0505e; }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards :is(input:not(.uninput), select, textarea),
+  .dnd5e2.sheet.actor.character.wands-wizards :is(input:not(.uninput), select, textarea),
+  :where(:scope).dnd5e2.sheet.wnw-themed :is(input:not(.uninput), select, textarea),
+  .dnd5e2.sheet.wnw-themed :is(input:not(.uninput), select, textarea) { background: rgb(0 0 0 / 30%); color: var(--wnw-ink); border-color: color-mix(in srgb, var(--wnw-brass) 55%, transparent); }
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards select option,
+  .dnd5e2.sheet.actor.character.wands-wizards select option,
+  :where(:scope).dnd5e2.sheet.wnw-themed select option,
+  .dnd5e2.sheet.wnw-themed select option { background: #241c15; color: var(--wnw-ink); }
+}
