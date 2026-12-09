@@ -688,16 +688,19 @@ export function registerMissionComputer() {
     if ( !root || root.querySelector(".me5e-mc-menu") ) return;
     const list = root.querySelector("menu") ?? root.querySelector("ul") ?? root;
     const item = document.createElement(list.tagName === "MENU" || list.tagName === "UL" ? "li" : "div");
-    item.className = "menu-item me5e-mc-menu";
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "menu-button";
-    button.innerHTML = `<i class="fa-solid fa-satellite-dish"></i> <span>${label("Title")}</span>`;
-    button.addEventListener("click", () => {
+    // Built like Foundry's own entries (icon and heading), so it matches the rest of the menu.
+    item.className = "menu-item flexrow me5e-mc-menu";
+    item.setAttribute("role", "button");
+    item.tabIndex = 0;
+    item.innerHTML = `<i class="fa-solid fa-satellite-dish" inert></i><h2>${label("Title")}</h2>`;
+    const open = event => {
+      event.preventDefault();
+      event.stopPropagation();
       app.close?.();
       goToMissionComputer();
-    });
-    item.append(button);
+    };
+    item.addEventListener("click", open);
+    item.addEventListener("keydown", event => { if ( (event.key === "Enter") || (event.key === " ") ) open(event); });
     list.prepend(item);
   });
 }

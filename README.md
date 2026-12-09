@@ -32,6 +32,32 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/me5e/module.jso
 
 See [me5e/README.md](me5e/README.md) for what it does and how it is released.
 
+## Mass Effect 5e UI for dnd5e
+
+**Mass Effect 5e UI for dnd5e** (module id `me5e-ui`) gives Foundry's interface, dnd5e's cast, roll and rest dialogs, and chat cards the Mass Effect 5e holo look, in the [`me5e-ui`](me5e-ui/) folder. It works alone and follows the ME5e sheet module's theme when both are on. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/me5e-ui/module.json
+```
+
+## Delvebound (UESTRPG) for dnd5e
+
+**Delvebound (UESTRPG) for dnd5e** (module id `delvebound-dnd5e`) layers the UESTRPG / Delvebound rules onto dnd5e, with Tamriel attribute names, magicka instead of spell slots, birthsigns and a themed character sheet, in the [`delvebound`](delvebound/) folder. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound/module.json
+```
+
+See [delvebound/README.md](delvebound/README.md) for what it does and how it is released.
+
+## Delvebound UI for dnd5e
+
+**Delvebound UI for dnd5e** (module id `delvebound-ui`) gives Foundry's interface, dnd5e's dialogs and chat cards the Delvebound Elder Scrolls themes, in the [`delvebound-ui`](delvebound-ui/) folder. It works alone and follows the Delvebound sheet module's theme when both are on. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound-ui/module.json
+```
+
 ## Releasing a new version
 
 Bump `version` and the `download` URL in `module.json`, then create a GitHub release tagged `v<version>` with two assets: `module.json` and `solo-gm.zip` (the module's files at the zip's root).

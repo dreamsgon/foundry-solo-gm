@@ -1,0 +1,176 @@
+/* ==========================================================================
+   Mass Effect 5e UI: windows. Frames, header bands, headings, form controls, buttons and tabs for every themed
+   window that isn't a sheet (Foundry's settings, configs, popouts and dialogs; dnd5e's cast, roll and rest dialogs).
+   ========================================================================== */
+
+/* ---------- Frame ---------- */
+.application.me5ui-themed:has(> .window-header) {
+  background: var(--mui-panel);
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  box-shadow: 0 0 18px color-mix(in srgb, var(--mui-primary) 30%, transparent), inset 0 0 40px rgb(0 0 0 / 45%), 0 10px 30px #000c;
+  color: var(--mui-text);
+  font-family: var(--mui-body);
+}
+/* Corner brackets: the holo frame's targeting corners. */
+.application.me5ui-themed:has(> .window-header)::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  z-index: 2;
+  --c: var(--mui-primary-bright);
+  background:
+    linear-gradient(var(--c), var(--c)) top left / 14px 2px,
+    linear-gradient(var(--c), var(--c)) top left / 2px 14px,
+    linear-gradient(var(--c), var(--c)) bottom right / 14px 2px,
+    linear-gradient(var(--c), var(--c)) bottom right / 2px 14px;
+  background-repeat: no-repeat;
+  filter: drop-shadow(0 0 3px var(--mui-primary));
+}
+.application.me5ui-themed.minimized::after { display: none; }
+
+/* ---------- Header band ---------- */
+.application.me5ui-themed > .window-header {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--mui-primary) 32%, var(--mui-bg-0)), var(--mui-bg-0) 85%);
+  border-bottom: 1px solid var(--mui-primary);
+  color: var(--mui-text);
+  --color-text-primary: var(--mui-text);
+}
+.application.me5ui-themed > .window-header .window-title {
+  font-family: var(--mui-display);
+  font-size: calc(var(--font-size-14) * var(--mui-display-size));
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  color: var(--mui-text);
+  text-shadow: var(--mui-text-glow);
+  border: none;
+}
+.application.me5ui-themed > .window-header :is(.window-icon, button.header-control) { color: var(--mui-primary-bright); }
+.application.me5ui-themed > .window-header button.header-control:hover { color: var(--mui-secondary-bright); text-shadow: var(--mui-glow-2); }
+/* dnd5e draws some dialog titles large and centred under the header (no .hidden-title): keep them on one line,
+   clear of the window edges, and small enough for the display font. */
+.application.me5ui-themed.dnd5e2:not(.titlebar, .hidden-title, .minimized) > .window-header .window-title {
+  font-size: calc(var(--font-size-15) * var(--mui-display-size));
+  letter-spacing: .05em;
+  inset-inline: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.3;
+}
+.application.me5ui-themed > .window-content { background: transparent; color: var(--mui-text); }
+
+/* ---------- Type ---------- */
+.me5ui-themed .window-content :is(h1, h2, h3, h4, legend) {
+  font-family: var(--mui-display);
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  font-weight: 600;
+  color: var(--mui-primary-bright);
+  text-shadow: var(--mui-text-glow);
+  border-color: var(--mui-line);
+}
+.me5ui-themed .window-content :is(h1, h2) { font-size: calc(var(--font-size-18) * var(--mui-display-size)); }
+.me5ui-themed .window-content :is(h3, h4, legend) { font-size: calc(var(--font-size-13) * var(--mui-display-size)); }
+.me5ui-themed .form-group > label,
+.me5ui-themed .form-group label.checkbox {
+  font-family: var(--mui-label);
+  font-weight: 700;
+  font-size: var(--font-size-13);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--mui-muted);
+}
+.me5ui-themed .hint, .me5ui-themed p.notes { color: var(--mui-muted); font-family: var(--mui-body); font-size: var(--font-size-12); }
+.me5ui-themed :is(.editor-content, .description .value, .item-descriptions, .wrapper) { font-family: var(--mui-body); font-size: var(--font-size-13); line-height: 1.45; }
+.me5ui-themed a:not(.ui-control, .content-link, .inline-roll, button) { color: var(--mui-secondary); }
+.me5ui-themed :is(a.content-link, a.inline-roll, .inline-roll) {
+  background: color-mix(in srgb, var(--mui-primary) 14%, transparent);
+  border: 1px solid var(--mui-line);
+  color: var(--mui-primary-bright);
+}
+.me5ui-themed :is(a.content-link, a.inline-roll) i { color: var(--mui-secondary); }
+
+/* ---------- Fieldsets ---------- */
+.me5ui-themed .window-content fieldset {
+  background: color-mix(in srgb, var(--mui-bg-2) 70%, transparent);
+  border: 1px solid var(--mui-line);
+  border-left: 2px solid var(--mui-primary);
+  border-radius: 0;
+}
+.me5ui-themed .window-content fieldset > legend { padding: 0 6px; }
+
+/* ---------- Inputs ---------- */
+.me5ui-themed :is(input:not([type=checkbox], [type=radio], [type=range], [type=color]), select, textarea, multi-select, string-tags) {
+  background: rgb(0 0 0 / 35%);
+  border: 1px solid var(--mui-line);
+  border-radius: 0;
+  color: var(--mui-text);
+  font-family: var(--mui-body);
+}
+.me5ui-themed :is(input, select, textarea):focus { border-color: var(--mui-primary); box-shadow: var(--mui-glow); outline: none; }
+.me5ui-themed select option { background: var(--mui-bg-1); color: var(--mui-text); }
+.me5ui-themed input[type=checkbox] { accent-color: var(--mui-secondary); }
+.me5ui-themed input[type=range] { accent-color: var(--mui-primary); }
+
+/* ---------- Buttons ---------- */
+.me5ui-themed :is(.form-footer button, .card-buttons button, .dialog-buttons button, button.dialog-button,
+  .window-content footer button, .icon-row button.labelled, .window-content button.me5ui-button) {
+  font-family: var(--mui-display);
+  font-size: calc(var(--font-size-12) * var(--mui-display-size));
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--mui-primary) 22%, var(--mui-bg-1)), color-mix(in srgb, var(--mui-primary) 10%, var(--mui-bg-0)));
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer-sm);
+  color: var(--mui-primary-bright);
+  box-shadow: inset 0 0 10px color-mix(in srgb, var(--mui-primary) 18%, transparent);
+  text-shadow: var(--mui-text-glow);
+  transition: background .12s, color .12s, border-color .12s;
+}
+.me5ui-themed :is(.form-footer button, .card-buttons button, .dialog-buttons button, button.dialog-button,
+  .window-content footer button, .icon-row button.labelled, .window-content button.me5ui-button):is(:hover, :focus-visible):not(:disabled) {
+  background: linear-gradient(180deg, var(--mui-secondary-bright), var(--mui-secondary));
+  border-color: var(--mui-secondary-bright);
+  color: #170a00;
+  text-shadow: none;
+  box-shadow: var(--mui-glow-2);
+}
+.me5ui-themed :is(.form-footer button, .card-buttons button, .dialog-buttons button, button.dialog-button, .window-content footer button) i { color: inherit; }
+/* The default action reads as the primary one: orange outline. */
+.me5ui-themed :is(.form-footer button[type=submit], .dialog-buttons button.default, .window-content footer button[type=submit], .window-content footer button[autofocus]) {
+  border-color: var(--mui-secondary);
+  color: var(--mui-secondary-bright);
+  text-shadow: var(--mui-glow-2);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--mui-secondary) 22%, var(--mui-bg-1)), color-mix(in srgb, var(--mui-secondary) 8%, var(--mui-bg-0)));
+}
+.me5ui-themed button:disabled { opacity: .45; }
+
+/* ---------- Tabs ---------- */
+.me5ui-themed:not(.me5e-sheet) nav.tabs:not(.tabs-right) > [data-tab] {
+  font-family: var(--mui-display);
+  font-size: calc(var(--font-size-12) * var(--mui-display-size));
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  color: var(--mui-muted);
+  text-shadow: none;
+}
+.me5ui-themed:not(.me5e-sheet) nav.tabs:not(.tabs-right) > [data-tab]:hover { color: var(--mui-primary-bright); }
+.me5ui-themed:not(.me5e-sheet) nav.tabs:not(.tabs-right) > [data-tab].active {
+  color: var(--mui-secondary-bright);
+  border-bottom: 2px solid var(--mui-secondary);
+  text-shadow: var(--mui-glow-2);
+}
+.me5ui-themed:not(.me5e-sheet) nav.tabs:not(.tabs-right) { border-color: var(--mui-line); }
+
+/* ---------- Lists and tables in core windows (settings, permissions, keybindings...) ---------- */
+.me5ui-themed .window-content :is(table) { background: transparent; border-color: var(--mui-line); }
+.me5ui-themed .window-content :is(thead, tr:nth-child(even)) { background: color-mix(in srgb, var(--mui-primary) 7%, transparent); }
+.me5ui-themed .window-content th { font-family: var(--mui-label); text-transform: uppercase; color: var(--mui-primary-bright); }
+.me5ui-themed .window-content hr { border-color: var(--mui-line); }
+.me5ui-themed ::-webkit-scrollbar-thumb { background: var(--mui-primary-dim); border: 1px solid var(--mui-primary); }
+.me5ui-themed ::-webkit-scrollbar-track { background: var(--mui-bg-0); }

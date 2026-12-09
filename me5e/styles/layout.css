@@ -323,6 +323,12 @@
   .dnd5e2.me5e-sheet:is(.character, .npc).vertical-tabs nav.tabs > .item:not(.active) :is(i, dnd5e-icon) { display: inline !important; }
   .dnd5e2.me5e-sheet:is(.character, .npc).vertical-tabs nav.tabs > .item { flex: 1 1 auto; }
 }
+/* Characters have one more tab (Favorites), so they switch to icons a little sooner. */
+@container me5e-sheet (max-width: 900px) {
+  .dnd5e2.me5e-sheet.character.vertical-tabs nav.tabs > .item:not(.active)::after { content: none; }
+  .dnd5e2.me5e-sheet.character.vertical-tabs nav.tabs > .item:not(.active) :is(i, dnd5e-icon) { display: inline !important; }
+  .dnd5e2.me5e-sheet.character.vertical-tabs nav.tabs > .item { flex: 1 1 auto; }
+}
 .dnd5e2.me5e-sheet:is(.character, .npc) .window-content { container: me5e-sheet / inline-size; }
 
 /* ---------- Body: sidebar full height, the tab under the header ---------- */

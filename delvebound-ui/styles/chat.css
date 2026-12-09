@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Delvebound UI: chat cards and dice rolls.
+   ========================================================================== */
+/* ---------- Chat cards ---------- */
+:is(.chat-popout, #chat-log, .chat-log) .message.delve-themed {
+  background: var(--delve-paper);
+  border: 1px solid var(--delve-gold-dark);
+  border-block-end-width: 2px;
+  color: var(--delve-ink);
+  font-family: var(--delve-serif);
+  box-shadow: 0 2px 6px #0006;
+}
+:is(.chat-popout, #chat-log, .chat-log) .message.delve-themed :is(.message-header .title, .message-sender) {
+  font-family: var(--delve-display);
+  color: var(--delve-ink);
+  font-weight: 700;
+}
+:is(.chat-popout, #chat-log, .chat-log) .message.delve-themed .message-header .avatar img { border: 1px solid var(--delve-gold); }
+.message.delve-themed .chat-card :is(.description .summary, .card-header .name-stacked) .title {
+  font-family: var(--delve-display);
+  font-weight: 700;
+  font-size: var(--font-size-15);
+  color: var(--delve-ink);
+}
+.message.delve-themed .chat-card :is(.description .summary, .card-header .name-stacked) .subtitle { font-family: var(--delve-serif); font-style: italic; color: var(--delve-ink-muted); }
+.message.delve-themed .chat-card :is(.description .details, .card-description) { font-family: var(--delve-serif); font-size: var(--font-size-13); }
+.message.delve-themed .chat-card .description { border-color: var(--delve-parchment-line); }
+.message.delve-themed .chat-card .pills .pill { border-color: var(--delve-parchment-line); background: var(--delve-card); color: var(--delve-ink); font-family: var(--delve-display); }
+.message.delve-themed .dice-roll .dice-total {
+  font-family: var(--delve-display);
+  font-weight: 700;
+  font-size: var(--font-size-20);
+  background: var(--delve-card);
+  border-color: var(--delve-parchment-line);
+  color: var(--delve-ink);
+}
+.message.delve-themed .dice-roll :is(.dice-formula, .dice-tooltip .part-formula) {
+  background: color-mix(in srgb, var(--delve-ink) 6%, transparent);
+  border-color: var(--delve-parchment-line);
+  color: var(--delve-ink);
+}
+.message.delve-themed .dice-roll .dice-total.critical { color: var(--delve-health-2); border-color: var(--delve-gold); }
+.message.delve-themed .dice-roll .dice-total.fumble { color: var(--delve-accent-bright); }
+

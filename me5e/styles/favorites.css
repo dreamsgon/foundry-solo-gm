@@ -1,0 +1,135 @@
+/* ==========================================================================
+   Favorites tab (character sheet): the favorites list moved out of the sidebar into its own tab, sorted into
+   groups (Weapons, Powers, Gear, Features, Skills & Tools, Power Slots, Effects), A to Z within each.
+   The chamfered frame comes from shapes.css.
+   ========================================================================== */
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites { padding: 4px 2px 8px; }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > h3 { display: none; }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 6px 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Group headings span the row, like the section headings on the other tabs. */
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > ul > li.me5e-fav-group {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0 0 3px;
+  border-block-end: 1px solid var(--me5e-primary);
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  color: var(--me5e-primary-bright);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > ul > li.me5e-fav-group:first-child { margin-block-start: 0; }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > ul > li.me5e-fav-group::before {
+  content: "";
+  inline-size: 7px;
+  block-size: 7px;
+  background: var(--me5e-secondary);
+  transform: rotate(45deg);
+  box-shadow: var(--me5e-glow-2);
+}
+
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > ul > li.me5e-fav {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 5px 8px 5px 6px;
+  gap: 8px;
+  min-block-size: 46px;
+  --me5e-frame-accent: var(--me5e-secondary);
+  --me5e-frame-accent-w: 2px;
+  --me5e-frame-shape: var(--me5e-chamfer-sm);
+  --me5e-frame-fill: linear-gradient(90deg, color-mix(in srgb, var(--me5e-secondary) 10%, var(--me5e-bg-1)), var(--me5e-bg-0));
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > ul > li.me5e-fav:hover {
+  --me5e-frame-line: var(--me5e-primary);
+  --me5e-frame-fill: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 22%, var(--me5e-bg-1)), var(--me5e-bg-0));
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > ul > li.me5e-fav.suppressed { opacity: .55; }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites figure { position: relative; flex: 0 0 34px; margin: 0; }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites img {
+  inline-size: 34px;
+  block-size: 34px;
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background: rgb(0 0 0 / 40%);
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .deletion-control { position: absolute; inset: auto auto -2px -2px; color: var(--me5e-danger); }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .name-stacked {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .name-stacked .title {
+  font-family: var(--me5e-font);
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--me5e-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .name-stacked .subtitle {
+  color: var(--me5e-muted);
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .name-stacked.rollable { cursor: var(--cursor-pointer, pointer); }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .name-stacked.rollable:hover .title { color: var(--me5e-primary-bright); text-shadow: var(--me5e-glow); }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .info {
+  flex: 0 0 auto;
+  min-inline-size: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .info .primary {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-family: var(--me5e-font);
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .info .primary.uses .value { color: var(--me5e-secondary-bright); }
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .info .primary input {
+  inline-size: 2.2em;
+  text-align: end;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+}
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .info .secondary,
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites .info .passive { font-size: 10px; color: var(--me5e-muted); }
+/* Drop target: the full row at the end. */
+.dnd5e2.me5e-sheet .me5e-favorites-tab .favorites > ul > li.drop {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  margin: 10px 0 0;
+  padding: 12px;
+  border: 1px dashed var(--me5e-line);
+  border-radius: 0;
+  color: var(--me5e-muted);
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}

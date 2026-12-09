@@ -1,0 +1,523 @@
+/* ==========================================================================
+   Delvebound character sheet
+   Builds on the dnd5e 6 character sheet; everything is scoped to .delve-sheet.
+   ========================================================================== */
+
+/* ---------- Window & paper ---------- */
+.dnd5e2.sheet.delve-sheet {
+  background: var(--delve-paper);
+  border: 1px solid var(--delve-gold-dark);
+  box-shadow: 0 0 0 1px #000a, 0 8px 28px #000c;
+  color: var(--delve-ink);
+}
+.dnd5e2.sheet.delve-sheet .window-content { background: transparent; }
+.dnd5e2.sheet.delve-sheet .window-header { color: var(--delve-on-dark); }
+
+/* ---------- Header: the night sky ---------- */
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header {
+  background: var(--delve-sky);
+  border-bottom: 3px double var(--delve-gold);
+  box-shadow: inset 0 -12px 24px #0007;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header .document-name {
+  font-family: var(--delve-title, var(--delve-display));
+  font-weight: 700;
+  font-size: var(--font-size-36);
+  letter-spacing: .04em;
+  color: var(--delve-on-dark);
+  text-shadow: 0 0 12px color-mix(in srgb, var(--delve-night-glow) 70%, transparent), 0 2px 2px #000;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header > .left .class {
+  font-family: var(--delve-display);
+  font-weight: 600;
+  letter-spacing: .12em;
+  color: var(--delve-gold-bright);
+  text-transform: uppercase;
+}
+.dnd5e2.sheet.delve-sheet .delve-subline {
+  font-family: var(--delve-serif);
+  font-style: italic;
+  font-size: var(--font-size-14);
+  color: var(--delve-on-dark-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  line-height: 1.1;
+}
+.dnd5e2.sheet.delve-sheet .delve-subline .delve-dot {
+  font-style: normal;
+  font-size: 7px;
+  color: var(--delve-gold);
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header > .right > div:last-child .xp-label {
+  color: var(--delve-gold-bright);
+  font-family: var(--delve-display);
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header > .right > div:last-child .xp-bar {
+  border-color: var(--delve-gold);
+  background: #0009;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header > .right > div:last-child .xp-bar::after {
+  background: linear-gradient(90deg, var(--delve-gold-dark), var(--delve-gold-bright));
+}
+.dnd5e2.sheet.delve-sheet .gold-button {
+  background: var(--delve-leather-2);
+  border: 1px solid var(--delve-gold);
+  color: var(--delve-gold-bright);
+}
+
+/* ---------- Badges ---------- */
+.dnd5e2.sheet.delve-sheet .level-badge {
+  background-image: url("../ui/imperial-level-badge.svg");
+  font-family: var(--delve-display);
+  font-weight: 700;
+  color: var(--delve-on-dark);
+  text-shadow: 0 0 8px var(--delve-night-glow), 0 1px 2px #000;
+}
+.dnd5e2.sheet.delve-sheet .ac-badge {
+  background: url("../ui/imperial-ac-badge.svg") no-repeat center / contain;
+  font-family: var(--delve-display);
+  font-weight: 700;
+  color: var(--delve-on-dark);
+  line-height: 58px;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header > .right .inspiration {
+  background-image: url("../ui/imperial-inspiration.svg");
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .card .stats .lozenges .lozenge {
+  background-image: url("../ui/imperial-lozenge.svg");
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .card .stats .lozenges .lozenge .value {
+  font-family: var(--delve-display);
+  color: var(--delve-on-dark);
+  line-height: 28px;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .card .stats .lozenges .lozenge .label {
+  font-family: var(--delve-display);
+  font-weight: 600;
+  letter-spacing: .06em;
+}
+
+/* ---------- Attributes ---------- */
+.dnd5e2.sheet.actor.character.delve-sheet .ability-scores .ability-score::before {
+  background: transparent url("../ui/imperial-ability-tab.svg") no-repeat top center / contain;
+  filter: none;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .ability-scores .ability-score .label {
+  font-family: var(--delve-display);
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: var(--delve-accent);
+}
+.dnd5e2.sheet.actor.character.delve-sheet .ability-scores .ability-score .mod {
+  font-family: var(--delve-display);
+  font-weight: 700;
+  font-size: var(--font-size-20);
+  line-height: 1;
+  color: var(--delve-ink);
+}
+.dnd5e2.sheet.actor.character.delve-sheet .ability-scores .ability-score .score {
+  background: var(--delve-leather);
+  color: var(--delve-gold-bright);
+  font-family: var(--delve-display);
+  border: 1px solid var(--delve-gold);
+  border-radius: 2px;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .ability-scores .ability-score .score > input { color: inherit; }
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-daedric .ability-scores .ability-score .label { color: var(--delve-gold-bright); }
+
+/* ---------- Sidebar card: tooled leather ---------- */
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .card {
+  background:
+    radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--delve-leather-3) 70%, transparent), transparent 60%),
+    linear-gradient(var(--delve-leather-2), var(--delve-leather));
+  border: 1px solid var(--delve-gold-dark);
+  box-shadow: 0 0 0 1px #0008, 0 4px 14px #0009, inset 0 0 0 3px var(--delve-leather), inset 0 0 0 4px color-mix(in srgb, var(--delve-gold) 45%, transparent);
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .card .card-tab { background: var(--delve-leather); }
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .card .portrait > img {
+  border-bottom: 2px solid var(--delve-gold);
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .card .portrait::after {
+  border: 1px solid var(--delve-gold);
+  box-shadow: inset 0 0 0 3px #0005, inset 0 0 0 4px color-mix(in srgb, var(--delve-gold) 40%, transparent);
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .card .meter-group > .label {
+  font-family: var(--delve-display);
+  font-weight: 600;
+  letter-spacing: .06em;
+  color: var(--delve-gold-bright);
+}
+.dnd5e2.sheet.delve-sheet .pips .pip {
+  border-color: var(--delve-gold);
+  background: var(--delve-leather);
+}
+.dnd5e2.sheet.delve-sheet .pips .pip.filled { background: var(--delve-accent-bright); }
+
+/* Meters */
+.dnd5e2.sheet.delve-sheet .sidebar .meter {
+  --meter-background: #0008;
+  border: 1px solid var(--delve-gold-dark);
+  border-radius: 3px;
+}
+.dnd5e2.sheet.delve-sheet .meter .progress .label,
+.dnd5e2.sheet.delve-sheet .meter.progress .label {
+  font-family: var(--delve-display);
+  font-weight: 700;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .sidebar .meter.hit-dice.progress::before {
+  background: linear-gradient(to right, var(--delve-hd-1), var(--delve-hd-2));
+}
+.dnd5e2.sheet.delve-sheet .meter.sectioned > .tmp { border-left-color: var(--delve-gold-dark); }
+
+/* Magicka */
+.dnd5e2.sheet.delve-sheet .meter.magicka .progress::before {
+  block-size: unset;
+  inset-block: 1px;
+  inset-inline-start: 1px;
+  inline-size: calc(var(--bar-percentage) - 2px);
+  border-radius: 2px;
+  clip-path: unset;
+  background: linear-gradient(to right, var(--delve-magicka-1), var(--delve-magicka-2));
+  box-shadow: inset 0 1px 0 1px rgb(255 255 255 / 25%), 0 0 10px color-mix(in srgb, var(--delve-magicka-2) 45%, transparent);
+}
+.dnd5e2.sheet.delve-sheet .meter.magicka .progress { width: 100%; }
+.dnd5e2.sheet.delve-sheet .meter.magicka .progress .label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2px;
+  padding-inline: 2px 8px;
+}
+.dnd5e2.sheet.delve-sheet .meter.magicka .label .delve-magicka-value {
+  flex: 0 0 auto;
+  width: 2.6em;
+  text-align: right;
+  background: none;
+  border: none;
+  color: var(--color-text-light-0, #fff);
+  font: inherit;
+  font-size: var(--font-size-16);
+  padding: 0;
+  height: auto;
+}
+.dnd5e2.sheet.delve-sheet .delve-magicka-value::-webkit-inner-spin-button { display: none; }
+.dnd5e2.sheet.delve-sheet .meter.magicka .label .max,
+.dnd5e2.sheet.delve-sheet .meter.magicka .label .separator { color: rgb(255 255 255 / 80%); font-size: var(--font-size-16); }
+.dnd5e2.sheet.delve-sheet .delve-magicka-group .delve-sub {
+  color: var(--delve-on-dark-muted);
+  font-weight: 400;
+  letter-spacing: .02em;
+  margin-left: .35rem;
+  font-size: 10px;
+}
+.dnd5e2.sheet.delve-sheet .delve-buttons { display: flex; gap: 4px; }
+.dnd5e2.sheet.delve-sheet .delve-buttons .unbutton { color: var(--delve-gold); font-size: 11px; }
+.dnd5e2.sheet.delve-sheet .delve-buttons .unbutton:hover { color: var(--delve-gold-bright); text-shadow: 0 0 6px var(--delve-gold); }
+.dnd5e2.sheet.delve-sheet .delve-magicka-config {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 10px;
+  color: var(--delve-on-dark-muted);
+  font-family: var(--delve-display);
+}
+.dnd5e2.sheet.delve-sheet .delve-magicka-config label { display: flex; align-items: center; gap: 4px; }
+.dnd5e2.sheet.delve-sheet .delve-magicka-config input {
+  width: 42px;
+  height: 20px;
+  text-align: center;
+  background: #0006;
+  border: 1px solid var(--delve-gold-dark);
+  color: var(--delve-on-dark);
+}
+
+/* ---------- Birthsign plaque (stats card, above Hit Points) ---------- */
+.dnd5e2.sheet.delve-sheet .delve-birthsign {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0.5rem 6px;
+  padding: 4px 8px 4px 4px;
+  border: 1px solid var(--delve-gold-dark);
+  border-radius: 24px 4px 4px 24px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--delve-night-2) 80%, transparent), transparent 85%);
+  box-shadow: inset 0 0 0 1px #0006;
+  cursor: default;
+}
+.dnd5e2.sheet.delve-sheet .delve-birthsign-disc {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 40% 35%, var(--delve-night-2), var(--delve-night-1) 75%);
+  border: 1.5px solid var(--delve-gold);
+  box-shadow: 0 0 0 1px #000a, 0 2px 6px #000a, inset 0 0 10px color-mix(in srgb, var(--delve-night-glow) 60%, transparent);
+  color: var(--delve-gold);
+}
+.dnd5e2.sheet.delve-sheet .delve-birthsign.empty .delve-birthsign-disc { opacity: .7; font-size: 14px; }
+.dnd5e2.sheet.delve-sheet .delve-constellation { width: 30px; height: 30px; overflow: visible; }
+.dnd5e2.sheet.delve-sheet .delve-constellation .lines line {
+  stroke: color-mix(in srgb, var(--delve-gold-bright) 70%, transparent);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.dnd5e2.sheet.delve-sheet .delve-constellation .halo { fill: color-mix(in srgb, #fff 18%, transparent); }
+.dnd5e2.sheet.delve-sheet .delve-constellation .star { fill: #fffbe8; filter: drop-shadow(0 0 2px #fff); }
+.dnd5e2.sheet.delve-sheet .delve-birthsign-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.dnd5e2.sheet.delve-sheet .delve-birthsign-caption {
+  font-family: var(--delve-display);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--delve-on-dark-muted);
+}
+.dnd5e2.sheet.delve-sheet .delve-birthsign-name {
+  font-family: var(--delve-title, var(--delve-display));
+  font-weight: 700;
+  font-size: var(--font-size-14);
+  letter-spacing: .04em;
+  color: var(--delve-gold-bright);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dnd5e2.sheet.delve-sheet .delve-birthsign-select {
+  font-family: var(--delve-display);
+  font-size: var(--font-size-12);
+  height: 22px;
+  width: 100%;
+  padding: 0 4px;
+  background: #0008;
+  color: var(--delve-gold-bright);
+  border: 1px solid var(--delve-gold-dark);
+}
+
+/* ---------- Favorites tab ---------- */
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites > h3 {
+  color: var(--delve-accent);
+  border-bottom: 1px solid var(--delve-gold);
+  margin: 0 0 .5rem;
+  display: flex;
+  gap: .4rem;
+  align-items: center;
+}
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px;
+}
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites > ul li {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: 6px 8px;
+  border: 1px solid var(--delve-parchment-line);
+  border-radius: 4px;
+  background: color-mix(in srgb, #fffaf0 40%, transparent);
+  box-shadow: 0 1px 3px #0002;
+}
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites > ul li.delve-fav-group {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin-top: .5rem;
+  padding: 0 2px;
+  border: none;
+  background: none;
+  box-shadow: none;
+  font-family: var(--delve-display);
+  font-size: var(--font-size-13);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--delve-accent);
+}
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites > ul li.delve-fav-group:first-child { margin-top: 0; }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites > ul li.delve-fav-group::after {
+  content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--delve-gold), transparent);
+}
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites > ul li.drop {
+  grid-column: 1 / -1;
+  justify-content: center;
+  border: 2px dashed var(--delve-parchment-line);
+  background: none;
+  box-shadow: none;
+  color: var(--delve-ink-muted);
+  opacity: .6;
+  padding: .7rem;
+}
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites figure { margin: 0; position: relative; flex: 0 0 40px; width: 40px; height: 40px; }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites img { width: 40px; height: 40px; border: 1px solid var(--delve-gold-dark); border-radius: 3px; background: var(--delve-leather); }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .deletion-control { position: absolute; inset: auto auto 2px 2px; }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .name-stacked { flex: 1 1 auto; width: auto; display: flex; flex-direction: column; min-width: 0; text-align: left; }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .name-stacked > span { display: block; line-height: 1.2; }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .name-stacked .title { font-family: var(--delve-serif); font-weight: 600; font-size: var(--font-size-16); color: var(--delve-ink); }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .name-stacked .subtitle { font-size: var(--font-size-11); color: var(--delve-ink-muted); }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .name-stacked.rollable { cursor: var(--cursor-pointer); }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .name-stacked.rollable:hover .title { text-shadow: 0 0 8px var(--delve-gold); }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .info { flex: 0 0 64px; display: flex; flex-direction: column; align-items: center; }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .info .primary { font-family: var(--delve-display); font-weight: 700; font-size: var(--font-size-16); display: flex; gap: 2px; align-items: center; color: var(--delve-ink); }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .info .primary input { width: 2.5em; text-align: right; background: none; border: none; padding: 0; font: inherit; color: inherit; }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .info .passive { font-size: var(--font-size-12); color: var(--delve-ink-muted); margin-left: 2px; }
+.dnd5e2.sheet.delve-sheet .delve-favorites-tab .favorites .info .secondary { font-size: var(--font-size-10); color: var(--delve-ink-muted); }
+.dnd5e2.sheet.delve-sheet:is(.theme-dark) .delve-favorites-tab .favorites > ul li:not(.drop, .delve-fav-group) { background: #0004; }
+
+/* ---------- Tab body ---------- */
+.dnd5e2.sheet.delve-sheet :is(h3, .roboto-upper) {
+  font-family: var(--delve-display);
+  font-weight: 700;
+  letter-spacing: .06em;
+}
+.dnd5e2.sheet.delve-sheet :is(filigree-box > h3, .pills-group h3) {
+  font-family: var(--delve-title, var(--delve-display));
+}
+.dnd5e2.sheet.delve-sheet filigree-box h3,
+.dnd5e2.sheet.delve-sheet .pills-group h3 {
+  color: var(--delve-accent);
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-daedric :is(filigree-box h3, .pills-group h3) { color: var(--delve-gold-bright); }
+.dnd5e2.sheet.delve-sheet .skills li .name,
+.dnd5e2.sheet.delve-sheet .saves li .name {
+  font-family: var(--delve-serif);
+  font-size: var(--font-size-15);
+  color: var(--delve-ink);
+}
+.dnd5e2.sheet.delve-sheet .skills li .ability,
+.dnd5e2.sheet.delve-sheet .tools li .ability {
+  font-family: var(--delve-display);
+  color: var(--delve-ink-muted);
+}
+.dnd5e2.sheet.delve-sheet .skills li .bonus,
+.dnd5e2.sheet.delve-sheet .saves li .bonus {
+  font-family: var(--delve-display);
+  font-weight: 700;
+  color: var(--delve-ink);
+}
+.dnd5e2.sheet.delve-sheet .skills li .passive { color: var(--delve-ink-muted); }
+.dnd5e2.sheet.delve-sheet proficiency-cycle { color: var(--delve-accent); }
+.dnd5e2.sheet.delve-sheet .pill-lg {
+  border: 1px solid var(--delve-parchment-line);
+  background: color-mix(in srgb, #fffaf0 40%, transparent);
+  box-shadow: 0 1px 3px #0002;
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .pill-lg.texture {
+  background:
+    radial-gradient(ellipse at 100% 50%, color-mix(in srgb, var(--delve-gold) 18%, transparent), transparent 60%),
+    color-mix(in srgb, #fffaf0 40%, transparent);
+}
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-body .pill-lg.texture::before { display: none; }
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-daedric .sheet-body :is(.pill-lg, .pill-lg.texture) {
+  background: radial-gradient(ellipse at 100% 50%, color-mix(in srgb, var(--delve-gold) 18%, transparent), transparent 60%), #0004;
+}
+.dnd5e2.sheet.delve-sheet .pill-lg .title { font-family: var(--delve-serif); font-weight: 600; font-size: var(--font-size-16); color: var(--delve-ink); }
+.dnd5e2.sheet.delve-sheet .pill {
+  border-color: var(--delve-parchment-line);
+  background: color-mix(in srgb, #fffaf0 35%, transparent);
+  font-family: var(--delve-display);
+  color: var(--delve-ink);
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-daedric .pill { background: #0003; }
+
+/* Item lists & spellbook */
+.dnd5e2.sheet.delve-sheet .items-section .items-header {
+  border-bottom: 1px solid var(--delve-gold);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--delve-gold) 22%, transparent), transparent);
+}
+.dnd5e2.sheet.delve-sheet .items-section .items-header h3 { color: var(--delve-accent); }
+.dnd5e2.sheet.delve-sheet.delve-theme-daedric .items-section .items-header h3 { color: var(--delve-gold-bright); }
+.dnd5e2.sheet.delve-sheet .item-list .item .item-name .title { font-family: var(--delve-serif); font-size: var(--font-size-15); font-weight: 600; }
+.dnd5e2.sheet.delve-sheet .spellcasting.card {
+  background: color-mix(in srgb, #fffaf0 35%, transparent);
+  border: 1px solid var(--delve-parchment-line);
+}
+.dnd5e2.sheet.delve-sheet .spellcasting.card .header h3 { color: var(--delve-accent); }
+.dnd5e2.sheet.delve-sheet .spellcasting.card .value { font-family: var(--delve-display); font-weight: 700; }
+
+/* ---------- Side tabs: leather bookmarks ---------- */
+.dnd5e2.sheet.delve-sheet nav.tabs-right .item {
+  background: linear-gradient(90deg, var(--delve-leather), var(--delve-leather-2));
+  border: 1px solid var(--delve-gold-dark);
+  border-left: none;
+  color: var(--delve-gold);
+}
+.dnd5e2.sheet.delve-sheet nav.tabs-right .item.active {
+  background: linear-gradient(90deg, var(--delve-leather-2), var(--delve-leather-3));
+  border-color: var(--delve-gold);
+  color: var(--delve-gold-bright);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--delve-gold) 40%, transparent);
+}
+
+/* ---------- Inputs ---------- */
+.dnd5e2.sheet.delve-sheet .tab-body :is(input, select):not([type=checkbox], [type=radio], [type=range], .uninput) {
+  --input-border-color: var(--delve-parchment-line);
+}
+
+/* Magicka cost on spell section headers */
+.dnd5e2.sheet.delve-sheet .items-section[data-type="spell"] .items-header h3:has(.delve-spell-cost) {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.dnd5e2.sheet.delve-sheet .items-header h3 .delve-spell-cost {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: .5rem;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--delve-magicka-1), var(--delve-magicka-2));
+  color: #fff;
+  font-family: var(--delve-display);
+  font-size: 9px;
+  letter-spacing: .06em;
+  line-height: 15px;
+  white-space: nowrap;
+  vertical-align: middle;
+  box-shadow: 0 0 6px color-mix(in srgb, var(--delve-magicka-2) 45%, transparent);
+}
+.dnd5e2.sheet.delve-sheet .items-header h3 .delve-spell-cost i { font-size: 8px; }
+
+/* Spellcasting card */
+.dnd5e2.sheet.delve-sheet .spellcasting.card .header {
+  background: linear-gradient(90deg, var(--delve-leather), var(--delve-leather-3));
+  border-bottom: 1px solid var(--delve-gold);
+}
+.dnd5e2.sheet.delve-sheet .spellcasting.card .header h3 { color: var(--delve-gold-bright); }
+.dnd5e2.sheet.delve-sheet .spellcasting.card .label { font-family: var(--delve-display); font-size: 9px; color: var(--delve-ink-muted); }
+
+/* Edit mode name field */
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header input.document-name {
+  font-size: var(--font-size-30);
+  background: #0005;
+  border: none;
+  border-bottom: 1px solid var(--delve-gold);
+  border-radius: 0;
+  height: auto;
+  width: 100%;
+}
+
+/* Dark theme: no dnd5e background art behind the header */
+.dnd5e2.sheet.actor.character.delve-sheet { --dnd5e-character-background-content: none; --dnd5e-character-body-image: none; }
+.dnd5e2.sheet.actor.character.delve-sheet .window-content::before { display: none; }
+
+/* ---------- Dwemer: brass plate instead of leather ---------- */
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-dwemer .sheet-body .sidebar .card {
+  background:
+    radial-gradient(circle at 8px 8px, var(--delve-gold-bright) 0 2px, var(--delve-gold-dark) 2.5px, transparent 3.5px),
+    radial-gradient(circle at calc(100% - 8px) 8px, var(--delve-gold-bright) 0 2px, var(--delve-gold-dark) 2.5px, transparent 3.5px),
+    radial-gradient(circle at 8px calc(100% - 8px), var(--delve-gold-bright) 0 2px, var(--delve-gold-dark) 2.5px, transparent 3.5px),
+    radial-gradient(circle at calc(100% - 8px) calc(100% - 8px), var(--delve-gold-bright) 0 2px, var(--delve-gold-dark) 2.5px, transparent 3.5px),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 3%) 0 1px, transparent 1px 3px),
+    linear-gradient(160deg, var(--delve-leather-3), var(--delve-leather) 70%);
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-dwemer .delve-birthsign-disc { border-radius: 12px; transform: rotate(45deg); }
+.dnd5e2.sheet.delve-sheet.delve-theme-dwemer .delve-birthsign-disc > * { transform: rotate(-45deg); }
+.dnd5e2.sheet.delve-sheet.delve-theme-dwemer .delve-birthsign { gap: 8px; }
+
+/* Keep the title bar (the drag handle) above the sheet: dnd5e pulls the content up under it. */
+.dnd5e2.sheet.delve-sheet:not(.minimized) > .window-header { z-index: 1; }

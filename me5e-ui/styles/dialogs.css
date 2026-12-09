@@ -1,0 +1,41 @@
+/* ==========================================================================
+   Mass Effect 5e UI: dnd5e's dialogs (cast/use, roll, rest, award, trait pickers...). Frames, fieldsets and
+   buttons come from windows.css; this file adds what's particular to them.
+   ========================================================================== */
+
+/* Roll dialogs: the formula reads like a targeting readout. */
+.me5ui-themed.roll-configuration .formulas .formula {
+  font-family: var(--mui-display);
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--mui-primary-bright);
+  text-shadow: var(--mui-text-glow);
+}
+.me5ui-themed.roll-configuration .formulas .label { font-family: var(--mui-label); text-transform: uppercase; color: var(--mui-muted); }
+.me5ui-themed.roll-configuration .dice dnd5e-icon { color: var(--mui-primary-bright); --icon-fill: var(--mui-primary-bright); filter: drop-shadow(0 0 3px var(--mui-primary)); }
+.me5ui-themed.roll-configuration .dice .label { font-family: var(--mui-display); color: var(--mui-muted); }
+.me5ui-themed .dialog-buttons { gap: 6px; }
+/* Advantage reads green, disadvantage red: the ME5e meanings for good and bad. */
+.me5ui-themed .dialog-buttons button[data-action="advantage"]:not(:hover) { border-color: color-mix(in srgb, var(--mui-green) 70%, transparent); color: var(--mui-green-bright); text-shadow: none; }
+.me5ui-themed .dialog-buttons button[data-action="disadvantage"]:not(:hover) { border-color: color-mix(in srgb, var(--mui-danger) 70%, transparent); color: color-mix(in srgb, var(--mui-danger), white 35%); text-shadow: none; }
+
+/* Cast / use dialogs: the activity summary. */
+.me5ui-themed.activity-usage .window-content > form > :is(fieldset, section) { margin-block: 4px; }
+.me5ui-themed :is(.notes .note, .activity-usage-notes li) { font-family: var(--mui-body); color: var(--mui-secondary-bright); }
+
+/* Rest dialogs. */
+.me5ui-themed:is(.rest, .short-rest, .long-rest) :is(.hit-dice, .denomination, .value) { font-family: var(--mui-display); color: var(--mui-primary-bright); }
+.me5ui-themed:is(.rest, .short-rest, .long-rest) p { font-family: var(--mui-body); font-size: var(--font-size-13); }
+
+/* dnd5e's pill lists, trait checklists and award rows. */
+.me5ui-themed.dnd5e2 :is(.pills .pill, .pill-lg) {
+  background: color-mix(in srgb, var(--mui-primary) 12%, transparent);
+  border: 1px solid var(--mui-line);
+  border-radius: 0;
+  color: var(--mui-primary-bright);
+}
+.me5ui-themed.dnd5e2 .pills .pill.active { border-color: var(--mui-secondary); color: var(--mui-secondary-bright); }
+.me5ui-themed.dnd5e2 :is(.trait-list, .checklist) label { font-family: var(--mui-body); }
+
+/* Foundry's own small dialogs (confirm, prompt). */
+.me5ui-themed.dialog .window-content > :is(p, div):first-child { font-family: var(--mui-body); }

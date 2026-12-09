@@ -541,5 +541,13 @@
   "ME5E.MissionComputer.SceneSquad": "Squad",
   "ME5E.MissionComputer.SceneShip": "Ship",
   "ME5E.MissionComputer.SceneGalaxy": "Galaxy Map",
-  "ME5E.MissionComputer.NoPlayScene": "There's no other scene to return to yet. Pick one from the scene navigation bar."
+  "ME5E.MissionComputer.NoPlayScene": "There's no other scene to return to yet. Pick one from the scene navigation bar.",
+  "ME5E.Favorites.Group.weapons": "Weapons",
+  "ME5E.Favorites.Group.powers": "Powers",
+  "ME5E.Favorites.Group.gear": "Gear",
+  "ME5E.Favorites.Group.features": "Features",
+  "ME5E.Favorites.Group.skills": "Skills & Tools",
+  "ME5E.Favorites.Group.slots": "Power Slots",
+  "ME5E.Favorites.Group.effects": "Effects",
+  "ME5E.Favorites.Group.other": "Other"
 }

@@ -1,0 +1,181 @@
+/* ==========================================================================
+   Mass Effect 5e UI: palettes.
+   Each theme sets four base colours (primary, secondary, green, background), the same four the ME5e sheet module's
+   "Sheet Colors" use; everything else is mixed from them here. That way a chat card can take its speaker's own
+   sheet colours by overriding just the four on its element.
+   <body> carries .me5ui and .me5ui-theme-<key>; windows, chat cards and the interface carry .me5ui-themed too.
+   ========================================================================== */
+
+@font-face {
+  font-family: "ME5e UI Orbitron";
+  src: url("../fonts/Orbitron-latin.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ME5e UI Archivo";
+  src: url("../fonts/Archivo-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* ---------- Base colours per theme ---------- */
+body.me5ui, .me5ui-themed {
+  --mui-primary: #2b9bff;
+  --mui-secondary: #ff8a1f;
+  --mui-green: #3fd18a;
+  --mui-background: #0f1c2d;
+  --mui-danger: #ff4d3d;
+}
+:is(body.me5ui, .me5ui-themed).me5ui-theme-paragon { --mui-primary: #2f8cff; --mui-secondary: #ff9d33; --mui-green: #35e0a0; --mui-background: #0f1c2d; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-renegade { --mui-primary: #e5372b; --mui-secondary: #ff8a1f; --mui-green: #5bd67a; --mui-background: #1f1012; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-asari { --mui-primary: #8b6bff; --mui-secondary: #4fe3ff; --mui-green: #5fe0b0; --mui-background: #151132; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-krogan { --mui-primary: #d08a3c; --mui-secondary: #e8d25a; --mui-green: #8fcf5a; --mui-background: #1d1710; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-turian { --mui-primary: #4f9fd6; --mui-secondary: #e3e7ec; --mui-green: #58d49a; --mui-background: #121a22; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-salarian { --mui-primary: #43c27a; --mui-secondary: #ffb347; --mui-green: #9be36b; --mui-background: #0e1d16; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-quarian { --mui-primary: #a36be0; --mui-secondary: #ffb347; --mui-green: #5fd6a0; --mui-background: #171126; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-geth { --mui-primary: #3ab3a4; --mui-secondary: #ff5d4a; --mui-green: #7be0a5; --mui-background: #0b1b1b; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-cerberus { --mui-primary: #aeb8c6; --mui-secondary: #f2b234; --mui-green: #6fd39a; --mui-background: #15181d; }
+:is(body.me5ui, .me5ui-themed).me5ui-theme-amalgamate { --mui-primary: #3fd1b4; --mui-secondary: #e06bff; --mui-green: #a6e86b; --mui-background: #0d1a1c; }
+
+/* ---------- Fonts ---------- */
+body.me5ui, .me5ui-themed {
+  --mui-display: "ME5e UI Orbitron", "Orbitron", "Roboto Condensed", sans-serif;
+  --mui-body: "ME5e UI Archivo", "Archivo", "Roboto", sans-serif;
+  --mui-label: "Roboto Condensed", "Arial Narrow", sans-serif;
+  --mui-display-track: .08em;
+  --mui-display-size: .92;
+}
+:is(body.me5ui, .me5ui-themed).me5ui-font-condensed {
+  --mui-display: "Roboto Condensed", "Arial Narrow", sans-serif;
+  --mui-body: "Roboto", "Signika", sans-serif;
+  --mui-display-track: .06em;
+  --mui-display-size: 1;
+}
+/* "Mission Computer" fonts: --mui-mc-display / --mui-mc-body are set on <body> by main.mjs. */
+:is(body.me5ui, .me5ui-themed).me5ui-font-mission {
+  --mui-display: var(--mui-mc-display, "ME5e UI Orbitron"), "Roboto Condensed", sans-serif;
+  --mui-body: var(--mui-mc-body, "ME5e UI Archivo"), "Roboto", sans-serif;
+}
+
+/* ---------- Derived colours (re-declared on every themed element so per-element base colours flow through) ---------- */
+body.me5ui, .me5ui-themed, .me5ui-colors {
+  --mui-primary-bright: color-mix(in srgb, var(--mui-primary), white 42%);
+  --mui-primary-dim: color-mix(in srgb, var(--mui-primary) 45%, var(--mui-bg-1));
+  --mui-secondary-bright: color-mix(in srgb, var(--mui-secondary), white 38%);
+  --mui-green-bright: color-mix(in srgb, var(--mui-green), white 50%);
+  --mui-green-dark: color-mix(in srgb, var(--mui-green), black 62%);
+  --mui-bg-0: color-mix(in srgb, var(--mui-background), black 62%);
+  --mui-bg-1: color-mix(in srgb, var(--mui-background), black 32%);
+  --mui-bg-2: var(--mui-background);
+  --mui-bg-3: color-mix(in srgb, var(--mui-background), white 9%);
+  --mui-line: color-mix(in srgb, var(--mui-background), var(--mui-primary) 32%);
+  --mui-line-bright: color-mix(in srgb, var(--mui-primary) 70%, transparent);
+  --mui-text: color-mix(in srgb, white 84%, var(--mui-primary));
+  --mui-muted: color-mix(in srgb, #8a9db0 75%, var(--mui-primary));
+  --mui-glass: color-mix(in srgb, var(--mui-bg-1) 88%, transparent);
+  --mui-glass-strong: color-mix(in srgb, var(--mui-bg-0) 94%, transparent);
+  --mui-glow: 0 0 8px color-mix(in srgb, var(--mui-primary) 55%, transparent);
+  --mui-glow-2: 0 0 10px color-mix(in srgb, var(--mui-secondary) 60%, transparent);
+  --mui-text-glow: 0 0 6px color-mix(in srgb, var(--mui-primary) 70%, transparent);
+  /* Holo panel: a faint grid over a navy gradient, as on the ME5e sheets. */
+  --mui-grid:
+    linear-gradient(color-mix(in srgb, var(--mui-primary) 6%, transparent) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, color-mix(in srgb, var(--mui-primary) 6%, transparent) 1px, transparent 1px) 0 0 / 24px 24px;
+  --mui-panel:
+    var(--mui-grid),
+    radial-gradient(ellipse at top left, var(--mui-bg-3), var(--mui-bg-0) 75%);
+  --mui-panel-flat: linear-gradient(180deg, var(--mui-bg-2), var(--mui-bg-1));
+  /* Chamfer: cut top-left and bottom-right corners (the Mass Effect "angled" frame). */
+  --mui-cut: 8px;
+  --mui-chamfer: polygon(var(--mui-cut) 0, 100% 0, 100% calc(100% - var(--mui-cut)), calc(100% - var(--mui-cut)) 100%, 0 100%, 0 var(--mui-cut));
+  --mui-cut-sm: 5px;
+  --mui-chamfer-sm: polygon(var(--mui-cut-sm) 0, 100% 0, 100% calc(100% - var(--mui-cut-sm)), calc(100% - var(--mui-cut-sm)) 100%, 0 100%, 0 var(--mui-cut-sm));
+}
+
+/* ---------- Foundry's and dnd5e's own variables, pointed at the palette (themed elements only) ---------- */
+.me5ui-themed.me5ui-themed.me5ui-themed.me5ui-themed {
+  color-scheme: dark;
+  --color-text-primary: var(--mui-text);
+  --color-text-secondary: var(--mui-muted);
+  --color-text-emphatic: var(--mui-primary-bright);
+  --color-text-title: var(--mui-text);
+  --color-text-hyperlink: var(--mui-secondary);
+  --color-border: var(--mui-line);
+  --color-border-highlight: var(--mui-secondary);
+  --color-border-highlight-alt: var(--mui-primary);
+  --color-shadow-primary: var(--mui-primary);
+  --color-shadow-highlight: var(--mui-secondary);
+  --color-underline-header: var(--mui-primary);
+  --color-underline-active: var(--mui-secondary);
+  --color-underline-hover: var(--mui-primary);
+  --color-warm-1: var(--mui-secondary-bright);
+  --color-warm-2: var(--mui-secondary);
+  --color-warm-3: color-mix(in srgb, var(--mui-secondary) 60%, var(--mui-bg-0));
+  --color-scrollbar: var(--mui-primary);
+  --color-scrollbar-track: var(--mui-bg-0);
+  --color-level-success: var(--mui-green);
+  --color-level-warning: var(--mui-secondary);
+  --color-level-error: var(--mui-danger);
+  --color-level-info: var(--mui-primary);
+  --tab-active-color: var(--mui-secondary);
+  --tab-hover-color: var(--mui-primary-bright);
+  --input-background-color: rgb(0 0 0 / 35%);
+  --input-border-color: var(--mui-line);
+  --input-text-color: var(--mui-text);
+  --input-focus-outline-color: var(--mui-primary);
+  --button-background-color: color-mix(in srgb, var(--mui-primary) 12%, transparent);
+  --button-border-color: var(--mui-line);
+  --button-text-color: var(--mui-primary-bright);
+  --button-hover-background-color: color-mix(in srgb, var(--mui-secondary) 85%, black);
+  --button-hover-border-color: var(--mui-secondary-bright);
+  --button-hover-text-color: #120800;
+  --button-focus-outline-color: var(--mui-secondary);
+
+  --dnd5e-color-gold: var(--mui-primary);
+  --dnd5e-color-black: var(--mui-text);
+  --dnd5e-color-maroon: color-mix(in srgb, var(--mui-danger) 45%, var(--mui-bg-1));
+  --dnd5e-color-crimson: var(--mui-primary-bright);
+  --dnd5e-color-red: var(--mui-danger);
+  --dnd5e-color-green: var(--mui-green-dark);
+  --dnd5e-color-orange: var(--mui-secondary);
+  --dnd5e-color-blue-gray-1: var(--mui-bg-1);
+  --dnd5e-color-blue-gray-2: var(--mui-bg-2);
+  --dnd5e-color-blue-gray-3: var(--mui-line);
+  --dnd5e-color-blue-gray-4: var(--mui-bg-3);
+  --dnd5e-color-dark-gray: var(--mui-bg-0);
+  --dnd5e-color-card: var(--mui-bg-2);
+  --dnd5e-color-parchment: var(--mui-bg-2);
+  --dnd5e-background-card: var(--mui-bg-2);
+  --dnd5e-background-parchment: var(--mui-bg-2);
+  --dnd5e-background-alt-1: var(--mui-bg-1);
+  --dnd5e-background-alt-2: var(--mui-bg-3);
+  --dnd5e-background-5: color-mix(in srgb, var(--mui-primary) 6%, transparent);
+  --dnd5e-border-gold: 1px solid var(--mui-line);
+  --dnd5e-border-dotted: 1px dotted var(--mui-line);
+  --dnd5e-border-dashed: 1px dashed var(--mui-line);
+  --dnd5e-border-separator-faint: 1px solid var(--mui-line);
+  --dnd5e-border-separator-heavy: 1px solid var(--mui-line-bright);
+  --dnd5e-ability-color: var(--mui-primary-bright);
+  --dnd5e-heading-3-color: var(--mui-primary-bright);
+  --dnd5e-card-header-1: color-mix(in srgb, var(--mui-primary) 35%, var(--mui-bg-2));
+  --dnd5e-card-header-2: var(--mui-bg-2);
+  --dnd5e-color-scrollbar: var(--mui-primary);
+  --dnd5e-font-modesto: var(--mui-display);
+  --dnd5e-font-roboto-slab: var(--mui-label);
+  --dnd5e-block-header-font: var(--mui-display);
+  --filigree-background-color: color-mix(in srgb, var(--mui-bg-2) 88%, transparent);
+  --filigree-border-color: var(--mui-line);
+  --dnd5e-application-background: var(--mui-panel);
+  --dnd5e-background-texture-denim: var(--mui-panel);
+  --dnd5e-sheet-banner-image: none;
+  --separated-list-item-background-color: var(--mui-bg-2);
+  --separated-list-item-border-color: var(--mui-line);
+  --item-summary-background: var(--mui-bg-1);
+  --background-depth-1: var(--mui-bg-2);
+  --background-depth-2: var(--mui-bg-1);
+  --background-depth-3: var(--mui-bg-0);
+  --activity-icon-color: var(--mui-primary-bright);
+  --damage-icon-color: var(--mui-muted);
+  --sidebar-background: var(--mui-panel);
+}

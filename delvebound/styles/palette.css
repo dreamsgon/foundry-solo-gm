@@ -1,0 +1,346 @@
+/* ==========================================================================
+   Delvebound palettes: every theme's colours and paper, and Foundry's and dnd5e's own colour variables
+   pointed at them. Shared by the Delvebound sheet module and the Delvebound UI module (keep the copies the same:
+   tools/sync-shared.mjs copies this file). Elements opt in with .delve-themed plus .delve-theme-<key>. The UI module also puts .delve-ui and the theme
+   classes on <body>, so tooltips, menus and notifications get the palette (but not the variable mapping).
+   ========================================================================== */
+
+
+.delve-themed.delve-themed.delve-themed.delve-themed,
+body.delve-ui.delve-ui.delve-ui {
+  --delve-leather: #2e2219;
+  --delve-leather-2: #3e2e21;
+  --delve-leather-3: #4d3a29;
+  --delve-parchment: #efe4c9;
+  --delve-parchment-2: #e2d2ab;
+  --delve-parchment-line: #c8b58a;
+  --delve-gold: #c9a24a;
+  --delve-gold-bright: #ecd08a;
+  --delve-gold-dark: #7d5f22;
+  --delve-accent: #7c1f1c;
+  --delve-accent-bright: #a83a2c;
+  --delve-ink: #2a2018;
+  --delve-ink-muted: #6b5a44;
+  --delve-on-dark: #f3e6c4;
+  --delve-on-dark-muted: #bba67a;
+  --delve-night-1: #10142a;
+  --delve-night-2: #2a2148;
+  --delve-night-glow: #5b4f8f;
+  --delve-health-1: #6e1410;
+  --delve-health-2: #c8392c;
+  --delve-magicka-1: #173a7a;
+  --delve-magicka-2: #4a8ee0;
+  --delve-stamina-1: #1f5a2a;
+  --delve-stamina-2: #5aa64e;
+  --delve-hd-1: #5b4316;
+  --delve-hd-2: #b48a3a;
+  --delve-display: "Delve Cinzel", "Trajan Pro", "Times New Roman", serif;
+  --delve-serif: "Delve Garamond", "Garamond", "Georgia", serif;
+  --delve-paper:
+    radial-gradient(ellipse at 20% 0%, rgb(255 250 235 / 70%), transparent 60%),
+    radial-gradient(ellipse at 100% 100%, rgb(150 110 50 / 14%), transparent 55%),
+    linear-gradient(var(--delve-parchment), var(--delve-parchment-2));
+  --delve-sky:
+    radial-gradient(1px 1px at 12% 22%, #fff 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 31% 68%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 44% 14%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 58% 80%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 67% 34%, #fff 50%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 79% 60%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 88% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 82%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 22% 46%, #fff 50%, transparent 51%),
+    radial-gradient(ellipse 60% 120% at 70% 110%, color-mix(in srgb, var(--delve-night-glow) 55%, transparent), transparent 70%),
+    linear-gradient(160deg, var(--delve-night-2), var(--delve-night-1) 65%);
+}
+/* dnd5e and Foundry variables pointed at the palette: only on themed elements, never on <body>. */
+.delve-themed.delve-themed.delve-themed.delve-themed {
+  --dnd5e-color-gold: var(--delve-gold);
+  --dnd5e-color-maroon: var(--delve-accent);
+  --dnd5e-color-crimson: var(--delve-accent-bright);
+  --dnd5e-color-red: var(--delve-accent-bright);
+  --dnd5e-color-parchment: var(--delve-parchment);
+  --dnd5e-background-parchment: var(--delve-parchment);
+  --dnd5e-background-alt-2: var(--delve-leather);
+  --dnd5e-color-hp-1: var(--delve-health-1);
+  --dnd5e-color-hp-2: var(--delve-health-2);
+  --dnd5e-border-gold: 1px solid var(--delve-parchment-line);
+  --dnd5e-character-header-image: none;
+  --dnd5e-sheet-banner-image: none;
+  --dnd5e-font-modesto: var(--delve-display);
+  --dnd5e-font-roboto-slab: var(--delve-serif);
+  --dnd5e-block-header-font: var(--delve-display);
+  --filigree-background-color: color-mix(in srgb, #fffaf0 55%, transparent);
+  --filigree-border-color: var(--delve-parchment-line);
+  --color-text-hyperlink: var(--delve-accent);
+  --color-underline-header: var(--delve-gold);
+  --color-shadow-primary: var(--delve-gold);
+  --color-shadow-highlight: var(--delve-gold-bright);
+  --color-border-highlight: var(--delve-gold);
+  --color-border-highlight-alt: var(--delve-gold-bright);
+  --color-warm-2: var(--delve-gold);
+  --color-warm-3: var(--delve-gold-dark);
+  --color-underline-active: var(--delve-accent);
+  --color-scrollbar: var(--delve-gold-dark);
+  --dnd5e-color-scrollbar: var(--delve-gold-dark);
+}
+
+/* ---------- Daedric ---------- */
+.delve-themed.delve-themed.delve-themed.delve-theme-daedric,
+body.delve-ui.delve-ui.delve-theme-daedric {
+  --delve-leather: #1a1010;
+  --delve-leather-2: #2a1614;
+  --delve-leather-3: #3a1d19;
+  --delve-parchment: #231816;
+  --delve-parchment-2: #170f0e;
+  --delve-parchment-line: #5a2a20;
+  --delve-gold: #d0582a;
+  --delve-gold-bright: #ffa260;
+  --delve-gold-dark: #6b2410;
+  --delve-accent: #c5281c;
+  --delve-accent-bright: #ff4a2e;
+  --delve-ink: #ecdccb;
+  --delve-ink-muted: #b08f7c;
+  --delve-on-dark: #f6dcc6;
+  --delve-on-dark-muted: #c08a6e;
+  --delve-night-1: #0d0505;
+  --delve-night-2: #3a0d0a;
+  --delve-night-glow: #b8361a;
+  --delve-paper:
+    radial-gradient(ellipse at 15% 0%, rgb(160 50 20 / 18%), transparent 55%),
+    radial-gradient(ellipse at 100% 100%, rgb(0 0 0 / 50%), transparent 60%),
+    linear-gradient(var(--delve-parchment), var(--delve-parchment-2));
+}
+.delve-themed.delve-themed.delve-themed.delve-theme-daedric {
+  --filigree-background-color: color-mix(in srgb, #000 35%, transparent);
+  --color-text-hyperlink: var(--delve-gold-bright);
+}
+
+/* ---------- Dwemer ---------- */
+.delve-themed.delve-themed.delve-themed.delve-theme-dwemer,
+body.delve-ui.delve-ui.delve-theme-dwemer {
+  --delve-leather: #2e2414;
+  --delve-leather-2: #47381d;
+  --delve-leather-3: #6a5228;
+  --delve-parchment: #ebe4d2;
+  --delve-parchment-2: #d9cdb0;
+  --delve-parchment-line: #b49a6a;
+  --delve-gold: #c48a3f;
+  --delve-gold-bright: #f0c27e;
+  --delve-gold-dark: #6e4a18;
+  --delve-accent: #2f7a6e;
+  --delve-accent-bright: #3f9c8c;
+  --delve-ink: #2a251c;
+  --delve-ink-muted: #6a5d45;
+  --delve-night-1: #0c2120;
+  --delve-night-2: #1f3e38;
+  --delve-night-glow: #4f9a88;
+  --delve-paper:
+    repeating-linear-gradient(90deg, transparent 0 46px, rgb(120 90 40 / 6%) 46px 47px),
+    radial-gradient(ellipse at 20% 0%, rgb(255 250 235 / 60%), transparent 60%),
+    linear-gradient(var(--delve-parchment), var(--delve-parchment-2));
+}
+
+
+/* ---------- Game themes ---------- */
+/* ---------- Daggerfall ---------- */
+.delve-themed.delve-themed.delve-themed.delve-theme-daggerfall,
+body.delve-ui.delve-ui.delve-theme-daggerfall {
+  --delve-leather: #3b3f52;
+  --delve-leather-2: #4d5268;
+  --delve-leather-3: #62677f;
+  --delve-parchment: #2c2f3d;
+  --delve-parchment-2: #22242f;
+  --delve-parchment-line: #6a7090;
+  --delve-gold: #e3c24a;
+  --delve-gold-bright: #fff09a;
+  --delve-gold-dark: #7a6420;
+  --delve-accent: #e0583c;
+  --delve-accent-bright: #ff7a5a;
+  --delve-ink: #ece3c0;
+  --delve-ink-muted: #a9a68e;
+  --delve-on-dark: #f6eab2;
+  --delve-on-dark-muted: #b8b494;
+  --delve-night-1: #1a1d2a;
+  --delve-night-2: #3a4060;
+  --delve-night-glow: #6a78b0;
+  --delve-paper:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 2%) 0 2px, transparent 2px 4px),
+    linear-gradient(var(--delve-parchment), var(--delve-parchment-2));
+}
+.delve-themed.delve-themed.delve-themed.delve-theme-daggerfall {
+  --filigree-background-color: #3b3f52;
+  --filigree-border-color: #8a90ac;
+}
+/* ---------- Morrowind ---------- */
+.delve-themed.delve-themed.delve-themed.delve-theme-morrowind,
+body.delve-ui.delve-ui.delve-theme-morrowind {
+  --delve-leather: #16120c;
+  --delve-leather-2: #221c13;
+  --delve-leather-3: #32291b;
+  --delve-parchment: #1a1610;
+  --delve-parchment-2: #0f0d09;
+  --delve-parchment-line: #6b5530;
+  --delve-gold: #caa560;
+  --delve-gold-bright: #f0d79a;
+  --delve-gold-dark: #5f4a24;
+  --delve-accent: #d4a24c;
+  --delve-accent-bright: #e6b863;
+  --delve-ink: #dfc68f;
+  --delve-ink-muted: #9c8a64;
+  --delve-on-dark: #e9d6a6;
+  --delve-on-dark-muted: #a8946a;
+  --delve-night-1: #120f0b;
+  --delve-night-2: #3b2e1c;
+  --delve-night-glow: #8a5a2a;
+  --delve-magicka-1: #1a2a78;
+  --delve-magicka-2: #3c5ad8;
+  --delve-health-1: #6a1008;
+  --delve-health-2: #c8281c;
+  --delve-paper:
+    radial-gradient(ellipse at 50% 0%, rgb(120 80 30 / 18%), transparent 60%),
+    linear-gradient(var(--delve-parchment), var(--delve-parchment-2));
+}
+.delve-themed.delve-themed.delve-themed.delve-theme-morrowind {
+  --filigree-background-color: rgb(0 0 0 / 55%);
+  --filigree-border-color: #8a6d3b;
+}
+/* ---------- Oblivion ---------- */
+.delve-themed.delve-themed.delve-themed.delve-theme-oblivion,
+body.delve-ui.delve-ui.delve-theme-oblivion {
+  --delve-leather: #4a3320;
+  --delve-leather-2: #5e432a;
+  --delve-leather-3: #765536;
+  --delve-parchment: #ead7a8;
+  --delve-parchment-2: #d6bd86;
+  --delve-parchment-line: #9a7744;
+  --delve-gold: #c89a52;
+  --delve-gold-bright: #f0d49a;
+  --delve-gold-dark: #5a3a18;
+  --delve-accent: #6b2a14;
+  --delve-accent-bright: #8e3a1c;
+  --delve-ink: #3a2714;
+  --delve-ink-muted: #6e5434;
+  --delve-on-dark: #f6e8c6;
+  --delve-on-dark-muted: #d8c090;
+  --delve-night-1: #5a3c20;
+  --delve-night-2: #8a6234;
+  --delve-night-glow: #c89a52;
+  --delve-paper:
+    radial-gradient(ellipse at 0% 0%, rgb(120 80 30 / 22%), transparent 40%),
+    radial-gradient(ellipse at 100% 100%, rgb(120 80 30 / 25%), transparent 45%),
+    radial-gradient(ellipse at 50% 40%, rgb(255 250 230 / 50%), transparent 70%),
+    linear-gradient(var(--delve-parchment), var(--delve-parchment-2));
+}
+.delve-themed.delve-themed.delve-themed.delve-theme-oblivion {
+  --filigree-background-color: rgb(255 248 228 / 35%);
+  --filigree-border-color: #9a7744;
+}
+/* ---------- Skyrim ---------- */
+.delve-themed.delve-themed.delve-themed.delve-theme-skyrim,
+body.delve-ui.delve-ui.delve-theme-skyrim {
+  --delve-leather: #111;
+  --delve-leather-2: #1a1a1a;
+  --delve-leather-3: #262626;
+  --delve-parchment: #141414;
+  --delve-parchment-2: #0b0b0b;
+  --delve-parchment-line: #3c3c3c;
+  --delve-gold: #bdbdbd;
+  --delve-gold-bright: #ffffff;
+  --delve-gold-dark: #555;
+  --delve-accent: #d8d8d8;
+  --delve-accent-bright: #ffffff;
+  --delve-ink: #e6e6e6;
+  --delve-ink-muted: #8e8e8e;
+  --delve-on-dark: #f2f2f2;
+  --delve-on-dark-muted: #9a9a9a;
+  --delve-night-1: #070707;
+  --delve-night-2: #262626;
+  --delve-night-glow: #5a5a5a;
+  --delve-magicka-1: #1d3e8a;
+  --delve-magicka-2: #4b86e6;
+  --delve-health-1: #6a0f0f;
+  --delve-health-2: #b8231e;
+  --delve-hd-1: #2e4a26;
+  --delve-hd-2: #6aa04e;
+  --delve-paper:
+    radial-gradient(ellipse at 50% -20%, rgb(255 255 255 / 7%), transparent 60%),
+    linear-gradient(var(--delve-parchment), var(--delve-parchment-2));
+}
+.delve-themed.delve-themed.delve-themed.delve-theme-skyrim {
+  --filigree-background-color: rgb(0 0 0 / 45%);
+  --filigree-border-color: #3c3c3c;
+}
+
+/* ---------- Foundry and dnd5e variables ---------- */
+.delve-themed.delve-themed.delve-themed.delve-themed.delve-themed {
+  --delve-card: var(--filigree-background-color);
+  --delve-header-bg: var(--delve-sky);
+  --delve-header-ink: var(--delve-on-dark);
+
+  /* dnd5e */
+  --dnd5e-application-background: var(--delve-paper);
+  --dnd5e-chat-background: var(--delve-paper);
+  --dnd5e-item-header-content: none;
+  --dnd5e-background-card: var(--delve-card);
+  --dnd5e-color-card: var(--delve-card);
+  --dnd5e-background-5: color-mix(in srgb, var(--delve-ink) 6%, transparent);
+  --dnd5e-background-10: color-mix(in srgb, var(--delve-ink) 10%, transparent);
+  --dnd5e-background-25: color-mix(in srgb, var(--delve-ink) 25%, transparent);
+  --dnd5e-background-alt-1: color-mix(in srgb, var(--delve-ink) 8%, transparent);
+  --dnd5e-gold-icon-background: var(--delve-leather);
+  --dnd5e-border-dotted: 1px dotted var(--delve-parchment-line);
+  --dnd5e-border-dashed: 1px dashed var(--delve-parchment-line);
+  --dnd5e-border-dark: 1px solid var(--delve-parchment-line);
+  --dnd5e-border-separator-faint: 1px solid color-mix(in srgb, var(--delve-parchment-line) 60%, transparent);
+  --dnd5e-border-separator-heavy: 1px solid var(--delve-parchment-line);
+  --dnd5e-heading-3-color: var(--delve-accent);
+  --dnd5e-block-border-color: var(--delve-parchment-line);
+  --dnd5e-color-blue-gray-3: var(--delve-parchment-line);
+  --dnd5e-card-header-1: var(--delve-leather);
+  --dnd5e-card-header-2: var(--delve-leather-3);
+  --dnd5e-chat-description-background: color-mix(in srgb, var(--delve-ink) 4%, transparent);
+
+  /* Foundry */
+  --color-text-primary: var(--delve-ink);
+  --color-text-secondary: var(--delve-ink-muted);
+  --color-text-tertiary: color-mix(in srgb, var(--delve-ink-muted) 70%, transparent);
+  --color-text-emphatic: var(--delve-ink);
+  --color-text-subtle: var(--delve-ink-muted);
+  --color-form-label: var(--delve-ink);
+  --color-form-label-hover: var(--delve-accent);
+  --color-form-hint: var(--delve-ink-muted);
+  --color-form-hint-hover: var(--delve-ink);
+  --color-fieldset-border: var(--delve-parchment-line);
+  --fieldset-legend-color: var(--delve-accent);
+  --color-border: var(--delve-parchment-line);
+  --color-tabs-border: var(--delve-parchment-line);
+  --color-header-background: transparent;
+  --color-select-option-bg: var(--delve-parchment);
+  --input-background-color: color-mix(in srgb, var(--delve-ink) 7%, transparent);
+  --input-border-color: var(--delve-parchment-line);
+  --input-text-color: var(--delve-ink);
+  --input-placeholder-color: var(--delve-ink-muted);
+  --input-focus-outline-color: var(--delve-gold);
+  --button-background-color: var(--delve-leather-2);
+  --button-border-color: var(--delve-gold-dark);
+  --button-text-color: var(--delve-on-dark);
+  --button-hover-background-color: var(--delve-leather-3);
+  --button-hover-border-color: var(--delve-gold);
+  --button-hover-text-color: var(--delve-gold-bright);
+  --button-focus-outline-color: var(--delve-gold);
+  --checkbox-checked-color: var(--delve-accent);
+  --checkbox-background-color: color-mix(in srgb, var(--delve-ink) 8%, transparent);
+  --toggle-active-bg-color: var(--delve-accent);
+  --table-header-bg-color: var(--delve-leather-2);
+  --table-header-text-color: var(--delve-on-dark);
+  --table-row-color-odd: color-mix(in srgb, var(--delve-ink) 5%, transparent);
+  --table-row-color-even: transparent;
+  --color-text-selection-bg: var(--delve-gold);
+}
+/* Oblivion's header is a scroll, not a sky. */
+.delve-themed.delve-themed.delve-themed.delve-themed.delve-theme-oblivion {
+  --delve-header-bg: radial-gradient(ellipse at 15% 50%, rgb(255 250 230 / 55%), transparent 60%), linear-gradient(#e0c890, #caa868);
+  --delve-header-ink: #3a2714;
+}
+

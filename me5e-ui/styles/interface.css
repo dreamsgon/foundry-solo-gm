@@ -1,0 +1,380 @@
+/* ==========================================================================
+   Mass Effect 5e UI: Foundry's own interface. Scene controls, players, scene navigation, hotbar, sidebar tabs and
+   directories, chat input, main menu, context menus, tooltips, notifications and the pause banner.
+   <body> carries .me5ui and the theme classes; #interface and the interface's apps carry .me5ui-themed too.
+   Controls are dark glass with the theme's holo edge; panels are the holo grid.
+   ========================================================================== */
+
+/* ---------- Controls (scene controls, sidebar tabs, scene buttons, chat modes, HUD) ---------- */
+body.me5ui :is(.ui-control, .placeable-hud) {
+  --control-bg-color: var(--mui-glass);
+  --control-border-color: var(--mui-line);
+  --control-icon-color: var(--mui-primary-bright);
+  --control-hover-bg-color: color-mix(in srgb, var(--mui-primary) 22%, var(--mui-bg-1));
+  --control-hover-border-color: var(--mui-primary);
+  --control-hover-icon-color: var(--mui-text);
+  --control-active-bg-color: color-mix(in srgb, var(--mui-secondary) 22%, var(--mui-bg-1));
+  --control-active-border-color: var(--mui-secondary);
+  --control-active-icon-color: var(--mui-secondary-bright);
+  --control-button-border-color: var(--mui-line);
+  --control-button-hover-bg-color: color-mix(in srgb, var(--mui-primary) 22%, var(--mui-bg-1));
+  --control-button-hover-border-color: var(--mui-primary);
+  --toggle-bg-color: var(--mui-bg-1);
+  --toggle-border-color: var(--mui-line);
+  --toggle-active-bg-color: var(--mui-secondary);
+  --toggle-active-border-color: var(--mui-secondary-bright);
+}
+body.me5ui .ui-control {
+  border-radius: 0;
+  clip-path: var(--mui-chamfer-sm);
+  box-shadow: inset 0 0 8px color-mix(in srgb, var(--mui-primary) 15%, transparent);
+}
+body.me5ui .ui-control:is([aria-pressed="true"], .active) {
+  box-shadow: inset 0 0 10px color-mix(in srgb, var(--mui-secondary) 45%, transparent);
+  text-shadow: var(--mui-glow-2);
+}
+body.me5ui .ui-control:hover:not([aria-pressed="true"], .active) { text-shadow: var(--mui-text-glow); }
+
+/* ---------- Players ---------- */
+body.me5ui #players {
+  --background-color: var(--mui-glass);
+  --border-color: var(--mui-line);
+  --text-color: var(--mui-muted);
+  --player-name-color: var(--mui-text);
+  --player-name-self-color: var(--mui-secondary-bright);
+  --player-name-idle-color: var(--mui-muted);
+  font-family: var(--mui-label);
+}
+body.me5ui #players :is(#players-active, #players-inactive) {
+  border-radius: 0;
+  border: 1px solid var(--mui-line);
+  border-left: 2px solid var(--mui-primary);
+  background: var(--mui-grid), var(--mui-glass);
+  box-shadow: 0 2px 10px #000a;
+}
+body.me5ui #players .player-name { font-family: var(--mui-label); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+body.me5ui #players .player .player-active { border-radius: 0; transform: rotate(45deg) scale(.8); }
+body.me5ui #players :is(#performance-stats label, .players-mode) { font-family: var(--mui-display); color: var(--mui-primary-bright); text-transform: uppercase; }
+
+/* ---------- Scene navigation ---------- */
+body.me5ui #scene-navigation .scene {
+  border-radius: 0;
+  clip-path: var(--mui-chamfer-sm);
+  font-family: var(--mui-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--mui-text);
+}
+body.me5ui #scene-navigation .scene.view {
+  border-color: var(--mui-secondary);
+  color: var(--mui-secondary-bright);
+  text-shadow: var(--mui-glow-2);
+}
+body.me5ui #scene-navigation .scene.active i { color: var(--mui-green); }
+
+/* ---------- Hotbar ---------- */
+body.me5ui #hotbar {
+  --slot-color: var(--mui-glass);
+  --key-bg-color-empty: var(--mui-bg-2);
+  --key-bg-color-full: color-mix(in srgb, var(--mui-primary) 60%, var(--mui-bg-0));
+  --key-text-color: var(--mui-text);
+}
+body.me5ui #hotbar #action-bar .slot {
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer);
+  background-color: var(--mui-glass);
+  box-shadow: inset 0 0 12px color-mix(in srgb, var(--mui-primary) 22%, transparent);
+}
+body.me5ui #hotbar #action-bar .slot:hover { border-color: var(--mui-secondary); box-shadow: inset 0 0 14px color-mix(in srgb, var(--mui-secondary) 45%, transparent); }
+body.me5ui #hotbar #action-bar .slot .key {
+  border-radius: 0;
+  font-family: var(--mui-display);
+  font-weight: 700;
+  font-size: var(--font-size-11);
+}
+body.me5ui #hotbar button { --button-text-color: var(--mui-primary-bright); --button-hover-text-color: var(--mui-secondary-bright); }
+body.me5ui #hotbar .hotbar-page-number { font-family: var(--mui-display); color: var(--mui-primary-bright); text-shadow: var(--mui-text-glow); }
+
+/* ---------- Sidebar ---------- */
+body.me5ui :is(#sidebar, .sidebar-popout, .sidebar-tab) {
+  --sidebar-background: var(--mui-panel);
+  --sidebar-separator: 1px solid var(--mui-line);
+  --sidebar-entry-hover-bg: color-mix(in srgb, var(--mui-primary) 16%, transparent);
+  --sidebar-folder-color: var(--mui-bg-3);
+}
+body.me5ui #sidebar-content .sidebar-tab {
+  background: var(--mui-panel);
+  border: 1px solid var(--mui-line-bright);
+  border-right: none;
+  border-radius: 0;
+  box-shadow: -4px 0 18px #000b, inset 0 0 30px rgb(0 0 0 / 40%), -2px 0 10px color-mix(in srgb, var(--mui-primary) 25%, transparent);
+  color: var(--mui-text);
+  font-family: var(--mui-body);
+}
+body.me5ui .sidebar-tab :is(h2, h3, h4) {
+  font-family: var(--mui-display);
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  color: var(--mui-primary-bright);
+  text-shadow: var(--mui-text-glow);
+}
+body.me5ui #sidebar-tabs .ui-control[aria-pressed="true"] { --control-icon-color: var(--mui-secondary-bright); }
+
+/* Directories (actors, items, journal, scenes, tables, compendiums...) */
+body.me5ui .directory .directory-header { border-bottom: 1px solid var(--mui-line); padding-bottom: 6px; }
+body.me5ui .directory .directory-header .action-buttons button {
+  font-family: var(--mui-display);
+  font-size: calc(var(--font-size-11) * var(--mui-display-size));
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--mui-primary) 22%, var(--mui-bg-1)), color-mix(in srgb, var(--mui-primary) 8%, var(--mui-bg-0)));
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer-sm);
+  color: var(--mui-primary-bright);
+}
+body.me5ui .directory .directory-header .action-buttons button:hover {
+  background: linear-gradient(180deg, var(--mui-secondary-bright), var(--mui-secondary));
+  color: #170a00;
+  border-color: var(--mui-secondary-bright);
+}
+body.me5ui .directory .directory-header search input {
+  background: rgb(0 0 0 / 35%);
+  border: 1px solid var(--mui-line);
+  border-radius: 0;
+  color: var(--mui-text);
+  font-family: var(--mui-body);
+}
+body.me5ui .directory .directory-header search :is(button, i) { color: var(--mui-primary-bright); }
+body.me5ui .directory .directory-item .entry-name {
+  font-family: var(--mui-body);
+  font-size: var(--font-size-14);
+  font-weight: 500;
+  color: var(--mui-text);
+}
+body.me5ui .directory .directory-item.document { border-bottom: 1px solid color-mix(in srgb, var(--mui-line) 60%, transparent); }
+body.me5ui .directory .directory-item.document:hover .entry-name { color: var(--mui-primary-bright); text-shadow: var(--mui-text-glow); }
+body.me5ui .directory .directory-item .thumbnail {
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer-sm);
+  background: var(--mui-bg-0);
+}
+body.me5ui .directory .folder-header {
+  font-family: var(--mui-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--mui-text);
+  border-top: none;
+  border-bottom: 1px solid #0008;
+  border-left: 3px solid var(--mui-primary);
+  text-shadow: 0 1px 1px #000a;
+}
+body.me5ui .directory .folder-header:not([style*="background"]) {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--mui-primary) 26%, var(--mui-bg-2)), var(--mui-bg-1) 85%);
+}
+body.me5ui .directory .folder-header i { color: var(--mui-primary-bright); }
+body.me5ui .directory .subdirectory { border-left-color: var(--mui-line-bright); }
+body.me5ui .directory .directory-footer { border-color: var(--mui-line); }
+
+/* Chat input */
+body.me5ui #chat-message {
+  --text-color: var(--mui-text);
+  --placeholder-color: var(--mui-muted);
+  --background-color: rgb(0 0 0 / 40%);
+  --border-color: var(--mui-line);
+  background: rgb(0 0 0 / 40%);
+  color: var(--mui-text);
+  font-family: var(--mui-body);
+  font-size: var(--font-size-14);
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  box-shadow: inset 0 0 12px color-mix(in srgb, var(--mui-primary) 18%, transparent);
+}
+body.me5ui #chat-message:focus-within { border-color: var(--mui-primary); box-shadow: var(--mui-glow), inset 0 0 12px color-mix(in srgb, var(--mui-primary) 25%, transparent); }
+body.me5ui #chat-notifications #chat-message { --background-color: var(--mui-glass); background: var(--background-color); }
+body.me5ui .chat-sidebar .chat-scroll { scrollbar-color: var(--mui-primary) var(--mui-bg-0); }
+body.me5ui #chat .jump-to-bottom button { color: var(--mui-secondary-bright); }
+
+/* Combat tracker */
+body.me5ui #combat :is(.combat-tracker-header, .encounter-title) { font-family: var(--mui-display); text-transform: uppercase; color: var(--mui-primary-bright); }
+body.me5ui #combat .combatant { border-bottom: 1px solid color-mix(in srgb, var(--mui-line) 60%, transparent); }
+body.me5ui #combat .combatant.active {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--mui-secondary) 28%, transparent), transparent);
+  border-left: 3px solid var(--mui-secondary);
+}
+body.me5ui #combat .combatant .token-name { font-family: var(--mui-label); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+body.me5ui #combat .combatant .initiative { font-family: var(--mui-display); color: var(--mui-primary-bright); }
+
+/* Settings tab and other sidebar buttons */
+body.me5ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control), a.button) {
+  font-family: var(--mui-display);
+  font-size: calc(var(--font-size-12) * var(--mui-display-size));
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--mui-primary) 22%, var(--mui-bg-1)), color-mix(in srgb, var(--mui-primary) 8%, var(--mui-bg-0)));
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer-sm);
+  color: var(--mui-primary-bright);
+}
+body.me5ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control), a.button):hover {
+  background: linear-gradient(180deg, var(--mui-secondary-bright), var(--mui-secondary));
+  color: #170a00;
+  border-color: var(--mui-secondary-bright);
+}
+
+/* The settings tab's section headings: small enough to fit the sidebar, wrapping if they must. */
+body.me5ui #settings :is(h2, h4.divider) {
+  font-size: calc(var(--font-size-13) * var(--mui-display-size));
+  letter-spacing: .05em;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.25;
+}
+
+/* ---------- Main menu (Esc): angled holo plates like the Mission Computer ---------- */
+body.me5ui #menu #main-menu-items .menu-item {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--mui-primary) 30%, var(--mui-bg-1)), var(--mui-glass));
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer);
+  color: var(--mui-text);
+}
+body.me5ui #menu #main-menu-items .menu-item:hover {
+  background: linear-gradient(90deg, var(--mui-secondary-bright), var(--mui-secondary));
+  border-color: var(--mui-secondary-bright);
+  color: #170a00;
+}
+body.me5ui #menu {
+  background: linear-gradient(160deg, color-mix(in srgb, var(--mui-primary) 14%, var(--mui-bg-1)), var(--mui-bg-0));
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  box-shadow: 0 0 18px color-mix(in srgb, var(--mui-primary) 30%, transparent), 0 10px 30px #000c;
+  min-width: 320px;
+}
+body.me5ui #menu button[data-action="close"] { color: var(--mui-primary-bright); }
+body.me5ui #menu button[data-action="close"]:hover { color: var(--mui-secondary-bright); }
+body.me5ui #menu #main-menu-items { gap: .5rem; padding: 1.75rem 1.25rem 1.25rem; }
+body.me5ui #menu #main-menu-items .menu-item { gap: .9rem; padding: 6px 14px; }
+body.me5ui #menu #main-menu-items .menu-item > i { opacity: .8; font-size: var(--font-size-16); flex: 0 0 20px; text-align: center; }
+body.me5ui #menu #main-menu-items .menu-item h2 {
+  font-size: calc(var(--font-size-16) * var(--mui-display-size));
+  white-space: nowrap;
+  font-family: var(--mui-display);
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  border: none;
+}
+body.me5ui #menu #main-menu-items .menu-item i { color: inherit; }
+
+/* ---------- Context menus ---------- */
+body.me5ui #context-menu {
+  --background-color: var(--mui-glass-strong);
+  --border-color: var(--mui-line-bright);
+  --text-color: var(--mui-text);
+  --hover-text-color: #170a00;
+  --group-separator: var(--mui-line);
+  --hover-entry-border: var(--mui-secondary-bright);
+  --hover-entry-background: var(--mui-secondary);
+  border-radius: 0;
+  font-family: var(--mui-label);
+  font-size: var(--font-size-14);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--mui-primary) 30%, transparent), 0 4px 14px #000c;
+}
+body.me5ui #context-menu .context-item { border-radius: 0; }
+body.me5ui #context-menu .context-item i { color: var(--mui-primary-bright); }
+body.me5ui #context-menu .context-item:hover i { color: inherit; }
+
+/* ---------- Tooltips ---------- */
+body.me5ui :is(#tooltip, .locked-tooltip):not(.dnd5e-tooltip) {
+  background: var(--mui-glass-strong);
+  color: var(--mui-text);
+  border: 1px solid var(--mui-line-bright);
+  border-left: 2px solid var(--mui-primary);
+  border-radius: 0;
+  font-family: var(--mui-label);
+  font-size: var(--font-size-14);
+  letter-spacing: .02em;
+  box-shadow: 0 0 10px color-mix(in srgb, var(--mui-primary) 30%, transparent), 0 3px 10px #000c;
+}
+
+/* ---------- Notifications ---------- */
+body.me5ui #notifications .notification {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--border-color, var(--mui-primary)) 22%, var(--mui-bg-1)), var(--mui-glass-strong) 45%);
+  border: 1px solid var(--mui-line-bright);
+  border-left: 4px solid var(--border-color, var(--mui-primary));
+  border-radius: 0;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+  color: var(--mui-text);
+  font-family: var(--mui-body);
+  font-size: var(--font-size-14);
+  text-shadow: none;
+}
+body.me5ui #notifications .notification.info { --border-color: var(--mui-primary); }
+body.me5ui #notifications .notification.warning { --border-color: var(--mui-secondary); }
+body.me5ui #notifications .notification.error { --border-color: var(--mui-danger); }
+body.me5ui #notifications .notification.success { --border-color: var(--mui-green); }
+body.me5ui #notifications .notification::before { color: var(--border-color, var(--mui-primary)); }
+
+/* ---------- Pause: a holo targeting ring instead of Foundry's spinning icon ---------- */
+body.me5ui #pause { background: radial-gradient(ellipse at center, color-mix(in srgb, var(--mui-bg-0) 85%, transparent), transparent 70%); }
+body.me5ui #pause .me5ui-pause-ring {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  margin: 0 auto 8px;
+}
+body.me5ui #pause .me5ui-pause-ring > span {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+/* Outer dashed ring */
+body.me5ui #pause .me5ui-pause-ring > .r1 {
+  border: 2px dashed color-mix(in srgb, var(--mui-primary) 70%, transparent);
+  animation: me5ui-spin 18s linear infinite;
+}
+/* Middle arc segments */
+body.me5ui #pause .me5ui-pause-ring > .r2 {
+  inset: 14px;
+  background: conic-gradient(var(--mui-primary-bright) 0 50deg, transparent 50deg 90deg, var(--mui-primary) 90deg 140deg,
+    transparent 140deg 180deg, var(--mui-primary-bright) 180deg 230deg, transparent 230deg 270deg, var(--mui-primary) 270deg 320deg, transparent 320deg);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+  filter: drop-shadow(0 0 6px var(--mui-primary));
+  animation: me5ui-spin 6s linear infinite reverse;
+}
+/* Inner orange omni-tool tick */
+body.me5ui #pause .me5ui-pause-ring > .r3 {
+  inset: 34px;
+  background: conic-gradient(var(--mui-secondary) 0 40deg, transparent 40deg);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 9px), #000 calc(100% - 8px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 9px), #000 calc(100% - 8px));
+  filter: drop-shadow(0 0 6px var(--mui-secondary));
+  animation: me5ui-spin 2.4s linear infinite;
+}
+body.me5ui #pause .me5ui-pause-ring > .r4 {
+  inset: 54px;
+  background: var(--mui-bg-0);
+  border: 1px solid var(--mui-primary);
+  box-shadow: inset 0 0 10px var(--mui-primary);
+}
+@keyframes me5ui-spin { to { transform: rotate(360deg); } }
+body.me5ui #pause :is(figcaption, .pause-caption) {
+  font-family: var(--mui-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .3em;
+  color: var(--mui-text);
+  text-shadow: 0 0 12px var(--mui-primary), 0 2px 2px #000;
+}
+
+/* ---------- Scrollbars across the interface ---------- */
+body.me5ui #interface ::-webkit-scrollbar-thumb { background: var(--mui-primary-dim); border: 1px solid var(--mui-primary); border-radius: 0; }
+body.me5ui #interface ::-webkit-scrollbar-track { background: var(--mui-bg-0); }

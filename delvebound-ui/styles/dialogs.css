@@ -1,0 +1,18 @@
+/* ==========================================================================
+   Delvebound UI: dnd5e dialogs (cast, roll, rest and the rest). Window frames, title bands, fieldsets and buttons
+   come from windows.css; this file adds what's particular to the dialogs.
+   ========================================================================== */
+
+/* Roll dialogs: formula lines and dice. */
+.delve-themed.roll-configuration .formulas .formula { font-family: var(--delve-display); font-weight: 700; color: var(--delve-ink); }
+.delve-themed.roll-configuration .formulas .label { font-family: var(--delve-serif); font-style: italic; color: var(--delve-ink-muted); }
+.delve-themed.roll-configuration .dice dnd5e-icon { color: var(--delve-gold); --icon-fill: var(--delve-gold); }
+.delve-themed.roll-configuration .dice .label { font-family: var(--delve-display); color: var(--delve-ink-muted); }
+.delve-themed .dialog-buttons { gap: 6px; }
+
+/* Rest dialogs: the hit dice and hit point lines. */
+.delve-themed:is(.rest, .short-rest, .long-rest) :is(.hit-dice, .denomination, .value) { font-family: var(--delve-display); }
+.delve-themed:is(.rest, .short-rest, .long-rest) p { font-family: var(--delve-serif); font-size: var(--font-size-14); }
+
+/* Notes and warnings under a fieldset (not enough magicka, and so on). */
+.delve-themed .notes .note, .delve-themed .activity-usage-notes li { font-family: var(--delve-serif); }
