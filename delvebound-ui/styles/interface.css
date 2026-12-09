@@ -1,0 +1,292 @@
+/* ==========================================================================
+   Delvebound UI: Foundry's own interface. Scene controls, players, scene navigation, hotbar, sidebar tabs and
+   directories, chat input, main menu, context menus, tooltips, notifications and the pause banner.
+   <body> carries .delve-ui and the theme classes; #interface and the interface's apps carry .delve-themed too.
+   Controls are leather with the theme's metal; panels are the theme's paper.
+   ========================================================================== */
+
+/* ---------- Controls (scene controls, sidebar tabs, scene buttons, chat modes, HUD) ---------- */
+body.delve-ui :is(.ui-control, .placeable-hud) {
+  --control-bg-color: color-mix(in srgb, var(--delve-leather) 90%, transparent);
+  --control-border-color: var(--delve-gold-dark);
+  --control-icon-color: var(--delve-gold);
+  --control-hover-bg-color: var(--delve-leather-2);
+  --control-hover-border-color: var(--delve-gold);
+  --control-hover-icon-color: var(--delve-gold-bright);
+  --control-active-bg-color: var(--delve-leather-3);
+  --control-active-border-color: var(--delve-gold-bright);
+  --control-active-icon-color: var(--delve-gold-bright);
+  --control-button-border-color: var(--delve-gold-dark);
+  --control-button-hover-bg-color: var(--delve-leather-3);
+  --control-button-hover-border-color: var(--delve-gold);
+  --toggle-bg-color: var(--delve-leather);
+  --toggle-border-color: var(--delve-gold-dark);
+  --toggle-active-bg-color: var(--delve-gold-dark);
+  --toggle-active-border-color: var(--delve-gold-bright);
+}
+body.delve-ui .ui-control {
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--delve-gold-bright) 18%, transparent), 0 1px 4px #000a;
+}
+body.delve-ui .ui-control:is([aria-pressed="true"], .active) {
+  box-shadow: inset 0 0 6px color-mix(in srgb, var(--delve-gold) 45%, transparent), 0 0 8px color-mix(in srgb, var(--delve-gold) 45%, transparent);
+}
+
+/* ---------- Players ---------- */
+body.delve-ui #players {
+  --background-color: color-mix(in srgb, var(--delve-leather) 92%, transparent);
+  --border-color: var(--delve-gold-dark);
+  --text-color: var(--delve-on-dark-muted);
+  --player-name-color: var(--delve-on-dark);
+  --player-name-self-color: var(--delve-gold-bright);
+  --player-name-idle-color: var(--delve-on-dark-muted);
+  font-family: var(--delve-display);
+}
+body.delve-ui #players :is(#players-active, #players-inactive) {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--delve-gold) 25%, transparent), 0 2px 8px #000a;
+}
+body.delve-ui #players .player-name { font-family: var(--delve-display); letter-spacing: .03em; }
+body.delve-ui #players #performance-stats label { font-family: var(--delve-display); color: var(--delve-gold); }
+
+/* ---------- Scene navigation ---------- */
+body.delve-ui #scene-navigation .scene {
+  font-family: var(--delve-display);
+  letter-spacing: .03em;
+  color: var(--delve-on-dark);
+}
+body.delve-ui #scene-navigation .scene.view { border-color: var(--delve-gold-bright); color: var(--delve-gold-bright); }
+body.delve-ui #scene-navigation .scene-player { font-family: var(--delve-display); }
+
+/* ---------- Hotbar ---------- */
+body.delve-ui #hotbar {
+  --slot-color: color-mix(in srgb, var(--delve-leather) 92%, transparent);
+  --key-bg-color-empty: var(--delve-leather-2);
+  --key-bg-color-full: var(--delve-gold-dark);
+  --key-text-color: var(--delve-gold-bright);
+}
+body.delve-ui #hotbar #action-bar .slot {
+  border: 2px solid var(--delve-gold-dark);
+  box-shadow: inset 0 0 10px #000c, 0 2px 6px #000a;
+}
+body.delve-ui #hotbar #action-bar .slot:hover { border-color: var(--delve-gold-bright); }
+body.delve-ui #hotbar #action-bar .slot .key { font-family: var(--delve-display); font-weight: 700; }
+body.delve-ui #hotbar button { --button-text-color: var(--delve-gold); --button-hover-text-color: var(--delve-gold-bright); }
+body.delve-ui #hotbar .hotbar-page-number { font-family: var(--delve-display); color: var(--delve-gold-bright); }
+
+/* ---------- Sidebar ---------- */
+body.delve-ui :is(#sidebar, .sidebar-popout, .sidebar-tab) {
+  --sidebar-background: var(--delve-paper);
+  --sidebar-separator: 1px solid var(--delve-parchment-line);
+  --sidebar-entry-hover-bg: color-mix(in srgb, var(--delve-gold) 18%, transparent);
+  --sidebar-folder-color: var(--delve-leather-2);
+}
+body.delve-ui #sidebar-content .sidebar-tab {
+  border: 1px solid var(--delve-gold-dark);
+  border-right: none;
+  box-shadow: 0 0 0 1px #000a, -4px 0 14px #000a;
+  color: var(--delve-ink);
+}
+body.delve-ui .sidebar-tab :is(h2, h3, h4) { font-family: var(--delve-display); color: var(--delve-accent); }
+
+/* Directories (actors, items, journal, scenes, tables, compendiums...) */
+body.delve-ui .directory .directory-header {
+  border-bottom: 1px solid var(--delve-parchment-line);
+  padding-bottom: 6px;
+}
+body.delve-ui .directory .directory-header .action-buttons button {
+  font-family: var(--delve-display);
+  letter-spacing: .03em;
+  background: linear-gradient(var(--delve-leather-3), var(--delve-leather-2));
+  border: 1px solid var(--delve-gold-dark);
+  color: var(--delve-on-dark);
+}
+body.delve-ui .directory .directory-header .action-buttons button:hover { border-color: var(--delve-gold); color: var(--delve-gold-bright); }
+body.delve-ui .directory .directory-header .action-buttons button i { color: var(--delve-gold); }
+body.delve-ui .directory .directory-header search input {
+  background: color-mix(in srgb, var(--delve-ink) 7%, transparent);
+  border: 1px solid var(--delve-parchment-line);
+  color: var(--delve-ink);
+  font-family: var(--delve-serif);
+}
+body.delve-ui .directory .directory-header search button { color: var(--delve-ink-muted); }
+body.delve-ui .directory .directory-item .entry-name {
+  font-family: var(--delve-serif);
+  font-size: var(--font-size-15);
+  font-weight: 600;
+  color: var(--delve-ink);
+}
+body.delve-ui .directory .directory-item.document { border-bottom: 1px solid color-mix(in srgb, var(--delve-parchment-line) 55%, transparent); }
+body.delve-ui .directory .directory-item .thumbnail { border: 1px solid var(--delve-gold-dark); border-radius: 3px; background: var(--delve-leather); }
+body.delve-ui .directory .folder-header {
+  font-family: var(--delve-display);
+  letter-spacing: .04em;
+  color: var(--delve-on-dark);
+  border-top: 1px solid color-mix(in srgb, var(--delve-gold) 40%, transparent);
+  border-bottom: 1px solid #0006;
+  text-shadow: 0 1px 1px #000a;
+}
+body.delve-ui .directory .folder-header:not([style*="background"]) { background: linear-gradient(90deg, var(--delve-leather-2), var(--delve-leather-3)); }
+body.delve-ui .directory .folder-header i { color: var(--delve-gold); }
+body.delve-ui .directory .subdirectory { border-left-color: var(--delve-gold-dark); }
+
+/* Chat input and controls */
+body.delve-ui #chat-message {
+  --text-color: var(--delve-ink);
+  --placeholder-color: var(--delve-ink-muted);
+  --background-color: var(--delve-paper);
+  --border-color: var(--delve-parchment-line);
+  background: var(--delve-paper);
+  color: var(--delve-ink);
+  font-family: var(--delve-serif);
+  font-size: var(--font-size-15);
+  border: 1px solid var(--delve-gold-dark);
+  box-shadow: inset 0 1px 4px #0004;
+}
+body.delve-ui #chat-notifications #chat-message { --text-color: var(--delve-on-dark); --background-color: color-mix(in srgb, var(--delve-leather) 92%, transparent); background: var(--background-color); color: var(--text-color); }
+
+/* Settings tab and other sidebar buttons */
+body.delve-ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control), a.button) {
+  font-family: var(--delve-display);
+  background: linear-gradient(var(--delve-leather-3), var(--delve-leather-2));
+  border: 1px solid var(--delve-gold-dark);
+  color: var(--delve-on-dark);
+}
+body.delve-ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control), a.button):hover { border-color: var(--delve-gold); color: var(--delve-gold-bright); }
+body.delve-ui .sidebar-tab:not(.directory) a.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  min-height: 2rem;
+  border-radius: 4px;
+  text-decoration: none;
+}
+body.delve-ui .sidebar-tab:not(.directory) :is(button, a.button) i { color: var(--delve-gold); }
+/* Settings tab: section headings small enough to fit the sidebar, in one line. */
+body.delve-ui #settings h4.divider {
+  font-size: var(--font-size-14);
+  letter-spacing: .06em;
+  white-space: nowrap;
+  margin-block: .75rem .4rem;
+}
+body.delve-ui #settings .info :is(.title, .subtitle) { font-family: var(--delve-display); }
+
+/* ---------- Main menu (Esc) ---------- */
+body.delve-ui #menu #main-menu-items .menu-item {
+  background: linear-gradient(90deg, var(--delve-leather-2), color-mix(in srgb, var(--delve-leather) 90%, transparent));
+  border: 1px solid var(--delve-gold-dark);
+  color: var(--delve-on-dark);
+}
+body.delve-ui #menu #main-menu-items .menu-item:hover { border-color: var(--delve-gold-bright); color: var(--delve-gold-bright); }
+body.delve-ui #menu #main-menu-items .menu-item {
+  align-items: center;
+  gap: .75rem;
+  min-height: 2.6rem;
+  padding: .35rem .9rem;
+  cursor: var(--cursor-pointer);
+}
+body.delve-ui #menu #main-menu-items .menu-item h2 {
+  flex: 1;
+  margin: 0;
+  border: none;
+  font-family: var(--delve-display);
+  font-size: var(--font-size-18);
+  line-height: 1.2;
+  letter-spacing: .05em;
+  white-space: nowrap;
+  color: inherit;
+  text-shadow: 0 1px 2px #000;
+}
+body.delve-ui #menu #main-menu-items .menu-item i { flex: 0 0 1.5rem; text-align: center; color: var(--delve-gold); opacity: 1; }
+body.delve-ui #menu #main-menu-items .menu-item:hover i { color: var(--delve-gold-bright); }
+
+/* ---------- Context menus ---------- */
+body.delve-ui #context-menu {
+  --background-color: var(--delve-leather);
+  --border-color: var(--delve-gold-dark);
+  --text-color: var(--delve-on-dark);
+  --hover-text-color: var(--delve-gold-bright);
+  --group-separator: var(--delve-gold-dark);
+  --hover-entry-border: var(--delve-gold-dark);
+  --hover-entry-background: var(--delve-leather-3);
+  font-family: var(--delve-serif);
+  font-size: var(--font-size-14);
+  box-shadow: 0 0 0 1px #000, 0 4px 14px #000c;
+}
+body.delve-ui #context-menu .context-item i { color: var(--delve-gold); }
+
+/* ---------- Tooltips ---------- */
+body.delve-ui :is(#tooltip, .locked-tooltip):not(.dnd5e-tooltip) {
+  background: linear-gradient(var(--delve-leather-2), var(--delve-leather));
+  color: var(--delve-on-dark);
+  border: 1px solid var(--delve-gold-dark);
+  font-family: var(--delve-serif);
+  font-size: var(--font-size-15);
+  box-shadow: 0 0 0 1px #000, 0 3px 10px #000c;
+}
+
+/* ---------- Notifications ---------- */
+body.delve-ui #notifications .notification {
+  background: linear-gradient(var(--delve-leather-2), var(--delve-leather));
+  border: 1px solid var(--delve-gold-dark);
+  border-left: 4px solid var(--border-color, var(--delve-gold));
+  color: var(--delve-on-dark);
+  font-family: var(--delve-serif);
+  font-size: var(--font-size-15);
+  text-shadow: none;
+}
+body.delve-ui #notifications .notification::before { color: var(--border-color, var(--delve-gold)); }
+
+/* ---------- Pause ---------- */
+body.delve-ui #pause figcaption, body.delve-ui #pause .pause-caption {
+  font-family: var(--delve-display);
+  color: var(--delve-gold-bright);
+  text-shadow: 0 0 12px #000, 0 2px 2px #000;
+  letter-spacing: .08em;
+}
+
+/* ---------- Game-theme shapes ---------- */
+body.delve-ui.delve-theme-daggerfall :is(.ui-control, #players-active, #players-inactive, #hotbar #action-bar .slot, #context-menu, #tooltip, #notifications .notification, #menu .menu-item) {
+  border-radius: 0;
+}
+body.delve-ui.delve-theme-daggerfall .ui-control {
+  border-width: 2px;
+  border-color: #9aa0bc #1c1f2c #1c1f2c #9aa0bc;
+  background: linear-gradient(#4d5268, #3b3f52);
+}
+body.delve-ui.delve-theme-daggerfall #hotbar #action-bar .slot { border-color: #9aa0bc #1c1f2c #1c1f2c #9aa0bc; }
+body.delve-ui.delve-theme-daggerfall #hotbar #action-bar .slot .key { border-radius: 0; }
+
+body.delve-ui.delve-theme-morrowind :is(.ui-control, #players-active, #players-inactive, #hotbar #action-bar .slot, #context-menu, #tooltip, #notifications .notification, #menu .menu-item) {
+  border-radius: 0;
+}
+body.delve-ui.delve-theme-morrowind :is(.ui-control, #players-active, #players-inactive, #hotbar #action-bar .slot) {
+  background: rgb(0 0 0 / 78%);
+  border: 1px solid #8a6d3b;
+  outline: 1px solid #2a2014;
+  outline-offset: -4px;
+}
+body.delve-ui.delve-theme-morrowind #hotbar #action-bar .slot .key { border-radius: 0; }
+
+body.delve-ui.delve-theme-skyrim :is(.ui-control, #players-active, #players-inactive, #hotbar #action-bar .slot, #context-menu, #tooltip, #notifications .notification, #menu .menu-item) {
+  border-radius: 0;
+}
+body.delve-ui.delve-theme-skyrim :is(.ui-control, #players-active, #players-inactive, #hotbar #action-bar .slot) {
+  background: rgb(0 0 0 / 70%);
+  border: 1px solid #5a5a5a;
+  box-shadow: none;
+}
+body.delve-ui.delve-theme-skyrim .ui-control:is([aria-pressed="true"], .active) { border-color: #fff; box-shadow: 0 0 8px rgb(255 255 255 / 35%); }
+body.delve-ui.delve-theme-skyrim :is(#players .player-name, #scene-navigation .scene, .directory .folder-header, #menu .menu-item h2, #hotbar .slot .key) {
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+body.delve-ui.delve-theme-skyrim #hotbar #action-bar .slot .key { border-radius: 0; background: transparent; }
+
+body.delve-ui.delve-theme-oblivion :is(#players-active, #players-inactive) {
+  background: linear-gradient(#e0c890, #caa868);
+  border: 1px solid #5a3a18;
+  --player-name-color: #3a2714;
+  --player-name-self-color: #6b2a14;
+  --text-color: #5a4024;
+}
+body.delve-ui.delve-theme-oblivion #players #performance-stats label { color: #6b2a14; }

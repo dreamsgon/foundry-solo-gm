@@ -135,7 +135,7 @@
    Set --me5e-frame-accent / -accent-w / -line / -fill / -shape per element.
    ========================================================================== */
 .dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
-  .encumbrance.card, .sidebar .favorites > ul li:not(.drop)) {
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop), .me5e-favorites-tab .favorites > ul > li.me5e-fav) {
   --me5e-frame-line: var(--me5e-line);
   --me5e-frame-accent: var(--me5e-frame-line);
   --me5e-frame-accent-w: 1px;
@@ -150,22 +150,22 @@
   clip-path: none;
 }
 .dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
-  .encumbrance.card, .sidebar .favorites > ul li:not(.drop))::before,
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop), .me5e-favorites-tab .favorites > ul > li.me5e-fav)::before,
 .dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
-  .encumbrance.card, .sidebar .favorites > ul li:not(.drop))::after {
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop), .me5e-favorites-tab .favorites > ul > li.me5e-fav)::after {
   content: "";
   position: absolute;
   pointer-events: none;
   clip-path: var(--me5e-frame-shape);
 }
 .dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
-  .encumbrance.card, .sidebar .favorites > ul li:not(.drop))::before {
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop), .me5e-favorites-tab .favorites > ul > li.me5e-fav)::before {
   inset: 0;
   z-index: -2;
   background: linear-gradient(90deg, var(--me5e-frame-accent) 0 var(--me5e-frame-accent-w), var(--me5e-frame-line) 0);
 }
 .dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
-  .encumbrance.card, .sidebar .favorites > ul li:not(.drop))::after {
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop), .me5e-favorites-tab .favorites > ul > li.me5e-fav)::after {
   inset: 1px 1px 1px var(--me5e-frame-accent-w);
   z-index: -1;
   background: var(--me5e-frame-fill);

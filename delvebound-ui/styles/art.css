@@ -1,0 +1,114 @@
+/* Delvebound art slots: stand-in icons and game art (shared by the sheet and UI modules; edit src/ only). */
+.delve-art { display: inline-block; flex: none; vertical-align: middle; }
+img.delve-art { object-fit: contain; border: none; background: none; }
+.delve-art-mono {
+  background-color: currentColor;
+  -webkit-mask: var(--delve-art) center / contain no-repeat;
+  mask: var(--delve-art) center / contain no-repeat;
+}
+
+/* ---------- Character sheet ---------- */
+/* Theme emblem, hung in the night sky between the name and the level badge. */
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header { position: relative; isolation: isolate; }
+.dnd5e2.sheet.actor.character.delve-sheet .sheet-header::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  right: 96px;
+  width: 260px;
+  background: var(--delve-emblem, none) center / contain no-repeat;
+  opacity: .32;
+  pointer-events: none;
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-emblem-mono .sheet-header::before {
+  background: linear-gradient(var(--delve-gold-bright), var(--delve-gold-dark));
+  -webkit-mask: var(--delve-emblem, none) center / contain no-repeat;
+  mask: var(--delve-emblem, none) center / contain no-repeat;
+  opacity: .14;
+}
+
+/* Attribute art before each saving throw. */
+/* On both the full name and the abbreviation: dnd5e shows one or the other by the card's width, so .name's display
+   is left alone (forcing it showed both and pushed the list out of its card). */
+.dnd5e2.sheet.delve-sheet .saves li a.name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dnd5e2.sheet.delve-sheet .saves li .delve-save-art {
+  display: inline-block; width: 16px; height: 16px; margin-right: 6px; vertical-align: -3px;
+  color: var(--delve-accent); opacity: .85;
+}
+.dnd5e2.sheet.delve-sheet .saves li img.delve-save-art { width: 20px; height: 20px; vertical-align: -5px; opacity: 1; border-radius: 3px; }
+
+/* Vitals: Health and Magicka marks before the bar labels. */
+.dnd5e2.sheet.delve-sheet .meter-group > .label .delve-vital-art {
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+  color: var(--delve-gold-bright);
+}
+.dnd5e2.sheet.delve-sheet .meter-group > .label img.delve-vital-art {
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--delve-gold-dark);
+  border-radius: 2px;
+}
+
+/* Birthsign: game art fills the disc. */
+.dnd5e2.sheet.delve-sheet .delve-birthsign-disc.has-art { width: 46px; height: 46px; overflow: hidden; }
+.dnd5e2.sheet.delve-sheet .delve-birthsign-disc .delve-birthsign-art {
+  width: 140%;
+  height: 140%;
+  object-fit: cover;
+  filter: drop-shadow(0 0 3px #fff6);
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-dwemer .delve-birthsign-disc.has-art > .delve-birthsign-art { transform: rotate(-45deg); }
+
+/* Tamrielic school marks after spell names. */
+.dnd5e2.sheet.delve-sheet .item-name .title .delve-school {
+  display: inline-flex;
+  margin-left: 6px;
+  vertical-align: -2px;
+  color: var(--delve-accent);
+}
+.dnd5e2.sheet.delve-sheet .item-name .title .delve-school .delve-art { width: 16px; height: 16px; opacity: .75; }
+.dnd5e2.sheet.delve-sheet .item-name .title .delve-school img.delve-art { width: 18px; height: 18px; opacity: 1; border-radius: 3px; }
+
+/* ---------- Interface (Delvebound UI) ---------- */
+/* The emblem replaces Foundry's spinning pause icon. */
+body.delve-ui #pause > .delve-pause-emblem {
+  width: 128px;
+  height: 128px;
+  margin: 0 auto;
+  background: var(--delve-emblem, none) center / contain no-repeat;
+  filter: drop-shadow(0 0 12px #000c);
+  animation: delve-pause-breathe 4s ease-in-out infinite;
+}
+body.delve-ui.delve-emblem-mono #pause > .delve-pause-emblem {
+  background: linear-gradient(var(--delve-gold-bright), var(--delve-gold-dark));
+  -webkit-mask: var(--delve-emblem, none) center / contain no-repeat;
+  mask: var(--delve-emblem, none) center / contain no-repeat;
+  filter: none;
+}
+@keyframes delve-pause-breathe { 50% { opacity: .7; scale: .96; } }
+
+/* A faint emblem watermark at the foot of each sidebar tab (and its popout). */
+body.delve-ui #sidebar-content > .sidebar-tab { position: relative; }
+body.delve-ui .sidebar-tab { isolation: isolate; }
+body.delve-ui .sidebar-tab::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 16px;
+  bottom: 16px;
+  width: 150px;
+  height: 150px;
+  background: var(--delve-emblem, none) center / contain no-repeat;
+  opacity: .14;
+  pointer-events: none;
+}
+body.delve-ui.delve-emblem-mono .sidebar-tab::after {
+  background: var(--delve-gold-dark);
+  -webkit-mask: var(--delve-emblem, none) center / contain no-repeat;
+  mask: var(--delve-emblem, none) center / contain no-repeat;
+  opacity: .16;
+}

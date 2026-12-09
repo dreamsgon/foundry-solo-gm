@@ -1,0 +1,29 @@
+name: Release Delvebound UI
+# Publishes the Delvebound UI module when delvebound-ui/module.json's version changes on main (or when run by hand).
+# Its releases are tagged delvebound-ui-v<version> and are never marked "latest", so the PF2e module's
+# manifest URL (releases/latest/download/module.json) keeps pointing at the PF2e release. This
+# module's manifest URL is delvebound-ui/module.json on main, served from raw.githubusercontent.com.
+on:
+  push:
+    branches: [main]
+    paths: [delvebound-ui/module.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the release if this version has none yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version delvebound-ui/module.json)
+          tag="delvebound-ui-v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then echo "$tag already released"; exit 0; fi
+          (cd delvebound-ui && zip -r ../delvebound-ui.zip module.json README.md scripts styles lang fonts art)
+          cp delvebound-ui/module.json delvebound-ui.json
+          gh release create "$tag" delvebound-ui.zip delvebound-ui.json --target "$GITHUB_SHA" --latest=false \
+            --title "Delvebound UI v$version" \
+            --notes "Delvebound UI module. Install in Foundry with the manifest URL https://raw.githubusercontent.com/${{ github.repository }}/main/delvebound-ui/module.json"

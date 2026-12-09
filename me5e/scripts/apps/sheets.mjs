@@ -62,6 +62,10 @@ export const signed = n => {
 };
 
 const TEMPLATE = `modules/${MODULE_ID}/templates/combat-tab.hbs`;
+const FAVORITES_TEMPLATE = `modules/${MODULE_ID}/templates/favorites-tab.hbs`;
+
+/** Favorites tab groups, in the order they're shown. */
+const FAVORITE_GROUPS = ["weapons", "powers", "gear", "features", "skills", "slots", "effects", "other"];
 
 /** NPC templates that give the NPC sheet the character sheet's layout. */
 const NPC_TEMPLATES = {
@@ -119,6 +123,12 @@ function ME5eSheetMixin(Base, { firstTab, profile = false }) {
             template: TEMPLATE,
             scrollable: [""]
           };
+          // Characters: favorites get a tab of their own, right after Combat.
+          if ( !profile ) parts.favorites = {
+            container: { classes: ["tab-body"], id: "tabs" },
+            template: FAVORITES_TEMPLATE,
+            scrollable: [""]
+          };
         }
         parts[key] = part;
         if ( profile && (key === "header") ) parts.abilityScores = { template: NPC_TEMPLATES.abilityScores };
@@ -128,10 +138,96 @@ function ME5eSheetMixin(Base, { firstTab, profile = false }) {
 
     static TABS = [
       { tab: "combat", label: "ME5E.Sheet.CombatTab", icon: "fa-solid fa-crosshairs" },
+      ...(profile ? [] : [{ tab: "favorites", label: "DND5E.Favorites", icon: "fa-solid fa-bookmark" }]),
       ...Base.TABS
     ];
 
     tabGroups = { primary: "combat" };
+
+    /* -------------------------------------------- */
+
+    /**
+     * dnd5e keeps a sheet's side tabs on screen by treating the right-hand tab strip as hanging off the window's
+     * edge. The ME5e layout moves that strip inside the window as a row of text tabs, so dnd5e counted its whole
+     * width as overhang: the sheet couldn't be dragged sideways and shrank when moved. When the strip sits inside
+     * the window, use Foundry's own clamping instead.
+     * @inheritDoc
+     */
+    _updatePosition(position) {
+      const el = this.element;
+      const nav = el?.querySelector(":scope nav.tabs.tabs-right");
+      if ( nav ) {
+        const box = el.getBoundingClientRect();
+        const strip = nav.getBoundingClientRect();
+        const inside = (strip.right <= box.right + 1) && (strip.left >= box.left - 1);
+        if ( inside ) return foundry.applications.api.ApplicationV2.prototype._updatePosition.call(this, position);
+      }
+      return super._updatePosition(position);
+    }
+
+    /* -------------------------------------------- */
+
+    /** The favorites list is rendered by the sidebar part but shown in the Favorites tab: render them together. */
+    _configureRenderOptions(options) {
+      super._configureRenderOptions(options);
+      const parts = options.parts;
+      if ( profile || !Array.isArray(parts) ) return;
+      if ( parts.includes("sidebar") && !parts.includes("favorites") ) parts.push("favorites");
+      if ( parts.includes("favorites") && !parts.includes("sidebar") ) parts.push("sidebar");
+    }
+
+    /** Favorites sorted into groups (weapons, powers, gear...), A to Z within each. */
+    async _prepareFavorites(context) {
+      const favorites = await super._prepareFavorites(context);
+      if ( profile ) return favorites;
+      const actor = this.actor;
+      const groupOf = f => {
+        if ( (f.type === "skill") || (f.type === "tool") ) return "skills";
+        if ( f.type === "slots" ) return "slots";
+        if ( f.type === "effect" ) return "effects";
+        const item = f.itemId ? actor.items.get(f.itemId) : null;
+        switch ( item?.type ) {
+          case "weapon": return "weapons";
+          case "spell": return "powers";
+          case "consumable": case "equipment": case "loot": case "tool": case "container": return "gear";
+          case "feat": case "class": case "subclass": case "race": case "background": return "features";
+        }
+        return "other";
+      };
+      const plain = t => String(t ?? "").replace(/<[^>]*>/g, "").trim();
+      for ( const f of favorites ) f.me5eGroup = groupOf(f);
+      return this._me5eFavorites = favorites.sort((a, b) => (FAVORITE_GROUPS.indexOf(a.me5eGroup) - FAVORITE_GROUPS.indexOf(b.me5eGroup))
+        || plain(a.title).localeCompare(plain(b.title), game.i18n.lang));
+    }
+
+    /**
+     * Move the favorites list out of the sidebar into the Favorites tab, with a heading over each group.
+     * @param {HTMLElement} el
+     * @param {object[]} favorites  The prepared favorites, in display order.
+     * @protected
+     */
+    _renderFavoritesTab(el, favorites) {
+      const host = el.querySelector('.tab[data-tab="favorites"] .me5e-favorites-host');
+      const list = el.querySelector(".sidebar > .favorites");
+      if ( !host ) return;
+      if ( list ) host.replaceChildren(list);
+      const ul = host.querySelector(".favorites > ul");
+      if ( !ul ) return;
+      ul.querySelectorAll(":scope > .me5e-fav-group").forEach(h => h.remove());
+      const groupById = new Map((favorites ?? []).map(f => [f.id, f.me5eGroup]));
+      let last = null;
+      for ( const li of ul.querySelectorAll(":scope > li[data-favorite-id]") ) {
+        const group = groupById.get(li.dataset.favoriteId) ?? "other";
+        li.classList.add("me5e-fav");
+        if ( group === last ) continue;
+        last = group;
+        const h = document.createElement("li");
+        h.className = `me5e-fav-group ${group}`;
+        h.textContent = game.i18n.localize(`ME5E.Favorites.Group.${group}`);
+        li.before(h);
+      }
+      host.closest(".tab")?.classList.toggle("me5e-favorites-empty", !groupById.size);
+    }
 
     /* -------------------------------------------- */
 
@@ -300,6 +396,7 @@ function ME5eSheetMixin(Base, { firstTab, profile = false }) {
       el.classList.add("themed", "theme-dark", `me5e-theme-${theme}`);
       applySheetColors(this);
 
+      if ( !profile ) this._renderFavoritesTab(el, this._me5eFavorites);
       if ( this.actor.type === "character" ) {
         this._renderReputation(el);
         this._renderAbilitySaves(el);
@@ -474,7 +571,7 @@ export function registerME5eSheets() {
     types: ["npc"], makeDefault: true, label: "ME5E.Sheet.NPCLabel"
   });
 
-  foundry.applications.handlebars.loadTemplates([TEMPLATE, ...Object.values(NPC_TEMPLATES)]);
+  foundry.applications.handlebars.loadTemplates([TEMPLATE, FAVORITES_TEMPLATE, ...Object.values(NPC_TEMPLATES)]);
   Handlebars.registerHelper("me5e-signed", n => signed(n));
 }
 

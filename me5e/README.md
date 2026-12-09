@@ -22,26 +22,10 @@ A Foundry VTT module that layers the [Mass Effect 5e](https://n7.world/) rules o
 
 Class detection uses the class item's **Identifier** (`adept`, `engineer`, `infiltrator`, `sentinel`, `soldier`, `vanguard`).
 
-## Install
+## Install (local)
 
-In Foundry's setup screen: Add-on Modules → Install Module → paste this manifest URL:
-
-```
-https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/me5e/module.json
-```
-
-Then enable "Mass Effect 5e for dnd5e" in a dnd5e world. Foundry offers updates from the same URL.
-
-To install by hand instead, download `me5e-dnd5e.zip` from the latest `me5e-dnd5e-v…` release and unzip it to
-`{Foundry user data}/Data/modules/me5e-dnd5e`, then restart Foundry.
-
-## Releasing a new version
-
-Bump `version` in `me5e/module.json` and set `download` to
-`https://github.com/dreamsgon/foundry-solo-gm/releases/download/me5e-dnd5e-v<version>/me5e-dnd5e.zip`, then push to
-`main`. The "Release Mass Effect 5e" workflow builds `me5e-dnd5e.zip` (the module's runtime files at the zip's root,
-without `packs/_source` and `tools`) and publishes a release tagged `me5e-dnd5e-v<version>`. It is never marked as the
-latest release, so the PF2e module's manifest URL is unaffected.
+Copy this folder to `{Foundry user data}/Data/modules/me5e-dnd5e`, restart Foundry, and enable
+"Mass Effect 5e for dnd5e" in a dnd5e world.
 
 ## Macro API
 
@@ -264,3 +248,11 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   Str or Dex, Arc posts half damage for a second target, Vented weapons need no thermal clips. Hip fire stays text.
 - ME1 grenade upgrades are equipped like gear: an equipped one adds its dice to all your grenades.
 - Built by `tools/build-items.mjs`.
+
+## v0.27
+
+- **Favorites tab:** character favorites moved out of the sidebar into their own tab (after Combat), grouped into
+  Weapons, Powers, Gear, Features, Skills & Tools, Power Slots and Effects, A to Z within each group.
+- **Dragging fixed:** dnd5e treated the tab row (moved inside the window by this module) as hanging off the right
+  edge, so character and NPC sheets couldn't be dragged sideways. The sheets now use Foundry's own window clamping.
+- Under 900px wide, the character sheet's inactive tabs show icons instead of names.

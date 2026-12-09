@@ -1,0 +1,40 @@
+/* ==========================================================================
+   Item, spell and activity sheets in the Delvebound theme.
+   ========================================================================== */
+/* ---------- Item and spell sheets ---------- */
+.delve-themed.sheet.item .sheet-header .document-name {
+  font-family: var(--delve-title, var(--delve-display));
+  font-weight: 700;
+  color: var(--delve-ink);
+  letter-spacing: .03em;
+}
+.delve-themed.sheet.item .sheet-header .document-image {
+  border: 2px solid var(--delve-gold);
+  box-shadow: 0 0 0 1px var(--delve-leather), 0 2px 6px #0008;
+  border-radius: 4px;
+  background: var(--delve-leather);
+}
+.delve-themed.sheet.item .sheet-header .subtitles {
+  font-family: var(--delve-serif);
+  font-style: italic;
+  color: var(--delve-ink-muted);
+}
+.delve-themed.sheet.item .sheet-header .subtitles li + li::before { color: var(--delve-gold); }
+.delve-themed.sheet.item .sheet-header .school dnd5e-icon { --icon-fill: var(--delve-accent); color: var(--delve-accent); }
+.delve-themed.sheet.item .sheet-header .common-fields :is(.value, .separator) { font-family: var(--delve-display); color: var(--delve-ink); }
+.delve-themed.sheet.item .info-block .label { font-family: var(--delve-display); color: var(--delve-accent); letter-spacing: .05em; }
+.delve-themed.sheet.item .info-block .value { font-family: var(--delve-serif); color: var(--delve-ink); }
+.delve-themed .spell-block :is(.spell-components, .spell-school, .label, .value) { font-family: var(--delve-serif); }
+.delve-themed .spell-block strong { font-family: var(--delve-display); color: var(--delve-accent); letter-spacing: .03em; }
+.delve-themed .spell-block .spell-name { font-family: var(--delve-title, var(--delve-display)); color: var(--delve-accent); }
+.delve-themed:not(.delve-sheet) :is(.item-descriptions .description, .card, fieldset.card > legend, .activities .activity) {
+  background: var(--delve-card);
+  border-color: var(--delve-parchment-line);
+}
+.delve-themed:not(.delve-sheet) .item-descriptions .description > :is(.header, header) {
+  background: var(--delve-leather-2);
+  color: var(--delve-on-dark);
+  font-family: var(--delve-display);
+}
+.delve-themed:not(.delve-sheet) .gold-icon { border-color: var(--delve-gold); background-color: var(--delve-leather); }
+

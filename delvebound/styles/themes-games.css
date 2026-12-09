@@ -1,0 +1,157 @@
+/* ==========================================================================
+   Themes after the Elder Scrolls games' menus. These borrow each game's palette and shapes
+   (no game art): Daggerfall's bevelled steel panels and yellow text, Morrowind's black panels
+   with thin bronze rules, Oblivion's parchment and brown ink, Skyrim's smoke-black and silver.
+   ========================================================================== */
+
+/* ---------- Daggerfall ---------- */
+/* Bevelled steel: square corners and raised/sunken edges everywhere. */
+.dnd5e2.sheet.delve-sheet.delve-theme-daggerfall :is(filigree-box, .pill-lg, .spellcasting.card, .items-section.card,
+  .delve-favorites-tab .favorites > ul li:not(.drop, .delve-fav-group)) {
+  border-radius: 0;
+  border: 2px solid;
+  border-color: #8a90ac #23263a #23263a #8a90ac;
+  background: linear-gradient(#4a4f66, #3b3f52);
+  box-shadow: none;
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-daggerfall .sheet-body .sidebar .card {
+  border-radius: 0;
+  border: 3px solid;
+  border-color: #9aa0bc #1c1f2c #1c1f2c #9aa0bc;
+  background: linear-gradient(#4d5268, #3b3f52);
+  box-shadow: 0 0 0 1px #000;
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-daggerfall .sidebar .meter,
+.dnd5e2.sheet.delve-sheet.delve-theme-daggerfall .delve-birthsign {
+  border-radius: 0;
+  border: 2px solid;
+  border-color: #1c1f2c #9aa0bc #9aa0bc #1c1f2c;
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-daggerfall .pill { border-radius: 0; border: 1px solid #8a90ac; background: #2c2f3d; }
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-daggerfall .sheet-header {
+  border-bottom: 3px solid;
+  border-color: #9aa0bc;
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-daggerfall :is(filigree-box h3, .pills-group h3, .items-header h3) { color: var(--delve-gold); }
+.dnd5e2.sheet.delve-sheet.delve-theme-daggerfall .items-section .items-header { background: #2c2f3d; border-color: #8a90ac; }
+
+/* ---------- Morrowind ---------- */
+/* Thin bronze double rules, square corners, black glass. */
+.dnd5e2.sheet.delve-sheet.delve-theme-morrowind :is(filigree-box, .pill-lg, .spellcasting.card, .items-section.card,
+  .delve-favorites-tab .favorites > ul li:not(.drop, .delve-fav-group)) {
+  border-radius: 0;
+  border: 1px solid #8a6d3b;
+  outline: 1px solid #2a2014;
+  outline-offset: -4px;
+  background: rgb(0 0 0 / 55%);
+  box-shadow: none;
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-morrowind .sheet-body .sidebar .card {
+  border-radius: 0;
+  border: 1px solid #a07c42;
+  background: linear-gradient(#17120c, #0c0906);
+  box-shadow: 0 0 0 3px #0a0806, 0 0 0 4px #6b5530;
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-morrowind .sidebar .meter { border-radius: 0; height: 18px; border-color: #8a6d3b; }
+.dnd5e2.sheet.delve-sheet.delve-theme-morrowind .pill { border-radius: 0; background: #000a; border-color: #6b5530; }
+.dnd5e2.sheet.delve-sheet.delve-theme-morrowind .delve-birthsign { border-radius: 0; }
+.dnd5e2.sheet.delve-sheet.delve-theme-morrowind :is(filigree-box h3, .pills-group h3, .items-header h3) { color: var(--delve-gold-bright); }
+.dnd5e2.sheet.delve-sheet.delve-theme-morrowind .items-section .items-header { background: rgb(0 0 0 / 40%); }
+
+/* ---------- Oblivion ---------- */
+/* The header is a scroll, not a night sky: brown ink on parchment. */
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-oblivion .sheet-header {
+  background:
+    radial-gradient(ellipse at 15% 50%, rgb(255 250 230 / 55%), transparent 60%),
+    linear-gradient(#e0c890, #caa868);
+  border-bottom: 4px double #5a3a18;
+  box-shadow: inset 0 -10px 18px rgb(90 58 24 / 25%);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-oblivion .sheet-header .document-name {
+  color: #3a2714;
+  text-shadow: 0 1px 0 rgb(255 248 228 / 60%);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-oblivion .sheet-header > .left .class { color: #6b2a14; }
+.dnd5e2.sheet.delve-sheet.delve-theme-oblivion .delve-subline { color: #5a4024; }
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-oblivion .sheet-header > .right > div:last-child .xp-label { color: #5a3a18; }
+.dnd5e2.sheet.delve-sheet.delve-theme-oblivion .window-header { color: #3a2714; }
+.dnd5e2.sheet.delve-sheet.delve-theme-oblivion :is(filigree-box, .pill-lg, .items-section.card, .spellcasting.card) {
+  border: 1px solid #9a7744;
+  box-shadow: inset 0 0 18px rgb(120 80 30 / 18%);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-oblivion .sheet-body .sidebar .card {
+  border-radius: 8px;
+  border: 2px solid #c89a52;
+}
+
+/* ---------- Skyrim ---------- */
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim :is(h3, .roboto-upper, .document-name, .class, .delve-birthsign-name,
+  .lozenge .label, .meter-group > .label, .ability-score .label) {
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  font-weight: 400;
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-skyrim .sheet-header .document-name {
+  font-weight: 300;
+  letter-spacing: .08em;
+  font-size: 2.1rem;
+  text-shadow: 0 0 14px rgb(255 255 255 / 25%);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-skyrim .sheet-header {
+  border-bottom: 1px solid #8a8a8a;
+  box-shadow: inset 0 -20px 40px #000;
+}
+/* Thin silver rules with a diamond at the centre, like Skyrim's menus. */
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim :is(filigree-box, .pill-lg, .spellcasting.card, .items-section.card,
+  .delve-favorites-tab .favorites > ul li:not(.drop, .delve-fav-group)) {
+  border-radius: 0;
+  border: none;
+  border-top: 1px solid #6a6a6a;
+  border-bottom: 1px solid #6a6a6a;
+  background: linear-gradient(90deg, transparent, rgb(0 0 0 / 55%) 15%, rgb(0 0 0 / 55%) 85%, transparent);
+  box-shadow: none;
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim filigree-box > h3 { position: relative; }
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim filigree-box > h3::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 6px;
+  height: 6px;
+  transform: translateX(-50%) rotate(45deg);
+  background: #111;
+  border: 1px solid #bdbdbd;
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-skyrim .sheet-body .sidebar .card {
+  border-radius: 0;
+  border: 1px solid #4a4a4a;
+  background: linear-gradient(#141414, #080808);
+  box-shadow: 0 6px 20px #000;
+}
+/* Bars taper to points at both ends. */
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim .sidebar .meter {
+  border: none;
+  border-radius: 0;
+  clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0 50%);
+  background: #2a2a2a;
+}
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim .sidebar .meter.sectioned > .tmp { display: none; }
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim .pill { border-radius: 0; background: transparent; border-color: #5a5a5a; }
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim .delve-birthsign { border-radius: 0; background: rgb(255 255 255 / 4%); border-color: #3c3c3c; }
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim .items-section .items-header { background: none; border-color: #6a6a6a; }
+.dnd5e2.sheet.delve-sheet.delve-theme-skyrim .delve-subline .delve-dot { color: #bdbdbd; }
+
+/* Large pills (creature type, ancestry, background) in the dark game themes. */
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-daggerfall .sheet-body :is(.pill-lg, .pill-lg.texture) {
+  background: linear-gradient(#4a4f66, #3b3f52);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-morrowind .sheet-body :is(.pill-lg, .pill-lg.texture) {
+  background: rgb(0 0 0 / 55%);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-skyrim .sheet-body :is(.pill-lg, .pill-lg.texture) {
+  background: linear-gradient(90deg, transparent, rgb(0 0 0 / 55%) 15%, rgb(0 0 0 / 55%) 85%, transparent);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-theme-oblivion .sheet-body :is(.pill-lg, .pill-lg.texture) {
+  background: color-mix(in srgb, #fffaf0 45%, transparent);
+}

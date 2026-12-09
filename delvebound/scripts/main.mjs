@@ -1,0 +1,28 @@
+import { MODULE_ID } from "./constants.mjs";
+import { configureDND5E } from "./config.mjs";
+import { getMagicka, registerMagickaHooks, restoreMagicka, setMagicka } from "./magicka.mjs";
+import { birthsignOf, registerSettings, registerSheets } from "./sheet.mjs";
+import { registerThemeHooks } from "./theme.mjs";
+import { loadArtPack } from "./art.mjs";
+
+Hooks.once("init", () => {
+  if ( game.system.id !== "dnd5e" ) return;
+  console.log(`${MODULE_ID} | Initializing Delvebound`);
+  configureDND5E();
+  registerSettings();
+  registerSheets();
+  registerMagickaHooks();
+  registerThemeHooks();
+  loadArtPack();
+
+  // Macro API, e.g. game.modules.get("delvebound-dnd5e").api.getMagicka(actor)
+  game.modules.get(MODULE_ID).api = { getMagicka, setMagicka, restoreMagicka, birthsignOf };
+});
+
+Hooks.once("ready", async () => {
+  if ( game.system.id !== "dnd5e" ) return;
+  await loadArtPack();
+  if ( foundry.utils.isNewerVersion("6.0.0", game.system.version) ) {
+    ui.notifications.warn(game.i18n.format("DELVE.Warn.OldSystem", { version: game.system.version }));
+  }
+});

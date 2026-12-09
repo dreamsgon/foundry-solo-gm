@@ -1,0 +1,169 @@
+/* ==========================================================================
+   Mass Effect 5e UI: chat messages, item and activity cards, and dice rolls.
+   A message takes the theme's colours, or its speaker's own ME5e sheet colours ("Chat cards use character colours").
+   ========================================================================== */
+
+:is(.chat-popout, #chat-log, .chat-log, #chat-notifications) .message.me5ui-themed {
+  position: relative;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--mui-primary) 14%, transparent), transparent 40%),
+    var(--mui-panel-flat);
+  border: 1px solid var(--mui-line);
+  border-left: 3px solid var(--mui-primary);
+  border-radius: 0;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+  color: var(--mui-text);
+  font-family: var(--mui-body);
+  box-shadow: inset 0 0 24px rgb(0 0 0 / 35%);
+}
+/* The cut corner gets a bright edge. */
+:is(.chat-popout, #chat-log, .chat-log, #chat-notifications) .message.me5ui-themed::before {
+  content: "";
+  position: absolute;
+  top: 0; right: 0;
+  width: 14px; height: 14px;
+  background: linear-gradient(225deg, transparent 6.5px, var(--mui-primary-bright) 6.5px, var(--mui-primary-bright) 8px, transparent 8px);
+  pointer-events: none;
+}
+/* Whispers and blind rolls: orange (omni-tool) edge; private GM rolls glow faintly. */
+.message.me5ui-themed:is(.whisper, .blind) { border-left-color: var(--mui-secondary); }
+.message.me5ui-themed:is(.whisper, .blind) .message-header .whisper-to { color: var(--mui-secondary-bright); font-family: var(--mui-label); }
+
+.message.me5ui-themed .message-header :is(.title, .message-sender) {
+  font-family: var(--mui-display);
+  font-size: calc(var(--font-size-13) * var(--mui-display-size));
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  color: var(--mui-primary-bright);
+  text-shadow: var(--mui-text-glow);
+}
+.message.me5ui-themed .message-header :is(.subtitle, .message-metadata, .message-timestamp, .flavor-text) { color: var(--mui-muted); font-family: var(--mui-label); }
+.message.me5ui-themed .message-header .message-metadata :is(a, i) { color: var(--mui-muted); }
+.message.me5ui-themed .message-header .avatar img,
+.message.me5ui-themed .message-header img.avatar {
+  border: 1px solid var(--mui-primary);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer-sm);
+  background: var(--mui-bg-0);
+}
+.message.me5ui-themed .flavor-text { color: var(--mui-muted); font-family: var(--mui-label); }
+.message.me5ui-themed .message-content { color: var(--mui-text); font-family: var(--mui-body); }
+
+/* ---------- dnd5e cards ---------- */
+.message.me5ui-themed .chat-card :is(.description .summary, .card-header .name-stacked) .title,
+.message.me5ui-themed .chat-card .card-header .title {
+  font-family: var(--mui-display);
+  font-size: calc(var(--font-size-13) * var(--mui-display-size));
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  line-height: 1.3;
+  color: var(--mui-text);
+}
+.message.me5ui-themed .chat-card :is(.description .summary, .card-header) { padding-block: 4px; }
+.message.me5ui-themed .chat-card :is(.description .summary, .card-header .name-stacked) .subtitle {
+  font-family: var(--mui-label);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  font-size: var(--font-size-11);
+  color: var(--mui-secondary-bright);
+}
+.message.me5ui-themed .chat-card .description,
+.message.me5ui-themed .chat-card .card-header {
+  background: color-mix(in srgb, var(--mui-bg-0) 55%, transparent);
+  border: 1px solid var(--mui-line);
+  border-radius: 0;
+}
+.message.me5ui-themed .chat-card :is(.description .summary img, .card-header img, .gold-icon) {
+  border: 1px solid var(--mui-primary);
+  border-radius: 0;
+  background: var(--mui-bg-0);
+}
+.message.me5ui-themed .chat-card :is(.description .details, .card-description) { font-family: var(--mui-body); font-size: var(--font-size-12); color: var(--mui-text); }
+.message.me5ui-themed .chat-card .pills .pill {
+  border: 1px solid var(--mui-line);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--mui-primary) 12%, transparent);
+  color: var(--mui-primary-bright);
+  font-family: var(--mui-label);
+  text-transform: uppercase;
+}
+.message.me5ui-themed .chat-card .card-buttons button,
+.message.me5ui-themed .chat-card .card-tray :is(button, label),
+.message.me5ui-themed .card-footer button {
+  font-family: var(--mui-display);
+  font-size: calc(var(--font-size-11) * var(--mui-display-size));
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--mui-display-track);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--mui-primary) 22%, var(--mui-bg-1)), color-mix(in srgb, var(--mui-primary) 8%, var(--mui-bg-0)));
+  border: 1px solid var(--mui-line-bright);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer-sm);
+  color: var(--mui-primary-bright);
+}
+.message.me5ui-themed .chat-card .card-buttons button:is(:hover, :focus-visible) {
+  background: linear-gradient(180deg, var(--mui-secondary-bright), var(--mui-secondary));
+  border-color: var(--mui-secondary-bright);
+  color: #170a00;
+  box-shadow: var(--mui-glow-2);
+}
+.message.me5ui-themed .chat-card .card-buttons button :is(i, dnd5e-icon) { color: inherit; --icon-fill: currentColor; }
+.message.me5ui-themed .card-tray .roboto-upper, .message.me5ui-themed .card-tray label > span { font-family: var(--mui-label); color: var(--mui-muted); }
+.message.me5ui-themed .card-tray .target-list li { background: color-mix(in srgb, var(--mui-bg-0) 50%, transparent); border-color: var(--mui-line); }
+
+/* ---------- Dice ---------- */
+.message.me5ui-themed .dice-roll .dice-formula,
+.message.me5ui-themed .dice-roll .dice-tooltip .part-formula {
+  background: color-mix(in srgb, var(--mui-bg-0) 65%, transparent);
+  border: 1px solid var(--mui-line);
+  border-radius: 0;
+  color: var(--mui-muted);
+  font-family: var(--mui-label);
+  letter-spacing: .04em;
+}
+.message.me5ui-themed .dice-roll .dice-total {
+  position: relative;
+  font-family: var(--mui-display);
+  font-weight: 700;
+  font-size: calc(var(--font-size-20) * var(--mui-display-size));
+  letter-spacing: .06em;
+  background:
+    linear-gradient(90deg, transparent, color-mix(in srgb, var(--mui-primary) 22%, transparent), transparent),
+    color-mix(in srgb, var(--mui-bg-0) 70%, transparent);
+  border: 1px solid var(--mui-primary);
+  border-radius: 0;
+  clip-path: var(--mui-chamfer);
+  color: var(--mui-text);
+  text-shadow: var(--mui-text-glow);
+  box-shadow: inset 0 0 14px color-mix(in srgb, var(--mui-primary) 25%, transparent);
+}
+.message.me5ui-themed .dice-roll .dice-total.critical {
+  color: var(--mui-green-bright);
+  border-color: var(--mui-green);
+  text-shadow: 0 0 8px var(--mui-green);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--mui-green) 25%, transparent), transparent), color-mix(in srgb, var(--mui-bg-0) 70%, transparent);
+}
+.message.me5ui-themed .dice-roll .dice-total.fumble {
+  color: color-mix(in srgb, var(--mui-danger), white 30%);
+  border-color: var(--mui-danger);
+  text-shadow: 0 0 8px var(--mui-danger);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--mui-danger) 22%, transparent), transparent), color-mix(in srgb, var(--mui-bg-0) 70%, transparent);
+}
+.message.me5ui-themed .dice-tooltip .tooltip-part { background: color-mix(in srgb, var(--mui-bg-0) 45%, transparent); border-color: var(--mui-line); }
+.message.me5ui-themed .dice-tooltip .dice-rolls .roll { color: var(--mui-text); }
+.message.me5ui-themed .dice-tooltip .dice-rolls .roll.max { color: var(--mui-green-bright); }
+.message.me5ui-themed .dice-tooltip .dice-rolls .roll.min { color: color-mix(in srgb, var(--mui-danger), white 30%); }
+.message.me5ui-themed .dice-tooltip .part-total { color: var(--mui-primary-bright); font-family: var(--mui-display); }
+
+/* Damage / healing totals keep a hint of their meaning. */
+.message.me5ui-themed .dice-roll.damage .dice-total { border-color: color-mix(in srgb, var(--mui-danger) 70%, var(--mui-primary)); }
+.message.me5ui-themed .dice-roll.healing .dice-total { border-color: var(--mui-green); }
+
+/* The ME5e module's own combo cards sit inside our panel: drop their second frame. */
+.message.me5ui-themed .me5e-combo-card { background: color-mix(in srgb, var(--combo-accent) 10%, transparent); border-radius: 0; }
+.message.me5ui-themed .me5e-combo-card header { font-family: var(--mui-display); letter-spacing: var(--mui-display-track); }
+
+/* Rolls sit in dnd5e's icon rows: let them take the full width. */
+.message.me5ui-themed .icon-row > .dice-roll { flex: 1; min-width: 0; }
