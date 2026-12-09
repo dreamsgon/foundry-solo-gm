@@ -1,0 +1,623 @@
+{
+  "_id": "luHLNGa4SC4Zb1B1",
+  "name": "M35 Mako",
+  "type": "vehicle",
+  "img": "systems/dnd5e/icons/svg/actors/vehicle.svg",
+  "folder": "evge4TgrNFR9T9IZ",
+  "system": {
+    "attributes": {
+      "ac": {
+        "flat": 16,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 150,
+        "max": 150,
+        "temp": 0,
+        "tempmax": 0,
+        "dt": null
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true
+      },
+      "capacity": {
+        "cargo": {
+          "value": 1,
+          "units": "tn"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": null,
+        "denomination": "cr"
+      },
+      "movement": {
+        "speeds": {
+          "walk": 80
+        },
+        "units": "ft",
+        "hover": false
+      },
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {
+          "land": "48"
+        },
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "max": 1,
+      "value": []
+    },
+    "passengers": {
+      "max": 2,
+      "value": []
+    },
+    "details": {
+      "type": "land",
+      "biography": {
+        "value": "<p>The M35 Mako infantry fighting vehicle was designed for the Systems Alliance's frigates. It is designed to fulfill the\nrole of rapid deployment that its predecessor, the M29 Grizzly, fell short of accomplishing. Though the interior is\ncramped, an M35 is small enough to be carried in the cargo bay and easily deployed on virtually any world.</p><h3>Statistics</h3><ul><li><strong>Armor Class:</strong> 16</li><li><strong>Hit Points:</strong> 150</li><li><strong>Shield Points:</strong> 50</li><li><strong>Speed:</strong> 8</li><li><strong>Range:</strong> 1,000 km</li><li><strong>Crew:</strong> 1 minimum, 3 maximum</li><li><strong>Cargo:</strong> 1</li><li><strong>Challenge:</strong> 6</li><li><strong>Cost:</strong> Military issue</li></ul><p><strong>Shields.</strong> This vehicle has 50 shield points. Shields absorb damage before hit points and are tracked in the ME5e shield bar.</p><h3>Systems</h3><ul><li>Helm / SSC / Weapons / EWS (1 crew)</li></ul><h3>Weapons</h3><ul><li><strong>Machine Gun</strong>: 35 (1d6 × 10) piercing damage.</li><li><strong>Mass Accelerator Cannon</strong>: 55 (1d10 × 10) radiant damage.</li></ul>",
+        "public": ""
+      }
+    },
+    "traits": {
+      "size": "lg",
+      "dimensions": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "J2OvAJ3xHTPuHrzC",
+      "name": "Helm / SSC / Weapons / EWS Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-0",
+        "description": {
+          "value": "<p>Handles the ship's Helm, SSC, Weapons, EWS systems. Staffed by 1 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 1,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Helm",
+              "SSC",
+              "Weapons",
+              "EWS"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!luHLNGa4SC4Zb1B1.J2OvAJ3xHTPuHrzC"
+    },
+    {
+      "_id": "SwI7ZLQexs6OiT6l",
+      "name": "Machine Gun",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "machine-gun",
+        "description": {
+          "value": "<p>35 (1d6 × 10) piercing damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 600,
+          "long": 2400,
+          "reach": null,
+          "units": "ft"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(1d6) * 10"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "prrzMmyRdsREpS0q": {
+            "_id": "prrzMmyRdsREpS0q",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "35 (1d6 × 10) piercing damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!luHLNGa4SC4Zb1B1.SwI7ZLQexs6OiT6l"
+    },
+    {
+      "_id": "nlcK5ak875kU7Cw9",
+      "name": "Mass Accelerator Cannon",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "mass-accelerator-cannon",
+        "description": {
+          "value": "<p>55 (1d10 × 10) radiant damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 600,
+          "long": 2400,
+          "reach": null,
+          "units": "ft"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "radiant"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(1d10) * 10"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "rJgyBSpYKTFGXEjz": {
+            "_id": "rJgyBSpYKTFGXEjz",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "55 (1d10 × 10) radiant damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1100,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!luHLNGa4SC4Zb1B1.nlcK5ak875kU7Cw9"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 50,
+        "regen": 0,
+        "value": 50
+      },
+      "vehicle": {
+        "class": "large",
+        "kind": "transport",
+        "speed": 8,
+        "range": {
+          "distance": 1000,
+          "units": "km"
+        },
+        "challenge": "6",
+        "crewMaxText": "3",
+        "cargoText": "1"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "M35 Mako",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 2,
+    "height": 2,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.shields"
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/vehicle.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!luHLNGa4SC4Zb1B1"
+}

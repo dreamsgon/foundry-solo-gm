@@ -1,0 +1,46 @@
+{
+  "_id": "L0sAs3LM2jrrlWPw",
+  "name": "Burst Savant",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<p>You learn how to make the most of the awesome power of Detonations. At 14th level, whenever you detonate a target, or\nwhenever a target you primed gets detonated, you add your Intelligence modifier to the damage dealt.</p>",
+      "chat": ""
+    },
+    "identifier": "burst-savant",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!L0sAs3LM2jrrlWPw"
+}

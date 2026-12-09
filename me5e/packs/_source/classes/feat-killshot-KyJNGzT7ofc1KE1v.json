@@ -1,0 +1,46 @@
+{
+  "_id": "KyJNGzT7ofc1KE1v",
+  "name": "Killshot",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 17th level, your proficiency with sniper rifles is beyond measure allowing you to target the weakest points of your enemy.\nWhen you apply your sneak attack damage to an attack made with a sniper rifle, add 3d6 to the damage roll.</p>",
+      "chat": ""
+    },
+    "identifier": "killshot",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Sniper 17",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 17
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!KyJNGzT7ofc1KE1v"
+}

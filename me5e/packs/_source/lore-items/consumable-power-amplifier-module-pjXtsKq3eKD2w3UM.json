@@ -1,0 +1,183 @@
+{
+  "_id": "pjXtsKq3eKD2w3UM",
+  "name": "Power Amplifier Module",
+  "type": "consumable",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "sCgsLi0e6igbS0gd",
+  "system": {
+    "description": {
+      "value": "<p>A one-use booster for omni-tools and amps. For 1 minute, add 1d4 to the damage of your power attacks.</p><p><em>Nod to the Mass Effect 3 multiplayer ops pack.</em></p>",
+      "chat": ""
+    },
+    "identifier": "power-amplifier-module",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 300,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "activities": {
+      "wml0WBRthgtEC2wq": {
+        "_id": "wml0WBRthgtEC2wq",
+        "type": "utility",
+        "name": "",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "JkSQfi1PUUJHqEga"
+          }
+        ],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "prompt": false,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false,
+            "type": "self"
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "JkSQfi1PUUJHqEga",
+      "name": "Power Amplifier",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.rsak.damage",
+            "type": "add",
+            "value": "+1d4",
+            "priority": null
+          },
+          {
+            "key": "system.bonuses.msak.damage",
+            "type": "add",
+            "value": "+1d4",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "seconds": 60,
+        "units": "seconds",
+        "value": 60,
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>A one-use booster for omni-tools and amps. For 1 minute, add 1d4 to the damage of your power attacks.</p><p><em>Nod to the Mass Effect 3 multiplayer ops pack.</em></p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!pjXtsKq3eKD2w3UM.JkSQfi1PUUJHqEga"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Nod to the Mass Effect 3 multiplayer ops pack."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!pjXtsKq3eKD2w3UM"
+}

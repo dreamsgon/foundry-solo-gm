@@ -1,0 +1,100 @@
+{
+  "_id": "kfJV3x3WoBy6vGRT",
+  "name": "Volcanic",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "mayCLucN8oGMn3R6",
+  "system": {
+    "description": {
+      "value": "<p>You gain fire resistance, and can move through areas of burning fire without taking damage.</p>",
+      "chat": ""
+    },
+    "identifier": "TAA_volcanic",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Tracker Affinity Improvement",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [
+    {
+      "_id": "Vy8Tx2Atvl7SoNz8",
+      "name": "Resistances and Immunities",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "fire",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!kfJV3x3WoBy6vGRT.Vy8Tx2Atvl7SoNz8"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "tracker-affinity-advancement"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!kfJV3x3WoBy6vGRT"
+}

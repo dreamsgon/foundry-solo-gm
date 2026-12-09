@@ -1,0 +1,72 @@
+{
+  "_id": "SDvYXwoMUconeNIv",
+  "name": "Shield Modulator X",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "n4uU1PA0X79yRxqG",
+  "system": {
+    "source": {
+      "custom": "ME1 Arsenal (homebrew)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Armor upgrade · Tier X · upgrade slot</em></p><p>+15 shield capacity.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p><p><em>ME1 Arsenal (homebrew).</em> The Mass Effect 1 armory converted to ME5e: every model comes in tiers I to X. As a guide, tiers I-II suit levels 1-4, III-IV levels 5-8, V-VII levels 9-14, VIII-IX levels 15-18 and X levels 19-20. Stats are derived from each model's ME1 damage, heat and accuracy.</p>",
+      "chat": ""
+    },
+    "identifier": "shield-modulator-x",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 36000,
+      "denomination": "cr"
+    },
+    "rarity": "legendary",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "armor"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "tier": 10,
+      "mod": {
+        "type": "armor",
+        "placement": "upgrade",
+        "availability": [
+          "light",
+          "medium",
+          "heavy"
+        ],
+        "fx": {
+          "shields": 15
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!SDvYXwoMUconeNIv"
+}

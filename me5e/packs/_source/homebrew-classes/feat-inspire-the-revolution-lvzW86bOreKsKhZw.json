@@ -1,0 +1,46 @@
+{
+  "_id": "lvzW86bOreKsKhZw",
+  "name": "Inspire the Revolution",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 20th level, instead of using a bonus action to target an ally and grant them Inspiration, you can use an action\nto use this feature. Instead of an ally, every creature you consider an enemy in a 25 ft. radius\nhas their AC reduced by one roll of your Inspiration die. This effect lasts for a number of\nrounds equal to your Charisma modifier. Using Inspiration this way consumes 2 uses of Inspiration per use.</p>",
+      "chat": ""
+    },
+    "identifier": "inspire-the-revolution",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Techno 20",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 20
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lvzW86bOreKsKhZw"
+}

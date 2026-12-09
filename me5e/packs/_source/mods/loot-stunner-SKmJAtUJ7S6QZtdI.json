@@ -1,0 +1,68 @@
+{
+  "_id": "SKmJAtUJ7S6QZtdI",
+  "name": "Stunner",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "wBY7EmybIR4Lym3C",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Barrel · </em></p><p><strong>Fits:</strong> Heavy Pistol, Smg</p><blockquote>Small attachment to muzzle, causing shock damage to meleed targets.</blockquote><p>In addition to its other properties, this weapon is also considered a melee weapon. Successful melee attacks deal 1d6 lightning damage and if the target is maintaining a concentration power it automatically fails its saving throw to maintain the power.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "stunner",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 25000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "weapon"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "barrel",
+        "availability": [
+          "heavy_pistol",
+          "smg"
+        ],
+        "fx": {}
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!SKmJAtUJ7S6QZtdI"
+}

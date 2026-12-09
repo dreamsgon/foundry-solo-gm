@@ -1,0 +1,1745 @@
+{
+  "_id": "HSR9fCOwt8hlomWS",
+  "name": "Remnant Architect",
+  "type": "npc",
+  "img": "systems/dnd5e/icons/svg/actors/npc.svg",
+  "folder": "8ZOAigV36RTwyhaA",
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 22,
+        "proficient": 0
+      },
+      "dex": {
+        "value": 22,
+        "proficient": 0
+      },
+      "con": {
+        "value": 24,
+        "proficient": 1
+      },
+      "int": {
+        "value": 20,
+        "proficient": 1
+      },
+      "wis": {
+        "value": 18,
+        "proficient": 1
+      },
+      "cha": {
+        "value": 12,
+        "proficient": 0
+      }
+    },
+    "skills": {
+      "prc": {
+        "value": 1
+      },
+      "eng": {
+        "value": 1
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": 19,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 276,
+        "max": 276,
+        "temp": null,
+        "tempmax": null,
+        "formula": "24d8 + 168"
+      },
+      "movement": {
+        "speeds": {
+          "walk": 20
+        },
+        "units": "ft",
+        "hover": false
+      },
+      "senses": {
+        "ranges": {
+          "darkvision": 120
+        },
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": "int"
+    },
+    "details": {
+      "biography": {
+        "value": "<p>The deep-vault master of a Remnant installation: an enormous, ponderous engine that tends the machinery of an entire complex and decides when to raise a defence. When the Architect wakes, the structure itself fights beside it.</p><p><strong>CR</strong> 17 (18,000 XP)</p><p><em>Headcanon/homebrew: this is not an official ME5e stat block. The statistics are original, built from the ME5e CR benchmark table.</em></p>",
+        "public": ""
+      },
+      "alignment": "Lawful Neutral",
+      "type": {
+        "value": "synthetic",
+        "subtype": "Remnant",
+        "swarm": "",
+        "custom": ""
+      },
+      "cr": 17,
+      "environment": ""
+    },
+    "traits": {
+      "size": "grg",
+      "di": {
+        "value": [
+          "poison",
+          "psychic"
+        ],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [
+          "poisoned",
+          "frightened",
+          "charmed",
+          "stunned"
+        ],
+        "custom": ""
+      },
+      "languages": {
+        "value": [],
+        "custom": ""
+      }
+    },
+    "resources": {
+      "legact": {
+        "value": 3,
+        "max": 3
+      },
+      "legres": {
+        "value": 0,
+        "max": 0
+      },
+      "lair": {
+        "value": false,
+        "initiative": null
+      }
+    },
+    "source": {
+      "custom": "Expanded Bestiary (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "ZQGC1aewoqcTIxTM",
+      "name": "Living Structure",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>At the start of each round, the architect can reshape the room: it chooses a 30-foot square and makes it difficult terrain, or raises a wall of plating along its edge (AC 18, 40 hit points). Once per round, it can also open or seal any door in its vault.</p>",
+          "chat": ""
+        },
+        "identifier": "living-structure",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.ZQGC1aewoqcTIxTM"
+    },
+    {
+      "_id": "rNg8vv77gS38ZFyb",
+      "name": "Legendary Resistance",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>If the architect fails a saving throw, it can choose to succeed instead (up to 3 times per day).</p>",
+          "chat": ""
+        },
+        "identifier": "legendary-resistance",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.rNg8vv77gS38ZFyb"
+    },
+    {
+      "_id": "Lv4a8fPBabHgaDbM",
+      "name": "Innate Powercasting",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The architect's innate power ability is Intelligence.</p>",
+          "chat": ""
+        },
+        "identifier": "innate-powercasting",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.Lv4a8fPBabHgaDbM"
+    },
+    {
+      "_id": "tIX7cxChW6ELzbrt",
+      "name": "Multiattack",
+      "type": "feat",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The Remnant architect makes three attacks: two Piston Fist and one Pressure Beam attack, or it uses Collapse Vault.</p>",
+          "chat": ""
+        },
+        "identifier": "multiattack",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "Bf5Uyw9KfnBohGht": {
+            "_id": "Bf5Uyw9KfnBohGht",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "The Remnant architect makes three attacks: two Piston Fist and one Pressure Beam attack, or it uses Collapse Vault."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.tIX7cxChW6ELzbrt"
+    },
+    {
+      "_id": "HN42ChdtPTxE08zF",
+      "name": "Piston Fist",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p><em>Melee Weapon Attack:</em> Hit: 25 (3d12 + 6) bludgeoning damage.</p>",
+          "chat": ""
+        },
+        "identifier": "piston-fist",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "quantity": 1,
+        "equipped": true,
+        "proficient": 1,
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": 15
+        },
+        "damage": {
+          "base": {
+            "number": 3,
+            "denomination": 12,
+            "bonus": "@mod",
+            "types": [
+              "bludgeoning"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "wYAfUrV0osVgfjYy": {
+            "_id": "wYAfUrV0osVgfjYy",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "Hit: 25 (3d12 + 6) bludgeoning damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "str",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.HN42ChdtPTxE08zF"
+    },
+    {
+      "_id": "zpt6XWrIVPd0Cltg",
+      "name": "Spear Emitter",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p><em>Ranged Weapon Attack:</em> Hit: 28 (4d10 + 6) lightning damage.</p>",
+          "chat": ""
+        },
+        "identifier": "spear-emitter",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "quantity": 1,
+        "equipped": true,
+        "proficient": 1,
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": 120,
+          "long": 360,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 4,
+            "denomination": 10,
+            "bonus": "@mod",
+            "types": [
+              "lightning"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "jGOReEXan3cYorA9": {
+            "_id": "jGOReEXan3cYorA9",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "Hit: 28 (4d10 + 6) lightning damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "dex",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.zpt6XWrIVPd0Cltg"
+    },
+    {
+      "_id": "1pVNrRISDpZY4YCo",
+      "name": "Collapse Vault (Recharge 5–6)",
+      "type": "feat",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Each creature in a 40-foot radius centred on the architect must make a DC 19 Dexterity saving throw, taking 91 (14d12) force damage on a failed save, or half as much on a success. A creature that fails is also knocked prone.</p>",
+          "chat": ""
+        },
+        "identifier": "collapse-vault",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "JG6FjOdrL5GAptJL": {
+            "_id": "JG6FjOdrL5GAptJL",
+            "type": "save",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "override": false,
+              "affects": {
+                "choice": false,
+                "type": "creature"
+              },
+              "template": {
+                "type": "radius",
+                "size": "40",
+                "units": "ft",
+                "contiguous": false,
+                "count": ""
+              }
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "save": {
+              "ability": [
+                "dex"
+              ],
+              "dc": {
+                "calculation": "",
+                "formula": "19"
+              }
+            },
+            "damage": {
+              "onSave": "half",
+              "parts": [
+                {
+                  "number": 14,
+                  "denomination": 12,
+                  "bonus": "",
+                  "types": [
+                    "force"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "recharge",
+              "type": "recoverAll",
+              "formula": "5"
+            }
+          ]
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.1pVNrRISDpZY4YCo"
+    },
+    {
+      "_id": "BTls7XWNWNH5lCN2",
+      "name": "Detect",
+      "type": "feat",
+      "img": "icons/svg/daze.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The architect makes a Wisdom (Perception) check.</p>",
+          "chat": ""
+        },
+        "identifier": "detect",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "YzbXLY5WyreC1qRP": {
+            "_id": "YzbXLY5WyreC1qRP",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "legendary",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "The architect makes a Wisdom (Perception) check."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.BTls7XWNWNH5lCN2"
+    },
+    {
+      "_id": "KQJWgNyhVktschtb",
+      "name": "Piston Fist",
+      "type": "feat",
+      "img": "icons/svg/daze.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The architect makes one Piston Fist attack.</p>",
+          "chat": ""
+        },
+        "identifier": "piston-fist",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "T1KzFXP6dqIrTxko": {
+            "_id": "T1KzFXP6dqIrTxko",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "legendary",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "The architect makes one Piston Fist attack."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.KQJWgNyhVktschtb"
+    },
+    {
+      "_id": "QxwHmzqw7p8zhmxH",
+      "name": "Reshape (Costs 2 Actions)",
+      "type": "feat",
+      "img": "icons/svg/daze.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>The architect uses Living Structure on a different area.</p>",
+          "chat": ""
+        },
+        "identifier": "reshape",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "O8SqYpJRcUwUTbWz": {
+            "_id": "O8SqYpJRcUwUTbWz",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "legendary",
+              "value": 2,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "The architect uses Living Structure on a different area."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.QxwHmzqw7p8zhmxH"
+    },
+    {
+      "_id": "noCHU8q7S1sGT6iq",
+      "name": "Deluge of Arcs (Costs 3 Actions)",
+      "type": "feat",
+      "img": "icons/svg/daze.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Each creature the architect chooses within 40 feet takes 14 (4d6) lightning damage (DC 19 Dexterity save for half).</p>",
+          "chat": ""
+        },
+        "identifier": "deluge-of-arcs",
+        "source": {
+          "custom": "Expanded Bestiary (headcanon)",
+          "book": "Homebrew",
+          "page": "",
+          "license": "",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activities": {
+          "DaC9XKo8k4t4GXlY": {
+            "_id": "DaC9XKo8k4t4GXlY",
+            "type": "utility",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "legendary",
+              "value": 3,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "Each creature the architect chooses within 40 feet takes 14 (4d6) lightning damage (DC 19 Dexterity save for half)."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          }
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "properties": [],
+        "advancement": {}
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.noCHU8q7S1sGT6iq"
+    },
+    {
+      "_id": "j4nwVv0COG1nnvaR",
+      "name": "Overload",
+      "type": "spell",
+      "img": "modules/me5e-dnd5e/icons/powers/tec.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Unleash an electrostatic discharge at a creature or object within range. Three bolts then leap from that target to as\nmany as three other targets, each of which must be within 15 ft. of the first target. A target can be a creature or an\nobject and can be targeted by only one of the bolts.</p>\n<p>A target becomes primed (lightning) until the start of your next turn and must make a Dexterity\nsaving throw. The target takes 3d6 lightning damage on a failed save, or half as much on a successful one.</p>\n<p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the damage increases\nby 2d6 for each slot level above 1st.</p><p><strong>Primes (lightning)</strong></p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Extended Leap.</strong> Overload can leap to as many as five other targets within 30 ft..</li><li><strong>Heavy Overload.</strong> Increase the damage die type to d8.</li></ul><p><em>Classes: Engineer, Musician, Infiltrator, Sentinel, Explorer</em></p>",
+          "chat": ""
+        },
+        "identifier": "overload",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "",
+            "contiguous": false,
+            "type": ""
+          }
+        },
+        "range": {
+          "value": "120",
+          "units": "ft",
+          "special": ""
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "level": 1,
+        "school": "tec",
+        "materials": {
+          "value": "",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "method": "atwill",
+        "prepared": 1,
+        "properties": [],
+        "activities": {
+          "me5eactivity0000": {
+            "_id": "me5eactivity0000",
+            "sort": 0,
+            "name": "",
+            "img": "",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "type": "save",
+            "damage": {
+              "onSave": "half",
+              "parts": [
+                {
+                  "number": 3,
+                  "denomination": 6,
+                  "bonus": "",
+                  "types": [
+                    "lightning"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "whole",
+                    "number": 2,
+                    "formula": ""
+                  }
+                }
+              ]
+            },
+            "save": {
+              "ability": [
+                "dex"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            }
+          }
+        },
+        "ability": "int"
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "powerType": "tech",
+          "classes": [
+            "engineer",
+            "musician",
+            "infiltrator",
+            "sentinel",
+            "explorer"
+          ],
+          "primes": "lightning",
+          "detonates": false,
+          "tags": [
+            "damage"
+          ],
+          "author": null
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.j4nwVv0COG1nnvaR"
+    },
+    {
+      "_id": "VhrvbLzoRTY9mSUk",
+      "name": "Sabotage",
+      "type": "spell",
+      "img": "modules/me5e-dnd5e/icons/powers/tec.svg",
+      "folder": null,
+      "system": {
+        "description": {
+          "value": "<p>Target a ranged weapon you can see within range and sabotage its internal systems. The next attack made with the target\nweapon has disadvantage.</p>\n<p>Casting sabotage does not break tactical cloak, and creatures are unaware of the casting of this power.</p>\n<p>If the weapon is integrated into a synthetic creature, such as an atlas mech's mass accelerator cannon or a drone's particle rifle,\nthis power has no effect unless the creature fails an Intelligence saving throw against your powercasting DC. Whether or not the synthetic creature\nsucceeds on this saving throw, it becomes aware that it has been targeted by a power.</p>\n<p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, you can target 2 additional\nweapons for each power slot above the 1st.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Primed.</strong> After the weapon fires, it vents its heat and the attacking creature becomes primed (fire) until the start of its next turn.</li><li><strong>Backfire.</strong> After the weapon fires, it deals 2d6 thunder damage to the attacking creature.</li></ul><p><em>Classes: Engineer, Musician, Infiltrator</em></p>",
+          "chat": ""
+        },
+        "identifier": "sabotage",
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "",
+            "contiguous": false,
+            "type": ""
+          }
+        },
+        "range": {
+          "value": "90",
+          "units": "ft",
+          "special": ""
+        },
+        "uses": {
+          "max": "3",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "level": 1,
+        "school": "tec",
+        "materials": {
+          "value": "",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "method": "innate",
+        "prepared": 1,
+        "properties": [],
+        "activities": {
+          "me5eactivity0000": {
+            "_id": "me5eactivity0000",
+            "sort": 0,
+            "name": "",
+            "img": "",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": false
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "hour",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "type": "save",
+            "damage": {
+              "onSave": "none",
+              "parts": []
+            },
+            "save": {
+              "ability": [
+                "int"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            }
+          }
+        },
+        "ability": "int"
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "powerType": "tech",
+          "classes": [
+            "engineer",
+            "musician",
+            "infiltrator"
+          ],
+          "primes": null,
+          "detonates": false,
+          "tags": [
+            "debuff",
+            "control"
+          ],
+          "author": null
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HSR9fCOwt8hlomWS.VhrvbLzoRTY9mSUk"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 100,
+        "regen": 10,
+        "value": 100
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Remnant Architect",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 4,
+    "height": 4,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.shields"
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/npc.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!HSR9fCOwt8hlomWS"
+}

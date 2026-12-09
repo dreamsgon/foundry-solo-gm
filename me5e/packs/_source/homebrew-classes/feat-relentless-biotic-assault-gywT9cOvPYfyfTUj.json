@@ -1,0 +1,46 @@
+{
+  "_id": "gywT9cOvPYfyfTUj",
+  "name": "Relentless Biotic Assault",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 14th level, when you Furycast a power, you may chose to take the remaining energy from the casting and cast the\npower again, albeit in a more weakened form. As a bonus action, you may cast the power again, with the same parameters\nof the first casting, except that you halve the damage die you roll.</p>",
+      "chat": ""
+    },
+    "identifier": "relentless-biotic-assault",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Fury 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!gywT9cOvPYfyfTUj"
+}

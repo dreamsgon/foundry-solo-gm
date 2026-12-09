@@ -1,0 +1,302 @@
+{
+  "_id": "JvnlQSovYeZ206uP",
+  "name": "Planet: World Type",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "6BcHiTQISolXIjxA",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!JvnlQSovYeZ206uP",
+  "results": [
+    {
+      "_id": "6oTZ7CJGNU5o2hnX",
+      "type": "text",
+      "name": "Garden world, breathable air",
+      "description": "Garden world, breathable air",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.6oTZ7CJGNU5o2hnX"
+    },
+    {
+      "_id": "EmkrGgFGlT6T13NZ",
+      "type": "text",
+      "name": "Arid desert",
+      "description": "Arid desert",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.EmkrGgFGlT6T13NZ"
+    },
+    {
+      "_id": "PYuPKR8W3AcEWTxa",
+      "type": "text",
+      "name": "Frozen tundra",
+      "description": "Frozen tundra",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.PYuPKR8W3AcEWTxa"
+    },
+    {
+      "_id": "ThIcMTTyfpEvUmeZ",
+      "type": "text",
+      "name": "Ocean world with island chains",
+      "description": "Ocean world with island chains",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.ThIcMTTyfpEvUmeZ"
+    },
+    {
+      "_id": "WqvQZAm1v3DHxImc",
+      "type": "text",
+      "name": "Jungle, humid and loud",
+      "description": "Jungle, humid and loud",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.WqvQZAm1v3DHxImc"
+    },
+    {
+      "_id": "YdN4gY9SdBvKSc6d",
+      "type": "text",
+      "name": "Volcanic, rivers of lava",
+      "description": "Volcanic, rivers of lava",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.YdN4gY9SdBvKSc6d"
+    },
+    {
+      "_id": "lok8i5rthxpwbLjZ",
+      "type": "text",
+      "name": "Toxic atmosphere, suits required",
+      "description": "Toxic atmosphere, suits required",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.lok8i5rthxpwbLjZ"
+    },
+    {
+      "_id": "OaFxt1Bl1EBUoXr3",
+      "type": "text",
+      "name": "Gas giant moon",
+      "description": "Gas giant moon",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.OaFxt1Bl1EBUoXr3"
+    },
+    {
+      "_id": "tRbDUAB64ElioQot",
+      "type": "text",
+      "name": "Tidally locked, one side scorched",
+      "description": "Tidally locked, one side scorched",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.tRbDUAB64ElioQot"
+    },
+    {
+      "_id": "kbyanemFBTwvAeXR",
+      "type": "text",
+      "name": "Barren rock, no atmosphere",
+      "description": "Barren rock, no atmosphere",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.kbyanemFBTwvAeXR"
+    },
+    {
+      "_id": "7m8KZ354HQhSVKKQ",
+      "type": "text",
+      "name": "Ecumenopolis, one huge city",
+      "description": "Ecumenopolis, one huge city",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.7m8KZ354HQhSVKKQ"
+    },
+    {
+      "_id": "keMPg1rucQZkSVj5",
+      "type": "text",
+      "name": "Ruined world, old war damage",
+      "description": "Ruined world, old war damage",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!JvnlQSovYeZ206uP.keMPg1rucQZkSVj5"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "TgCplpTCZhpge6m6",
+  "name": "Gaming Set",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Proficiency with a gaming set applies to one type of game, such as Skyllian-5 or games of chance that use dice.</p>\n<p><strong>History</strong>. Your mastery of a game includes knowledge of its history, as well as of important events it was connected\nto or prominent historical figures involved with it.</p>\n<p><strong>Insight</strong>. Playing games with someone is a good way to gain an understanding of their personality, granting you a better\nability to discern their lies from their truths and read their mood.</p>\n<p><strong>Sleight of Hand</strong>. Sleight of Hand is a useful skill for cheating at a game, as it allows you to swap pieces, palm cards,\nor alter a die roll. Alternatively, engrossing a target in a game by manipulating the components with dexterous\nmovements is a great distraction for a pickpocketing attempt.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Catch a player cheating</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Gain insight into an opponent's personality</td>\n<td>15</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "gaming-set",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "wis",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "game",
+      "baseItem": "gaming"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TgCplpTCZhpge6m6"
+}

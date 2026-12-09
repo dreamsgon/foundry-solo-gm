@@ -1,0 +1,94 @@
+{
+  "_id": "ImovFkNp443hc4oJ",
+  "name": "Supercharged Augments",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/experiment.svg",
+  "folder": "tIr3UndwVS336JP6",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, your augments improve due to the symbiosis between your implants and your body. This only applies to your Main Augment.</p>\n<p><strong>Supercharged Weaponry</strong>: Your weapons deal an additional 1d8 thunder damage. If your weapon is melee, it deals the\nsame damage to shields that it would deal to health (efectively dealing the same damage to both shields and health). If your weapon is ranged, it bypasses shields.</p>\n<p><strong>Supercharged Processors</strong>: Your walking speed increases by 15 ft.. You gain expertise in one other skill of your choice, and you cannot become Confused or Stunned.</p>\n<p><strong>Supercharged Plating</strong>: You become resistant to Lightning damage. Whenever an enemy hits you in melee range, it takes Lightning damage equal to one roll of your Exploit Die + your Experiment level.</p>",
+      "chat": ""
+    },
+    "identifier": "supercharged-augments",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Cybernetic 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "ehtzgbDoQnS5cqSa": {
+        "_id": "ehtzgbDoQnS5cqSa",
+        "type": "ItemChoice",
+        "name": "Supercharged Augments",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.qBEix3VIpnRz71X4"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.fhojUrhy53To9PGW"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.jGdyfa1JqVStrmZ6"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.oWSV4Ajty23hSPr2"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ImovFkNp443hc4oJ"
+}

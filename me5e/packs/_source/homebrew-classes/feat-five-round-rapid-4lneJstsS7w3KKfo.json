@@ -1,0 +1,46 @@
+{
+  "_id": "4lneJstsS7w3KKfo",
+  "name": "Five Round Rapid",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 17th level, when you take the Attack action with a Heavy Pistol, you can chose to fire your pistol a number of times\nequal to your proficiency modifier. These shots can be aimed at one person or at several, and Sneak Attack can be\napplied once to each person you aim at if they fulfill the conditions for Sneak Attack.</p>\n<p>Once you use this feature, your weapon runs out of Heat (no matter how much heat remained in your weapon) and must\nbe reloaded and cooled down using an action on your next turn. You must use an action to do this: it cannot be\nreduced to a bonus action by any means, and it can't be done as part of the Attack action via Lightning Reload.\nUntil you take this special reload action, your pistol is jammed and cannot fire.</p>",
+      "chat": ""
+    },
+    "identifier": "five-round-rapid",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Pistolero 17",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 17
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4lneJstsS7w3KKfo"
+}

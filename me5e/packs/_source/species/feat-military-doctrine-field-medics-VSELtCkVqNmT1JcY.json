@@ -1,0 +1,104 @@
+{
+  "_id": "VSELtCkVqNmT1JcY",
+  "name": "Military Doctrine: Field Medics",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>Field medics serve in public health services, including hospitals, rehabilitation centers, alien disease control, and\npreventative care. Due to their dextro-protein based biology, this corps heavily monitors imported alien perishables\nto avoid fatal allergenic outbreaks.</p>\n<p><strong>Age.</strong> Turians have natural lifespans comparable to humans.</p>\n<p><strong>Alignment.</strong> Turians are a highly militaristic and disciplined species. Turians are born and raised in strict law and order and as a result are inclined towards lawful alignments, but it is not uncommon for neutral or chaotic turians to leave Palaven in search of freedom from command.</p>\n<p><strong>Size.</strong> Turians are taller than humans, standing over 2 meters tall (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Advanced Medi-gel Application.</strong> Whenever you apply medi-gel to a creature the healing die type is a d6 instead of a d4.</p><p><strong>Medic's Knowledge.</strong> You gain proficiency with the Medial Kit and Medicine skill.</p>",
+      "chat": ""
+    },
+    "identifier": "military-doctrine-field-medics",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "zZXrlouhdm0IjVNd": {
+        "_id": "zZXrlouhdm0IjVNd",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "vnI3pujwkvUvbHoY": {
+        "_id": "vnI3pujwkvUvbHoY",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.tme4XuQ0DOoGNo1T",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.mDX35eR367BDFcU9",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Turian",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!VSELtCkVqNmT1JcY"
+}

@@ -1,0 +1,132 @@
+{
+  "_id": "1QrA9rQfvPJppVX6",
+  "name": "Prothean Memory Shard",
+  "type": "consumable",
+  "img": "systems/dnd5e/icons/svg/items/renown.svg",
+  "folder": "1tLpfNkPTlzVAY9l",
+  "system": {
+    "description": {
+      "value": "<p>A crystal holding a Prothean's memory. Touching it for one minute lets you relive a scene from fifty thousand years ago and gives advantage on one History check about the Protheans.</p><p><em>Lore: Prothean memory shards and Javik's touch-reading (From Ashes, Mass Effect 3).</em></p>",
+      "chat": ""
+    },
+    "identifier": "prothean-memory-shard",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 3000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": false
+    },
+    "activities": {
+      "D7K6nkCarbXvp8Qu": {
+        "_id": "D7K6nkCarbXvp8Qu",
+        "type": "utility",
+        "name": "",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "prompt": false,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false,
+            "type": "self"
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: Prothean memory shards and Javik's touch-reading (From Ashes, Mass Effect 3)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1QrA9rQfvPJppVX6"
+}

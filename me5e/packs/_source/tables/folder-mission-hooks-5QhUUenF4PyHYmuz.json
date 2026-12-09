@@ -1,0 +1,486 @@
+{
+  "_id": "5QhUUenF4PyHYmuz",
+  "name": "Mission Hooks",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Zu4QCHvnxkWzHfFr",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!5QhUUenF4PyHYmuz",
+  "results": [
+    {
+      "_id": "mhjEhXylhDxL4Lkl",
+      "type": "text",
+      "name": "A colony asks for help after its comm buoy goes dark.",
+      "description": "A colony asks for help after its comm buoy goes dark.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.mhjEhXylhDxL4Lkl"
+    },
+    {
+      "_id": "Bi8xFKnDualIp42R",
+      "type": "text",
+      "name": "A Spectre needs someone to recover a stolen VI core, quietly.",
+      "description": "A Spectre needs someone to recover a stolen VI core, quietly.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.Bi8xFKnDualIp42R"
+    },
+    {
+      "_id": "pqSLMesT1zbQfphl",
+      "type": "text",
+      "name": "A merc company wants extra guns for a job that sounds too easy.",
+      "description": "A merc company wants extra guns for a job that sounds too easy.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.pqSLMesT1zbQfphl"
+    },
+    {
+      "_id": "PmJxin95ffdm9G1K",
+      "type": "text",
+      "name": "A quarian on Pilgrimage needs an escort to a derelict ship.",
+      "description": "A quarian on Pilgrimage needs an escort to a derelict ship.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.PmJxin95ffdm9G1K"
+    },
+    {
+      "_id": "cRgoR7jXpGGkkNoc",
+      "type": "text",
+      "name": "A salarian scientist wants samples from a hostile world, alive.",
+      "description": "A salarian scientist wants samples from a hostile world, alive.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.cRgoR7jXpGGkkNoc"
+    },
+    {
+      "_id": "t2XVNHDvFGAcvTYD",
+      "type": "text",
+      "name": "C-Sec suspects a shipping firm of moving red sand through the Wards.",
+      "description": "C-Sec suspects a shipping firm of moving red sand through the Wards.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.t2XVNHDvFGAcvTYD"
+    },
+    {
+      "_id": "jNJgZBZglPcCvwJL",
+      "type": "text",
+      "name": "An asari matriarch hires bodyguards for a tense negotiation.",
+      "description": "An asari matriarch hires bodyguards for a tense negotiation.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.jNJgZBZglPcCvwJL"
+    },
+    {
+      "_id": "tTVphqivOFTSWPHB",
+      "type": "text",
+      "name": "A krogan clan offers payment in favors for help against a rival.",
+      "description": "A krogan clan offers payment in favors for help against a rival.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.tTVphqivOFTSWPHB"
+    },
+    {
+      "_id": "MD7dHb8162XgVYMc",
+      "type": "text",
+      "name": "A Prothean beacon was found by miners who do not know what it is.",
+      "description": "A Prothean beacon was found by miners who do not know what it is.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.MD7dHb8162XgVYMc"
+    },
+    {
+      "_id": "EF5Gy53WM6jphrng",
+      "type": "text",
+      "name": "An Alliance patrol vanished near a batarian border system.",
+      "description": "An Alliance patrol vanished near a batarian border system.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.EF5Gy53WM6jphrng"
+    },
+    {
+      "_id": "A1ns8k139hQRaSJu",
+      "type": "text",
+      "name": "Someone is selling a list of Cerberus sleeper agents.",
+      "description": "Someone is selling a list of Cerberus sleeper agents.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.A1ns8k139hQRaSJu"
+    },
+    {
+      "_id": "HZTf5Ms44DXzfu7c",
+      "type": "text",
+      "name": "A geth ship has been sighted outside the Perseus Veil.",
+      "description": "A geth ship has been sighted outside the Perseus Veil.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.HZTf5Ms44DXzfu7c"
+    },
+    {
+      "_id": "lSaN8aisqeHEINid",
+      "type": "text",
+      "name": "A hanar preacher's relic was stolen during a sermon.",
+      "description": "A hanar preacher's relic was stolen during a sermon.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.lSaN8aisqeHEINid"
+    },
+    {
+      "_id": "3MAwIvcBd8kTc7yK",
+      "type": "text",
+      "name": "A volus banker needs a debt collected, nicely if possible.",
+      "description": "A volus banker needs a debt collected, nicely if possible.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.3MAwIvcBd8kTc7yK"
+    },
+    {
+      "_id": "J8LOll5MxR4xoSlp",
+      "type": "text",
+      "name": "A drell assassin wants help finishing one last job.",
+      "description": "A drell assassin wants help finishing one last job.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.J8LOll5MxR4xoSlp"
+    },
+    {
+      "_id": "PjF1xhXxktcFJftd",
+      "type": "text",
+      "name": "A survey team found a relay that is not on any chart.",
+      "description": "A survey team found a relay that is not on any chart.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.PjF1xhXxktcFJftd"
+    },
+    {
+      "_id": "5P8uixsRHqCJmHus",
+      "type": "text",
+      "name": "A shipment of medi-gel never arrived at a plague-stricken colony.",
+      "description": "A shipment of medi-gel never arrived at a plague-stricken colony.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.5P8uixsRHqCJmHus"
+    },
+    {
+      "_id": "X4ovbqTThngYG6Ij",
+      "type": "text",
+      "name": "The Shadow Broker sends a message: you have something the Broker wants.",
+      "description": "The Shadow Broker sends a message: you have something the Broker wants.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.X4ovbqTThngYG6Ij"
+    },
+    {
+      "_id": "PD7UE6yn9hPrAgYS",
+      "type": "text",
+      "name": "A friend is accused of murder on Omega and has one day before sentence.",
+      "description": "A friend is accused of murder on Omega and has one day before sentence.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.PD7UE6yn9hPrAgYS"
+    },
+    {
+      "_id": "HrYx1lpU7TggVvov",
+      "type": "text",
+      "name": "A vorcha clan has taken over a mining station and is holding the crew.",
+      "description": "A vorcha clan has taken over a mining station and is holding the crew.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!5QhUUenF4PyHYmuz.HrYx1lpU7TggVvov"
+    }
+  ]
+}

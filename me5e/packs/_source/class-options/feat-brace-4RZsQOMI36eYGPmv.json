@@ -1,0 +1,137 @@
+{
+  "_id": "4RZsQOMI36eYGPmv",
+  "name": "Brace",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/class.svg",
+  "folder": "XBn7ZWwMtxET0a0A",
+  "system": {
+    "description": {
+      "value": "<p>When a creature you can see moves into the reach your beast has with the melee weapon that it wields, your beast\ncan use its reaction to expend one Command die and make one attack against the creature, using that weapon.\nIf the attack hits, add the Command die to the weapon’s damage roll.</p>",
+      "chat": ""
+    },
+    "identifier": "BMCD_brace",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {
+      "8igIUqQlsaht3iCi": {
+        "_id": "8igIUqQlsaht3iCi",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "When a creature you can see moves into the reach your beast has with the melee weapon that it wields, your beast can use its reaction to expend one Command die and make one attack against the creature, using that weapon. If the attack hits, add the Command die to the weapon’s damage roll."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "uses": {
+      "max": "4",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Command",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "commands"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4RZsQOMI36eYGPmv"
+}

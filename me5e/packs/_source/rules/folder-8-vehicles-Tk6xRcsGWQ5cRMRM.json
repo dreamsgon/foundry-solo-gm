@@ -1,0 +1,310 @@
+{
+  "_id": "Tk6xRcsGWQ5cRMRM",
+  "name": "8. Vehicles",
+  "folder": "mN1hROtkVu8PZc3e",
+  "sort": 700,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!Tk6xRcsGWQ5cRMRM",
+  "pages": [
+    {
+      "_id": "V79xtdpvRwd1THgM",
+      "name": "Concept",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Unlike in traditional 5e fantasy settings, in the Mass Effect universe, players and GMs can expect to be both\nfrequently and actively involved in the operation of modes of transportation beyond animal mounts, wagons, and\nsailing ships. This module is intended to be a “bolt-on” set of rules to use in ME5e campaigns where significant\nplaytime is dedicated to the use of vehicles, both for travel and combat. If your campaign only uses\nvehicles as a narrative bridge or as “set dressing” you do not need to include these rules in your game.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!Tk6xRcsGWQ5cRMRM.V79xtdpvRwd1THgM"
+    },
+    {
+      "_id": "qsxUiFg3X4aBu9q5",
+      "name": "Transports vs Starships",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>All vehicles are broadly categorized as either a transport or a starship. A <strong>transport</strong> can be any of a wide range of\nvehicles from a single-person ATV or motorbike to an armored personnel carrier to a small shuttle or orbital star-fighter.\n<strong>Starship</strong> refers to (typically larger) vessels designed to travel in deep space between planets. A general\nrule-of-thumb is that if a vehicle can travel from one world to another, either by means of an FTL drive or a mass\neffect relay, it is a Starship. Otherwise, it’s probably a transport.</p>\n<v-alert value type=\"info\"><p>A notable exception is the UT-47 Kodiak drop shuttle featured through the Mass Effect series. This vehicle, and others\nlike it, can be considered both a “transport” and a “starship”, depending on the context.</p>\n</v-alert>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!Tk6xRcsGWQ5cRMRM.qsxUiFg3X4aBu9q5"
+    },
+    {
+      "_id": "KZub1OgjK0iCFGJp",
+      "name": "Basic Information",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>All vehicles share some of the same basic features.</p>\n<h3>Armor Class</h3>\n<p>AC for vehicles works exactly the same as in the basic 5e rules.</p>\n<h3>Hull Points (hit points)</h3>\n<p>This represents how much damage a vehicle or starship can take before it is destroyed.</p>\n<h3>Shield Points</h3>\n<p>Shields for vehicles and starships work generally the same as in the main ME5e rules,\nwith a notable exception: Vehicle shields can only be regenerated in combat when players attempt the\nRestore action (explained later in this section).</p>\n<h3>Speed</h3>\n<p>For vehicles, speed is relative to other vehicles and is represented as a static number not as 0 feet. For\nthe purposes of combat, it represents the number of playmat spaces the vehicle can move on its turn when moving\nat a normal pace.</p>\n<h3>Range</h3>\n<p>Range represents how far the vehicle can travel in one 24 period. For starships, range is represented in &quot;Faster-than-light-units&quot;\nor FTLUs and is used in conjunction with\nthe Galaxy Map. Each line indicates the travel time between star systems, which you subtract from the starships range.\nTravel to planets within a star systems costs 1 range. You can read more about range for starships in the\nTraveling the Galaxy section</p>\n<h3>Minimum Crew</h3>\n<p>The number of crew required for the vehicle to operate. In some cases, at the GM’s discretion, it may be possible to\noperate a vehicle with less than the minimum required number of crew. Rolls made to operate vehicles in these conditions\nwill most likely be made at disadvantage, again at the GM’s discretion.</p>\n<h3>Crew Capacity</h3>\n<p>The total number of sentient organisms that a ship can accommodate. This is a combination of active crew and any passengers.\nIn some cases, this number can be expanded by using cargo capacity, below.</p>\n<h3>Cargo Capacity</h3>\n<p>How much “stuff” a vehicle can hold. This is measured in Megagrams (also known as a “tonne” or “metric ton”).</p>\n<p><strong>1 Mg = 1,000 kg = 2,204 lbs.</strong></p>\n<p>This will be rounded to the nearest 0.5 Mg (500 kg). When calculating cargo\ncapacity, we suggest using this as a guideline to estimate cargo capacity rather than getting bogged down in specific\ncalculations. For points of reference, a small hatchback car weighs just over 1 Mg while the largest tanker ships\nin the world have a capacity of over 200,000 Mg.</p>\n<h3>Systems</h3>\n<p><strong>Systems</strong> refer to a number of semi-independent functions that make-up the overall operation of a vehicle. These are\nthings like navigation, communications, weapons array, etc. These are used to simulate the cooperative effort involved\nin operating larger, complex vessels, and player characters will often be called upon to make skill-based rolls to\noperate these individual systems. Generally speaking, small vehicles, especially those with only a single crew member,\nwill not have designated systems.</p>\n<h3>Weapons</h3>\n<p><strong>Weapons</strong>, in many cases, will refer to a specific system or systems on a vehicle. Vehicle-mounted weapons will\ntypically have a multiplier after their damage roll to represent how powerful they are. For example, a cruiser’s mass\naccelerator cannon has a damage roll of 2d6[x100] and an M35 Mako’s coaxial machine-gun has a damage roll of 2d6[x10].\nIn these situations, you roll and add damage dice and any bonuses as usual. After you have determined your result,\nmultiply the total by the amount indicated. In our example, if both weapons roll a <strong>7</strong> for their damage, the cruiser\ndeals <strong>700</strong> damage and the Mako deals <strong>70</strong>.</p>\n<h3>Size</h3>\n<p>Most transports use the standard size categories: Small, Medium, Large, Huge, or Gargantuan. However,\nstarships can become truly colossal and have 4 additional categories.</p>\n<p><strong>Frigates</strong> are light transport vehicles, usually used for exploration, transportation of small squads, privately\nfunded excursions, or stealth transport. The Normandy is an example of a frigate. Frigates can land on planets and\ntypically host a crew of 5-20.</p>\n<p><strong>Cruisers</strong> are middleweight ships that can either transport large amounts of supplies from place to place or focus on\nfirepower. Military cruisers tend to be the front-line of the battle and have powerful weapons, shields, and armor.\nCruisers typically have crews of 20 - 100 and are able to land on planets.</p>\n<p><strong>Carriers</strong>, also called <em>freighters</em>,\nare large ships meant to carry transports (starfighters and dropships). Carriers are primarily military\nin nature though some venture capitalists have used carriers for mining operations and colonizing efforts. Carriers are\ntypically weak in combat, being slow and lacking much firepower or shielding. Instead, carriers utilize their transports\nfor offense and defense. Carriers are built in space and are too large to land on planets (purposefully). Instead, most\ncarriers use drop ships for planetary exploration. Carriers can support crews in the hundreds.</p>\n<p><strong>Dreadnoughts</strong> are the largest class of ship, generally a kilometer or more long with incredible firepower that’s\nharnessed in the main cannon which is able to decimate entire cities, squads of enemy fighters, and other dreadnoughts. Dreadnoughts\nare meant for extended life in space, usually hosting a crew in the thousands and a self-sustaining ecosystem of shops,\nleisure activities, police force, politics, etc. Think of dreadnaughts as a small town floating through space. The arks\nof Andromeda were dreadnoughts as are the Liveships that the quarian species inhabits. The ships are so costly to make\nthat the total number of dreadnoughts in the Milky Way is less than 200 with most species having only one or none. It’s\nimpossible to land Dreadnoughts on planets safely.</p>\n<h3>Cost</h3>\n<p>The costs listed for vehicles represent their market value. Some vehicles, instead, are <strong>military</strong> meaning the vehicles\ncannot be purchased on the open market. Instead, characters will need inside connects, the black market, or luck\nto acquire these vehicles.</p>\n<h3>CR</h3>\n<p>Transports have a CR between 0 and 30, which is based on its hp, ac, and damage. Starships have a <strong>+</strong> symbol after\ntheir CR, which indicates that this CR is a relative representation based on other starships. It is unlikely that operatives\nwill destroy a starship with traditional weapons. Instead, they'll likely have to use other vehicles. For example,\na starship with a CR of <strong>12+</strong> has the same XP reward as a level 12 CR creature when the operatives destroy it\nusing other vehicles. If operatives did manage to destroy the vehicle using traditional means, we recommend\nproviding XP equal to the standard amount multiplied by 10. For example, a CR 12 creature provides 8,400 XP. If players\ndestroyed this with traditional means, the GM can reward 84,000 XP.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!Tk6xRcsGWQ5cRMRM.KZub1OgjK0iCFGJp"
+    },
+    {
+      "_id": "DyPHOehdnVDmLyXX",
+      "name": "Systems",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Systems are the semi-independent functions that make-up the overall operation of the vehicle. But systems also refer\nor a &quot;place&quot; within the vehicle where crucial operations must be performed. For example, to pilot the vehicle,\nyou typically have to be at the helm, and to fire the weapons, you have to be at the terminal that controls the cannons\nor targeting system. In some cases, a vehicle might have a <strong>combined system</strong>, e.g. <em>Helm/Navigation/SSC</em>. When two\nor more systems are combined, operatives can access their functions from a single (or sometimes multiple) locations.</p>\n<h3>Helm</h3>\n<p>The helm is the pilot seat. Players at the helm are able to take the Maneuver action, which can temporarily increase the\nAC of their starship or vehicle, representing the pilot’s ability to evade oncoming attacks.</p>\n<h3>Navigation</h3>\n<p>A starships navigation system is necessary to plot jumps between Mass Effect Relays. More about using your ships\nnavigation can be found in the Travelling the Galaxy section below.</p>\n<h3>Weapons</h3>\n<p>Players must be at the weapons system to take the Attack action in combat. Weapon damage for vehicles has a x10 modifier.\nStarships have a x100 modifier.</p>\n<h3>EWS (Electronic Warfare Suite)</h3>\n<p>The ships EWS protects the vehicle from hacking attempts but also allows the crew to attempt to hack other ships.\nPlayers must be at the EWS system to take the Harden or Sabotage action in combat.</p>\n<h3>SSC (Sensors, Scanners, and Communications)</h3>\n<p>Every vehicle comes with at least some modicum of sensors, scanners, and communication systems. Sensors and scanners\nallow players to scan planets and satellites for composites and valuable materials. Comms allow the vehicle to hail\nother ships and planets. Players must be at the Sensors systems to take the Scan action during combat.</p>\n<h3>Drive</h3>\n<p>The drive and engineering deck are the heart of the ship. Damage to a ship’s drive can render it immobile and shut down\nother vital systems. Players at the Engineering system can attempt the Restore action in combat.</p>\n<h3>Additional Systems &amp; Upgrades</h3>\n<p>Starships can have additional systems on board, such as improved quarters, workshops, and labs. Starship systems\ncan also be upgraded. The Ship Upgrades table provides a list of common systems and system upgrades.</p>\n<p>Some systems provide a list of Downtime Activities, meaning players can participate in one of the Downtime Activity\nlisted while on board the ship during a long rest. The Downtime Training has a list of tool and/or weapon proficiencies\nthat can be learned from participating in the Downtime Activity: Training.</p>\n<p>Adding a new system or installing an upgrade takes 8 hours of uninterrupted work. You can either pay a skilled\nhireling for a days work or you can make the upgrades yourself.</p>\n<h4>Starship Upgrades</h4>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\">Name</th>\n<th style=\"text-align:center\">System</th>\n<th style=\"text-align:center\">Cost</th>\n<th style=\"text-align:center\">Prerequisite</th>\n<th style=\"text-align:left\">Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Advanced Mineral Scanner</td>\n<td style=\"text-align:center\">SSC</td>\n<td style=\"text-align:center\">150,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">+5 to Intelligence (Investigation) checks when scanning a celestial body for minerals</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Ship Scanner I</td>\n<td style=\"text-align:center\">SSC</td>\n<td style=\"text-align:center\">50,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">+1 bonus to Scan rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Ship Scanner II</td>\n<td style=\"text-align:center\">SSC</td>\n<td style=\"text-align:center\">50,000</td>\n<td style=\"text-align:center\">Advanced Ship Scanner I</td>\n<td style=\"text-align:left\">+2 bonus to Scan rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Ship Scanner III</td>\n<td style=\"text-align:center\">SSC</td>\n<td style=\"text-align:center\">50,000</td>\n<td style=\"text-align:center\">Advanced Ship Scanner II</td>\n<td style=\"text-align:left\">+3 bonus to Scan rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Ship Scanner IV</td>\n<td style=\"text-align:center\">SSC</td>\n<td style=\"text-align:center\">50,000</td>\n<td style=\"text-align:center\">Advanced Ship Scanner III</td>\n<td style=\"text-align:left\">+4 bonus to Scan rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Ship Scanner V</td>\n<td style=\"text-align:center\">SSC</td>\n<td style=\"text-align:center\">50,000</td>\n<td style=\"text-align:center\">Advanced Ship Scanner IV</td>\n<td style=\"text-align:left\">+5 bonus to Scan rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Targeting System I</td>\n<td style=\"text-align:center\">Weapons</td>\n<td style=\"text-align:center\">50,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">+1 bonus to weapon attack rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Targeting System II</td>\n<td style=\"text-align:center\">Weapons</td>\n<td style=\"text-align:center\">75,000</td>\n<td style=\"text-align:center\">Advanced Targeting System I</td>\n<td style=\"text-align:left\">+2 bonus to weapon attack rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Targeting System III</td>\n<td style=\"text-align:center\">Weapons</td>\n<td style=\"text-align:center\">100,000</td>\n<td style=\"text-align:center\">Advanced Targeting System II</td>\n<td style=\"text-align:left\">+3 bonus to weapon attack rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Targeting System IV</td>\n<td style=\"text-align:center\">Weapons</td>\n<td style=\"text-align:center\">125,000</td>\n<td style=\"text-align:center\">Advanced Targeting System III</td>\n<td style=\"text-align:left\">+4 bonus to weapon attack rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Advanced Targeting System V</td>\n<td style=\"text-align:center\">Weapons</td>\n<td style=\"text-align:center\">150,000</td>\n<td style=\"text-align:center\">Advanced Targeting System IV</td>\n<td style=\"text-align:left\">+5 bonus to weapon attack rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Armory</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">350,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">Acts as a Weapon and Armor workbench for the purposes of installing equipment mods (weapons and armor).<br><strong>Downtime Activitites</strong>. Crafting or Training in armorsmith’s workbench, tailor’s tools, tinker’s tools, pr weaponsmith’s workbench</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Auxillary Power Cells I</td>\n<td style=\"text-align:center\">Drive</td>\n<td style=\"text-align:center\">500,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">+1 range and +1 bonus to Restore rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Auxillary Power Cells II</td>\n<td style=\"text-align:center\">Drive</td>\n<td style=\"text-align:center\">500,000</td>\n<td style=\"text-align:center\">Auxillary Power Cells I</td>\n<td style=\"text-align:left\">+2 range and +2 bonus to Restore rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Auxillary Power Cells III</td>\n<td style=\"text-align:center\">Drive</td>\n<td style=\"text-align:center\">500,000</td>\n<td style=\"text-align:center\">Auxillary Power Cells II</td>\n<td style=\"text-align:left\">+3 range and +3 bonus to Restore rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Auxillary Power Cells IV</td>\n<td style=\"text-align:center\">Drive</td>\n<td style=\"text-align:center\">500,000</td>\n<td style=\"text-align:center\">Auxillary Power Cells III</td>\n<td style=\"text-align:left\">+4 range and +4 bonus to Restore rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Auxillary Power Cells V</td>\n<td style=\"text-align:center\">Drive</td>\n<td style=\"text-align:center\">500,000</td>\n<td style=\"text-align:center\">Auxillary Power Cells IV</td>\n<td style=\"text-align:left\">+5 range and +5 bonus to Restore rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Crash Couches</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">125,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">When you succeed on a Hard Maneuver, characters on board your ship have advantage on their Constitution saving throw.</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Exonet Array</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">150,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">Advantage on Investigation and History checks made while onboard.<br><strong>Downtime Activities</strong>. Practice a Profession, Research, or Training in hacking tools</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Experimental AI</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">1,000,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">Starts as a level 1 NPC with a proficiency bonus of +2. When you take the Defer action in starship combat, add the AI's proficiency bonus to the roll. After a starship encounter, divvy up experience among all players and the AI. The AI's level and proficeincy bonus increases at the same rate of a player character.</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Extended Fuel Cells</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">150,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">Your fuel capacity is equal to your ship's range multiplied by 6.</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">GARDIAN</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">3,000,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">Once per round, the GARDIAN system targets up to 4 transports within range (~1 km), dealing 250 (1d4[x100]) radiant damage to each target. This can also be used as a reaction to a torpedo or missile attack, immediately nullifying the attack.</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">GEB Mobius Algorithm</td>\n<td style=\"text-align:center\">EWS</td>\n<td style=\"text-align:center\">75,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">+1 to Harden and Sabotage rolls.</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heavy Ship Armor I</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">300,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">+1 AC</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heavy Ship Armor II</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">350,000</td>\n<td style=\"text-align:center\">Heavy Ship Armor I</td>\n<td style=\"text-align:left\">+2 AC</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heavy Ship Armor III</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">425,000</td>\n<td style=\"text-align:center\">Heavy Ship Armor II</td>\n<td style=\"text-align:left\">+3 AC</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heavy Ship Armor IV</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">525,000</td>\n<td style=\"text-align:center\">Heavy Ship Armor III</td>\n<td style=\"text-align:left\">+4 AC</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heavy Ship Armor V</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">650,000</td>\n<td style=\"text-align:center\">Heavy Ship Armor IV</td>\n<td style=\"text-align:left\">+5 AC</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Luxury Kitchen</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">50,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">When you roll a d6 to determine how many crew become disgruntled, subtract 1 from the roll. <br><strong>Downtime Activity</strong> Training in brewer’s supplies, chemist’s supplies, or cook’s utensils</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Medbay</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">300,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">When onboard the ship, players that expend a hit die on a short rest gain the maximum possible hit points.<br><strong>Downtime Activities</strong>. Practice a Profession or Training in medical kit</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Multi-directional Thrusters I</td>\n<td style=\"text-align:center\">Helm</td>\n<td style=\"text-align:center\">20,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">+1 Speed and +1 bonus to Maneuver and Hard Maneuver Rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Multi-directional Thrusters II</td>\n<td style=\"text-align:center\">Helm</td>\n<td style=\"text-align:center\">40,000</td>\n<td style=\"text-align:center\">Multi-directional Thrusters I</td>\n<td style=\"text-align:left\">+2 Speed and +2 bonus to Maneuver and Hard Maneuver Rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Multi-directional Thrusters III</td>\n<td style=\"text-align:center\">Helm</td>\n<td style=\"text-align:center\">80,000</td>\n<td style=\"text-align:center\">Multi-directional Thrusters II</td>\n<td style=\"text-align:left\">+3 Speed and +3 bonus to Maneuver and Hard Maneuver Rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Multi-directional Thrusters IV</td>\n<td style=\"text-align:center\">Helm</td>\n<td style=\"text-align:center\">120,000</td>\n<td style=\"text-align:center\">Multi-directional Thrusters III</td>\n<td style=\"text-align:left\">+4 Speed and +4 bonus to Maneuver and Hard Maneuver Rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Multi-directional Thrusters V</td>\n<td style=\"text-align:center\">Helm</td>\n<td style=\"text-align:center\">200,000</td>\n<td style=\"text-align:center\">Multi-directional Thrusters IV</td>\n<td style=\"text-align:left\">+5 Speed and +5 bonus to Maneuver and Hard Maneuver Rolls</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Multicore Shielding</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">175,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">+50 shields for each Multicore Shielding installed. Maximum 10.</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Quantum Computing Processor</td>\n<td style=\"text-align:center\">EWS</td>\n<td style=\"text-align:center\">300,000</td>\n<td style=\"text-align:center\">GEB Mobius Algorithm</td>\n<td style=\"text-align:left\">For each Quantum Computing Processor installed, gain an additional +1 to Harden and Sabotage rolls. You can have up to 4 QCPs installed</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Rec Room</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">100,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">When you roll a d6 to determine how many crew become disgruntled, subtract 2 from the roll. <br><strong>Downtime Activity</strong>. Training in disguise kit, gaming set, musical instrument, or painter’s supplies</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Thanix Cannon</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:center\">2,000,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\">Recharge (4-6). 2600 (4d12[x100]) lightning damage</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">VR Training</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">30,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\"><strong>Downtime Activity</strong>. Training in any starship system, vehicles</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Weapon Range</td>\n<td style=\"text-align:center\">Special</td>\n<td style=\"text-align:center\">75,000</td>\n<td style=\"text-align:center\">-</td>\n<td style=\"text-align:left\"><strong>Downtime Activity</strong>. Training in additional weapon proficiencies</td>\n</tr>\n</tbody>\n</template></v-simple-table><h3>Maintaining Systems</h3>\n<p>Every system requires maintenance, and vehicle systems are no different. For larger vehicles, like starships,\nyour maintenance is generally performed by your <strong>crew</strong>. Every system requires at least 16 hours of maintenance per month.\nMaintenance can be performed by a skilled hireling for 3000 credits over 2 long rests, or over time by a dedicated crew\nmember (as discussed below).</p>\n<h4>Replacing systems</h4>\n<p>If a system breaks and must be replaced, you lose any benefits that system provides until your replace it. Replacing a\nbroken system costs 300,000 or the price of the system in the ship upgrades table, whichever is lower.</p>\n<h4>Months without Maintenance</h4>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:center\">Months</th>\n<th style=\"text-align:left\">Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:center\">1</td>\n<td style=\"text-align:left\">Any checks made at the system are made at disadvantage and any downtime activities completed with the system take twice as long.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">2</td>\n<td style=\"text-align:left\">Roll a d20. On a 5 or less, the system breaks and cannot be used in any way. It must be replaced.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">3</td>\n<td style=\"text-align:left\">Roll a d20. On a 10 or less, the system breaks and cannot be used in any way. It must be replaced.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">4</td>\n<td style=\"text-align:left\">Roll a d20. On a 15 or less, the system breaks and cannot be used in any way. It must be replaced.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">5</td>\n<td style=\"text-align:left\">The system breaks and cannot be used in any way. It must be replaced.</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!Tk6xRcsGWQ5cRMRM.DyPHOehdnVDmLyXX"
+    },
+    {
+      "_id": "N7t8PeAqOOs1UoXv",
+      "name": "Crew",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>All starships require some amount of crew to remain functional and the more systems your ship has the more crew it will\nneed. The <strong>minimum crew</strong> attribute of your ship indicates the number of people you need to operate and maintain the\nship. Every minimum crew member is linked to at least 1 starship system.</p>\n<h3>Roleplaying Crew</h3>\n<p>You can treat crew as NPCs or as an abstract number. Though we highly suggest the former. Crew do not require a stat\nblock; a name, description, and alignment are generally enough.</p>\n<h3>Operatives as Crew</h3>\n<p>Characters may instead choose to take the role of a crew member and perform the duties that a hired NPC would do. However,\nto do this requires the character to spend their free time performing the duties that the crew member would have done.\nThe character must also be proficient in the system they want to maintain. Special systems (like the rec room or med-bay)\ndo not require a proficiency and <strong>combined systems</strong> only require to be proficient in one of the systems that are combined.</p>\n<v-card class=\"blockquote-card\"><v-card-text><h4><strong>An operative that chooses to take on the role of a crew member must spend at least 1 long rest per month maintaining the system</strong>.</h4>\n</v-card-text></v-card><h3>Paying Crew</h3>\n<p>Your crew expects to live a modest lifestyle. The owner(s) of the ship must pay each crew member 150 credits per day. At the\nend of each month, multiply your required crew by 150 and again by 30. If you cannot pay the total amount, you either\npay none of it (at which point all members crew become disgruntled) or you pay all of it and roll a d6. The result is the\nnumber of crew that become disgruntled.</p>\n<h3>Extended Space Travel</h3>\n<p>Living on a starship for an extended period of time is difficult and can aggravate even the most experienced space\ntravelers. For every week you spend traveling the galaxy, you must spend one long rest at port. The port must be at a\nsettled world in a town or city.</p>\n<p>Failure to spend a long rest at port can potentially cause your crew to become disgruntled. Every time you skip a day at\nport, roll a d6. The result is the number of crew that become disgruntled.</p>\n<h3>Disgruntled Crew</h3>\n<p>Disgruntled crew cause problems. They get in fights, slack off, leave for better jobs, and may even mutiny! When you\nstart a long rest on board your ship, if you have at least 1 disgruntled crew member, roll a d20, add the number of\ndisgruntled crew on board to the roll. Then consult the Disgruntled Crew table.</p>\n<h4>Disgruntled Crew Table</h4>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:center\">d20 + crew</th>\n<th style=\"text-align:left\">Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:center\">1 - 5</td>\n<td style=\"text-align:left\">Nothing happens.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">6 - 8</td>\n<td style=\"text-align:left\">A fight breaks out between two crew members. Another member of your crew becomes disgruntled.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">9 - 11</td>\n<td style=\"text-align:left\">One of your disgruntled crew quits the next time you’re at port.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">12 - 13</td>\n<td style=\"text-align:left\">A crew member starts an private email chain that infuriates the other crew. Two additional crew become disgruntled.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">14 - 15</td>\n<td style=\"text-align:left\">All of your disgruntled crew quit the next time you’re at port.</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">16 - 17</td>\n<td style=\"text-align:left\">A crew member forgets to service their system. You must pay 3,000 credits before you can use it again. (If this is the Drive, you ship cannot move between systems)</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">18 - 19</td>\n<td style=\"text-align:left\">A crew member sabotages their system. You must pay 20,000 credits before you can use it again. (If this is the Drive, you ship cannot move between systems)</td>\n</tr>\n<tr>\n<td style=\"text-align:center\">20 +</td>\n<td style=\"text-align:left\">The crew mutinies. They all become hostile and attack your party.</td>\n</tr>\n</tbody>\n</template></v-simple-table><h4>Dealing with disgruntled crew</h4>\n<p>You reduce the number of disgruntled crew in the following ways:</p>\n<ul>\n<li>Fire the disgruntled crew member. You will need to find a replacement for that crew member's system. At the GM's\ndiscretion, this may also cause more crew to become disgruntled.</li>\n<li>Throw the crew member out an airlock. You will need to find a replacement for that crew member's system. In\naddition, roll a d6. The result is the number of additional crew that become disgruntled due to your actions. <em>Note:\nadvisable when a majority of the crew is disgruntled. Best practices suggest throwing the entire crew out the airlock\nin these situations and hiring entirely new crew at a port</em>.</li>\n<li>Provide bonus pay equal to one week's salary (1,050 credits)</li>\n<li>Provide an extended stay at a port (2 long rests worth)</li>\n</ul>\n<p>If your group has created NPCs for each of your crew, the GM might add new ways for the crew to become disgruntled. If\nyou ignore a distress signal, a good crew member might become disgruntled. Of if you hand over a large cache to the\nauthorities, a chaotic or evil crew member might become disgruntled. Additionally, the GM can adjudicate other creative\nways to make disgruntled crew contented again. Some may like music, some games and your characters can roleplay situations\nthat result in a pleased crew member.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!Tk6xRcsGWQ5cRMRM.N7t8PeAqOOs1UoXv"
+    },
+    {
+      "_id": "Yzc6B3mPCPgVBAib",
+      "name": "Starship Combat",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Vehicle combat works similarly to standard creature combat. Each player rolls initiative as normal. Each enemy vehicle\nalso rolls initiative, with any NPCs on board those vehicles acting on the vehicles initiative count. Vehicles do not\nadd any bonus to their initiative rolls. You may use the vehicles’ speed to break ties between vehicle rolls.</p>\n<p>The primary difference in starship combat is that operatives on board a starship have an additional list of actions\nthey can make on their turn. Most actions require the player to be stationed at the necessary <strong>system</strong>. When an\nencounter begins, operatives may choose to “Report to battle stations” and place themselves at a specific system.</p>\n<h3>Starship Actions</h3>\n<h4>Attack - Weapon System</h4>\n<p>Make a ranged attack roll. Do not add your proficiency bonus unless you are proficient with Starship Systems (Weapons).</p>\n<h4>Targeted Attack - Weapon System</h4>\n<p>Name a system on a target vehicle and make a ranged attack roll. The target’s AC has a +5 bonus against this attack. On\na hit, roll damage and the system is <strong>disabled</strong> and cannot be used until it is <strong>repaired</strong>. Any creature manning that\nsystem takes damage equal to one half the damage roll.</p>\n<h4>Maneuver - Helm</h4>\n<p>Make a DC 15 Dexterity (Vehicle Handling) check.  On a success, your ship’s AC increases by an amount equal to half\nits speed score until the start of your next turn.</p>\n<h4>Hard Maneuver - Helm</h4>\n<p>Make a DC 20 Dexterity (Vehicle Handling) check. On a success, your ship’s AC increases by an amount equal to twice its\nspeed score until the start of your next turn. Creatures on board your ship must make a Constitution saving throw to\nendure to heavy g-forces imposed on the ship. On a failed save, a creature has disadvantage on its next action. Creatures\non board your ship cannot take the Move action until the start of your next turn.</p>\n<h4>Repair - Anywhere</h4>\n<p>Make a DC 15 Intelligence (Engineering) check. On a success, you patch some damage done to your ship, restoring\n50 hit points.</p>\n<h4>Advanced Repair - Anywhere</h4>\n<p>Make a DC 20 Intelligence (Engineering) check. On a success, you manage to repair major damage, restoring 150 hit points.</p>\n<h4>System Repair - Disabled System</h4>\n<p>To take this action, you must be located at a system that is <strong>disabled</strong>. Make a DC 20 Intelligence (Engineering) check.\nOn a success, the system is repaired and can be used again.</p>\n<h4>Restore - Drive</h4>\n<p>Make a DC 15 Intelligence (Engineering) check. On a success, you’re able to reroute power to your shields, restoring 100\nshield points.</p>\n<h4>Harden - EWS</h4>\n<p>Make a DC 10 Intelligence (Electronics) check. On a success, you harden the security of your EWS until the start of\nyour next turn. While hardened, any attempt to sabotage your ship will have disadvantage.</p>\n<h4>Sabotage - EWS</h4>\n<p>Choose a target from the table below and make an Intelligence (Electronics) check. The DC of this check and its effect\non a success is determined by the chosen target. You must choose your target before making your Intelligence check.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Target</th>\n<th>DC</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>SSC</td>\n<td>10</td>\n<td>Target cannot take the Scan action until the start of your next turn.</td>\n</tr>\n<tr>\n<td>Helm</td>\n<td>12</td>\n<td>Target has disadvantage on Maneuver and Hard Maneuver checks until the start of your next turn.</td>\n</tr>\n<tr>\n<td>Shields</td>\n<td>15</td>\n<td>Reduce the targets shields by 1d4 (x50)</td>\n</tr>\n<tr>\n<td>Navigation</td>\n<td>18</td>\n<td>The target ship cannot Flee.</td>\n</tr>\n<tr>\n<td>Weapons</td>\n<td>20</td>\n<td>Target has disadvantage on Attack and Targeted attack rolls until the start of your next turn.</td>\n</tr>\n</tbody>\n</template></v-simple-table><h4>Scan - SSC</h4>\n<p>Make a DC 15 Intelligence (Investigation) check as your peruse the logs of incoming ship data. On a success, you may\nask one question about a target ship. The GM must answer this question honestly.</p>\n<h4>Flee - Navigation</h4>\n<p>Make a DC 14 Intelligence (Science) check to plot a course away from battle. On a success, you may enter FTL and flee\nthe battle. Combat immediately ends and you move to a system within your ship’s range.</p>\n<h4>Move - Anywhere</h4>\n<p>Use your Action to move to a different Starship System.</p>\n<h4>Help - Anywhere</h4>\n<p>Use your Action to Help a friendly creature use a Starship System. You must be located at the same system as the\ncreature. The creature gains advantage the next time it takes an action with the starship system.</p>\n<h4>Defer to VI - Anywhere</h4>\n<p>Use your Action to defer to the ship’s onboard VI. You may have it take any of the Starship System actions. When you do\nso, roll a d20 to make the check or attack. You cannot add any modifiers or bonuses to the roll.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!Tk6xRcsGWQ5cRMRM.Yzc6B3mPCPgVBAib"
+    },
+    {
+      "_id": "sy9E4W3b9lBbHFRe",
+      "name": "Travel",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><v-img src=\"https://orig00.deviantart.net/ba03/f/2013/100/0/0/mass_effect_galaxy_map_by_otvert-d5u3tvb.png\" />\nMass Effect Galaxy Map by otvert (<a href=\"https://orig00.deviantart.net/ba03/f/2013/100/0/0/mass_effect_galaxy_map_by_otvert-d5u3tvb.png\" target=\"_blank\">Full Size</a>)</p>\n<h3>The Milky Way</h3>\n<p>The Milky Way comprises a number of <strong>Clusters</strong> (represented by the yellow, target icons <v-icon>filter_center_focus</v-icon> on the map).\nEach Cluster is composed of <strong>Systems</strong>, and, in turn, each System contains a group of planetary objects (generally a\nstar and any number of planets and their moons, planetoids, asteroids, comets and other celestial bodies).</p>\n<p>For example, Earth is a planet in the Sol System, which is the only system in the Local Cluster. Tuchanka (the homeworld\nof the Krogan) is part of the Aralakh System, which is one of 3 systems in the Krogan DMZ cluster.</p>\n<p><strong>Note on names</strong>: You may wonder why the names aren’t more “alien”. Our best guess is that the names are either part\nof a human-centered database (in which names were provided to the entries by humans), or that the names have been\ntranslated into similar human-cultured counterparts. For example, the Athena Nebula is home of the Asari, a species of\nandrogynous beings that associate themselves to a female gender. Thus the nebula’s name (in Asari) might be a cultural\nfigure, turn-of-phase, or mystical entity that is best represented as Athena in human culture.</p>\n<h3>Traveling between clusters, systems, and planets</h3>\n<h4>Space Transports</h4>\n<p>There four types of transports in the game: land, water, air, and space. To leave a planet or move between planets in a\nsystem requires a space transport. For simplicity's sake, travel within a system (from any celestial body to\nanother) takes less than 24 hours. Using the Sol system as an example, a party could leave Earth and arrive at Io,\nEuropa, Pluto, or Sol’s Mass Relay within 24 hours. The GM can adjust this time as they see fit. A rickety ship\nmight move more slowly and require many stops at moons and planets along the way. A very fast ship might make the\njourney from Earth to Pluto within a few hours.</p>\n<h4>Leaving a planet</h4>\n<p>The time it takes to leave a planet varies widely based on how regulated space traffic is on that planet. On urban worlds\nlike Thessia or the Citadel, it can take as long as 2-4 hours to orbit and dock. On uninhabited worlds, your ship can\nland and leave as quickly as the pilot is capable. This can take as little as a few minutes. Finding a safe place to\nland might take a little longer.</p>\n<h4>Starships</h4>\n<p>To travel from system to system, or cluster to cluster, your party will need to use a starship. Every\nstarship has a <strong>range</strong> attribute which represents the number of system and cluster jumps it can make in a 24\nhour period. Traveling between systems in a cluster or jumping from one cluster to another takes 1 range.</p>\n<p>Traveling between systems is the same as traveling between planets. You can move to any other system within a cluster\nand it costs 1 range. A starship with 3 range that starts on Tuchanka can leave the planet an arrive in\nNith (another system in the Krogan DMZ cluster) within 24 hours. The same starship (with a range of 3) could also leave\nTurchanka, fly to the Nith system, then to the Dranek system (also in the Krogan DMZ cluster), and back to the\nAralakh system within a 24 hour period. If the ship was making stops on planets in each system, it would likely take\nlonger as the ship enters and leaves orbit.</p>\n<p>Traveling between clusters requires a <strong>Mass Relay</strong>. Mass Relays are mass transit devices scattered throughout the\nMilky Way, forming an enormous network that allows interstellar travel. There is only one Mass Relay per cluster, located\nin a single system which is marked with a * on the map. To travel from cluster to cluster, you must first travel to\nthe system that contains the mass effect relay. Then you can jump to another cluster.</p>\n<p>Mass Relays are connected as a network, but travel between relays might require additional jumps. I.e., unlike travel\nbetween planets and systems, you can only move between clusters following the lines on the map.</p>\n<v-alert value type=\"info\"><p><strong>EXAMPLE TRAVEL</strong></p>\n<p>The party has been searching for a Prothean device in the Carbonaceous Asteroid (<em>Phoenix system, Argos Rho cluster</em>).\nTo collect their reward, they must return the device to a fence on the Citadel.</p>\n<p>In this example, the party has requisitioned a starship with a range of 2. It takes 1 range to move from the\nPhoenix system to the Hydra system which contains the Mass Relay for the Argos Rho cluster. Then it requires 2 Mass\nRelay jumps (Argos Rho &gt; Horse Head Nebula &gt; Serpent Nebula), arriving in the Widow system where the Citadel is located.\nFor our group, this would take as little as 24 but no more than 48 hours to complete the journey.</p>\n</v-alert>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!Tk6xRcsGWQ5cRMRM.sy9E4W3b9lBbHFRe"
+    },
+    {
+      "_id": "VxcVs37dUkCYLasM",
+      "name": "Variant Rules",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<h3>Variant: Navigation</h3>\n<p>As a GM, you can choose whether or not exploration &amp; navigation are an essential component. If not, you can assume that\nevery ship has a full list of star maps and travel from cluster to cluster and system to system is as easy as punching\nin coordinates.</p>\n<p>However, if you'd like to provide more of a challenge, you can have your players use the Navigation starship system to\nnavigate the galaxy. With this rule, have your players make an Intelligence (Science) check before any planned travel,\nrepresenting the plotting of a course. The DC of this roll is either 12 (for known locations) or 18 (for unknown).\nOn a success, the characters arrive at the location as normal, but it takes twice as much time and fuel on a failure.\nYou can also impose other consequences such as pirates, disgruntled crew, or ship damage.</p>\n<p>Whether or not the characters know of a location is dependent on <strong>Star Maps</strong>. You may choose to break up star maps\nby Sectors (the large groupings of clusters) or by clusters.</p>\n<h3>Variant: Mining &amp; Probes</h3>\n<p>Ships can be equipped with Mining Probes. Each probe costs 100 credits and ships have a capacity based on its size:\n10 for frigates, 20 for carriers, 50 for cruisers, and 100 for dreadnoughts. When orbiting a celestial body,\nan operative can use the ship's SSC system to expend a Mining Probe and make a DC 15 Intelligence (Investigation) check. The\nDC of this check is determined by how &quot;rich&quot; the planet is.</p>\n<p>On a success, you can spend a long rest mining the area. Roll a die based on how rich the planet is, and gain that many\nunits of the element.</p>\n<h3>Elements</h3>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Rarity</th>\n<th>Elements</th>\n<th>Credits / Unit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Common</td>\n<td>Aluminium, Beryllium, Copper, Graphite, Iron, Magnesium, Silicon</td>\n<td>100</td>\n</tr>\n<tr>\n<td>Uncommon</td>\n<td>Cadmium, Fluorite, Iridium, Lithium, Nickel, Uranium</td>\n<td>250</td>\n</tr>\n<tr>\n<td>Rare</td>\n<td>Palladium, Platinum, Titanium, Vanadium</td>\n<td>500</td>\n</tr>\n<tr>\n<td>Very Rare</td>\n<td>Element Zero</td>\n<td>1500</td>\n</tr>\n</tbody>\n</template></v-simple-table><h3>Mining Results</h3>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Richness</th>\n<th>Result Dice</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Scarce</td>\n<td>d4</td>\n</tr>\n<tr>\n<td>Poor</td>\n<td>d6</td>\n</tr>\n<tr>\n<td>Moderate</td>\n<td>d8</td>\n</tr>\n<tr>\n<td>Abundant</td>\n<td>d10</td>\n</tr>\n<tr>\n<td>Rich</td>\n<td>d12</td>\n</tr>\n</tbody>\n</template></v-simple-table><h3>Variant: Fuel</h3>\n<p>Fuel in Mass Effect 5e is an abstract concept. Most ships can mine and create fuel using on-board fabricators as it travels\nthe Galaxy. Fuel is represented by the <strong>range</strong> of the ship (how far it can travel in 24 hours). If you would like to keep track\nof fuel, the GM can use the following Variant: Fuel rules.</p>\n<p>Your &quot;tank&quot; capacity is equal to your ship's range multiplied by 3. Each time you expend 1 range, you also expend 1 charge from your\ntank. You can either spend a long rest on an asteroid or planet mining fuel or you can refuel at a spaceport. To mine\nfuel use the Variant: Mining rules above. On a success, roll a d8 and regain that many charges.</p>\n<p>Alternatively, you can pay to refuel at a spaceport. The average rate is 1,000 credits per charge in your tank, but this\nmight increase or decrease based on the port.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!Tk6xRcsGWQ5cRMRM.VxcVs37dUkCYLasM"
+    }
+  ]
+}

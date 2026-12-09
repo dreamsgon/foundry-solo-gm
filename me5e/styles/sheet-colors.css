@@ -1,0 +1,2 @@
+/* Custom sheet colors: soften the transition when colors are previewed or changed. */
+.dnd5e2.me5e-sheet.me5e-custom-colors { transition: background-color .2s ease; }

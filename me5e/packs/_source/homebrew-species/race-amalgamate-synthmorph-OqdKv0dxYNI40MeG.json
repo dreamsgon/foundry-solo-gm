@@ -1,0 +1,134 @@
+{
+  "_id": "OqdKv0dxYNI40MeG",
+  "name": "Amalgamate (Synthmorph)",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "P0OPLPJb4RuA9vCz",
+  "system": {
+    "description": {
+      "value": "<p><em>Amalgamates, or Zxlth'rk in their own light-speech, are a cultivated-biotech people from the Murmuring nebula in the Attican Traverse whose minds can join into one shared consciousness: the Confluence.</em></p><p>A synthmorph is an Amalgamate with an especially large or imposing body, often grown and reinforced with chitin and bio-alloy for heavy work or defense. Synthmorphs keep the Resonance of their kind but trade the flexible, camouflaging skin of other Amalgamates for a hardened frame.</p><p><strong>Languages.</strong> You can speak, read and write Galactic Common (through a translator if you like) and Zxlth'rk light-speech.</p><p><em>Headcanon/homebrew: not part of the official Mass Effect 5e rules.</em></p>",
+      "chat": ""
+    },
+    "identifier": "amalgamate-synthmorph",
+    "source": {
+      "custom": "Homebrew species (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "IEEVIEM9tBUmc07B": {
+        "_id": "IEEVIEM9tBUmc07B",
+        "hint": "",
+        "value": {},
+        "flags": {},
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 2,
+            "dex": 0,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        }
+      },
+      "WclnbqZYInf4IZia": {
+        "_id": "WclnbqZYInf4IZia",
+        "hint": "Amalgamates vary a great deal in shape, but most stand about as tall as a human. Your size is Medium.",
+        "value": {},
+        "flags": {},
+        "type": "Size",
+        "name": "Size",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        }
+      },
+      "5TguIllzrAvEHPRj": {
+        "_id": "5TguIllzrAvEHPRj",
+        "hint": "",
+        "value": {},
+        "flags": {},
+        "type": "ItemGrant",
+        "name": "Traits",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-species.Item.wQ8YfeS4lhCmBHuj",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-species.Item.XUqRsTeyRlBU9CdA",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-species.Item.Gq6pTZ2dwaimFi5D",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-species.Item.PsTK1RCQE2yCXujB",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-species.Item.zpHyODhD0I1w7duV",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        }
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Amalgamate",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "homebrew",
+      "galaxy": "milky_way",
+      "homebrew": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!OqdKv0dxYNI40MeG"
+}

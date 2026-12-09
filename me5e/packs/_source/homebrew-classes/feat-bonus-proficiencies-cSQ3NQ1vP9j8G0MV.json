@@ -1,0 +1,46 @@
+{
+  "_id": "cSQ3NQ1vP9j8G0MV",
+  "name": "Bonus Proficiencies",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "5K3Glcmwz3n5Phl1",
+  "system": {
+    "description": {
+      "value": "<p>You gain proficiency in one of the following skills: Intimidation or Persuasion. If you already have proficiency\nin one or both of these skills, you gain proficiency in another skill or skills of your choice.</p>",
+      "chat": ""
+    },
+    "identifier": "bonus-proficiencies-tracker-bm",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Beast Master 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cSQ3NQ1vP9j8G0MV"
+}

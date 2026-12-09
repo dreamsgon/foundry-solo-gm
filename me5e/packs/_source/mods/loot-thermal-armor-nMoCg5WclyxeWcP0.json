@@ -1,0 +1,78 @@
+{
+  "_id": "nMoCg5WclyxeWcP0",
+  "name": "Thermal Armor",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "cRol8HmBig92vWBE",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Armor mod · Chest · Devlon Industries</em></p><p><strong>Fits:</strong> Light, Medium, Heavy</p><blockquote>Heat regulators keep your armor warm in the coldest environments.</blockquote><p>You are immune to being frozen.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "thermal-armor",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 35000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "armor"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "armor",
+        "placement": "chest",
+        "availability": [
+          "light",
+          "medium",
+          "heavy"
+        ],
+        "fx": {
+          "changes": [
+            {
+              "key": "system.traits.ci.value",
+              "type": "add",
+              "value": "frozen",
+              "priority": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!nMoCg5WclyxeWcP0"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "THYE3XruxP97RxrX",
+  "name": "About the Quillari (Original People)",
+  "type": "loot",
+  "img": "icons/svg/book.svg",
+  "folder": "MU5V7iKYhAj4eJDW",
+  "system": {
+    "source": {
+      "custom": "Signature Weapons (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p>The Quillari are hollow-boned, wind-borne people of the Skein Spires, a chain of needle-like mountains where storms never stop. They live in vertical cities strung between spires and keep their history in sung chains called wind-debts, owed from one nest-clan to the next. They gather around an elder's perch, settle disputes by who can ride a storm front longest, and prize height and airspace over ground. Technology that is light, quiet and flight-balanced is a point of pride.</p><p><em>Headcanon/homebrew: the Quillari are an original creation and are not part of Mass Effect.</em></p>",
+      "chat": ""
+    },
+    "identifier": "about-the-quillari-original-people",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!THYE3XruxP97RxrX"
+}

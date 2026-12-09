@@ -1,0 +1,85 @@
+{
+  "_id": "ubHxYlcgs8FnjJRb",
+  "name": "Biology",
+  "type": "feat",
+  "img": "icons/svg/village.svg",
+  "folder": "VSkIYKcXWik5oTRy",
+  "system": {
+    "description": {
+      "value": "<p>Background specialty: Biology.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "bg-biology",
+    "advancement": {
+      "7rfYQq37qy0BC4zY": {
+        "_id": "7rfYQq37qy0BC4zY",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:medkit"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "",
+    "enchant": {},
+    "cover": null,
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "BG_biology",
+      "grants": [
+        "tool:medkit"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ubHxYlcgs8FnjJRb"
+}

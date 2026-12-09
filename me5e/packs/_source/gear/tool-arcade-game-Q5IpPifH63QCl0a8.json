@@ -1,0 +1,63 @@
+{
+  "_id": "Q5IpPifH63QCl0a8",
+  "name": "Arcade Game",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": "9fx1m5yYbIWzb2RD",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 100,
+      "denomination": "cr"
+    },
+    "rarity": "common",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "identifier": "arcade-game",
+    "description": {
+      "value": "<p>These small programs can be installed onto omni-tools and played with nearby players. Popular games include\n<em>Alliance Corsair</em>, <em>Relay Defense</em>, <em>Shattered Eezo</em>, and <em>N7 Code of Honor: Medal of Duty</em>.</p>",
+      "chat": ""
+    },
+    "ability": "wis",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "game",
+      "baseItem": "gaming"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Q5IpPifH63QCl0a8"
+}

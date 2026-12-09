@@ -1,0 +1,302 @@
+{
+  "_id": "Z2C4mCiM92KJy6ti",
+  "name": "Reaper War Events",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Zu4QCHvnxkWzHfFr",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!Z2C4mCiM92KJy6ti",
+  "results": [
+    {
+      "_id": "Wm5NAhPOlTik6YXR",
+      "type": "text",
+      "name": "A colony goes dark; the last message is screaming.",
+      "description": "A colony goes dark; the last message is screaming.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.Wm5NAhPOlTik6YXR"
+    },
+    {
+      "_id": "UjKOe94mKgTU1JR5",
+      "type": "text",
+      "name": "Refugees arrive with husks among them.",
+      "description": "Refugees arrive with husks among them.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.UjKOe94mKgTU1JR5"
+    },
+    {
+      "_id": "tqoBgaW4KpNEjPOf",
+      "type": "text",
+      "name": "A Reaper destroyer is sighted in orbit.",
+      "description": "A Reaper destroyer is sighted in orbit.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.tqoBgaW4KpNEjPOf"
+    },
+    {
+      "_id": "q0bp8JSq6qGLZqZT",
+      "type": "text",
+      "name": "A relay goes offline after a Reaper attack.",
+      "description": "A relay goes offline after a Reaper attack.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.q0bp8JSq6qGLZqZT"
+    },
+    {
+      "_id": "fPS1Wu1JolNza5IC",
+      "type": "text",
+      "name": "Cerberus troops raid a supply depot.",
+      "description": "Cerberus troops raid a supply depot.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.fPS1Wu1JolNza5IC"
+    },
+    {
+      "_id": "gFkMJBrELPfmC9NS",
+      "type": "text",
+      "name": "An indoctrinated official issues strange orders.",
+      "description": "An indoctrinated official issues strange orders.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.gFkMJBrELPfmC9NS"
+    },
+    {
+      "_id": "EfdDe3mGP6SGye0P",
+      "type": "text",
+      "name": "A war asset becomes available if someone escorts it.",
+      "description": "A war asset becomes available if someone escorts it.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.EfdDe3mGP6SGye0P"
+    },
+    {
+      "_id": "o2qSNb10ygYCbVdV",
+      "type": "text",
+      "name": "A krogan war party offers help, for a price.",
+      "description": "A krogan war party offers help, for a price.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.o2qSNb10ygYCbVdV"
+    },
+    {
+      "_id": "Uh7zv81ggwstlgtw",
+      "type": "text",
+      "name": "A quarian ship broadcasts geth codes.",
+      "description": "A quarian ship broadcasts geth codes.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.Uh7zv81ggwstlgtw"
+    },
+    {
+      "_id": "SHTlL4UpJhpHNOPe",
+      "type": "text",
+      "name": "Medi-gel shortages hit a field hospital.",
+      "description": "Medi-gel shortages hit a field hospital.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.SHTlL4UpJhpHNOPe"
+    },
+    {
+      "_id": "zk6FFLJBgerylCj3",
+      "type": "text",
+      "name": "A Prothean device could help the Crucible.",
+      "description": "A Prothean device could help the Crucible.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.zk6FFLJBgerylCj3"
+    },
+    {
+      "_id": "DKYVTNVEUZnVwxoh",
+      "type": "text",
+      "name": "A heroic last stand needs reinforcements.",
+      "description": "A heroic last stand needs reinforcements.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Z2C4mCiM92KJy6ti.DKYVTNVEUZnVwxoh"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "_id": "OHywRa7NKglpf3UO",
+  "name": "Chemist",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "M0nKtEEC7Wfg81qh",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Helios</em></p><p>While other engineers might frown upon the use of chemicals in combat, saying that they're so much better than you\nbecause their combat powers are 'under control' and 'not volatile' or 'not a war crime', you truly understand\nthe magnificence of chemical warfare.</p>",
+      "chat": ""
+    },
+    "identifier": "chemist",
+    "classIdentifier": "engineer",
+    "advancement": {
+      "C0cw4s1XucpC95vu": {
+        "_id": "C0cw4s1XucpC95vu",
+        "type": "ItemGrant",
+        "level": 2,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.xmm6jIXHFgKvgChJ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Ivrsmh3KV1gMGsND",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "6rygLjn46wSk7JzM": {
+        "_id": "6rygLjn46wSk7JzM",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.RVXcjjdxYOLoF6u8",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "e0AVpNEGfgnGpUvW": {
+        "_id": "e0AVpNEGfgnGpUvW",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.tY0vkEmXLdbpUiY6",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.LAzM3u3P1sWSyRdr",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "tlvj97REM8QK1xLz": {
+        "_id": "tlvj97REM8QK1xLz",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.nXuz5N6gktCJUQ9A",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "6k01ltOjnmrOpgho": {
+        "_id": "6k01ltOjnmrOpgho",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.u2pBJ3wD75qUSUcm",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!OHywRa7NKglpf3UO"
+}

@@ -1,0 +1,182 @@
+{
+  "_id": "wMcqRhgOp7JDnDce",
+  "name": "Warp Cloud",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/bio.svg",
+  "folder": "OKrmPjPzvevQiRJS",
+  "system": {
+    "description": {
+      "value": "<p>Target a point within range, creating a highly-concentrated warp field in a 5-foot cube. A creature takes\n4d4 necrotic damage when it enters the power area for the first time on a turn or starts its turn there. A creature\nwithin the cloud is primed (necrotic).</p>\n<p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 2nd level or higher, the damage increases by 4d4\nfor each slot level above 1st.</p><p><strong>Primes (necrotic)</strong></p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Burst.</strong> As a bonus action, you can end this power and force each creature within 5 ft. of the cloud to make a Dexterity saving throw. A creature takes 4d4 force damage on a failed save or half as much on a successful one. This damage increases by 4d4 force damage per power level.</li><li><strong>Shift.</strong> As a bonus action, you can move this cube of warp energy up to 10 ft. in any direction you choose. It can pass through solid objects, but you can only control it's movement while you have line of sight.</li></ul><p><em>Classes: Adept, Vanguard</em></p>",
+      "chat": ""
+    },
+    "identifier": "warp-cloud",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "count": "",
+        "contiguous": false,
+        "type": "cube",
+        "size": "5",
+        "width": "",
+        "height": "",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "value": "60",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "bio",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [
+      "concentration"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "minute",
+          "concentration": true,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "damage",
+        "damage": {
+          "critical": {
+            "allow": false,
+            "bonus": ""
+          },
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 4,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 4,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "biotic",
+      "classes": [
+        "adept",
+        "vanguard"
+      ],
+      "primes": "necrotic",
+      "detonates": false,
+      "tags": [
+        "damage"
+      ],
+      "author": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wMcqRhgOp7JDnDce"
+}

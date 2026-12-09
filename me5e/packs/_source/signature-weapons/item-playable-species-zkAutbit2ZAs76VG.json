@@ -1,0 +1,20 @@
+{
+  "_id": "zkAutbit2ZAs76VG",
+  "name": "Playable Species",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "description": "<p>Signature weapons that fill the gaps in each playable species' arsenal. All headcanon.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!zkAutbit2ZAs76VG"
+}

@@ -1,0 +1,76 @@
+{
+  "_id": "HfPb6D25l8Hiy8XN",
+  "name": "SysOp",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Electronics, Investigation</p>\n<p><strong>Tool Proficiencies</strong>. Hacking tools and starship system (EWS)</p>\n<p><strong>Equipment</strong>. Hacking tools, a bio-authentication encryption key for your omni-tool, a set of common clothes, and 1,000\ncredits.</p>\n<p><strong>Feature: Data Recovery</strong>. When data storage devices are wiped clean or damaged beyond repair, you can always retrieve\nsome amount of data from the device.</p>\n<hr>\n<h3>Suggested Characteristics</h3>\n<p>A system operator (SysOp) is a catch-all term for people who monitor, maintain, and upgrade the plethora of vital\nsystems that support civilized life. From entertainment to traffic to waste management, SysOps utilize either Virtual\nIntelligence software (VIs) or manually maintain code. Long hours of staring at code and constant need to keep systems\nup-to-date, running, and protected from security breaches typically make paranoid or uneasy individuals who romanticize\nseemingly mundane events, tasks, and social situations.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Personality Trait</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I'm always fantasizing about someone that I feel I have no chance with.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I constantly make jokes to hide my social awkwardness.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I always enjoy a good puzzle.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I am always reminding people that our systems are one computer worm away from bringing down the entire galactic civilization.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I am always over-exaggerating.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I have very little patience and hate to repeat myself.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>I believe VIs are living creatures and should have rights.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Before I meet someone for the first time, I spend countless hours finding our everything I can about them on the Exonet.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Ideal</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Aspiration. I’m determined to make something of myself. (Any)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Power. Society is one large system that needs to be fixed. (Evil)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Structure. Progress is made by following rules and regulations. (Lawful)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Friendship. Money and possessions aren't as important and someone who has your back. (Good)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Logic. Emotions are imperfect, every problem can be solved by using math and logic. (Neutral)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Freedom. I am a free spirit — no one tells me what to do. (Chaotic)</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Bond</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I want to create a true AI.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I have a collection of valuable pop-culture artifacts that are worth a fortune.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I want to make my family proud.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I stole secrets from a local government or organization. They're coming after me.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>My laziness caused the death of innocent people. I will never make that mistake again.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I want full transparency from every government entity and organization.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Flaw</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I can be easily swayed with flattery and a pretty face.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I’m always trying to hack into secure systems, which often lands me in jail.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I'm certain no one could ever hack a system I've hardened.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I watch a LOT of (inclusive, ethically produced) porn.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I get very jealous of anyone who is better than me.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Hmm...what? Oh sorry, I got lost in thought. Where are we?</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "sysop",
+    "advancement": {
+      "iah2hd8g4LYswM2G": {
+        "_id": "iah2hd8g4LYswM2G",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ele",
+            "skills:inv",
+            "tool:hacking",
+            "tool:starship:shipEws"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "SIdnCsn1fnje2QNd",
+        "type": "currency",
+        "count": 1000,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "sysop"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!HfPb6D25l8Hiy8XN"
+}

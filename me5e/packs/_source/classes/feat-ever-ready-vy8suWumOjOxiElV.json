@@ -1,0 +1,46 @@
+{
+  "_id": "vy8suWumOjOxiElV",
+  "name": "Ever Ready",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>By 7th level, you've learned to never let your guard down. You have advantage on initiative rolls.</p>\n<p>Additionally, if you are surprised at the beginning of combat and aren't incapacitated, you can act normally on your\nfirst turn, but only if you activate your tactical focus, selecting an area that encompasses your location, before doing\nanything else on that turn.</p>",
+      "chat": ""
+    },
+    "identifier": "ever-ready",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Bastion 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!vy8suWumOjOxiElV"
+}

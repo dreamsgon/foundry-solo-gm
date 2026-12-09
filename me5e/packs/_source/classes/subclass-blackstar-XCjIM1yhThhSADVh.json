@@ -1,0 +1,120 @@
+{
+  "_id": "XCjIM1yhThhSADVh",
+  "name": "Blackstar",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "StenoRRCW5S2PxCK",
+  "system": {
+    "description": {
+      "value": "<p>Blackstars prefer controlling the battlefield over raw power. They can shape their biotic powers to avoid hurting\nfriends and gain unique benefits to biotic control powers like Lift, Singularity, and Stasis.</p>",
+      "chat": ""
+    },
+    "identifier": "blackstar",
+    "classIdentifier": "adept",
+    "advancement": {
+      "JVx3II3b959Qxrs2": {
+        "_id": "JVx3II3b959Qxrs2",
+        "type": "ItemGrant",
+        "level": 2,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.WGCLyRjN0hNFHWOq",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "xxCurZCIrHVmKWLy": {
+        "_id": "xxCurZCIrHVmKWLy",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.dFo2OHdQuy3KaiVt",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "UBcDJxRSwjiYacfd": {
+        "_id": "UBcDJxRSwjiYacfd",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.uiy3M5SsRSrkbipm",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "opKEouBzuDZFjEqO": {
+        "_id": "opKEouBzuDZFjEqO",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.Z0UNLy23QGAtXiwB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!XCjIM1yhThhSADVh"
+}

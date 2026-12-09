@@ -1,0 +1,46 @@
+{
+  "_id": "dFo2OHdQuy3KaiVt",
+  "name": "Bend Luck",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>You've mastered the art of using small mass effect fields to slightly alter the outcome of other creature's actions.\nIt might be a small burst under the muzzle of a gun to throw off the attacker's aim or a negative field around a\nfriendly creature as it leaps away from a grenade.</p>\n<p>At 6th level, when another creature you can see makes an attack roll, an ability check, or a saving throw, you can use\nyour reaction to roll 1d4 and apply the number rolled as a bonus or penalty (your choice) to the creature's roll. You\ncan do so after the creature rolls but before any effects of the roll occur.</p>\n<p>You can use Bend Luck a number of times equal to half of your Adept level (minimum 1). You regain all expended uses\nafter a long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "bend-luck",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Blackstar 6",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!dFo2OHdQuy3KaiVt"
+}

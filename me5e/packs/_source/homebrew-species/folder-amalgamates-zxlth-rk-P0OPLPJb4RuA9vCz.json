@@ -1,0 +1,20 @@
+{
+  "_id": "P0OPLPJb4RuA9vCz",
+  "name": "Amalgamates (Zxlth'rk)",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100,
+  "color": null,
+  "description": "<p>A playable homebrew species: the Amalgamates, a people whose minds can join into a shared consciousness.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!P0OPLPJb4RuA9vCz"
+}

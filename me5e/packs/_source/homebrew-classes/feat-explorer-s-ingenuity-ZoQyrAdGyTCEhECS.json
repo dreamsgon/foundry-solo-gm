@@ -1,0 +1,46 @@
+{
+  "_id": "ZoQyrAdGyTCEhECS",
+  "name": "Explorer's Ingenuity",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<p>Your quick thinking lets you apply creative solutions to incoming problems. At 3rd level, select one of your saving\nthrows that isn't Intelligence. You may add your Intelligence modifier to that saving throw if you'd be affected by an\neffect you can see. At 7th, 11th, 15th and 19th level, you select another non-Intelligence saving throw to\napply your modifier to. At 11th level, you can spend a reaction to also grant this benefit to an ally within\n10 meters of your position that you can see.</p>",
+      "chat": ""
+    },
+    "identifier": "explorers-ingenuity",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ZoQyrAdGyTCEhECS"
+}

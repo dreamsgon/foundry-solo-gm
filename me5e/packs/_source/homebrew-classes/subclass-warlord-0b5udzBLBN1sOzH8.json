@@ -1,0 +1,139 @@
+{
+  "_id": "0b5udzBLBN1sOzH8",
+  "name": "Warlord",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "EwseimRYGDxzLtHJ",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>War is in your blood, through all of your hearts. You eat, sleep and eat battle. It is you, and you are determined to prove that you are superior to whoever challenges you.</p>\n<p><strong>Restricted to Krogan</strong>: This subclass is canonically only available to Krogan characters. Consult with your GM about waiving this restriction.</p>",
+      "chat": ""
+    },
+    "identifier": "warlord",
+    "classIdentifier": "sentinel",
+    "advancement": {
+      "LpjMNuhctdx0QsAE": {
+        "_id": "LpjMNuhctdx0QsAE",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.ahHscV6tNIKW2z57",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "on2I6intwM0XeMSl": {
+        "_id": "on2I6intwM0XeMSl",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.t9k1HrXOBk7H1YvI",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "cfDaiEorQ45i2K2K": {
+        "_id": "cfDaiEorQ45i2K2K",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.01jeVxpy5JA5EnUv",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "kjkDA6Y7pJz0Fi8L": {
+        "_id": "kjkDA6Y7pJz0Fi8L",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.90TlAv4GrH80eZDG",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "HX5lmUJvkvBeKmpn": {
+        "_id": "HX5lmUJvkvBeKmpn",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Ll7gG6qzP74qAWDz",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!0b5udzBLBN1sOzH8"
+}

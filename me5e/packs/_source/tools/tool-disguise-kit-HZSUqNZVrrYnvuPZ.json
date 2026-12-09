@@ -1,0 +1,62 @@
+{
+  "_id": "HZSUqNZVrrYnvuPZ",
+  "name": "Disguise Kit",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>The perfect tool for anyone who wants to engage in trickery, a disguise kit enables its owner to adopt a false identity.</p>\n<p><strong>Deception</strong>. In certain cases, a disguise can improve your ability to weave convincing lies.</p>\n<p><strong>Intimidation</strong>. The right disguise can make you look more fearsome.</p>\n<p><strong>Performance</strong>. A cunning disguise can enhance an audience's enjoyment of a performance, provided the disguise is properly\ndesigned to evoke the desired reaction.</p>\n<p><strong>Persuasion</strong>. People tend to trust a person in uniform. If you disguise yourself as an authority figure, your efforts\nto persuade others are often more effective.</p>\n<p><strong>Create Disguise</strong>. As part of a long rest, you can use 1 omni-gel to create a disguise. It takes you 1 minute to don such a disguise once you have created it.\nYou can carry only one such disguise on you at a time without drawing undue attention, unless you have something to keep them hidden.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cover injuries or distinguishing marks</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Spot a disguise being used by someone else</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Copy a humanoid's appearance</td>\n<td>20</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "disguise-kit",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "cha",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "",
+      "baseItem": "disg"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!HZSUqNZVrrYnvuPZ"
+}

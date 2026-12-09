@@ -1,0 +1,394 @@
+{
+  "_id": "HeOIwce43EVHDvDO",
+  "name": "Bar and Club Names",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Ok02Hp1Yiq8sxrmN",
+  "formula": "1d16",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!HeOIwce43EVHDvDO",
+  "results": [
+    {
+      "_id": "tW04KTXbsVsjWDvK",
+      "type": "text",
+      "name": "The Eclipse Room",
+      "description": "The Eclipse Room",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.tW04KTXbsVsjWDvK"
+    },
+    {
+      "_id": "h3iw7U0c1CYXFqZW",
+      "type": "text",
+      "name": "Relay Point",
+      "description": "Relay Point",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.h3iw7U0c1CYXFqZW"
+    },
+    {
+      "_id": "wHW0mtGGyusxB7l7",
+      "type": "text",
+      "name": "Dark Star",
+      "description": "Dark Star",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.wHW0mtGGyusxB7l7"
+    },
+    {
+      "_id": "dQNzHhGQd3QX3tvy",
+      "type": "text",
+      "name": "The Drive Core",
+      "description": "The Drive Core",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.dQNzHhGQd3QX3tvy"
+    },
+    {
+      "_id": "XEdolSCSV1dYmVBh",
+      "type": "text",
+      "name": "Afterlight",
+      "description": "Afterlight",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.XEdolSCSV1dYmVBh"
+    },
+    {
+      "_id": "32knQHMiVvZTrZzQ",
+      "type": "text",
+      "name": "Purgatory's Edge",
+      "description": "Purgatory's Edge",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.32knQHMiVvZTrZzQ"
+    },
+    {
+      "_id": "BNJfYtnfDgGf4VxY",
+      "type": "text",
+      "name": "The Thermal Clip",
+      "description": "The Thermal Clip",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.BNJfYtnfDgGf4VxY"
+    },
+    {
+      "_id": "LBpXlqXBIFB194vT",
+      "type": "text",
+      "name": "Krogan's Rest",
+      "description": "Krogan's Rest",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.LBpXlqXBIFB194vT"
+    },
+    {
+      "_id": "xWHoFrWuk3U46SBx",
+      "type": "text",
+      "name": "The Blue Nebula",
+      "description": "The Blue Nebula",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.xWHoFrWuk3U46SBx"
+    },
+    {
+      "_id": "XvsqSBh0Xfns8Ev7",
+      "type": "text",
+      "name": "Ward Seven Lounge",
+      "description": "Ward Seven Lounge",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.XvsqSBh0Xfns8Ev7"
+    },
+    {
+      "_id": "cPrt2fYpvwmcj2wZ",
+      "type": "text",
+      "name": "The Mako Pit",
+      "description": "The Mako Pit",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.cPrt2fYpvwmcj2wZ"
+    },
+    {
+      "_id": "zF3fkpF5PVzbcUvh",
+      "type": "text",
+      "name": "Eezo Lounge",
+      "description": "Eezo Lounge",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.zF3fkpF5PVzbcUvh"
+    },
+    {
+      "_id": "l5ETnEiZBkuAtVM3",
+      "type": "text",
+      "name": "The Last Relay",
+      "description": "The Last Relay",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.l5ETnEiZBkuAtVM3"
+    },
+    {
+      "_id": "pd5uKJaZKKGmVkZR",
+      "type": "text",
+      "name": "Spectre's Shadow",
+      "description": "Spectre's Shadow",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.pd5uKJaZKKGmVkZR"
+    },
+    {
+      "_id": "9mwXtF9Evv7P1Jiu",
+      "type": "text",
+      "name": "The Vorcha Hole",
+      "description": "The Vorcha Hole",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.9mwXtF9Evv7P1Jiu"
+    },
+    {
+      "_id": "c7aWLQQ3XTs4bK0F",
+      "type": "text",
+      "name": "Zero-G Cantina",
+      "description": "Zero-G Cantina",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!HeOIwce43EVHDvDO.c7aWLQQ3XTs4bK0F"
+    }
+  ]
+}

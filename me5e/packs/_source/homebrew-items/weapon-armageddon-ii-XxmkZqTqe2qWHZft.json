@@ -1,0 +1,205 @@
+{
+  "_id": "XxmkZqTqe2qWHZft",
+  "name": "Armageddon II",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "folder": "A07XjCJS3E4KDAhO",
+  "system": {
+    "source": {
+      "custom": "ME1 Arsenal (homebrew)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><strong>Heat:</strong> 5</p><p><em>Kassa Fabrication · Shotgun · Tier II</em></p><p><strong>Heat:</strong> 5. <strong>Attack:</strong> +1. <strong>Damage:</strong> 3d10. <strong>Mods:</strong> 2 upgrades and 1 ammo.</p><p><em>ME1 stats (tier I to X):</em> damage 280-330, shots before overheating 5.5-6.6, accuracy 80-81.</p><p><em>ME1 Arsenal (homebrew).</em> The Mass Effect 1 armory converted to ME5e: every model comes in tiers I to X. As a guide, tiers I-II suit levels 1-4, III-IV levels 5-8, V-VII levels 9-14, VIII-IX levels 15-18 and X levels 19-20. Stats are derived from each model's ME1 damage, heat and accuracy.</p>",
+      "chat": ""
+    },
+    "identifier": "shotgun-armageddon-ii",
+    "quantity": 1,
+    "weight": {
+      "value": 4,
+      "units": "kg"
+    },
+    "price": {
+      "value": 5050,
+      "denomination": "cr"
+    },
+    "rarity": "common",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "range": {
+      "value": 15,
+      "long": 30,
+      "reach": null,
+      "units": "ft"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": 3,
+        "denomination": 10,
+        "bonus": "",
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      }
+    },
+    "armor": {
+      "value": null
+    },
+    "type": {
+      "value": "shotgun",
+      "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [
+      "two",
+      "hip",
+      "rcl"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "requireMagic": false,
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "attack",
+        "attack": {
+          "ability": "",
+          "bonus": "1",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        }
+      }
+    },
+    "mastery": ""
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "heat": {
+        "max": 5,
+        "value": 5
+      },
+      "slots": null,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!XxmkZqTqe2qWHZft"
+}

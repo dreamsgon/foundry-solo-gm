@@ -1,0 +1,94 @@
+{
+  "_id": "k7QMQRqvGhnbPqfe",
+  "name": "Angaran Chestpiece",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "r0cyH99Wy7v6qeo3",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Medium chest · Taravay Industries</em></p><blockquote>This armor integrates angaran hardware with Initiative software, resulting in a sturdy hardsuit that utilizes technologies unique to the Heleus Cluster. Various adjustments have been made to the design to accommodate non-angaran biology.</blockquote><ul>\n<li>15 shields (regen 15)</li>\n</ul><h3>Angaran Set (4 pieces)</h3><ul><li><strong>2 pieces:</strong> If a target is primed fire, cold or lightning by one of your powers and the condition ends \"at the start of your next turn\", instead the condition ends at the end of your next turn.</li><li><strong>4 pieces:</strong> When one of your drones hits with a weapon attack, add twice your proficiency bonus to the damage roll.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "angaran-chestpiece",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 53000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eChest",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "chest",
+        "weight": "medium",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 15,
+        "regen": 15
+      },
+      "set": "angaran"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!k7QMQRqvGhnbPqfe"
+}

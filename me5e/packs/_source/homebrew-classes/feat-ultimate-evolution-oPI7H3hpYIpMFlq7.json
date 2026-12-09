@@ -1,0 +1,46 @@
+{
+  "_id": "oPI7H3hpYIpMFlq7",
+  "name": "Ultimate Evolution",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "xACGer6ThhuHpgqW",
+  "system": {
+    "description": {
+      "value": "<p>At level 20, your partnership and improvement of both your own skills and your Beast's skills has reached its apex.\nBased on your Beast choice, it gains the following benefits:</p>\n<p><strong>Brute.</strong> Its Strength and Constitution scores are improved by 4 each, as well as their score maximums.</p>\n<p><strong>All-Round.</strong> Leading the pack, your beast is exceptionally skilled at charging into the fray. When it moves for the first time after rolling initiative, it may take a number of allies with it. They may move up to their movement speed in the same direction as the beast, but may stop their movement at any time along the path.</p>\n<p><strong>Flier.</strong> Your Beast has become exceptionally skilled at its abilities. Choose two skills. Whenever your Beast makes a check with that skill, it may choose to count any roll below a 10 into a 10.</p>\n<p><strong>Synthetic.</strong> Putting the final touches on a masterpiece like this is always tough, especially with so much choice. Choose two Regimen from the list, and add them to your list of known Regimen. At the end of a long rest, you may exchange up to 3 Regimen for other Regimen. You must still fulfill the requirements for the new Regimen after giving up the old ones.</p>",
+      "chat": ""
+    },
+    "identifier": "ultimate-evolution",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Tracker 20",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 20
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!oPI7H3hpYIpMFlq7"
+}

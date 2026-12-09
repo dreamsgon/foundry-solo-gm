@@ -1,0 +1,60 @@
+{
+  "_id": "koqP2QeRMZebPwam",
+  "name": "Assault",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/class.svg",
+  "folder": "xWkem1SzMpl5Ax5U",
+  "system": {
+    "description": {
+      "value": "<p>When you make a Burst Fire attack, increase the DC by 2.</p>",
+      "chat": ""
+    },
+    "identifier": "FS_assault",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": "fightingStyle"
+    },
+    "requirements": "Fighting Style",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "fighting-styles"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!koqP2QeRMZebPwam"
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "Mex14WSjvThsAECw",
+  "name": "Stunning Swarm",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "fPc5KFc8FMv536hM",
+  "system": {
+    "description": {
+      "value": "<p>You can summon additional swarms and multiple stings can briefly stun enemies.</p>\n<ul>\n<li>When you use your Seeker Swarm trait, you summon five swarms instead of three.</li>\n<li>Whenever a creature suffers damage from two or more of your seeker swarms simultaneously,\nit must succeed on a Constitution saving throw or become stunned until the end of its next\nturn. The DC of the saving throw is equal to 8 + your proficiency bonus + the number of\nsimultaneous seekers swarms that hit the target.</li>\n</ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "stunning-swarm",
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "Awakened Collector",
+    "enchant": {},
+    "cover": null,
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "stunning-swarm"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Mex14WSjvThsAECw"
+}

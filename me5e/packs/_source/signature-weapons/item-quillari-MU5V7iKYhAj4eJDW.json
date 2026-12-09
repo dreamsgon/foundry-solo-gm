@@ -1,0 +1,20 @@
+{
+  "_id": "MU5V7iKYhAj4eJDW",
+  "name": "Quillari",
+  "type": "Item",
+  "folder": "hjNQQ5ggpcvO8KaE",
+  "sorting": "a",
+  "sort": 1000,
+  "color": null,
+  "description": "<p>The Quillari are hollow-boned, wind-borne people of the Skein Spires, a chain of needle-like mountains where storms never stop. They live in vertical cities strung between spires and keep their history in sung chains called wind-debts, owed from one nest-clan to the next. They gather around an elder's perch, settle disputes by who can ride a storm front longest, and prize height and airspace over ground. Technology that is light, quiet and flight-balanced is a point of pride.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!MU5V7iKYhAj4eJDW"
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "WkxwdfjQSbB3KjKr",
+  "name": "Adaptive Skin",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "7YK32PLrQgrLliCw",
+  "system": {
+    "description": {
+      "value": "<p>You can change the texture and tone of your skin to blend in with your surroundings. You have proficiency in the Stealth skill, and you can try to hide when you are only lightly obscured, as long as you are wearing light armor or no armor.</p>",
+      "chat": ""
+    },
+    "identifier": "adaptive-skin",
+    "source": {
+      "custom": "Homebrew species (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "EImKYjL7AZGxFQwy": {
+        "_id": "EImKYjL7AZGxFQwy",
+        "type": "Trait",
+        "name": "Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ste"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Amalgamate",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "homebrew": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!WkxwdfjQSbB3KjKr"
+}

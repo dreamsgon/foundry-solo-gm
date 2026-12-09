@@ -1,0 +1,424 @@
+{
+  "_id": "ng2vNQNi1vmVewy1",
+  "name": "Reaper Destroyer",
+  "type": "vehicle",
+  "img": "systems/dnd5e/icons/svg/actors/vehicle.svg",
+  "folder": "on1ffF51vd5lhB2G",
+  "system": {
+    "attributes": {
+      "ac": {
+        "flat": 20,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 2900,
+        "max": 2900,
+        "temp": 0,
+        "tempmax": 0,
+        "dt": null
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true
+      },
+      "capacity": {
+        "cargo": {
+          "value": 0,
+          "units": "tn"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": null,
+        "denomination": "cr"
+      },
+      "movement": {
+        "speeds": {
+          "fly": 120
+        },
+        "units": "ft",
+        "hover": true
+      },
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {},
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "max": 0,
+      "value": []
+    },
+    "passengers": {
+      "max": 0,
+      "value": []
+    },
+    "details": {
+      "type": "space",
+      "biography": {
+        "value": "<p>Destroyers are a type of Reaper that appear during their galaxy-wide invasion in 2186. They are approximately 400 meters\nin height; smaller than a Reaper of Sovereign's class, which measure over two kilometers in height. Destroyers make up\nthe majority of the Reaper fleet and are believed to be created using harvested species that are not used to\nbuild Reaper Capital Ships.</p><h3>Statistics</h3><ul><li><strong>Armor Class:</strong> 20</li><li><strong>Hit Points:</strong> 2,900</li><li><strong>Shield Points:</strong> 500</li><li><strong>Speed:</strong> 12</li><li><strong>Range:</strong> 7 FTL units</li><li><strong>Crew:</strong> 0 minimum, 0 maximum</li><li><strong>Cargo:</strong> 0</li><li><strong>Challenge:</strong> 17+</li><li><strong>Cost:</strong> Not for sale</li></ul><p><strong>Shields.</strong> This vehicle has 500 shield points. Shields absorb damage before hit points and are tracked in the ME5e shield bar.</p><h3>Systems</h3><ul><li>Helm / Navigation / Weapons / Drive (0 crew)</li></ul><h3>Weapons</h3><ul><li><strong>Main Cannon</strong>: 1100 (2d10 × 100) radiant damage.</li></ul>",
+        "public": ""
+      }
+    },
+    "traits": {
+      "size": "grg",
+      "dimensions": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "A737JS8YdUkvCI0P",
+      "name": "Helm / Navigation / Weapons / Drive Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-0",
+        "description": {
+          "value": "<p>Handles the ship's Helm, Navigation, Weapons, Drive systems. Staffed by 0 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 0,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Helm",
+              "Navigation",
+              "Weapons",
+              "Drive"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ng2vNQNi1vmVewy1.A737JS8YdUkvCI0P"
+    },
+    {
+      "_id": "gZZJCdvLOfQNhoJW",
+      "name": "Main Cannon",
+      "type": "weapon",
+      "img": "systems/dnd5e/icons/svg/items/weapon.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "main-cannon",
+        "description": {
+          "value": "<p>1100 (2d10 × 100) radiant damage.</p>",
+          "chat": ""
+        },
+        "proficient": 1,
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "reach": null,
+          "units": "spec"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [
+              "radiant"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "(2d10) * 100"
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "activities": {
+          "BJKCrqFEXdluhmEG": {
+            "_id": "BJKCrqFEXdluhmEG",
+            "type": "attack",
+            "name": "",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": "1100 (2d10 × 100) radiant damage."
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false
+            },
+            "target": {
+              "prompt": true,
+              "template": {
+                "contiguous": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        },
+        "cover": null,
+        "crew": {
+          "max": null,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {}
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ng2vNQNi1vmVewy1.gZZJCdvLOfQNhoJW"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 500,
+        "regen": 0,
+        "value": 500
+      },
+      "vehicle": {
+        "class": "cruiser",
+        "kind": "starship",
+        "speed": 12,
+        "range": {
+          "distance": 7,
+          "units": "ftlu"
+        },
+        "challenge": "17+",
+        "crewMaxText": "0",
+        "cargoText": "0"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Reaper Destroyer",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 6,
+    "height": 6,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": "attributes.shields"
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/vehicle.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!ng2vNQNi1vmVewy1"
+}

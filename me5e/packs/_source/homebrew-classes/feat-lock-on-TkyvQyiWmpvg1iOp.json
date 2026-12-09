@@ -1,0 +1,46 @@
+{
+  "_id": "TkyvQyiWmpvg1iOp",
+  "name": "Lock On",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>Your nerves have become more steeled when holding your ground against a potential horde, allowing you to focus your\naim better against the victims of your wrath.</p>\n<p>At 15th level, whenever you're using Hold Your Ground or attacking with an SMG, all of your attacks this round\nwill gain a +1 to hit and +1d4 to damage rolls.</p>",
+      "chat": ""
+    },
+    "identifier": "lock-on",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Legionnaire 15",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 15
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TkyvQyiWmpvg1iOp"
+}

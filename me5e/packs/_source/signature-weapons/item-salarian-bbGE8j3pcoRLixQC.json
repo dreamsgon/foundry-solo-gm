@@ -1,0 +1,20 @@
+{
+  "_id": "bbGE8j3pcoRLixQC",
+  "name": "Salarian",
+  "type": "Item",
+  "folder": "zkAutbit2ZAs76VG",
+  "sorting": "a",
+  "sort": 13000,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!bbGE8j3pcoRLixQC"
+}

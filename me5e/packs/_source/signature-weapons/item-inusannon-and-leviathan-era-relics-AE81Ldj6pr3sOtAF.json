@@ -1,0 +1,20 @@
+{
+  "_id": "AE81Ldj6pr3sOtAF",
+  "name": "Inusannon and Leviathan-Era Relics",
+  "type": "Item",
+  "folder": "7M7HInV95VdZ70YY",
+  "sorting": "a",
+  "sort": 3000,
+  "color": null,
+  "description": "<p>Deep-sea relics and ancient halls are the stuff of rumour. This headcanon posits that relics from the Inusannon and the Leviathan era can still be found in sealed vaults, slow to wake and hard to understand. They are rare, strange and best treated as plot hooks rather than shop stock.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!AE81Ldj6pr3sOtAF"
+}

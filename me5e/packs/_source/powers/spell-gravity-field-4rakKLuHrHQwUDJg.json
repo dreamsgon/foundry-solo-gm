@@ -1,0 +1,170 @@
+{
+  "_id": "4rakKLuHrHQwUDJg",
+  "name": "Gravity Field",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/bio.svg",
+  "folder": "OKrmPjPzvevQiRJS",
+  "system": {
+    "description": {
+      "value": "<p>You create a field of unstable gravity in a 15-foot cube starting from a point within range.  For the duration, this\nspace becomes difficult terrain.</p>\n<p>A creature in the area when you cast the power must succeed on a Strength saving throw or be restrained\nuntil the power ends. A creature restrained by this power can use its action to make a Strength check against your\npower save DC. On a success, it frees itself.</p>\n<p>When the power ends, the gravity field dissipates.</p><p><strong>Primes (force)</strong></p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Pulsing Field.</strong> As a bonus action, for the duration of the power, you can force a number of creatures equal to twice the power level that are within the gravity field to make a Strength saving throw or be restrained until the power ends.</li><li><strong>Warping Field.</strong> A creature takes 1d6 necrotic damage per power level when it enters the gravity field for the first time on a turn or ends its turn there.</li></ul><p><em>Classes: Adept, Vanguard</em></p>",
+      "chat": ""
+    },
+    "identifier": "gravity-field",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "count": "",
+        "contiguous": false,
+        "type": "cube",
+        "size": "15",
+        "width": "",
+        "height": "",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "value": "90",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "bio",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [
+      "concentration"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "minute",
+          "concentration": true,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "save",
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "biotic",
+      "classes": [
+        "adept",
+        "vanguard"
+      ],
+      "primes": "force",
+      "detonates": false,
+      "tags": [
+        "control"
+      ],
+      "author": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4rakKLuHrHQwUDJg"
+}

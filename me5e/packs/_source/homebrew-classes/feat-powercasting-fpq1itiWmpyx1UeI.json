@@ -1,0 +1,46 @@
+{
+  "_id": "fpq1itiWmpyx1UeI",
+  "name": "Powercasting",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<h3>Power Slots</h3>\n<p>The Explorer table shows how many power slots you have. The table also shows what the level of those slots is; all of\nyour power slots are the same level. To cast one of your sentinel powers of 1st level or higher, you must expend a\npower slot. You regain all expended power slots when you finish a long rest.</p>\n<p>For example, when you are 5th level, you have two 2nd-level power slots. To cast the 1st-level power Lance,\nyou must spend one of those slots, and you cast it as a 2nd-level power.</p>\n<h3>Powers Known of 1st Level and Higher</h3>\n<p>An Explorer always knows all of the powers in their power list. However, they cannot have all of them prepared at the same time.</p>\n<p>At the tail end of each long rest, an Explorer can chose up to half his Explorer level+his intelligence modifier powers.\nHe considers those powers as his prepared powers for the day, and may cast them using the power slots at their disposal.</p>\n<p>Your prepared powers list must be equally split between Biotic powers and Tech powers. If the number of prepared powers\nyou have is odd, you may chose what kind of power the power that remains is after splitting the list\nbetween biotic and tech equally.</p>\n<p>When you select your powers, you may choose to spend one prepared power to instead prepare an advanced version of a\npower you are preparing. You may only have one advancement per power.</p>\n<h3>Powercasting Ability</h3>\n<p>Explorers use a unique L5x biotic implant that integrates with the operative's omni-tool maximizes their innate talents.\nAs an explorer, the amount of information needed to process and optimize these systems makes your powercasting Ability\nIntelligence.</p>\n<p><strong>Power save DC</strong> = 8 + your proficiency bonus + your Intelligence modifier</p>\n<p><strong>Power attack modifier</strong> = your proficiency bonus + your Intelligence modifier</p>",
+      "chat": ""
+    },
+    "identifier": "powercasting-explorer",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 1",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!fpq1itiWmpyx1UeI"
+}

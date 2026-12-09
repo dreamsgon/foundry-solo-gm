@@ -1,0 +1,158 @@
+{
+  "_id": "yin9JaITgCkeKDm4",
+  "name": "Field Medic",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "EwseimRYGDxzLtHJ",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Instead of providing yourself with defenses, you know how to best utilize the technology you've been using to help your\nallies recover from grievous injury.</p>",
+      "chat": ""
+    },
+    "identifier": "field-medic",
+    "classIdentifier": "sentinel",
+    "advancement": {
+      "ni0qBm2Yx2VeCu9q": {
+        "_id": "ni0qBm2Yx2VeCu9q",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.q5LRtOBsxcGe9vRy",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "gjq4JkfvFk86kdCi": {
+        "_id": "gjq4JkfvFk86kdCi",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.S5URzVCPu8RU6VyY",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "iowUwDaP26i71Nkx": {
+        "_id": "iowUwDaP26i71Nkx",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.bV3P6HgbgktbETnm",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "MXrUQ10e4S8XYcjL": {
+        "_id": "MXrUQ10e4S8XYcjL",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.p28KpG31c7DueNrG",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "86MwFxkbML5sjwGQ": {
+        "_id": "86MwFxkbML5sjwGQ",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.GT7nW4QATb1pMjy3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "IyojeAeh88ck6oKR": {
+        "_id": "IyojeAeh88ck6oKR",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "Trauma Suite: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.o8tep41csFNYehno",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!yin9JaITgCkeKDm4"
+}

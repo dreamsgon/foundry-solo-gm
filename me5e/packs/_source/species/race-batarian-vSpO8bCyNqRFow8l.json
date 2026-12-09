@@ -1,0 +1,125 @@
+{
+  "_id": "vSpO8bCyNqRFow8l",
+  "name": "Batarian",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>A species of four-eyed bipeds native to the world of Khar'shan, the batarians are a disreputable species that chose to isolate itself from the rest of the galaxy.</em></p>\n<p>A species of four-eyed bipeds with complexions of reddish-brown, greenish, yellow-greenish to yellow-brownish, light brown, or teal.\nThe Terminus Systems are infested with batarian pirate gangs and slaving\nrings, fueling the stereotype of the batarian thug. It should be noted that these criminals do not represent average\ncitizens, who are forbidden to leave batarian space by their ubiquitous and paranoid government.</p>\n<h3>Caste Through Credits</h3>\n<p>Batarians place an extremely high value on social caste and appearance, and overstepping one's place is frowned upon.\nEffective caste status can be bought on an ongoing basis like a subscription service, allowing the buyer to worm their\nway into the elite circles of batarian society given enough funds. Casting aspersions on the monetary worth of a\nsocial better is considered a serious insult. Batarians strongly believe that species with fewer than four eyes are\nless intelligent; they often gain the upper hand in interspecies arguments because other species find it difficult\nto know which eyes to focus on when speaking to them.</p>\n<h3>The Hegemony</h3>\n<p>Their government, known as the Batarian Hegemony, is hostile to the Systems Alliance (human government), but beneath\nthe notice of the powerful Council species. Humans receive the brunt of batarians' antagonism in the form of scams, slave raids,\nand terrorist attacks, incidents which the Hegemony covertly supports but is always quick to publicly distance itself from.\nGiven the batarian government's oppressive nature, it is speculated their\nsupreme leadership is autocratic or totalitarian in nature, although the batarian homeworld of Khar'shan remains\ndivided into various competing nation-states.</p>\n<h3>Batarian Names</h3>\n<p>Like humans, batarian names consist of a given name and family name.</p>\n<p><strong>Male Names</strong>: Afothor, Carn, Dhapo, Drathar, Ecray, Eporn, Irorok, Khamak, Okorem, Prathan, Sato, Sonk, Uderlak</p>\n<p><strong>Female Names</strong>: Apenine, Adrechia, Banim, Della, Erakis, Famisa, Fophe, Igosin, Iraphi, Kranine, Krathe, Okhefin, Pravile, Ramye</p>\n<p><strong>Family Names</strong>: Can'dabar, Das'codah, Dhen'gess, Dran'fapos, Ghapsacan, Gronnopos, Kasbovran, Khognalak, Krak'gork, Pec'bawen, Sanrowar</p>\n<p><me-source-reference pages=\"Batarian\" source=\"wiki\"></me-source-reference></p>\n<p><strong>Age.</strong> Batarians age at about the same rate as humans, though many do not live past 100 due to their caustic and dangerous lifestyles.</p>\n<p><strong>Alignment.</strong> Because of the tenets of Hegemony, batarians tend to be lawful evil, although there are outliers on the moral spectrum.</p>\n<p><strong>Size.</strong> Batarian bodies are similar to humans, with the exception of a large forehead to accommodate their additional four eyes, making them about 15cm (6\") taller. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Four Eyes.</strong> You have proficiency in the Perception skill and you can take the Search action as a bonus action on each of your turns.</p><p><strong>Saving Face.</strong> Batarians are careful not to show weakness in front of their allies, for fear of losing status. If you miss with an\nattack roll or fail an ability check or a saving throw, you can gain a bonus to the roll equal to the number of allies\nyou can see (maximum bonus of +5). Once you use this trait, you can't use it again until you finish\na short or long rest.</p><p><strong>Shrewd Negotiator.</strong> Gain proficiency in either Insight or Intimidation.</p>",
+      "chat": ""
+    },
+    "identifier": "batarian",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "bzCsti0a23whlIdB": {
+        "_id": "bzCsti0a23whlIdB",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 1,
+            "dex": 1,
+            "con": 1,
+            "int": 1,
+            "wis": 1,
+            "cha": 1
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "BQXHFLMAMlIJKx12": {
+        "_id": "BQXHFLMAMlIJKx12",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Batarian bodies are similar to humans, with the exception of a large forehead to accommodate their additional four eyes, making them about 15cm (6\") taller. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "1PMbXzUV3qoGuJGq": {
+        "_id": "1PMbXzUV3qoGuJGq",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.XvCMJFYWSQUmXqLC",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.qaF7JHfVNveDEu5p",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.qw2zySAIteXnxT9o",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Batarian",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "villainous",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!vSpO8bCyNqRFow8l"
+}

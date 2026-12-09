@@ -1,0 +1,156 @@
+{
+  "_id": "GfrrsZ7nLO8UBk7W",
+  "name": "Show_Stopper.exe",
+  "type": "equipment",
+  "img": "icons/svg/lightning.svg",
+  "folder": "FFhCgHyqpZHHraxg",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "identifier": "show-stopper-exe",
+    "description": {
+      "value": "<p>This suite of programs contains a subset of holographic displays. A full suite has 20 displays. A used program is usually\nmissing 1d20 − 1 displays.</p>\n<p>The creator of this program, a human hacker, known as Gahri Gi'gax, wrote a randomization algorithm into its use. You can use\nan action to activate a display at random from the program, spawning a holographic image within 30 feet\nof you.</p>\n<p>The image of one or more creatures forms over the targeted area and remains until dipowered. The holographic creature\nappears real, of the appropriate size, and behaves as if it were a real creature except that it can do no harm. While\nyou are within 120 feet of the hologram and can see it, you can use an action to move it anywhere within\n30 feet of the initial location. Any physical interaction with the hologram reveals it to be an\nillusion because objects pass through it. Someone who uses an action to visually inspect the creature identifies it as a\nhologram with a successful DC 15 Intelligence (Investigation) check. The creature then appears translucent.</p>\n<p>The hologram lasts 1 hour or until you cancel the display. At which point, the display removes itself from the suite.\nOnce you have used all of the displays, the program deletes itself from your omni-tool.</p>\n<thead>\n<tr>\n<th>1d20</th>\n<th>Illusion</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>An asari dancer</td>\n</tr>\n<tr>\n<td>2</td>\n<td>2 hanar</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3 belligerent Krogan</td>\n</tr>\n<tr>\n<td>4</td>\n<td>A batarian with 3 varren on leashes</td>\n</tr>\n<tr>\n<td>5</td>\n<td>A pod crab</td>\n</tr>\n<tr>\n<td>6</td>\n<td>6 zombies</td>\n</tr>\n<tr>\n<td>7</td>\n<td>7 dwarves</td>\n</tr>\n<tr>\n<td>8</td>\n<td>8 pyjaks wearing fez hats</td>\n</tr>\n<tr>\n<td>9</td>\n<td>A drell assassin</td>\n</tr>\n<tr>\n<td>10</td>\n<td>A large fantasy dragon</td>\n</tr>\n<tr>\n<td>11</td>\n<td>A swarm of beetles</td>\n</tr>\n<tr>\n<td>12</td>\n<td>A wizard</td>\n</tr>\n<tr>\n<td>13</td>\n<td>An elcor</td>\n</tr>\n<tr>\n<td>14</td>\n<td>A yahg</td>\n</tr>\n<tr>\n<td>15</td>\n<td>3 gas bags</td>\n</tr>\n<tr>\n<td>16</td>\n<td>A white tiger</td>\n</tr>\n<tr>\n<td>17</td>\n<td>A unicorn</td>\n</tr>\n<tr>\n<td>18</td>\n<td>An armored knight</td>\n</tr>\n<tr>\n<td>19</td>\n<td>Tyrannosaurus Rex</td>\n</tr>\n<tr>\n<td>20</td>\n<td>Gahri Gi'gax</td>\n</tr>\n</tbody>",
+      "chat": ""
+    },
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eProgram",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "Create a holographic creature (see description) that lasts for 1 hour or until you cancel the hologram."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "requireMagic": false,
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "utility",
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GfrrsZ7nLO8UBk7W"
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "iPyas3TtCaersKLF",
+  "name": "Heavy Weapon Charge",
+  "type": "consumable",
+  "img": "icons/svg/thrust.svg",
+  "folder": "Hobmrf9OSmtXU5TE",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 1,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "identifier": "heavy-weapon-charge",
+    "description": {
+      "value": "<p>A heavy weapon charge is a generic term that can refer to a missile, energy source, or\nraw material. Heavy weapons require charges to be used. Generally, heavy weapon charges are not available to purchase\nby the general public. They must be bought at your local black market dealer or obtained from a military connection.</p>\n<p><strong>Use.</strong> Each heavy weapon has a maximum number of charges it can hold at one time. Loading new charges into a weapon\nrequires 1 heavy weapon charge and the Reload action.</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "ammo",
+      "subtype": ""
+    },
+    "properties": [],
+    "magicalBonus": null,
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!iPyas3TtCaersKLF"
+}

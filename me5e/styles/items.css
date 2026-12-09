@@ -1,0 +1,165 @@
+/* ==========================================================================
+   Item sheets (weapons, armor, mods, powers, containers...)
+   Enabled by the "Theme item sheets" setting, which adds .me5e-item-sheet.
+   ========================================================================== */
+
+/* Header: hex-framed icon, condensed uppercase name, chip subtitles */
+.dnd5e2.me5e-item-sheet .sheet-header {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 14%, var(--me5e-bg-1)), transparent);
+  border-block-end: 1px solid var(--me5e-line);
+}
+.dnd5e2.me5e-item-sheet .sheet-header .document-image {
+  border: 1px solid var(--me5e-primary);
+  border-radius: 0;
+  background: var(--me5e-bg-0);
+  box-shadow: var(--me5e-glow), inset 0 0 10px rgb(0 0 0 / 60%);
+}
+.dnd5e2.me5e-item-sheet .sheet-header .document-name {
+  font-family: var(--me5e-font);
+  font-size: 22px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--me5e-text);
+  text-shadow: 0 0 10px color-mix(in srgb, var(--me5e-primary) 55%, transparent);
+}
+.dnd5e2.me5e-item-sheet .sheet-header .identity-info .subtitles { gap: 4px; align-items: center; }
+.dnd5e2.me5e-item-sheet .sheet-header .identity-info .subtitles li {
+  padding: 1px 6px;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 30%);
+  color: var(--me5e-primary-bright);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.dnd5e2.me5e-item-sheet .sheet-header .identity-info .subtitles li::after { display: none; }
+.dnd5e2.me5e-item-sheet .sheet-header :is(input, select) {
+  background: rgb(0 0 0 / 35%);
+  border-radius: 0;
+}
+.dnd5e2.me5e-item-sheet .sheet-header .common-fields :is(.quantity, .weight, .level) {
+  color: var(--me5e-secondary-bright);
+}
+.dnd5e2.me5e-item-sheet .sheet-header .common-fields .price { color: var(--me5e-accent-green-bright); }
+.dnd5e2.me5e-item-sheet .sheet-header .common-fields .label,
+.dnd5e2.me5e-item-sheet .sheet-header .common-fields .separator { color: var(--me5e-muted); }
+
+/* Tabs: flat, uppercase, orange underline on the active one */
+.dnd5e2.me5e-item-sheet nav.tabs {
+  gap: 14px;
+  justify-content: center;
+  border-block-end: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 20%);
+}
+.dnd5e2.me5e-item-sheet nav.tabs .item {
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-item-sheet nav.tabs .item:hover { color: var(--me5e-primary-bright); text-shadow: var(--me5e-glow); }
+.dnd5e2.me5e-item-sheet nav.tabs .item.active { color: var(--me5e-secondary); }
+.dnd5e2.me5e-item-sheet nav.tabs .item.active > span { border-block-end-color: var(--me5e-secondary); }
+
+/* Fieldsets become framed holo panels */
+.dnd5e2.me5e-item-sheet fieldset {
+  border: 1px solid var(--me5e-line);
+  border-inline-start: 3px solid var(--me5e-primary);
+  border-radius: 0;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 6%, var(--me5e-bg-1)), color-mix(in srgb, var(--me5e-bg-0) 70%, transparent));
+}
+.dnd5e2.me5e-item-sheet fieldset > legend {
+  padding-inline: 6px;
+  color: var(--me5e-primary-bright);
+  font-family: var(--me5e-font);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-item-sheet fieldset > legend::before,
+.dnd5e2.me5e-item-sheet fieldset > legend::after { border-color: var(--me5e-line); }
+.dnd5e2.me5e-item-sheet .form-group > label,
+.dnd5e2.me5e-item-sheet .form-fields > label > span {
+  color: var(--me5e-muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.dnd5e2.me5e-item-sheet .hint { color: color-mix(in srgb, var(--me5e-muted) 85%, transparent); }
+.dnd5e2.me5e-item-sheet :is(input[type="text"], input[type="number"], select, multi-select, string-tags input, textarea) {
+  border-radius: 0;
+  border-color: var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-item-sheet :is(input, select, textarea):focus {
+  border-color: var(--me5e-primary);
+  box-shadow: var(--me5e-glow);
+  outline: none;
+}
+.dnd5e2.me5e-item-sheet input[type="checkbox"] { accent-color: var(--me5e-accent-green); }
+.dnd5e2.me5e-item-sheet dnd5e-checkbox { --checkbox-checked-color: var(--me5e-accent-green); --checkbox-border-color: var(--me5e-line); }
+
+/* Description tab: info blocks (to hit, damage, range...) as stat tiles */
+.dnd5e2.me5e-item-sheet .info-block > div {
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 30%);
+}
+.dnd5e2.me5e-item-sheet .info-block .label {
+  color: var(--me5e-secondary);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.dnd5e2.me5e-item-sheet .info-block div.value { color: var(--me5e-text); font-family: var(--me5e-font); }
+.dnd5e2.me5e-item-sheet .item-descriptions .description {
+  border-inline-start: 2px solid var(--me5e-line);
+  padding-inline-start: 8px;
+}
+.dnd5e2.me5e-item-sheet .item-descriptions .description > .header,
+.dnd5e2.me5e-item-sheet .item-descriptions h3 {
+  color: var(--me5e-primary-bright);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+/* Property pills (Two-Handed, Hip Fire, Recoil...) */
+.dnd5e2.me5e-item-sheet .pills .pill {
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-primary-bright);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: .05em;
+  transform: skewX(-10deg);
+}
+.dnd5e2.me5e-item-sheet .pills .pill > * { transform: skewX(10deg); }
+.dnd5e2.me5e-item-sheet .pills .pill.active,
+.dnd5e2.me5e-item-sheet .pills .pill:has(input:checked) {
+  border-color: var(--me5e-accent-green);
+  color: var(--me5e-accent-green-bright);
+  box-shadow: inset 0 0 8px color-mix(in srgb, var(--me5e-accent-green) 30%, transparent);
+}
+
+/* Activities / effects / advancement lists use the same item cards as actor sheets (content.css) */
+.dnd5e2.me5e-item-sheet .activities .activity,
+.dnd5e2.me5e-item-sheet .item-list .item {
+  border-color: var(--me5e-line);
+  background: rgb(0 0 0 / 25%);
+}
+.dnd5e2.me5e-item-sheet .activities .activity:hover { border-color: var(--me5e-primary); }
+.dnd5e2.me5e-item-sheet .sheet-footer button,
+.dnd5e2.me5e-item-sheet button.create-child {
+  border-radius: 0;
+  border: 1px solid var(--me5e-secondary);
+  background: color-mix(in srgb, var(--me5e-secondary) 18%, var(--me5e-bg-1));
+  color: var(--me5e-secondary-bright);
+}
+
+/* Window frame */
+.dnd5e2.me5e-item-sheet .window-content { background: var(--dnd5e-background-texture-denim); }

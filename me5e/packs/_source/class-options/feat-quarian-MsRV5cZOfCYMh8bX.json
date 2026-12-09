@@ -1,0 +1,102 @@
+{
+  "_id": "MsRV5cZOfCYMh8bX",
+  "name": "Quarian",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "BvSEi64azIjLEx7B",
+  "system": {
+    "description": {
+      "value": "<ul>\n<li>Increase your Intelligence or Constitution score by 1, to a maximum of 20.</li>\n<li>Gain one of the following traits: Mind Shielding Unit, Burst of Speed, Darkvision, or Toughness.</li>\n</ul>",
+      "chat": ""
+    },
+    "identifier": "PG_quarian",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "RfPVSpLkGAgfvAyO": {
+        "_id": "RfPVSpLkGAgfvAyO",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "dex",
+            "wis",
+            "cha"
+          ],
+          "points": 1
+        },
+        "value": {},
+        "flags": {}
+      },
+      "DrIQ6vLvDOOm69B3": {
+        "_id": "DrIQ6vLvDOOm69B3",
+        "type": "ItemGrant",
+        "name": "Trait",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Premium Genetic",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "premium-genetics"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!MsRV5cZOfCYMh8bX"
+}

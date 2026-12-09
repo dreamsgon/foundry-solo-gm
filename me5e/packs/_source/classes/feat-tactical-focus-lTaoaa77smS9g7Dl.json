@@ -1,0 +1,100 @@
+{
+  "_id": "lTaoaa77smS9g7Dl",
+  "name": "Tactical Focus",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, your tactical acumen and predictive VI algorithms allow you to provide direction to your\nallies that can tilt a battle in your favor.</p>\n<p>As a bonus action, you can select an area within 60 ft. on the ground that measures 15 ft. on each side. This area is your tactical focus.\nIt remains your tactical focus until you use this ability again or you become incapacitated.</p>\n<p>When you select an area as your tactical focus, you choose one of your tactics to apply to that area. You gain three\ntactics at 3rd level. You gain an additional tactic at 7th and 14th level. Each time you complete a long rest, you can\nswap one of your tactics for a different one.</p>\n<h5>Tactics</h5>\n<p><strong>Advance</strong>.\nUpdate your allies' HUDs and outline optimal routes to your tactical focus. If an ally spends all of its movement\nmoving towards your tactical focus, it doubles its movement, ignores difficult terrain, and does not provoke attacks of\nopportunity.</p>\n<p><strong>Analysis</strong>.\nFocus all of your attention on the movements and capabilities of a single enemy. When you choose this tactic, you\nadditionally choose a single hostile creature within your tactical focus. Beginning when you set your tactical focus\nand at the beginning of each of your subsequent turns, the GM tells you if the creature is your equal, superior, or\ninferior in regard to one of the following characteristics of your choice: One ability score (Strength, Dexterity,\nConstitution, Intelligence, Charisma, or Wisdom), Armor Class, or Current hit points</p>\n<p><strong>Clear the area</strong>.\nPick out weak spots on your targets that force them out of your tactical focus. If an ally hit s a creature in your\ntactical focus with a weapon attack, the ally can move that creature 5 ft..</p>\n<p><strong>Heads up</strong>.\nIf an allied creature in your tactical focus must make a Dexterity saving throw it has advantage on that saving throw.</p>\n<p><strong>Pin down</strong>.\nWhen a hostile creature attempts to move out of your tactical focus, two target creatures of your choice can use\na reaction to make an attack of opportunity on the target. If both attacks are successful, the creature's movement becomes\n0, it falls prone and remains in your tactical focus.</p>\n<p><strong>Recon</strong>.\nYour VI focuses on the movement of dust and augments sound from your area of focus, reconstructing a perfect image on your\nand your allies' HUD. Any creature within your tactical focus loses any benefits from being invisible, lightly obscured,\nor heavily obscured.</p>",
+      "chat": ""
+    },
+    "identifier": "tactical-focus",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Bastion 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "tLWRobFD3pA4CWBZ": {
+        "_id": "tLWRobFD3pA4CWBZ",
+        "type": "ItemChoice",
+        "name": "Bastion Tactics",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 3,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.pgboDlmDCcx0pBk9"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.mJ7t3ZxH0b9BsrmP"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.Fn5NwX2GJ9yWKI5s"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.j1WNSHuMj9FUm15g"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.1M0eBaXhm1BVvfu3"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.DtZKWgFkrpNDx3C2"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lTaoaa77smS9g7Dl"
+}

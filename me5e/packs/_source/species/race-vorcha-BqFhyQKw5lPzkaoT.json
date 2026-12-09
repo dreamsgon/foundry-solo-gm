@@ -1,0 +1,176 @@
+{
+  "_id": "BqFhyQKw5lPzkaoT",
+  "name": "Vorcha",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>Known for their unique biology and aggressive behavior, the vorcha of Heshtok are a primitive species that lives among the galaxy's darker and more dangerous locations, such as Omega.</em></p>\n<p>The vorcha originate from Heshtok, a small, hostile, overcrowded planet which has been largely stripped of natural\nresources by successive generations of this fast-breeding, savage species. The lack of resources has resulted in a\ntight-knit, clan-based society in which rival clans wage constant war against one another for control of scarce\nresources. Even as their population grows, the vorcha constantly fight each other in fierce competition over basic\nnecessities. This incessant warfare has made each generation of vorcha stronger and more aggressive than that which\npreceded it, but their continual lack of resources has kept vorcha society extremely primitive.</p>\n<h3>Non-differentiated cells</h3>\n<p>The vorcha are known for a rather unique biology: they have clusters of non-differentiated cells, similar to those found\non the planarian worm of Earth. These cells allow the vorcha limited regenerative abilities, as well as the ability to\nadapt quickly to its environment, such as developing thicker skin after being burned or increased musculature to survive\nin high gravity. When a vorcha is injured or in distress, these cells move to the affected area and rapidly\n(~1 week) mature to specialized forms that will alleviate the issue.</p>\n<h3>Clan Violence</h3>\n<p>Vorcha society is built around combat. In fact, the vorcha use combat, both individually and in groups, as their\ndefault form of communication. The vorcha are a clan-based people who prefer living in communal environments with\nothers of their species to living alone or in the company of alien species. When a clan population grows too large,\nyounger members will depart to start a new clan elsewhere. The vorcha are extremely aggressive, both against rivals of\ntheir own species and against any alien who stands in their way. Vorcha who have managed to escape their\nhomeworld have a tendency to occupy uninhabited areas of space stations or larger spaceships.</p>\n<h3>Vorcha Names</h3>\n<p>Like their lifespans, vorcha names are brutal and short.</p>\n<p><strong>Male names</strong>: Besk, Drent, Dist, Flesk, Grank, Grote, Gryll, Jerst, Kreete, Shisk, Tirst, Tregg,</p>\n<p><strong>Female names</strong>: Ast, Brytt, Eesk, Fleeg, Ift, Ish, Keet, Kiv, Pash, Pritt, Shate, Tath</p>\n<p><me-source-reference pages=\"Vorcha\" source=\"wiki\"></me-source-reference></p>\n<p><strong>Age.</strong> Vorcha have extremely short lifespans and only live for 20 years. They reach adulthood shortly after their first year.</p>\n<p><strong>Alignment.</strong> Most vorcha are chaotic evil or almost always chaotic even if their morality is strengthened.</p>\n<p><strong>Size.</strong> Vorcha are taller on average than humans (though they naturally slouch) and relatively slender. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Bite.</strong> Your fanged maw is a natural weapon, which you can use to make unarmed strikes. If you hit with it, you deal piercing\ndamage equal to 1d6 + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike.</p><p><strong>Limited Regeneration.</strong> You regain all your Hit Dice on a long rest. Additionally, if you lose a body part, the missing part will regrow\nand return to full functionality after a passing of time, based on the body part:</p>\n<ul>\n<li><strong>Fingers &amp; Toes</strong>: 1 week</li>\n<li><strong>Hands &amp; Feet</strong>: 2 weeks</li>\n<li><strong>Arm (to elbow) &amp; Leg (to knee)</strong>: 4 weeks</li>\n<li><strong>Eye</strong>: 6 weeks</li>\n<li><strong>Arm (to shoulder) &amp; Leg (to hip)</strong>: 8 weeks</li>\n</ul></p><p><strong>Non-Differentiated Cells.</strong> You are immune to disease. In addition, you have advantage on saving throws against poison, and you have resistance\nagainst poison damage to your hit points.</p><h3>Adaptation</h3><p>Your cells allow you to adapt to harsh environments. Choose one adaptation gain all of its benefits.</p>\n<p>You may gain additional adaptations if you spend the requisite amount of time in an environment. To gain the benefit,\nyou must spend more than fifty percent of your time within the environment with little to no protection. At your GM’s\ndiscretion, you can gain additional adaptations at a faster rate or at character creation.</p>",
+      "chat": ""
+    },
+    "identifier": "vorcha",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "zlrwG8ypvT1r1Kvd": {
+        "_id": "zlrwG8ypvT1r1Kvd",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "PYoibNaJ24yhjqYH": {
+        "_id": "PYoibNaJ24yhjqYH",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Vorcha are taller on average than humans (though they naturally slouch) and relatively slender. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "0m6zCLAYIVoDQhtw": {
+        "_id": "0m6zCLAYIVoDQhtw",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.le4Si5efv96dCbTl",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.pryYZspjB0CYqlyk",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.2MYyQkQy6G7C37yt",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "l1qRXwHqgI7W7be0": {
+        "_id": "l1qRXwHqgI7W7be0",
+        "type": "ItemChoice",
+        "name": "Adaptation",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.dYsYGWjP5KgEWRhK"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.dzbvqOJvosa8EwmF"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.xNyGH8QtFQfx5e38"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.KhMXkMz5zyffsyuQ"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.NJHWp83OyNr2vlrF"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.hWRnrIK3DQA3aUiA"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.tDw0ACAsFDXPuHOW"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 40
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Vorcha",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "villainous",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!BqFhyQKw5lPzkaoT"
+}

@@ -1,0 +1,75 @@
+{
+  "_id": "QQMzIVbcrUsaWiIZ",
+  "name": "Doctor",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><em>text based on <a href=\"https://www.dndbeyond.com/characters/backgrounds/1789-doctor\" target=\"_blank\">homebrew background by MFjones</a></em></p>\n<p><strong>Skill Proficiencies</strong>. Medicine, Science</p>\n<p><strong>Tool Proficiencies</strong>. Medical kit</p>\n<p><strong>Equipment</strong>. A medical kit, a set of scrubs that are resistant to bodily fluids, 3,000 credits</p>\n<p><strong>Feature: House Calls</strong>. Your talents make you highly sought after, particularly in regions or communities with little\naccess to medicine. Those who recognize you as a doctor may request your services, and may offer you a reward in return\nshould you choose to provide services for them. You might be able to receive free or discounted food and lodging\nor gain access to normally off-limits locations by leveraging your position as a doctor if your services are needed.</p>\n<hr>\n<h3>Suggested Characteristics</h3>\n<p>Doctors are defined by their ability to give medical treatment to the pained and wounded. All doctors are united by their\ndesire to &quot;fix what is broken&quot;, although some view this ability as a means to an end instead of a gift in and of itself.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Personality Trait</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I am sympathetic to anyone in pain.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I have a tendency to become focused on my work to the exclusion of everyone else.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I like to explain my theories of medicine to anyone who will listen.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I have seen too much horror to be affected by scenes of suffering.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I am skeptical of homeopathic methods and religion, and instead, I trust in the sciences.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>When someone is injured, I will drop all other responsibilities to tend to them.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>I am constantly taking note of potential signs and symptoms in the people I meet.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>I take every opportunity I can get to wash my hands.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Ideal</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Empathy. All I care about is the benefits my skills bring to others. (Good)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Change. Those who seek to cure must be as adaptable as those who seek to harm. (Chaotic)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Respect. The sick and dying deserve to be treated with dignity. (Good)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Greed. Those in need of my services will pay through the nose to get them. (Evil)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Efficiency. I must not let my emotions cloud my ability to do my job. (Lawful)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Preservation. Life must be preserved by any means. (Any)</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Bond</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I'll always remember the place where I did my residency.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Nothing is more important than my patients.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I am working on a cure for the disease that decimated my home.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Someone I loved died of a genetic illness. I spend my life studying the prevention of genetic defects.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I am compiling my medical discoveries in a series of private articles, which I won't release until my death.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I was involved in an illegal experiment and am afraid of being discovered.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Flaw</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I am haunted by the memories of every patient I could not save.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I use hard drink to numb myself to stress.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I am disgusted by the body's potential for filth and disease.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I have a terminal disease and am careless with my life.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I have a propensity to see my patients as opportunities instead of people.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I am hesitant to injure others, even in self-defense.</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "doctor",
+    "advancement": {
+      "CmOZ9D80fh5JNH3t": {
+        "_id": "CmOZ9D80fh5JNH3t",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:med",
+            "skills:sci",
+            "tool:medkit"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "UcX5KX0nyLZGsy9w",
+        "type": "currency",
+        "count": 3000,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "doctor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!QQMzIVbcrUsaWiIZ"
+}

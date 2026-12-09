@@ -1,0 +1,86 @@
+{
+  "_id": "TRu357LXixSeLIUe",
+  "name": "Quantum Computing Processor",
+  "type": "equipment",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "Jf5JVzwq8PGkxkmb",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 300000,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": true,
+    "container": null,
+    "identifier": "quantum-computing-processor",
+    "description": {
+      "value": "<p>For each Quantum Computing Processor installed, gain an additional +1 to Harden and Sabotage rolls.\nYou can have up to 4 QCPs installed</p><p><em>Prerequisite:</em> GEB Mobius Algorithm.</p><p><em>Ship system:</em> EWS. <em>Cost:</em> 300,000 cr.</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": null
+    },
+    "properties": [],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {},
+    "cover": null,
+    "crew": {
+      "max": null,
+      "value": []
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "conditions": "",
+      "units": "ft",
+      "value": null
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shipSystem": "EWS",
+      "prerequisite": "GEB Mobius Algorithm"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TRu357LXixSeLIUe"
+}

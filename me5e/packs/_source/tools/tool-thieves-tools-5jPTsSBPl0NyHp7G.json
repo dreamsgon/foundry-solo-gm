@@ -1,0 +1,62 @@
+{
+  "_id": "5jPTsSBPl0NyHp7G",
+  "name": "Thieves' tools",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Thieves' tools are used to <em>manually</em> disarm traps, breach security doors, and open locked containers. Criminals prefer thieves'\ntools over hacking tools because they're cheaper and more reliable. For most, trying to outsmart a security VI can be near impossible,\nbut snipping a few wires is easy if you know the right ones to cut. Proficiency with the tools also grants you a general knowledge\nof traps, security systems, and locks.</p>\n<p><strong>History</strong>. Your knowledge of security systems grants you insight when answering questions about locations that are renowned for their\nsecurity.</p>\n<p><strong>Investigation and Perception</strong>. You gain additional insight when looking for traps and alarms because you have learned a variety of\ncommon signs that betray their presence.</p>\n<p><strong>Set a trap</strong>. Just as you can disable traps, you can also set them. As part of a short rest, you can use 1 create a trap\nusing 1 omni-gel and any other items you have on hand. The total of your check becomes the DC for someone else's attempt to discover\nor disable the trap. The trap deals damage appropriate to the materials used in crafting it (such as poison or a weapon)\nor damage equal to half the total of your check, whichever the GM deems appropriate.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Pick a lock</td>\n<td>Varies</td>\n</tr>\n<tr>\n<td>Disable alarm</td>\n<td>Varies</td>\n</tr>\n<tr>\n<td>Disable a trap</td>\n<td>Varies</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "thieves-tools",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "dex",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "",
+      "baseItem": "thief"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!5jPTsSBPl0NyHp7G"
+}

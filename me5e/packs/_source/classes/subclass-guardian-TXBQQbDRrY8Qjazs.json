@@ -1,0 +1,151 @@
+{
+  "_id": "TXBQQbDRrY8Qjazs",
+  "name": "Guardian",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "EwseimRYGDxzLtHJ",
+  "system": {
+    "description": {
+      "value": "<p>Guardians support and buff party members by utilizing different AI packages from their Tech Armor ability and protecting them with their Omni-Shield. They're also one of the most skilled classes, gaining the Expertise feature twice.</p>",
+      "chat": ""
+    },
+    "identifier": "guardian",
+    "classIdentifier": "sentinel",
+    "advancement": {
+      "Dnz3L1JFWJ01NLzY": {
+        "_id": "Dnz3L1JFWJ01NLzY",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.dcCQQscq8T0fNZe3",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.GpvemzlUvglDAGgA",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Sg4QXhHT6cneglNy": {
+        "_id": "Sg4QXhHT6cneglNy",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.D8PwUYGTj8bSUsZh",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "oMDHrP1s3vHrRnS6": {
+        "_id": "oMDHrP1s3vHrRnS6",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.dnJwNaZHMBvpu7a7",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.USCr1MgoSpNENbgE",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "XVVj7mmsGhyAbqCn": {
+        "_id": "XVVj7mmsGhyAbqCn",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.gtOfNlg4QqiSXOQo",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.29yEosLceYvdmlLR",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "e9OZz36pq9tFs3OR": {
+        "_id": "e9OZz36pq9tFs3OR",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.uVd0LWrmcbzpDbrd",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TXBQQbDRrY8Qjazs"
+}

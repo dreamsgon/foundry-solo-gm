@@ -1,0 +1,46 @@
+{
+  "_id": "taL4m3MTwfozzClV",
+  "name": "Radiation Poisoning",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 6th level, your powers that deal Radiant damage also force your opponent to make a save against your Power Save DC\nor be primed (radiant).</p>",
+      "chat": ""
+    },
+    "identifier": "radiation-poisoning",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Nuclear 6",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!taL4m3MTwfozzClV"
+}

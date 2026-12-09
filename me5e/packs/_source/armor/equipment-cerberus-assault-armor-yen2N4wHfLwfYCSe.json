@@ -1,0 +1,94 @@
+{
+  "_id": "yen2N4wHfLwfYCSe",
+  "name": "Cerberus Assault Armor",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "RqSViGhzPaLsmjLw",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Heavy body armor · Cerberus Skunkworks</em></p><blockquote>Cerberus assault armor is designed for shock troops, who are expected to turn the tide of battle against creatures or forces that would decimate normal soldiers. The troops demanded three things in its design: shields and armor thick enough to last against a superior foe, and compartments for extra thermal clips. The only drawback of the armor is its weight, which the troops carry as a point of pride. They have a saying: \"Out of shape going in, in shape coming out.\"</blockquote><ul>\n<li>30 Shields.</li>\n<li>+1 AC.</li>\n<li>+8 thermal clip capacity.</li>\n</ul><h3>Cerberus Assault Set (2 pieces)</h3><ul><li><strong>2 pieces:</strong> +2 AC</li></ul>",
+      "chat": ""
+    },
+    "identifier": "cerberus-assault-armor",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 127375,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eBody",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "body",
+        "weight": "heavy",
+        "bonus": 1
+      },
+      "shields": {
+        "max": 30,
+        "regen": 5
+      },
+      "set": "cerberus-assault"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!yen2N4wHfLwfYCSe"
+}

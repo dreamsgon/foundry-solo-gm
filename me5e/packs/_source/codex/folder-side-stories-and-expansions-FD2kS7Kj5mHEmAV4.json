@@ -1,0 +1,418 @@
+{
+  "_id": "FD2kS7Kj5mHEmAV4",
+  "name": "Side Stories and Expansions",
+  "folder": null,
+  "sort": 900,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!FD2kS7Kj5mHEmAV4",
+  "pages": [
+    {
+      "_id": "JiJ4tLAlYDTXMcoY",
+      "name": "Using These Notes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Places, groups and situations from the games' expansions, turned into material for your table. The Lore Items compendium has items that nod to these stories.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.JiJ4tLAlYDTXMcoY"
+    },
+    {
+      "_id": "9FKkt6kUEGzrKUzE",
+      "name": "Bring Down the Sky",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Batarian extremists seized an asteroid colony and set its engines to drop it on a human world. The engineers were held hostage and the clock was running.</p><p><strong>Hook:</strong> a mining asteroid's thrusters fire on their own; the team must reach three thruster stations before impact.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.9FKkt6kUEGzrKUzE"
+    },
+    {
+      "_id": "TpEmXHwYXw1evI2W",
+      "name": "Pinnacle Station",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A combat simulation station run by the Alliance where squads compete on holographic battlefields for rankings and prizes.</p><p><strong>At the table:</strong> a great place for training, rivalries and a \"simulation\" that turns out to be live fire.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.TpEmXHwYXw1evI2W"
+    },
+    {
+      "_id": "oBaUEaxuRsbEoyoF",
+      "name": "Project Overlord",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A Cerberus project on Aite tried to control the geth by linking an autistic savant's mind to a VI. The VI spread out of control through the facility.</p><p><strong>Hook:</strong> a research VI starts sending a human voice over the comms, begging for help.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.oBaUEaxuRsbEoyoF"
+    },
+    {
+      "_id": "CBFrNjTAwHuPW0x2",
+      "name": "Kasumi: Stolen Memory",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A master thief needed help to break into an arms dealer's mansion and recover a graybox, a neural implant that holds a dead partner's memories.</p><p><strong>Hook:</strong> a gala at a crime lord's estate, dress code mandatory, weapons smuggled in a \"gift\".</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.CBFrNjTAwHuPW0x2"
+    },
+    {
+      "_id": "aIIJPvZggRrCtvSR",
+      "name": "Lair of the Shadow Broker",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Shadow Broker ran the network from a ship hidden inside an endless storm above the world Hagalaz. The Broker turned out to be a yahg.</p><p><strong>Hook:</strong> a dossier on one of the player characters is for sale.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.aIIJPvZggRrCtvSR"
+    },
+    {
+      "_id": "bvojvJOuZoGO3yGf",
+      "name": "Arrival",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Alliance scientists at a base in the Bahak system found a Reaper artifact, \"Object Rho\", and learned the Reapers would arrive through the Alpha Relay. The artifact indoctrinated the staff.</p><p><strong>At the table:</strong> stopping an invasion can mean killing a whole star system. Who decides?</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.bvojvJOuZoGO3yGf"
+    },
+    {
+      "_id": "izxqMjHJNVEcW3q5",
+      "name": "Leviathan",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A research team tracing the death of a Reaper found mind-controlling artifacts, thralls and finally the Leviathans themselves.</p><p><strong>Hook:</strong> a scientist who touched a polished orb now speaks in a voice that is not their own.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.izxqMjHJNVEcW3q5"
+    },
+    {
+      "_id": "NmxcwDNhAh6AvYo9",
+      "name": "Omega",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Cerberus took Omega from Aria T'Loak, using Reaper-altered creatures called adjutants. Aria allied with a turian biotic vigilante and her gang to take it back.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.NmxcwDNhAh6AvYo9"
+    },
+    {
+      "_id": "AnpA6xE3V0NH8JXS",
+      "name": "From Ashes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>On Eden Prime, a Prothean soldier was found alive in a stasis pod after fifty thousand years. He reads people's histories by touch and has opinions about everyone.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.AnpA6xE3V0NH8JXS"
+    },
+    {
+      "_id": "fDN2r5s1gttdBUWz",
+      "name": "Citadel",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Shore leave on the Citadel: the Silversun Strip with casinos and the Armax Arsenal Arena combat sims, the club Purgatory, a luxury apartment, a sushi dinner that goes very wrong and a clone with an agenda.</p><p><strong>Hook:</strong> a night out turns into a chase through a casino.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FD2kS7Kj5mHEmAV4.fDN2r5s1gttdBUWz"
+    }
+  ]
+}

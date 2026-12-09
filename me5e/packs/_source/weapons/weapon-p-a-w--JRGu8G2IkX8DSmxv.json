@@ -1,0 +1,204 @@
+{
+  "_id": "JRGu8G2IkX8DSmxv",
+  "name": "P.A.W.",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "folder": "QUKXu0cwFmQtrzog",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Remnant</em> · Andromeda</p><p><strong>Heat:</strong> 6</p><p>The P.A.W. does not use thermal clips. Instead, use a d6 to track the &quot;heat&quot;. Whenever you make a\nranged attack with the weapon, spin down the die 1 face. Every round that you don't fire the weapon,\nspin the die up 1 face. If you ever spin down the die to 0, the weapon jams and cannot be fired\nagain this combat.</p>\n<p>After successfully hitting a target with a ranged attack with this weapon, you may use your bonus\naction to begin targeting. Until the targeting condition ends, you deal weapon damage to the target\nat each of the following combat phases: the end of your turn, the beginning of the target's turn,\nthe end of the target's turn, and the beginning of your turn. Each time you deal damage, spin down\nyour heat dice. In addition to standard targeting rules, this targeting condition can end when this\nweapon's heat becomes 0, when the targeted creature gains three-quarter or full cover, the target\nuses an action and succeeds on an opposed Dexterity check (you may add your proficiency bonus if you\nare proficient with this weapon type), or you use a bonus action on your turn to end the\ncondition.</p>",
+      "chat": ""
+    },
+    "identifier": "p-a-w",
+    "quantity": 1,
+    "weight": {
+      "value": 11,
+      "units": "kg"
+    },
+    "price": {
+      "value": 59000,
+      "denomination": "cr"
+    },
+    "rarity": "veryRare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "range": {
+      "value": 60,
+      "long": 180,
+      "reach": null,
+      "units": "ft"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": 2,
+        "denomination": 8,
+        "bonus": "",
+        "types": [
+          "force"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      }
+    },
+    "armor": {
+      "value": null
+    },
+    "type": {
+      "value": "assaultRifle",
+      "baseItem": ""
+    },
+    "magicalBonus": null,
+    "properties": [
+      "two",
+      "vnt"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "requireMagic": false,
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "attack",
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        }
+      }
+    },
+    "mastery": ""
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "heat": {
+        "max": 6,
+        "value": 6
+      },
+      "slots": 2,
+      "special": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!JRGu8G2IkX8DSmxv"
+}

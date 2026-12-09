@@ -1,0 +1,46 @@
+{
+  "_id": "xmm6jIXHFgKvgChJ",
+  "name": "Chemical Drone",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>Additionally when you pick this subclass at 2nd level, the chemical drone is added to your list of drones available\nfor summoning as per your Drone ability.</p>\n<p>The drone gains access to the same power you chose for Pick your Poison. If you prepared the power with an\nadvancement, your drone is considered to have that same advanced power.</p>",
+      "chat": ""
+    },
+    "identifier": "chemical-drone",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Chemist 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!xmm6jIXHFgKvgChJ"
+}

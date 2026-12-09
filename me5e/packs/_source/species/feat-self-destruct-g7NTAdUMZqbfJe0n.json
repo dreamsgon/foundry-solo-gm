@@ -1,0 +1,120 @@
+{
+  "_id": "g7NTAdUMZqbfJe0n",
+  "name": "Self Destruct",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "2jtmmcdO0sJXfu8H",
+  "system": {
+    "description": {
+      "value": "<p>If you have less than half your hit points remaining, you can use your reaction to initiate a self-destruct sequence.\nIf you do so, each creature within 10 feet of you must make a Dexterity saving throw. The DC of this saving throw is\nequal to 15 plus your proficiency bonus. On a failed save, a creature suffers fire damage equal to 8d6 + your\nremaining hit points, or half as much on a successful save. Then, you drop to 0 hit points and suffer one death\nsaving throw failure.</p>\n<p>After you use your this trait, you cannot do so again until you’ve successfully reinstalled your explosive devices.\nThe process takes 4 hours and 5,000 credits worth of explosives.</p>\n<h5>Variant: Aftermath</h5>\n<p>After you use this trait, roll a d8 and consult the Self Destruct Aftermath table. The result of the d8\nindicates the parts of your hardware that are irreparable and must be replaced. When you are stabilized or healed you\nsuffer the effect listed in the table which persists until you can purchase or find replacement parts and install them.\nTypically installation requires 4 hours of work and a successful DC 15 Intelligence (Engineering) or (Electronics) check.</p>\n<p>You cannot use Self Destruct again until all of your parts are replaced.</p>\n<p><strong>Self Destruct Aftermath</strong></p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Effect</th>\n<th>Replacement Cost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Damage to voice and expression modulators. You have disadvantage on Charisma checks and saving throws.</td>\n<td>1,000 credits</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Damage to auxiliary CPUs. You have disadvantage on Intelligence checks and saving throws.</td>\n<td>1,000 credits</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Damage to power modulators. You have disadvantage on all ability checks.</td>\n<td>2,000 credits</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Loss of 1 arm. You cannot perform tasks or take actions that would require two hands.</td>\n<td>2,000 credits</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Loss of 1 leg. Your speed becomes 6 meters, you cannot take the Dash action, and you have disadvantage on Dexterity saving throws.</td>\n<td>2,000 credits</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Loss of one leg and one arm. Combined effects of 4 and 5 on this table.</td>\n<td>4,000 credits</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Loss of lower body. Your speed becomes 2 meters, you cannot take the Dash action, and you automatically fail Dexterity saving throws.</td>\n<td>5,000 credits</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Loss of both arms. You cannot wield weapons or cast powers.</td>\n<td>4,000 credits</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "identifier": "self-destruct",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {
+      "CaKKvifPMZjdNtYF": {
+        "_id": "CaKKvifPMZjdNtYF",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "When you have half you hit points or less remaining, initiate a self-destruct sequence. Each creature within  of you must make DC {{ dc }} DEX saving throw. On a failed save a creature suffers 8d6 + {{ hp }} fire damage, or half as much on a successful save. Then, you drop to 0 hit points and suffer one death saving throw failure."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "LOKI",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!g7NTAdUMZqbfJe0n"
+}

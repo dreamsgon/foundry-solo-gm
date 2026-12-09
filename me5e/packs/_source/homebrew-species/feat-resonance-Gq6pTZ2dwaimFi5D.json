@@ -1,0 +1,60 @@
+{
+  "_id": "Gq6pTZ2dwaimFi5D",
+  "name": "Resonance",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "7YK32PLrQgrLliCw",
+  "system": {
+    "description": {
+      "value": "<p>Your mind can join with other Amalgamates into a shared consciousness. While you are within 120 feet of another willing Amalgamate, the two of you can share thoughts, images and sensations without speaking.</p><p><strong>Confluence.</strong> As a bonus action, you can link with up to five willing Amalgamates within 30 feet for 1 minute. While linked, none of you can be surprised unless all of you are, and when one of you takes the Help action, the creature it helps can be up to 30 feet away from it.</p><p><strong>Singular.</strong> When you are apart from your kind you act as an individual with your own memories and judgment. Being cut off from other minds doesn't harm you.</p>",
+      "chat": ""
+    },
+    "identifier": "resonance",
+    "source": {
+      "custom": "Homebrew species (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Amalgamate",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "homebrew": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Gq6pTZ2dwaimFi5D"
+}

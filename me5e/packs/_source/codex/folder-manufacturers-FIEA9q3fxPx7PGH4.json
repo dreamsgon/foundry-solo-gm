@@ -1,0 +1,958 @@
+{
+  "_id": "FIEA9q3fxPx7PGH4",
+  "name": "Manufacturers",
+  "folder": null,
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!FIEA9q3fxPx7PGH4",
+  "pages": [
+    {
+      "_id": "tQwkMLdWjSHXBRMF",
+      "name": "Ama-Lur Equipment",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> Chakram Launcher.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.tQwkMLdWjSHXBRMF"
+    },
+    {
+      "_id": "84nEqNYy7lDg9nRb",
+      "name": "Andromeda Initiative",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Gear built by the Initiative for life in Heleus.</p><p><strong>Weapons in the module:</strong> Cyclone, L-89 Halberd, Pathfinder Deep Impact, Pathfinder Observer, Pathfinder Pioneer, Pathfinder Ranger, X5 Ghost.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.84nEqNYy7lDg9nRb"
+    },
+    {
+      "_id": "HOxELW88w1zYuXC4",
+      "name": "Ariake Technologies",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> M-23 Katana, M-27 Scimitar.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.HOxELW88w1zYuXC4"
+    },
+    {
+      "_id": "mezgtkKbtrGxRrBO",
+      "name": "Asari",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Asari designs, elegant and often biotic-friendly.</p><p><strong>Weapons in the module:</strong> Acolyte, Disciple.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.mezgtkKbtrGxRrBO"
+    },
+    {
+      "_id": "ShFtYVz6FJnYIXze",
+      "name": "Batarian",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> AT-12 Raider.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.ShFtYVz6FJnYIXze"
+    },
+    {
+      "_id": "aHLgHFm5M1o9xHLv",
+      "name": "Batarian State Arms",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Hegemony's state armory. Brutal, durable designs.</p><p><strong>Weapons in the module:</strong> Kishock Harpoon Gun.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.aHLgHFm5M1o9xHLv"
+    },
+    {
+      "_id": "I7xgeNJmVOAbP3US",
+      "name": "Blood Pack",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Krogan and vorcha mercenary hardware: heavy, loud and simple.</p><p><strong>Weapons in the module:</strong> Blood Pack Punisher, Executioner Pistol.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.I7xgeNJmVOAbP3US"
+    },
+    {
+      "_id": "e2wFPNWKqDKXPTmh",
+      "name": "Cerberus",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Prototype gear from Cerberus labs, often built on stolen research.</p><p><strong>Weapons in the module:</strong> Cerberus Harrier , M-13 Raptor, M-25 Hornet, M-358 Talon, Monomolecular Blade, Omni-Whip, Stun Baton.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.e2wFPNWKqDKXPTmh"
+    },
+    {
+      "_id": "mnXbfYAsIylPenx0",
+      "name": "Collectors",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Organic-looking weapons from beyond the Omega 4 relay.</p><p><strong>Weapons in the module:</strong> Collector Assault Rifle.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.mnXbfYAsIylPenx0"
+    },
+    {
+      "_id": "wUgqvtQYgz6ecn6Y",
+      "name": "Devlon Industries",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> M-92 Mantis.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.wUgqvtQYgz6ecn6Y"
+    },
+    {
+      "_id": "cyZ8f4T1wly6XTXy",
+      "name": "Elanus Risk Control Services",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> Charger, M-15 Vindicator, M-3 Predator, M-9 Tempest.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.cyZ8f4T1wly6XTXy"
+    },
+    {
+      "_id": "IEhr7OrVQyadiB9s",
+      "name": "Elkoss Combine",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A volus-owned arms maker that licenses cheap, dependable designs to anyone who pays. Common in militias and colony defense.</p><p><strong>Weapons in the module:</strong> M-4 Shuriken, M-8 Avenger.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.IEhr7OrVQyadiB9s"
+    },
+    {
+      "_id": "T9l1IMNeTpEo1mKI",
+      "name": "Geth Armory",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Geth-built weapons, efficient and strange to organic hands.</p><p><strong>Weapons in the module:</strong> Geth Plasma SMG, Geth Plasma Shotgun, Geth Pulse Rifle, Javelin.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.T9l1IMNeTpEo1mKI"
+    },
+    {
+      "_id": "Y2PJo29pYYnkWLG3",
+      "name": "Hahne Kedar",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> M-7 Lancer.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.Y2PJo29pYYnkWLG3"
+    },
+    {
+      "_id": "43JoTOuAvEYe6C1W",
+      "name": "Human",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> M-22 Eviscerator.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.43JoTOuAvEYe6C1W"
+    },
+    {
+      "_id": "eJlUu3DKSkd9vxlm",
+      "name": "Kassa Fabrication",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> M-12 Locust.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.eJlUu3DKSkd9vxlm"
+    },
+    {
+      "_id": "XE3oWnW9tJghbTjj",
+      "name": "Kett",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Kett weapons, often firing energy or living ammunition.</p><p><strong>Weapons in the module:</strong> Dhan, Hesh, Kett Carfalon, Kett Vakarsh, Lanat, Naladen, Rozerad, Silhesh, Soned, Thokin, Zalkin.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.XE3oWnW9tJghbTjj"
+    },
+    {
+      "_id": "P5sHfd5uYpzWTw7i",
+      "name": "Krogan",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Krogan-built weapons. Lift with your legs.</p><p><strong>Weapons in the module:</strong> Graal Spike Thrower, Krogan Warhammer, M-300 Claymore, Ruzad, Striker Assault Rifle.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.P5sHfd5uYpzWTw7i"
+    },
+    {
+      "_id": "8k1vPJRvikD515gD",
+      "name": "Nexus Exiles",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> Sandstorm, Shorty, Sidewinder, Vanquisher.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.8k1vPJRvikD515gD"
+    },
+    {
+      "_id": "SNdYDcJwjleSPORG",
+      "name": "Quarian",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Quarian designs, compact and made from whatever the Fleet can spare.</p><p><strong>Weapons in the module:</strong> Adas Anti-Synthetic Rifle , Arc Pistol, Reegar Carbine.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.SNdYDcJwjleSPORG"
+    },
+    {
+      "_id": "K2Ji2Ez8D9uapMA4",
+      "name": "Remnant",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Ancient Remnant technology, reverse-engineered and barely understood.</p><p><strong>Weapons in the module:</strong> Equalizer, Inferno, P.A.W., Remnant Cryo-Gauntlet, Scattershot, Shadow, Sweeper.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.K2Ji2Ez8D9uapMA4"
+    },
+    {
+      "_id": "hE41TSYAS1cwRIU3",
+      "name": "Rosenkov Materials",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> M-97 Viper.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.hE41TSYAS1cwRIU3"
+    },
+    {
+      "_id": "5fqv3coVxz8g3TJC",
+      "name": "Special Tasks Group",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Salarian special-operations designs, precise and quiet.</p><p><strong>Weapons in the module:</strong> Scorpion, Venom Shotgun.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.5fqv3coVxz8g3TJC"
+    },
+    {
+      "_id": "Gc1MY9GV3cQDKDIv",
+      "name": "Systems Alliance",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Standard-issue gear of the Alliance military.</p><p><strong>Weapons in the module:</strong> Black Widow, M-11 Suppressor, M-37 Falcon, M-5 Phalanx, M-99 Saber, N7 Crusader, N7 Eagle, N7 Hurricane, N7 Piranha, N7 Typhoon, N7 Valiant, N7 Valkyrie.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.Gc1MY9GV3cQDKDIv"
+    },
+    {
+      "_id": "mimkf98tkuvziTfo",
+      "name": "Taravay Industries",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><strong>Weapons in the module:</strong> Electric Firaan, Isharay, Sovoa, Ushior.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.mimkf98tkuvziTfo"
+    },
+    {
+      "_id": "huvNyhs9QrKIHfbE",
+      "name": "Turians",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Turian military designs built for discipline and endurance.</p><p><strong>Weapons in the module:</strong> Krysae Sniper Rifle, Phaeston.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 2600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!FIEA9q3fxPx7PGH4.huvNyhs9QrKIHfbE"
+    }
+  ]
+}

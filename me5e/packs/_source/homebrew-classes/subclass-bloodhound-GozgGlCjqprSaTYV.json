@@ -1,0 +1,151 @@
+{
+  "_id": "GozgGlCjqprSaTYV",
+  "name": "Bloodhound",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "Hv2yH6n4evZoNBvi",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Helios</em></p><p>Nose to the ground, eye on the scanners, ears perked, all senses opened. Focusing on your surroundings, you make sure that whatever target you selected doesn't get away once you have its trail.</p>",
+      "chat": ""
+    },
+    "identifier": "bloodhound",
+    "classIdentifier": "tracker",
+    "advancement": {
+      "F7UT6dyLQ77NlD0P": {
+        "_id": "F7UT6dyLQ77NlD0P",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.KeVu7ySyJmvZdRqQ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.eJaCPjgDfgyMR4ZD",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.NkegIZOGQ9OVOPrc",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "kJg38YKEV8j5hdSs": {
+        "_id": "kJg38YKEV8j5hdSs",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.SqYbSs9bs1yYfsRG",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.fQlsKvEZoMr60u7Z",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Z2WN1MmASZnYemU0": {
+        "_id": "Z2WN1MmASZnYemU0",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.cbMuWc9Uh6LoT7OD",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "vT1QBgwTJMUEPDCb": {
+        "_id": "vT1QBgwTJMUEPDCb",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.QMSf6aCYKAOxFmI8",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "SlmqOLFSfwowEiAQ": {
+        "_id": "SlmqOLFSfwowEiAQ",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "Recon Tracking: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-powers.Item.Vv53FL1qJpzBo7Kt",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GozgGlCjqprSaTYV"
+}

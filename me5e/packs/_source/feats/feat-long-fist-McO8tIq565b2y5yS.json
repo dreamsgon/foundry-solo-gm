@@ -1,0 +1,90 @@
+{
+  "_id": "McO8tIq565b2y5yS",
+  "name": "Long Fist",
+  "type": "feat",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "fPc5KFc8FMv536hM",
+  "system": {
+    "description": {
+      "value": "<p>You’ve trained in an ancient Elcor martial art which adds range and impact to your slow and sweeping strikes.</p>\n<ul>\n<li>Increase your Dexterity or Strength score by 1, to a maximum of 20.</li>\n<li>When you make a melee attack on your turn, your reach for it is 2 meters greater than normal.</li>\n<li>Your unarmed strike uses a d8 for damage.</li>\n<li>Whenever you roll a 1 on a damage die for a melee attack, you can reroll the die and must use the new roll.</li>\n</ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "long-fist",
+    "advancement": {
+      "rqiKhut2hz4XIeE1": {
+        "_id": "rqiKhut2hz4XIeE1",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "points": 1
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "Elcor",
+    "enchant": {},
+    "cover": null,
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "long-fist"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!McO8tIq565b2y5yS"
+}

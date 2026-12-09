@@ -1,0 +1,46 @@
+{
+  "_id": "CsYSgeK2TCRO6AWV",
+  "name": "Sharpen the Mind",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "riTR6YDJ9P8OzFAk",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, your voice warns your allies of troubles and makes them more wary of whatever might happen to them.\nWhen an ally is targeted by an attack you can see, and they have an Inspiration die available, they can expend the\nInspiration to roll the Inspiration die and add that roll to their AC as a reaction. This bonus lasts until the\nbeginning of their next turn.</p>",
+      "chat": ""
+    },
+    "identifier": "sharpen-the-mind",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Operatic 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!CsYSgeK2TCRO6AWV"
+}

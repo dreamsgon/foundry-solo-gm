@@ -1,0 +1,46 @@
+{
+  "_id": "lLoBdp7kMfCouM70",
+  "name": "Repeater",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>At 14th level, when you use Bowshot, you can also chose to use your bonus action to fire an additional arrow.\nThis arrow cannot be aimed at a new target, and must strike a creature already targeted by Bowshot this turn.</p>",
+      "chat": ""
+    },
+    "identifier": "repeater",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Bowman 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lLoBdp7kMfCouM70"
+}

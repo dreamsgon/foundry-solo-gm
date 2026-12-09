@@ -1,0 +1,20 @@
+{
+  "_id": "GqkuKF0Y9h1LYJtB",
+  "name": "Rachni",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 1200,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!GqkuKF0Y9h1LYJtB"
+}

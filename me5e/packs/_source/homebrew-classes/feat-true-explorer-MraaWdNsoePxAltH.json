@@ -1,0 +1,114 @@
+{
+  "_id": "MraaWdNsoePxAltH",
+  "name": "True Explorer",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<p>Your abilities have reached their peak, and the galaxy is ripe for your exploring. You double the number of cantrips\nyou select every short rest with The Right Cantrip for the Job.</p>\n<p>In addition, whenever you detonate a primed target, you can use your reaction to reprime the target in the same kind\nof priming it had before you detonated it.</p>",
+      "chat": ""
+    },
+    "identifier": "true-explorer",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 20",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "LLvmp6F1MTV7pOQh": {
+        "_id": "LLvmp6F1MTV7pOQh",
+        "type": "ItemChoice",
+        "name": "Choose a Biotic Cantrip",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "spell"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      },
+      "4xruucfB3Fcq8du0": {
+        "_id": "4xruucfB3Fcq8du0",
+        "type": "ItemChoice",
+        "name": "Choose a Combat Cantrip",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "spell"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 20
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!MraaWdNsoePxAltH"
+}

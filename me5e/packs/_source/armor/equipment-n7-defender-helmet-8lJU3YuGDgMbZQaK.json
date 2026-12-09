@@ -1,0 +1,90 @@
+{
+  "_id": "8lJU3YuGDgMbZQaK",
+  "name": "N7 Defender Helmet",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "rh9ICCslfc67ErEM",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Heavy head · Hahne Kedar</em></p><blockquote>The Defender Armor is a variation on the N7 Special Forces’ combat gear, built to protect soldiers in long-running engagements where reinforcements may be sparse. When the wearer fires a weapon, the suit's computers divert energy from the main power cell to the gun's kinetic coils, offering an extra punch. The Defender's storage compartments are designed to hold spare thermal clips, while capacitors throughout the armor provide extra power to shields during critical moments in battle. The armor also comes with an injection system built into the suit and neural-linked bio-monitors that help adjust the wearer's breathing rate and adrenaline levels.</blockquote><ul>\n<li>+1 AC.</li>\n</ul><h3>N 7 Defender Set (2 pieces)</h3><ul><li><strong>2 pieces:</strong> +1 bonus to weapon attack and damage rolls</li></ul>",
+      "chat": ""
+    },
+    "identifier": "n-7-defender-helmet",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 25000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eHead",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "head",
+        "weight": "heavy",
+        "bonus": 1
+      },
+      "set": "n-7-defender"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!8lJU3YuGDgMbZQaK"
+}

@@ -1,0 +1,486 @@
+{
+  "_id": "Ml0zOzhcisUeIkKQ",
+  "name": "Names: Turian",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "ObUvm0HnrLSuNHVB",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!Ml0zOzhcisUeIkKQ",
+  "results": [
+    {
+      "_id": "RJSLkSgcgOZekoez",
+      "type": "text",
+      "name": "Aurex",
+      "description": "Aurex",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.RJSLkSgcgOZekoez"
+    },
+    {
+      "_id": "5tIEQEPXnE1vAzzp",
+      "type": "text",
+      "name": "Bellatus",
+      "description": "Bellatus",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.5tIEQEPXnE1vAzzp"
+    },
+    {
+      "_id": "7xM22AhTgJJgq7Am",
+      "type": "text",
+      "name": "Cassian",
+      "description": "Cassian",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.7xM22AhTgJJgq7Am"
+    },
+    {
+      "_id": "8xgZjSPlIaKZJkXK",
+      "type": "text",
+      "name": "Decimor",
+      "description": "Decimor",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.8xgZjSPlIaKZJkXK"
+    },
+    {
+      "_id": "50f7xULEcU06d5WP",
+      "type": "text",
+      "name": "Eradus",
+      "description": "Eradus",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.50f7xULEcU06d5WP"
+    },
+    {
+      "_id": "qWg97EGBYj3QxVHD",
+      "type": "text",
+      "name": "Fenrus",
+      "description": "Fenrus",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.qWg97EGBYj3QxVHD"
+    },
+    {
+      "_id": "llNNUC6z0t83L7T5",
+      "type": "text",
+      "name": "Galvian",
+      "description": "Galvian",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.llNNUC6z0t83L7T5"
+    },
+    {
+      "_id": "MRD37fzf7GCg4AeO",
+      "type": "text",
+      "name": "Horatius",
+      "description": "Horatius",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.MRD37fzf7GCg4AeO"
+    },
+    {
+      "_id": "PdGV6JpW0sMR3c5B",
+      "type": "text",
+      "name": "Invarus",
+      "description": "Invarus",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.PdGV6JpW0sMR3c5B"
+    },
+    {
+      "_id": "j4dx2iAzO2B4ztwy",
+      "type": "text",
+      "name": "Kaetus",
+      "description": "Kaetus",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.j4dx2iAzO2B4ztwy"
+    },
+    {
+      "_id": "JYBVWlZ6mpweeifo",
+      "type": "text",
+      "name": "Lucan",
+      "description": "Lucan",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.JYBVWlZ6mpweeifo"
+    },
+    {
+      "_id": "MT5aEok8qxJhSiK7",
+      "type": "text",
+      "name": "Maxor",
+      "description": "Maxor",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.MT5aEok8qxJhSiK7"
+    },
+    {
+      "_id": "OowtmT70xodd2113",
+      "type": "text",
+      "name": "Nevian",
+      "description": "Nevian",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.OowtmT70xodd2113"
+    },
+    {
+      "_id": "6q4BggkKCb3ygXFo",
+      "type": "text",
+      "name": "Orinthos",
+      "description": "Orinthos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.6q4BggkKCb3ygXFo"
+    },
+    {
+      "_id": "1A5HeNWOpYQlcUe9",
+      "type": "text",
+      "name": "Praxus",
+      "description": "Praxus",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.1A5HeNWOpYQlcUe9"
+    },
+    {
+      "_id": "Nu5SzCDXK8pULsPS",
+      "type": "text",
+      "name": "Quintor",
+      "description": "Quintor",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.Nu5SzCDXK8pULsPS"
+    },
+    {
+      "_id": "PcVeH1grWGhouvDZ",
+      "type": "text",
+      "name": "Rhesian",
+      "description": "Rhesian",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.PcVeH1grWGhouvDZ"
+    },
+    {
+      "_id": "2NFTzhLnGn6f3eb1",
+      "type": "text",
+      "name": "Sorvan",
+      "description": "Sorvan",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.2NFTzhLnGn6f3eb1"
+    },
+    {
+      "_id": "QjT7FhVd115J6tDh",
+      "type": "text",
+      "name": "Teramis",
+      "description": "Teramis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.QjT7FhVd115J6tDh"
+    },
+    {
+      "_id": "XGrFQCmncnr7Xi2G",
+      "type": "text",
+      "name": "Valtus",
+      "description": "Valtus",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!Ml0zOzhcisUeIkKQ.XGrFQCmncnr7Xi2G"
+    }
+  ]
+}

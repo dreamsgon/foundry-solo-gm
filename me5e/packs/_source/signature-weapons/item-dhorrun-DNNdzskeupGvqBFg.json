@@ -1,0 +1,20 @@
+{
+  "_id": "DNNdzskeupGvqBFg",
+  "name": "Dhorrun",
+  "type": "Item",
+  "folder": "hjNQQ5ggpcvO8KaE",
+  "sorting": "a",
+  "sort": 2000,
+  "color": null,
+  "description": "<p>The Dhorrun evolved in lightless ocean trenches and now live in pressure-sealed habitats on an ice-bound moon, hauling salvage out of wrecks. Dense, slow-moving and deeply cooperative, they organise into tide-wright guilds whose members are bound by shared debts and shared dives, and they judge anyone by how well they hold their breath, keep their word and share their catch. Their gear is thick-walled, overbuilt and built to survive crushing depth.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!DNNdzskeupGvqBFg"
+}

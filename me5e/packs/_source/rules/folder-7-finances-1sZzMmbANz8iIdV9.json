@@ -1,0 +1,202 @@
+{
+  "_id": "1sZzMmbANz8iIdV9",
+  "name": "7. Finances",
+  "folder": "mN1hROtkVu8PZc3e",
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!1sZzMmbANz8iIdV9",
+  "pages": [
+    {
+      "_id": "5qVKviRbyfQX6KtG",
+      "name": "Wealth",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Wealth appears in many forms in a Mass Effect 5e galaxy. Credits, precious metals, trade goods, art objects, animals, and\nproperty can reflect your character’s financial well-being. Members of the lower classes trade in goods, bartering for\nwhat they need and paying taxes in all aspects of life.</p>\n<p>Members of the upper-class trade either in legal rights, such as the rights to a mining facility, an asteroid point, or\nland on an eezo rich planet or in equipment and tech, measuring tech by profitability rather than the credits. Only\nshopkeepers, operatives, and those offering professional services for hire commonly deal in credits.</p>\n<h3>Currency <v-chip color=\"warning\" text-color=\"black\" small>change</v-chip></h3>\n<p><strong>Credits</strong> are the only type of currency in Mass Effect. The guideline conversion rate from D&amp;D 5th Edition to Mass\nEffect 5e is:</p>\n<v-alert value type=\"info\"><h3>1 gp ~= 100 credits</h3>\n</v-alert><p><me-source-reference pages=\"43\" source=\"basic\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1sZzMmbANz8iIdV9.5qVKviRbyfQX6KtG"
+    },
+    {
+      "_id": "gduyLnlSOPu4FAOF",
+      "name": "Selling Items",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Opportunities abound to find tech, gadgets, equipment, weapons, armor, and more throughout the galaxy. Normally, you can\nsell your bounty when you return to a civilized planet or spaceport, provided that you can find buyers, entrepreneurs, and\nfencers interested in your loot.</p>\n<h3>Arms, Armor, and Other Equipment</h3>\n<p>As a general rule, undamaged weapons, armor, and other equipment fetch half their cost when sold in a market. Weapons\nand armor used by mercenaries are rarely in good enough condition to sell. Instead, you may opt to break these items down\ninto omni-gel.</p>\n<h3>Gems, Jewelry, Art Objects, and Artifacts</h3>\n<p>These items retain their full value in the marketplace, and you can either trade them in for credits or use them as currency\nfor other transactions. For exceptionally valuable treasures, the GM might require you to find a buyer in a large city or\nlarger community first.</p>\n<h3>Trade Goods and Other</h3>\n<p>On the borderlands, many people conduct transactions through barter. Like gems and art objects, trade goods - bars of\nraw metal, chemicals, livestock, omni-gel, and so on - retain their full value in the market and can be used as currency.</p>\n<p><me-source-reference pages=\"62\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1sZzMmbANz8iIdV9.gduyLnlSOPu4FAOF"
+    },
+    {
+      "_id": "PfGB12c1KcpgHz3c",
+      "name": "Discounts",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Longtime Mass Effect players will certainly want to reference Shepard's ability to secure discounts from local shops. One option\nis to have players make Intimidation or Persuasion checks (with or without Paragon/Renegade scores). However, for\nadded variety and randomness, you can use the following set of rules.</p>\n<p>First, assign a DC to your shopkeeper. The DC could be equal for Intimidation and Persuasion, or it could be different for each.</p>\n<p>Next, have you player make an Intimidation or Persuasion check. If using Paragon/Renegade rule, they can add their Renegade modifier to\nIntimidation checks or Paragon modifier for Persuasion checks. The result of this check adds a modifier to the final d100 roll (see next step).</p>\n<ul>\n<li><strong>Critical Failure</strong>: -50</li>\n<li><strong>Failure</strong>: -20</li>\n<li><strong>Success</strong>: +20</li>\n<li><strong>Critical Success</strong>: +50</li>\n</ul>\n<p>Finally, the GM or player rolls a d100 adding the modifier from the previous step. Consult the following table for the resolution.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>1d100</th>\n<th>Result</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>&lt;= 10</td>\n<td>The shopkeeper is furious that you would attempt to cheat them out of their wares. They will not do business with you or your party.</td>\n</tr>\n<tr>\n<td>11-30</td>\n<td>The shopkeeper sees through your ruse. If you're going to play it that way, you'll have to pay 10% more.</td>\n</tr>\n<tr>\n<td>31-50</td>\n<td>The shopkeeper is unmoved. They aren't going to give you a discount, but they're not shutting their doors either.</td>\n</tr>\n<tr>\n<td>51-70</td>\n<td>The shopkeeper has seen these ploys before, but you gave him a good chuckle, for that, you get a 10% discount.</td>\n</tr>\n<tr>\n<td>71-90</td>\n<td>Better to work with you than against you, the shopkeeper offers you a 20% discount.</td>\n</tr>\n<tr>\n<td>&gt;= 91</td>\n<td>Either completely enthralled with your proposal, or scared out of their wits, the shopkeeper offers you a one-item discount of 50% off, and a lifetime discount of 20% off.</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1sZzMmbANz8iIdV9.PfGB12c1KcpgHz3c"
+    },
+    {
+      "_id": "iWuEJJdn3hOatAAE",
+      "name": "Lifestyle Expenses",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Lifestyle expenses provide you with a simple way to account for the cost of living in the galaxy. They cover your\naccommodations, food and drink, and all your other necessities. Furthermore, expenses cover the cost of maintaining your\nequipment so you can be ready when mission next calls.</p>\n<p>At the start of each week or month (your choice), choose a lifestyle from the Lifestyle Expenses table and pay the price to\nsustain that lifestyle. The prices listed are per day, so if you wish to calculate the cost of your chosen lifestyle over\na thirty-day period, multiply the listed price by 30. Your lifestyle might change from one period to the next, based on\nthe funds you have at your disposal, or you might maintain the same lifestyle throughout your character's career.</p>\n<p>Your lifestyle choice can have consequences. Maintaining a wealthy lifestyle might help you make contacts with the\nrich and powerful, though you run the risk of attracting thieves. Likewise, living frugally might help you avoid\ncriminals, but you are unlikely to make powerful connections.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"2\"><em><strong>Lifestyle Expenses</strong></em></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">Lifestyle</th>\n<th style=\"text-align:right\">Credits / Day</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Wretched</td>\n<td style=\"text-align:right\">-</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Squalid</td>\n<td style=\"text-align:right\">25 credits</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Poor</td>\n<td style=\"text-align:right\">75 credits</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Modest</td>\n<td style=\"text-align:right\">150 credits</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Comfortable</td>\n<td style=\"text-align:right\">250 credits</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Wealthy</td>\n<td style=\"text-align:right\">500 credits</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Aristocratic</td>\n<td style=\"text-align:right\">1,000 credits minimum</td>\n</tr>\n</tbody>\n</template></v-simple-table><p><strong>Wretched</strong>. You live in inhumane conditions. With no place to call home, you shelter wherever you can, sneaking into\ntransit tunnels, huddling in alleyways, and relying on the good graces of people better off than you. A\nwretched lifestyle presents abundant dangers. Violence, disease, and hunger follow you wherever you go. Other wretched\npeople covet your armor, weapons, and gear, which represent a fortune by their standards. You are beneath the notice\nof most people.</p>\n<p><strong>Squalid</strong>. You live in the slums, a condemned building, a repurposed shipping container, or a roach-infested boarding\nhouse in the worst part of town. You have shelter from the elements, but you live in a desperate and often violent\nenvironment, in places rife with disease, hunger, and misfortune. You are beneath the notice of most people, and you\nhave few legal protections. Most people at this lifestyle level have suffered some terrible setback. They might be\ndisturbed, marked as exiles, or suffer from disease.</p>\n<p><strong>Poor</strong>. A poor lifestyle means going without the comforts available in a stable community. Simple food and lodgings,\nthreadbare clothing, and unpredictable conditions result in a sufficient, though probably unpleasant, experience. Your\naccommodations might be a room in a rundown apartment, the basement dwelling of a business, or the bunker of a faction.\nYou benefit from some legal protections, but you still have to contend with violence, crime, and disease. People at this\nlifestyle level tend to be unskilled laborers, thieves, mercenaries, and other disreputable types.</p>\n<p><strong>Modest</strong>. A modest lifestyle keeps you out of the slums and ensures that you can maintain your equipment. You live in\nan older part of the city, renting a room in a crowded apartment. You don't go hungry or thirsty, and your living\nconditions are clean, if simple. Ordinary people living modest lifestyles include soldiers with families, laborers, students,\nservice workers.</p>\n<p><strong>Comfortable</strong>. Choosing a comfortable lifestyle means that you can afford nicer clothing and can easily maintain your\nequipment. You live in a nice apartment in a middle-class neighborhood or in a small townhouse. You associate with\nshopkeepers, skilled tradespeople, and military officers.</p>\n<p><strong>Wealthy</strong>. Choosing a wealthy lifestyle means living a life of luxury, though you might not have achieved the social\nstatus associated with the old money of nobility or royalty. You live a lifestyle comparable to that of a highly\nsuccessful small business owner, a politician, or a doctor. You have respectable lodgings, usually a spacious home in a\ngood part of town or a comfortable suite at the top level of an apartment building. You likely have a small staff of workers\nto maintain your home or run day to day errands.</p>\n<p><strong>Aristocratic</strong>. You live a life of plenty and comfort. You move in circles populated by the most powerful people in\nthe community. You have excellent lodgings, perhaps a mansion in the nicest part of town or a luxurious suite. You dine\nat the best restaurants, retain the most skilled and fashionable tailor, and have workers attending to your every need.\nYou receive invitations to the social gatherings of the rich and powerful and spend evenings in the company of politicians,\ncommunity leaders, and other elite persons. You must also contend with the highest levels of deceit and treachery. The\nwealthier you are, the greater the chance you will be drawn into political intrigue as a pawn or participant.</p>\n<h3>Self Sufficiency</h3>\n<p>The expenses and lifestyles described here assume that you are spending your time between adventures on an advanced planet\nin a city or town, availing yourself of whatever services you can afford - paying for food and lodging, paying\nskilled workers to mend your armor or service your weapons, and so on. Some characters, though, might prefer to spend\ntheir time away from civilization, sustaining themselves in the wild by hunting, foraging, and repairing their own gear.</p>\n<p>Maintaining this kind of lifestyle doesn't require you to spend any coin, but it is time-consuming. If you spend your\ntime between adventures practicing a profession, you can eke out the equivalent of a poor lifestyle. Proficiency in\nSurvival the skill lets you live at the equivalent of a comfortable lifestyle.</p>\n<p><me-source-reference pages=\"72-73\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1sZzMmbANz8iIdV9.iWuEJJdn3hOatAAE"
+    },
+    {
+      "_id": "bGU0jj88D9YGi37c",
+      "name": "Cost of things",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The following tables provided an assortment of costs for commonplace things. These are recommendations and not rules.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"2\"><em><strong>Drinks</strong></em></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">Item</th>\n<th style=\"text-align:center\">Credits</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\" colspan=\"2\"><em>Beer</em></td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Pint</td>\n<td style=\"text-align:center\">5</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Pitcher</td>\n<td style=\"text-align:center\">20</td>\n</tr>\n<tr>\n<td style=\"text-align:left\" colspan=\"2\"><em>Wine</em></td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Glass</td>\n<td style=\"text-align:center\">5-20</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Bottle</td>\n<td style=\"text-align:center\">20-100</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mixed Drink</td>\n<td style=\"text-align:center\">10</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Exotic Drink</td>\n<td style=\"text-align:center\">20</td>\n</tr>\n</tbody>\n</template></v-simple-table><v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"2\"><em><strong>Food</strong></em></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">Item</th>\n<th style=\"text-align:center\">Credits</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\" colspan=\"2\"><em>Nutrient Bar</em></td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Plain</td>\n<td style=\"text-align:center\">5</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Flavored</td>\n<td style=\"text-align:center\">10</td>\n</tr>\n<tr>\n<td style=\"text-align:left\" colspan=\"2\"><em>Meals</em></td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Synthetic Facsimile</td>\n<td style=\"text-align:center\">30</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Standard</td>\n<td style=\"text-align:center\">10-50</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Artisan</td>\n<td style=\"text-align:center\">100-200</td>\n</tr>\n<tr>\n<td style=\"text-align:left\" colspan=\"2\"><em>Provisions</em></td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Low-grade</td>\n<td style=\"text-align:center\">100</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mid-grade</td>\n<td style=\"text-align:center\">200</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">High-grade</td>\n<td style=\"text-align:center\">500</td>\n</tr>\n</tbody>\n</template></v-simple-table><v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"2\"><em><strong>Drugs</strong></em></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">Item</th>\n<th style=\"text-align:center\">Credits</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Creeper, 1 dose</td>\n<td style=\"text-align:center\">50</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Eximo, 30 pills</td>\n<td style=\"text-align:center\">25</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Hallex, 10 pills</td>\n<td style=\"text-align:center\">50</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Minagen X3, 1 dose</td>\n<td style=\"text-align:center\">100</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Oblivion, 10 doses</td>\n<td style=\"text-align:center\">10</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Red Sand, 1 gram</td>\n<td style=\"text-align:center\">200</td>\n</tr>\n</tbody>\n</template></v-simple-table><v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"2\"><em><strong>Lodging</strong></em></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">Item</th>\n<th style=\"text-align:center\">Credits/Night</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Poor</td>\n<td style=\"text-align:center\">25</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Modest</td>\n<td style=\"text-align:center\">100</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Comfortable</td>\n<td style=\"text-align:center\">300</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Upscale</td>\n<td style=\"text-align:center\">750</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Lavish</td>\n<td style=\"text-align:center\">1,500</td>\n</tr>\n</tbody>\n</template></v-simple-table><v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th style=\"text-align:left\" colspan=\"2\"><em><strong>Services</strong></em></th>\n</tr>\n<tr>\n<th style=\"text-align:left\">Service</th>\n<th style=\"text-align:center\">Credits</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Taxi, within town/city</td>\n<td style=\"text-align:center\">1 per kilometer</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Shuttle, within planet</td>\n<td style=\"text-align:center\">50</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Interplanetary Shuttle</td>\n<td style=\"text-align:center\">500</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Starship's Passage</td>\n<td style=\"text-align:center\">100 per day</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Weapon or Armor Detailing</td>\n<td style=\"text-align:center\">100-500</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Hireling (Skilled)</td>\n<td style=\"text-align:center\">500 per day, minimum</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Hireling (Unskilled)</td>\n<td style=\"text-align:center\">200 per day</td>\n</tr>\n</tbody>\n</template></v-simple-table><p><me-source-reference pages=\"72-73\"></me-source-reference></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!1sZzMmbANz8iIdV9.bGU0jj88D9YGi37c"
+    }
+  ]
+}

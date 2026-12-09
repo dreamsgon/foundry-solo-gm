@@ -1,0 +1,62 @@
+{
+  "_id": "vK2jAZuOMC7UNCHZ",
+  "name": "Brewer's Supplies",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Brewing is the art of producing beer, mead, wine, and liquor. Not only does brewing create alcoholic beverages, but the\nprocess of brewing purifies water. Brewing beer, mead, or wine takes weeks of fermentation, but only a few hours of work.\nYou can further distill fermented beverages to create liquor.</p>\n<p><strong>History</strong>. Proficiency with brewer's supplies gives you additional insight on Intelligence (History) checks concerning\nevents that involve alcohol as a significant element.</p>\n<p><strong>Medicine</strong>. This tool proficiency grants additional insight when you treat anyone suffering from alcohol poisoning or\nwhen you can use alcohol to dull pain.</p>\n<p><strong>Persuasion</strong>. A stiff drink can help soften the hardest heart. Your proficiency with brewer's supplies can help you ply\nsomeone with drink, giving them just enough alcohol to mellow their mood.</p>\n<p><strong>Potable Water</strong>. Your knowledge of brewing enables you to purify water that would otherwise be undrinkable. As part of\na long rest, you can purify up to 25 liters (~6.5 gallons) water, or 5 liters (~1.5 gallons) as part of a short rest.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Detect poison or impurities in a drink</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Identify alcohol</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Ignore effects of alcohol</td>\n<td>20</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "brewers-supplies",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "int",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "art",
+      "baseItem": "brewer"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!vK2jAZuOMC7UNCHZ"
+}

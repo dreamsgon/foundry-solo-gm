@@ -1,0 +1,84 @@
+{
+  "_id": "pnpyqwh0PL4oHR4S",
+  "name": "Toxic Resistance",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "cRol8HmBig92vWBE",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Armor mod · Chest · Batarian State Arms</em></p><p><strong>Fits:</strong> Light, Medium, Heavy</p><blockquote>Specially-sealed body armor and biotoxin blood filters provide increased protection against radiation, gases, and a host of other toxins.</blockquote><p>Resistance to acid and poison damage. You have advantage on Constitution saving throws that would cause you to be poisoned.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "toxic-resistance",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 37500,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "armor"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "armor",
+        "placement": "chest",
+        "availability": [
+          "light",
+          "medium",
+          "heavy"
+        ],
+        "fx": {
+          "changes": [
+            {
+              "key": "system.traits.dr.value",
+              "type": "add",
+              "value": "acid",
+              "priority": null
+            },
+            {
+              "key": "system.traits.dr.value",
+              "type": "add",
+              "value": "acid",
+              "priority": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!pnpyqwh0PL4oHR4S"
+}

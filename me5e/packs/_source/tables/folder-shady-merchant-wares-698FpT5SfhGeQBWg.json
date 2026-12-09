@@ -1,0 +1,302 @@
+{
+  "_id": "698FpT5SfhGeQBWg",
+  "name": "Shady Merchant Wares",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Zu4QCHvnxkWzHfFr",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!698FpT5SfhGeQBWg",
+  "results": [
+    {
+      "_id": "0yxuMrYwC8gvwnDl",
+      "type": "text",
+      "name": "Red sand, cut with something",
+      "description": "Red sand, cut with something",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.0yxuMrYwC8gvwnDl"
+    },
+    {
+      "_id": "DYOjMZniFLtFIj2o",
+      "type": "text",
+      "name": "A stolen Spectre requisition code",
+      "description": "A stolen Spectre requisition code",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.DYOjMZniFLtFIj2o"
+    },
+    {
+      "_id": "JTPHOpyGMUSvAbCF",
+      "type": "text",
+      "name": "An L2 implant, used",
+      "description": "An L2 implant, used",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.JTPHOpyGMUSvAbCF"
+    },
+    {
+      "_id": "4gXNbVGk1wisNNFw",
+      "type": "text",
+      "name": "A Cerberus prototype implant, 'barely' tested",
+      "description": "A Cerberus prototype implant, 'barely' tested",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.4gXNbVGk1wisNNFw"
+    },
+    {
+      "_id": "wjqeqPrOjn6eJR0T",
+      "type": "text",
+      "name": "A Leviathan orb that is definitely just glass",
+      "description": "A Leviathan orb that is definitely just glass",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.wjqeqPrOjn6eJR0T"
+    },
+    {
+      "_id": "xO1KTmJHTmwIDtSP",
+      "type": "text",
+      "name": "Seeker swarm canister, unlabeled",
+      "description": "Seeker swarm canister, unlabeled",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.xO1KTmJHTmwIDtSP"
+    },
+    {
+      "_id": "dUObDcsESlf8wwuQ",
+      "type": "text",
+      "name": "A Shadow Broker dossier, possibly fake",
+      "description": "A Shadow Broker dossier, possibly fake",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.dUObDcsESlf8wwuQ"
+    },
+    {
+      "_id": "aH4xWOgPEPRd7oJH",
+      "type": "text",
+      "name": "Military-grade weapon mod",
+      "description": "Military-grade weapon mod",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.aH4xWOgPEPRd7oJH"
+    },
+    {
+      "_id": "ok8rLBXX1R9OBkiL",
+      "type": "text",
+      "name": "Fake holo-ID",
+      "description": "Fake holo-ID",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.ok8rLBXX1R9OBkiL"
+    },
+    {
+      "_id": "NgpK8Jdly8cHK7aS",
+      "type": "text",
+      "name": "A map to a Prothean ruin",
+      "description": "A map to a Prothean ruin",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.NgpK8Jdly8cHK7aS"
+    },
+    {
+      "_id": "05mo7ATPT3w7ttFD",
+      "type": "text",
+      "name": "Black-market medi-gel",
+      "description": "Black-market medi-gel",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.05mo7ATPT3w7ttFD"
+    },
+    {
+      "_id": "73ge13BInNVL8BrR",
+      "type": "text",
+      "name": "A geth data core that whispers",
+      "description": "A geth data core that whispers",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!698FpT5SfhGeQBWg.73ge13BInNVL8BrR"
+    }
+  ]
+}

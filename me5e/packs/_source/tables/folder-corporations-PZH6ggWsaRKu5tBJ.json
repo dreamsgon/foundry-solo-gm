@@ -1,0 +1,302 @@
+{
+  "_id": "PZH6ggWsaRKu5tBJ",
+  "name": "Corporations",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Ok02Hp1Yiq8sxrmN",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!PZH6ggWsaRKu5tBJ",
+  "results": [
+    {
+      "_id": "4fG7yPZIvwVBySE5",
+      "type": "text",
+      "name": "Sonax Industries (private military and occupation)",
+      "description": "Sonax Industries (private military and occupation)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.4fG7yPZIvwVBySE5"
+    },
+    {
+      "_id": "VF7VzBh6YJrewhNL",
+      "type": "text",
+      "name": "Binary Helix (biotech and eco-engineering)",
+      "description": "Binary Helix (biotech and eco-engineering)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.VF7VzBh6YJrewhNL"
+    },
+    {
+      "_id": "aJ0WEMSCzgsjQZzx",
+      "type": "text",
+      "name": "Guanghui Solutions (gunships and security)",
+      "description": "Guanghui Solutions (gunships and security)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.aJ0WEMSCzgsjQZzx"
+    },
+    {
+      "_id": "12OAjHtWPwAHXlG5",
+      "type": "text",
+      "name": "ExoGeni (colony development and research)",
+      "description": "ExoGeni (colony development and research)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.12OAjHtWPwAHXlG5"
+    },
+    {
+      "_id": "SZLV9Hc8119A6Yzu",
+      "type": "text",
+      "name": "Elkoss Combine (cheap licensed weapons)",
+      "description": "Elkoss Combine (cheap licensed weapons)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.SZLV9Hc8119A6Yzu"
+    },
+    {
+      "_id": "a7nUKTYhbepoIlNZ",
+      "type": "text",
+      "name": "Hahne-Kedar (armor and weapons)",
+      "description": "Hahne-Kedar (armor and weapons)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.a7nUKTYhbepoIlNZ"
+    },
+    {
+      "_id": "PBgIRgNNiCKtHXnA",
+      "type": "text",
+      "name": "Kassa Fabrication (weapons)",
+      "description": "Kassa Fabrication (weapons)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.PBgIRgNNiCKtHXnA"
+    },
+    {
+      "_id": "08MplIvaWDT33ruj",
+      "type": "text",
+      "name": "Rosenkov Materials (armor)",
+      "description": "Rosenkov Materials (armor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.08MplIvaWDT33ruj"
+    },
+    {
+      "_id": "hQDky8Q0FXhiN3zr",
+      "type": "text",
+      "name": "Devlon Industries (weapons and armor)",
+      "description": "Devlon Industries (weapons and armor)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.hQDky8Q0FXhiN3zr"
+    },
+    {
+      "_id": "IhZr1sGUNa7XOXXJ",
+      "type": "text",
+      "name": "Ariake Technologies (weapons)",
+      "description": "Ariake Technologies (weapons)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.IhZr1sGUNa7XOXXJ"
+    },
+    {
+      "_id": "Q3HuubVXuUWNKrFn",
+      "type": "text",
+      "name": "Sirta Foundation (medical technology)",
+      "description": "Sirta Foundation (medical technology)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.Q3HuubVXuUWNKrFn"
+    },
+    {
+      "_id": "N0PUqWuBl40YmSzR",
+      "type": "text",
+      "name": "Aldrin Labs (medical and weapons technology)",
+      "description": "Aldrin Labs (medical and weapons technology)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!PZH6ggWsaRKu5tBJ.N0PUqWuBl40YmSzR"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "oAQAqYibVnkTx99F",
+  "name": "Controlled Surge",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>At 14th level, your body is starting to truly acclimatise to the changes that have happened to your L3 implant. Whenever\nyou roll on the Biotic Wrath table, you now roll two d8s and choose one of the two results rolled from\nthe Biotic Wrath table. If you roll doubles (e.g. Two 4s), you may freely choose which effect takes place.</p>",
+      "chat": ""
+    },
+    "identifier": "controlled-surge",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Ravager 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!oAQAqYibVnkTx99F"
+}

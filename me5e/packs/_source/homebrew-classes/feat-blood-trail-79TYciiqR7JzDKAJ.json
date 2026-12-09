@@ -1,0 +1,46 @@
+{
+  "_id": "79TYciiqR7JzDKAJ",
+  "name": "Blood Trail",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>When a creature is freshly wounded, you can almost taste the the meal of a fresh kill, pushing you to bring the\nprey down as soon as possible.</p>\n<p>At 13th level, you gain +2 to hit and +1d8 to damage rolls on all ranged weapon attacks on any creatures\nthat have already taken any damage between the end of your last turn and the start of this turn.</p>",
+      "chat": ""
+    },
+    "identifier": "blood-trail",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Stalker 13",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 13
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 13000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!79TYciiqR7JzDKAJ"
+}

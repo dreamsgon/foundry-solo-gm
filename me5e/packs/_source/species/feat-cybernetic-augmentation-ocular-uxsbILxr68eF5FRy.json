@@ -1,0 +1,113 @@
+{
+  "_id": "uxsbILxr68eF5FRy",
+  "name": "Cybernetic Augmentation: Ocular",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>Quarians with ocular augments replace their eyes with enhanced optics that allow their sight to persist even in the most\nunfavorable conditions.</p>\n<p><strong>Age.</strong> Quarians have lifespans similar to humans.</p>\n<p><strong>Alignment.</strong> The proximity and longstanding traditions of the Migrant Fleet make Quarians very lawful as a species, occasionally drifting toward neutral. Morality can vary but tends towards neutral or good, as evil quarians are typically exiled from the Flotilla.</p>\n<p><strong>Size.</strong> Quarians have builds similar to humans. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Clarity Unit.</strong> You have advantage on saving throws against being blinded.</p><p><strong>Darkvision.</strong> You can see in dim light within 60 feet of you as if it were bright light, and in\ndarkness as if it were dim light. You can’t discern color in darkness, only shades of gray.</p><p><strong>Keen Eyesight.</strong> You have advantage on Wisdom (Perception) and Intelligence (Investigation) checks that rely on sight.</p>",
+      "chat": ""
+    },
+    "identifier": "cybernetic-augmentation-ocular",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "YMKFJjBOso1uzrAR": {
+        "_id": "YMKFJjBOso1uzrAR",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "dex",
+            "con",
+            "cha"
+          ],
+          "points": 1
+        },
+        "value": {},
+        "flags": {}
+      },
+      "yh44EPGrkNe2erQb": {
+        "_id": "yh44EPGrkNe2erQb",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.WSuAnZGkZvXJ6HMj",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.GYsY9QcgAMO2zoOj",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.vcZjsXVtw4tCcWsG",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Quarian",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!uxsbILxr68eF5FRy"
+}

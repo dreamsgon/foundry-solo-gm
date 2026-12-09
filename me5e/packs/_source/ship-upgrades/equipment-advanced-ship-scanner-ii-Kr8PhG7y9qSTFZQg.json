@@ -1,0 +1,86 @@
+{
+  "_id": "Kr8PhG7y9qSTFZQg",
+  "name": "Advanced Ship Scanner II",
+  "type": "equipment",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "uMXOSCTEeAGRn9SG",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 50000,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": true,
+    "container": null,
+    "identifier": "advanced-ship-scanner-ii",
+    "description": {
+      "value": "<p>+2 bonus to Scan rolls</p><p><em>Prerequisite:</em> Advanced Ship Scanner I.</p><p><em>Ship system:</em> SSC. <em>Cost:</em> 50,000 cr.</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": null
+    },
+    "properties": [],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {},
+    "cover": null,
+    "crew": {
+      "max": null,
+      "value": []
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "conditions": "",
+      "units": "ft",
+      "value": null
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shipSystem": "SSC",
+      "prerequisite": "Advanced Ship Scanner I"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Kr8PhG7y9qSTFZQg"
+}

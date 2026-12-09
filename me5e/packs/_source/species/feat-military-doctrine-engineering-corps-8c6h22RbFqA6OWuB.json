@@ -1,0 +1,100 @@
+{
+  "_id": "8c6h22RbFqA6OWuB",
+  "name": "Military Doctrine: Engineering Corps",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>The engineering corps is responsible for building and maintaining the majority of the Hierarchy’s infrastructure,\nincluding spaceports, schools, water purification plants, and power stations.</p>\n<p><strong>Age.</strong> Turians have natural lifespans comparable to humans.</p>\n<p><strong>Alignment.</strong> Turians are a highly militaristic and disciplined species. Turians are born and raised in strict law and order and as a result are inclined towards lawful alignments, but it is not uncommon for neutral or chaotic turians to leave Palaven in search of freedom from command.</p>\n<p><strong>Size.</strong> Turians are taller than humans, standing over 2 meters tall (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Engineering Knowledge.</strong> You gain proficiency in one tool of your choice from the following: Amorsmith’s Workbench, Tailor’s Tools, Tinker’s\nTools, or Weaponsmith’s Workbench.</p>\n<p>Additionally, you gain proficiency in one skill and expertise in another skill from the following: Electronics,\nEngineering, Investigation, or Science.</p>",
+      "chat": ""
+    },
+    "identifier": "military-doctrine-engineering-corps",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "s4MG448EP4NeOcZz": {
+        "_id": "s4MG448EP4NeOcZz",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 1,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "USRrrLdwOowwVtPb": {
+        "_id": "USRrrLdwOowwVtPb",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.oHw2mzRjmSZeGEdB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Turian",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!8c6h22RbFqA6OWuB"
+}

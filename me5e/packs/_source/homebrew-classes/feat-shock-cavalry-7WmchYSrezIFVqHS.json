@@ -1,0 +1,46 @@
+{
+  "_id": "7WmchYSrezIFVqHS",
+  "name": "Shock Cavalry",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "5K3Glcmwz3n5Phl1",
+  "system": {
+    "description": {
+      "value": "<p>Disrupting the frontlines is your best tactic.</p>\n<p>If you or your beast hit a creature with an attack after moving at least 20 ft., and the one\nhitting the target is within 15 ft. of the target, that creature must then make a Wisdom saving\nthrow against your Powercasting saving throw or become frightened for 1 minute. The creature can retry the saving\nthrow at the end of each of his turns, ending the effect on a success.</p>",
+      "chat": ""
+    },
+    "identifier": "shock-cavalry",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Outrider 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!7WmchYSrezIFVqHS"
+}

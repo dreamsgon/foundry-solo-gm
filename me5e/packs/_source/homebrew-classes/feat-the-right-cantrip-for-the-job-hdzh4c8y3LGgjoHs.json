@@ -1,0 +1,114 @@
+{
+  "_id": "hdzh4c8y3LGgjoHs",
+  "name": "The Right Cantrip for the Job",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "4gEOr8Rv2LQKZto1",
+  "system": {
+    "description": {
+      "value": "<p>Your expertise in multiple fields allows you to creatively apply your powers, and if you can't, you can quickly find\none that does fit to your situation.</p>\n<p>You have 2 cantrip slots. Each slot must always be occupied by a cantrip of different origin - one Combat and one Biotic.\nOn a Short Rest, you can change any of the two to any other cantrip.</p>\n<p>At 10th level, you can choose one augmentation for each.</p>\n<p>In addition, when you finish a short rest, you can select 3 non-Intelligence based skills. Your skillful execution\nallows you to add your Intelligence modifier to those skills, in addition to the standard modifier.</p>\n<p>All of the biotic cantrips available to the Sentinel are available to the Explorer. All of the combat cantrips\navailable to the Infiltrator are available to the Explorer.</p>",
+      "chat": ""
+    },
+    "identifier": "the-right-cantrip-for-the-job",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Explorer 1",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "pKqUlYPx3MHBARpc": {
+        "_id": "pKqUlYPx3MHBARpc",
+        "type": "ItemChoice",
+        "name": "Choose a Biotic Cantrip",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "spell"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      },
+      "HGbGrA1BuB4vz0iW": {
+        "_id": "HGbGrA1BuB4vz0iW",
+        "type": "ItemChoice",
+        "name": "Choose a Combat Cantrip",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "spell"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!hdzh4c8y3LGgjoHs"
+}

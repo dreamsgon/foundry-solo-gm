@@ -1,0 +1,126 @@
+{
+  "_id": "TNEi5O4ZQMf7HPNT",
+  "name": "Multi-directional Thrusters IV",
+  "type": "equipment",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "wNaa6hvOrkwk7y5Z",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 120000,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": true,
+    "container": null,
+    "identifier": "multi-directional-thrusters-iv",
+    "description": {
+      "value": "<p>+4 Speed and +4 bonus to Maneuver and Hard Maneuver Rolls</p><p><em>Prerequisite:</em> Multi-directional Thrusters III.</p><p><em>Ship system:</em> Helm. <em>Cost:</em> 120,000 cr.</p><p>While this upgrade is equipped on a vehicle, its bonus is applied automatically.</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": null
+    },
+    "properties": [],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {},
+    "cover": null,
+    "crew": {
+      "max": null,
+      "value": []
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "conditions": "",
+      "units": "ft",
+      "value": null
+    }
+  },
+  "effects": [
+    {
+      "_id": "8vuOxeGAdJvJSjMB",
+      "name": "Multi-directional Thrusters IV",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.speeds.fly",
+            "type": "add",
+            "value": "40",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!upgrade.multi-directional-thrusters-iv.8vuOxeGAdJvJSjMB"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "shipSystem": "Helm",
+      "prerequisite": "Multi-directional Thrusters III"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TNEi5O4ZQMf7HPNT"
+}

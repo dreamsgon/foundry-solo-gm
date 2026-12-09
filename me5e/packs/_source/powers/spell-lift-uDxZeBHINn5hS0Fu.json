@@ -1,0 +1,161 @@
+{
+  "_id": "uDxZeBHINn5hS0Fu",
+  "name": "Lift",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/bio.svg",
+  "folder": "zV2gQcd4edwRPQw3",
+  "system": {
+    "description": {
+      "value": "<p>You can manipulate light objects with a series of mass effect fields. When you cast this cantrip, you can try to move an\nobject that weighs up to 20 lbs.. If the object isn't being worn or carried, you automatically move it up to\n30 ft. in any direction, but not beyond the range of this power.</p>\n<p>If the object is worn or carried by a creature, you must make an ability check with your powercasting ability contested\nby that creature's Strength check. If you succeed, you pull the object away from that creature and can move it up to 30 ft.\nin any direction but not beyond the range of this power.</p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Magician.</strong> You can exert fine motor control over the object, such as manipulating a simple tool or removing an object from a container.</li><li><strong>Improved Lift.</strong> You can manipulate an object that weighs up to 55 lbs..</li></ul><p><em>Classes: Adept, Sentinel, Vanguard, Explorer</em></p>",
+      "chat": ""
+    },
+    "identifier": "lift",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "value": "120",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 0,
+    "school": "bio",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [
+      "concentration"
+    ],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "minute",
+          "concentration": true,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "utility",
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "biotic",
+      "classes": [
+        "adept",
+        "sentinel",
+        "vanguard",
+        "explorer"
+      ],
+      "primes": null,
+      "detonates": false,
+      "tags": [
+        "control"
+      ],
+      "author": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!uDxZeBHINn5hS0Fu"
+}

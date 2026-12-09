@@ -1,0 +1,90 @@
+{
+  "_id": "B6UVMAtasUoBKQIZ",
+  "name": "Cerberus Spirit Helmet",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "7C3qx2o6XAvAO3JU",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Light head · Cerberus Skunkworks</em></p><blockquote>Spirit armor is worn by Cerberus Phantoms fortunate enough to be biotic or for those who are skilled enough to use highly technical attacks. The armor has small gains for shield strength and regeneration, but where it truly shines is in its capacity to amplify biotic amps and omni-tools. These attacks hit significantly harder and more often, allowing the Phantom to dismantle heavily-armored targets.</blockquote><ul>\n<li>When you roll a 1 or a 2 on a damage die for an attack you make with a biotic or tech power, you\ncan reroll the die and must use the new roll, even if the new roll is a 1 or a 2.</li>\n</ul><h3>Cerberus Spirit Set (2 pieces)</h3><ul><li><strong>2 pieces:</strong> You gain a +2 bonus to power attack rolls and to the saving throw DCs of your powers.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "cerberus-spirit-helmet",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 38250,
+      "denomination": "cr"
+    },
+    "rarity": "veryRare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eHead",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "head",
+        "weight": "light",
+        "bonus": 0
+      },
+      "set": "cerberus-spirit"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!B6UVMAtasUoBKQIZ"
+}

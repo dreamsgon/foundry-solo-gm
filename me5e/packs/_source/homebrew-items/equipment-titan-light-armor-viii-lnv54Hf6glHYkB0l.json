@@ -1,0 +1,134 @@
+{
+  "_id": "lnv54Hf6glHYkB0l",
+  "name": "Titan Light Armor VIII",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "rqf4Dg81pJbZX6uv",
+  "system": {
+    "source": {
+      "custom": "ME1 Arsenal (homebrew)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Light body armor · Tier VIII</em></p><p>Body armor (chest, arms and legs). <strong>Shields:</strong> 15 capacity, 5 regen. <strong>Tech/biotic protection:</strong> +1 to Wisdom saving throws. <strong>Mods:</strong> 2 armor upgrades.</p><p><em>ME1 stats at max tier:</em> damage protection 44, shields 250, tech/biotic protection 38.</p><p><em>ME1 Arsenal (homebrew).</em> The Mass Effect 1 armory converted to ME5e: every model comes in tiers I to X. As a guide, tiers I-II suit levels 1-4, III-IV levels 5-8, V-VII levels 9-14, VIII-IX levels 15-18 and X levels 19-20. Stats are derived from each model's ME1 damage, heat and accuracy.</p>",
+      "chat": ""
+    },
+    "identifier": "light-titan-viii",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 48000,
+      "denomination": "cr"
+    },
+    "rarity": "veryRare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eBody",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [
+    {
+      "_id": "OvZtU1ov0tsz8vgX",
+      "name": "Tech/Biotic Protection",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.wis.bonuses.save",
+            "type": "add",
+            "value": "1",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!lnv54Hf6glHYkB0l.OvZtU1ov0tsz8vgX"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "body",
+        "weight": "light",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 15,
+        "regen": 5
+      },
+      "tier": 8
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lnv54Hf6glHYkB0l"
+}

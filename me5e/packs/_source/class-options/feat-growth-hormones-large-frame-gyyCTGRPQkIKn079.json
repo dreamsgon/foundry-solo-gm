@@ -1,0 +1,60 @@
+{
+  "_id": "gyyCTGRPQkIKn079",
+  "name": "Growth Hormones/Large Frame",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite: 7th-level</strong></p>\n<p>Perhaps against better judgement, you find a way to increase the size of your Beast. When you take this Regimen, your beast gains the following benefits:</p>\n<p>-Their size increases by 1 stage (Small to Medium, Medium to Large etc.)\n-Their Strength score increases by 2\n-Their attacks deal an additional damage die on hit. (1d10 to 2d10 etc.)</p>",
+      "chat": ""
+    },
+    "identifier": "TR_ghlf",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!gyyCTGRPQkIKn079"
+}

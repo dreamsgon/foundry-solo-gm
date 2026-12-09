@@ -1,0 +1,129 @@
+{
+  "_id": "FkaavpctXUZxbh8I",
+  "name": "Prothean (No Avatar)",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "744jybheIdXbH6GH",
+  "system": {
+    "description": {
+      "value": "<p>If you do not wish to embody a particular aspect of society nor create your own avatar concept, you may replace\nthe Avatar with the following.</p>\n<p><strong>Age.</strong> Protheans live between 300 and 400 years, reaching adulthood in their early teens.</p>\n<p><strong>Alignment.</strong> Protheans come from a society that was heavily regulated and favored the strong. They are generally lawful neutral.</p>\n<p><strong>Size.</strong> Protheans are slightly taller than humans, but generally never taller than 2 meters (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>All-Seeing Eyes.</strong> Your four eyes can look in multiple directions and have some ability to see through cloaked objects. You have\nproficiency in the Perception skill and when you take the Search action on your turn, you gain truesight\nuntil your Search action is resolved.</p><p><strong>Aspiration.</strong> You aspire to become an Avatar one day, but have not quite achieved the mantle. Whenever you make an attack roll,\nskill check, or saving throw you may roll a d4 and add it to the roll. You can wait until after you roll the\nd20 before deciding to use the d4, but must decide before the GM says whether the roll succeeds or fails.</p>\n<p>Once you use this feature, you cannot do so again until you finish a short rest or long rest.</p><p><strong>Feat.</strong> You gain one feat of your choice.</p><p><strong>Psychometry.</strong> While in physical contact with a creature or object, you can recall its experiences. If you touch an object or\ncreature and concentrate on it for 1 minute, you learn a few basic facts about it. You gain a mental image from the object\nor creature's point of view, learning of any events that have occurred within 30 feet  of the\nobject or creature within the past 24 hours. If in contact with an object, you see the last creature to\nhold the object, regardless of how long ago it was last handled.</p>\n<p>You may use your psychometry once per long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "prothean-no-avatar",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "HiB88muVN136ecgw": {
+        "_id": "HiB88muVN136ecgw",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 2,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "S74GNDHU2ZJSoRpe": {
+        "_id": "S74GNDHU2ZJSoRpe",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Protheans are slightly taller than humans, but generally never taller than 2 meters (6'5\"). Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "KmS5fcqBcHbVJwuJ": {
+        "_id": "KmS5fcqBcHbVJwuJ",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.cTcE7Q7RoQcyH8KQ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.TrIbAs5tPLlFrqFv",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.2UBFejXJCpjwaFlS",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.1IxslF1Mz495sNhZ",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Prothean",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "expanded",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!FkaavpctXUZxbh8I"
+}

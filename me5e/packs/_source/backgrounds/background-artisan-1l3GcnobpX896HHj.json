@@ -1,0 +1,136 @@
+{
+  "_id": "1l3GcnobpX896HHj",
+  "name": "Artisan",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Insight, Persuasion</p>\n<p><strong>Tool Proficiencies</strong>. One artisan tool based on your trade (see table below)</p>\n<p><strong>Equipment</strong>. A set of artisan's tools based on your trade and 1,500 credits</p>\n<p><strong>Feature: Renowned Among Peers</strong>. As an established artisan of your craft, you can rely on certain benefits. Fellow practitioners\nof your trade know of you and will provide you with lodging and food if necessary. When in larger cities, you can always\nfind and are welcome in trade shows and can usually find deep discounts for offering nothing but your wisdom to up-and-coming\nartisans of your trade. As long as you remain in a city, you can easily find work, providing up to 500 credits a day.</p>\n<p><strong>Trade</strong>. Each artisan has special skills in a trade. Choose the trade, or roll on the table below.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Trade</th>\n<th>Artisan Tool</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Armorsmith</td>\n<td>Armorsmith's Workbench</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Brewer</td>\n<td>Brewer's Supplies</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Chemist</td>\n<td>Chemist's Supplies</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Cook</td>\n<td>Cook's Utensils</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Mechanic</td>\n<td>Tinker's Tools or starship system (power core)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Painter</td>\n<td>Painter's Supplies</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Tailor</td>\n<td>Tailor's Tools</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Weaponsmith</td>\n<td>Weaponsmith's Workbench</td>\n</tr>\n</tbody>\n</template></v-simple-table><hr>\n<h3>Suggested Characteristics</h3>\n<p>Use the Guild Artisan / Guild Merchant background's suggested characteristics in the D&amp;D Player's Handbook, pg. 132-133</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "artisan",
+    "advancement": {
+      "tSU7e9hTCJou1SCN": {
+        "_id": "tSU7e9hTCJou1SCN",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ins",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "GB0U3Vkt1ljVs4So": {
+        "_id": "GB0U3Vkt1ljVs4So",
+        "type": "ItemChoice",
+        "name": "Choose a trade",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.LJcAm1ZZhkfECiQR",
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.4pRRX0ydQO7VV4I7",
+              "sort": 1
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.yKTlO3vOPWiEaVyx",
+              "sort": 2
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.9YqNvcLhu0nny61s",
+              "sort": 3
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.BfRaRpmttIPmuI9s",
+              "sort": 4
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.wLo2Oz85VAh7VZpV",
+              "sort": 5
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.pNP4xz5FiGq5rHgI",
+              "sort": 6
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.8HajQSyweusmcPyW",
+              "sort": 7
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": "",
+            "subtype": "",
+            "type": "background"
+          },
+          "sorting": "",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "qMWzIAILyvARhGe2",
+        "type": "currency",
+        "count": 1500,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "artisan"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1l3GcnobpX896HHj"
+}

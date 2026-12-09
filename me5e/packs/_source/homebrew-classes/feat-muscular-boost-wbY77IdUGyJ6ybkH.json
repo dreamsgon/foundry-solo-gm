@@ -1,0 +1,46 @@
+{
+  "_id": "wbY77IdUGyJ6ybkH",
+  "name": "Muscular Boost",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>At 6th level, the implants along your body supplement your physical strength. When you make an attack that uses\nStrength, you instead can chose to use your Intelligence for both the attack and damage roll. If you do so for a\nmelee attack, you can add half of your proficiency bonus and half of your intelligence bonus again to the damage roll.</p>",
+      "chat": ""
+    },
+    "identifier": "muscular-boost",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Biohacker 6",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wbY77IdUGyJ6ybkH"
+}

@@ -1,0 +1,486 @@
+{
+  "_id": "YACPRFcdcVCkDIYb",
+  "name": "Planet: Point of Interest",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "6BcHiTQISolXIjxA",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!YACPRFcdcVCkDIYb",
+  "results": [
+    {
+      "_id": "E8gFxzV1OhjOGCIB",
+      "type": "text",
+      "name": "Prothean ruin",
+      "description": "Prothean ruin",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.E8gFxzV1OhjOGCIB"
+    },
+    {
+      "_id": "dzKLFQh6MDKOYafK",
+      "type": "text",
+      "name": "Crashed frigate",
+      "description": "Crashed frigate",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.dzKLFQh6MDKOYafK"
+    },
+    {
+      "_id": "gpz6mLijGVxbSBQi",
+      "type": "text",
+      "name": "Abandoned research outpost",
+      "description": "Abandoned research outpost",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.gpz6mLijGVxbSBQi"
+    },
+    {
+      "_id": "yeRZvhZigsvsHLNE",
+      "type": "text",
+      "name": "Mercenary base",
+      "description": "Mercenary base",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.yeRZvhZigsvsHLNE"
+    },
+    {
+      "_id": "U95ARxc9jxKtiJiI",
+      "type": "text",
+      "name": "Eezo deposit",
+      "description": "Eezo deposit",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.U95ARxc9jxKtiJiI"
+    },
+    {
+      "_id": "C7W3buTukDp4BZ3s",
+      "type": "text",
+      "name": "Mining colony",
+      "description": "Mining colony",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.C7W3buTukDp4BZ3s"
+    },
+    {
+      "_id": "PFUryQrbxkN5kFa7",
+      "type": "text",
+      "name": "Geth listening post",
+      "description": "Geth listening post",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.PFUryQrbxkN5kFa7"
+    },
+    {
+      "_id": "ZHNXgbMXf14bmjn1",
+      "type": "text",
+      "name": "Smugglers' landing pad",
+      "description": "Smugglers' landing pad",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.ZHNXgbMXf14bmjn1"
+    },
+    {
+      "_id": "EZ4zJjSwoQoBOEZK",
+      "type": "text",
+      "name": "Thresher maw tracks",
+      "description": "Thresher maw tracks",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.EZ4zJjSwoQoBOEZK"
+    },
+    {
+      "_id": "kiyAKleLUqY7AxHg",
+      "type": "text",
+      "name": "Distress beacon on loop",
+      "description": "Distress beacon on loop",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.kiyAKleLUqY7AxHg"
+    },
+    {
+      "_id": "sluEc71ku67ZJk1j",
+      "type": "text",
+      "name": "Colony that went silent",
+      "description": "Colony that went silent",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.sluEc71ku67ZJk1j"
+    },
+    {
+      "_id": "6mxYtoaWChLwkuBf",
+      "type": "text",
+      "name": "Pirate salvage yard",
+      "description": "Pirate salvage yard",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.6mxYtoaWChLwkuBf"
+    },
+    {
+      "_id": "vgMoN9zlw2SnAOq1",
+      "type": "text",
+      "name": "Remnant-style monolith",
+      "description": "Remnant-style monolith",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.vgMoN9zlw2SnAOq1"
+    },
+    {
+      "_id": "yBxyD6tmt5InhOQu",
+      "type": "text",
+      "name": "Corporate lab with no records",
+      "description": "Corporate lab with no records",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.yBxyD6tmt5InhOQu"
+    },
+    {
+      "_id": "nvJZM7jBjOAlb0Dj",
+      "type": "text",
+      "name": "Old Alliance probe",
+      "description": "Old Alliance probe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.nvJZM7jBjOAlb0Dj"
+    },
+    {
+      "_id": "Pw0koCsFoQYfuGpN",
+      "type": "text",
+      "name": "Batarian slaver camp",
+      "description": "Batarian slaver camp",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.Pw0koCsFoQYfuGpN"
+    },
+    {
+      "_id": "IeO5On85FmLhttAW",
+      "type": "text",
+      "name": "Quarian scout ship",
+      "description": "Quarian scout ship",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.IeO5On85FmLhttAW"
+    },
+    {
+      "_id": "aAB7IzrOZ2BS2X4C",
+      "type": "text",
+      "name": "Survey drone that is still working",
+      "description": "Survey drone that is still working",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.aAB7IzrOZ2BS2X4C"
+    },
+    {
+      "_id": "fa2XSmDjuiGZGbaL",
+      "type": "text",
+      "name": "Strange signal under the ice",
+      "description": "Strange signal under the ice",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.fa2XSmDjuiGZGbaL"
+    },
+    {
+      "_id": "knWcJqpx5bxZzRPY",
+      "type": "text",
+      "name": "Nothing, until something moves",
+      "description": "Nothing, until something moves",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!YACPRFcdcVCkDIYb.knWcJqpx5bxZzRPY"
+    }
+  ]
+}

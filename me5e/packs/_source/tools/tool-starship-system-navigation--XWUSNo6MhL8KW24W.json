@@ -1,0 +1,62 @@
+{
+  "_id": "XWUSNo6MhL8KW24W",
+  "name": "Starship System (Navigation)",
+  "type": "tool",
+  "img": "icons/svg/clockwork.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Proficiency with a starship's navigation involves plotting courses between clusters and solar systems.</p>\n<p><strong>Investigation</strong>. You gain additional insight when reviewing flight patterns and ship's logs.</p>\n<p><strong>Survival</strong>. When your ship is on its last leg, you have a better chance of guiding it to safety. Gain additional\ninsight when you try to find safe harbor or safe planets to land.</p>\n<p><strong>Science</strong>. Your experience navigating the galaxy gives you additional insight when taking the Flee action during\nstarship combat.</p>\n<p><strong>Sleight of Hand, Acrobatics</strong>. Navigation requires an intimate knowledge of gravity, mass effect fields, trajectories, relativistic movements.\nYou gain additional insight when throwing objects or moving through zero-g environments.</p>\n<p><strong>Uncharted Course</strong>. With 8 hours of work, you can plot an uncharted course through the galaxy. You can increase\nyour range for the next 24 hours by 2.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Read an ancient star map</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Falsify manifest</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Plot a safe course through an asteroid field</td>\n<td>25</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "starship-system-navigation",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "int",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "starship",
+      "baseItem": "shipNav"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!XWUSNo6MhL8KW24W"
+}

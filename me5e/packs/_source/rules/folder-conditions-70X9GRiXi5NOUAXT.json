@@ -1,0 +1,706 @@
+{
+  "_id": "70X9GRiXi5NOUAXT",
+  "name": "Conditions",
+  "folder": "DvB9MfCa1Vf9gJBK",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!70X9GRiXi5NOUAXT",
+  "pages": [
+    {
+      "_id": "OnaNneO1gm5ghhZM",
+      "name": "Blinded",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A blinded creature can't see and automatically fails any ability check that requires sight.</li>\n<li>Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.OnaNneO1gm5ghhZM"
+    },
+    {
+      "_id": "ufexkzhMZBPvm1Q6",
+      "name": "Charmed",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A charmed creature can't attack the charmer or target the charmer with harmful abilities or magical effects.</li>\n<li>The charmer has advantage on any ability check to interact socially with the creature.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.ufexkzhMZBPvm1Q6"
+    },
+    {
+      "_id": "AIB8rd0IwfhkiFe2",
+      "name": "Deafened",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A deafened creature can't hear and automatically fails any ability check that requires hearing.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.AIB8rd0IwfhkiFe2"
+    },
+    {
+      "_id": "ZgRAg5eOiaHnwpd6",
+      "name": "Exhaustion",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Some special abilities and environmental hazards, such as starvation and the long-term effects of freezing or scorching\ntemperatures, can lead to a special condition called exhaustion. Exhaustion is measured in six levels. An effect can give a\ncreature one or more levels of exhaustion, as specified in the effect's description.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Level</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Disadvantage on ability checks</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Speed halved</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Disadvantage on attack rolls and saving throws</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Hit point maximum halved</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Speed reduced to 0</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Death</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<p>If an already exhausted creature suffers another effect that causes exhaustion, its current level of exhaustion increases by the amount specified in the effect's description.</p>\n<p>A creature suffers the effect of its current level of exhaustion as well as all lower levels. For example, a creature suffering level 2 exhaustion has its speed halved and has disadvantage on ability checks.</p>\n<p>An effect that removes exhaustion reduces its level as specified in the effect's description, with all exhaustion effects ending if a creature's exhaustion level is reduced below 1.\nFinishing a long rest reduces a creature's exhaustion level by 1, provided that the creature has also ingested some food and drink.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.ZgRAg5eOiaHnwpd6"
+    },
+    {
+      "_id": "uvqhxMGnUvzP5nVG",
+      "name": "Frightened",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is within line of sight.</li>\n<li>The creature can't willingly move closer to the source of its fear.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.uvqhxMGnUvzP5nVG"
+    },
+    {
+      "_id": "gLHmHNCdnBWB78e4",
+      "name": "Frozen",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A frozen creature is incapacitated and can't move or speak.</li>\n<li>The creature is primed. Any detonating attack ends the frozen condition after resolving\nthe detonation effect.</li>\n<li>The creature automatically fails Dexterity saving throws. Attack rolls against the creature have advantage.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.gLHmHNCdnBWB78e4"
+    },
+    {
+      "_id": "Uy1Qkdm8C8AW2pFv",
+      "name": "Grappled",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A grappled creature's speed becomes 0, and it can't benefit from any bonus to its speed.</li>\n<li>The condition ends if the grappler is incapacitated.</li>\n<li>The condition also ends if an effect removes the grappled creature from the reach of the grappler or grappling effect,\nsuch as when a creature is hurled away by the throw power.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.Uy1Qkdm8C8AW2pFv"
+    },
+    {
+      "_id": "nqb4Gs4gxuerMMH6",
+      "name": "Incapacitated",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>An incapacitated creature can't take actions or reactions.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.nqb4Gs4gxuerMMH6"
+    },
+    {
+      "_id": "u1pKE17YDkF3PjZE",
+      "name": "Indoctrinated",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p><em>Inspired by Stephen W.</em></p>\n<p>If your campaign is set during any part of the Reaper invasion, it's likely you'll need some\n<a href=\"http://masseffect.wikia.com/wiki/Indoctrination\" target=\"_blank\">indoctrination</a> effects.\nWhile we encourage you to riff on these ideas or make up your own, here is a baseline for using indoctrination in your\ncampaign.</p>\n<p>Spending time in the presence of a creature or object that can cause indoctrination (namely, Reaper technology) can\nlead to a special condition called indoctrination. Indoctrination is measured in six levels. For each 24 hour\nperiod a creature spends within the presence of an indoctrinating source, the creature must make a DC 10 Wisdom saving throw.\nOn a failed save, the creature suffers one level of indoctrination. If an already indoctrinated creature spends another\n24 hour period within the presence of Reaper technology, the DC of the saving throw increases as described below.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Level</th>\n<th>Next Wisdom DC</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>12</td>\n<td>You have difficulty sleeping and constantly have dreams of inky black and oily shadows. To gain the benefits of a long rest takes an additional 4 hours.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>14</td>\n<td>You begin showings signs of paranoia, having feelings of being watched. You have disadvantage on all your Charisma-based skill checks.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>16</td>\n<td>You have extreme paranoia. You have disadvantage on all of your Wisdom- and Intelligence-based skill checks.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>18</td>\n<td>You begin to hear voices that issue simple commands. If you do not immediately follow the command, you take 11 (2d10) psychic damage. This damage bypasses shields.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>20</td>\n<td>The voices in your head speak to you often and you begin to agree with what they're saying. You are considered charmed.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>-</td>\n<td>You become a Reaper thrall and lose all control of your character (You are effectively dead).</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<h3>Reducing Indoctrination Levels</h3>\n<p>Every long rest that a creature spends outside of the range of an indoctrinating source, it can make a new\nWisdom saving throw (DC based on its current indoctrination level). On a success, reduce its indoctrination level by 1.</p>\n<p>Note: Synthetic creatures are immune to indoctrination.</p>\n<h3>Reaper Tech</h3>\n<p>Usually, indoctrination happens when another creature (such as a reaper, thorian, or leviathan) is actively trying to\nindoctrinate one or many creatures. An exception to this is Reaper technology (i.e., reaper parts or devices salvaged from\nbattle or space). Reaper technology can passively indoctrinate creatures that are merely in the technology's presence.\nDetermining if a creature is within the presence of a piece of Reaper technology is based on the technology's size.\nThe larger the object, the farther the range.</p>\n<h4>Distance of Indoctrination</h4>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Size of tech</th>\n<th>Range</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Tiny</td>\n<td>30 feet</td>\n</tr>\n<tr>\n<td>Small</td>\n<td>100 feet</td>\n</tr>\n<tr>\n<td>Medium</td>\n<td>250 feet</td>\n</tr>\n<tr>\n<td>Large</td>\n<td>600 feet</td>\n</tr>\n<tr>\n<td>Huge</td>\n<td></td>\n</tr>\n<tr>\n<td>Gargantuan</td>\n<td></td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.u1pKE17YDkF3PjZE"
+    },
+    {
+      "_id": "H3C2WcfXldSsanpD",
+      "name": "Invisible",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>An invisible creature is impossible to see without the aid of gadgets or a special sense. For the purpose of hiding,\nthe creature is heavily obscured. The creature's location can be detected by any noise it makes or any tracks it leaves.</li>\n<li>Attack rolls against the creature have disadvantage, and the creature's attack rolls have advantage.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.H3C2WcfXldSsanpD"
+    },
+    {
+      "_id": "FnMP7pbkh7LASnoA",
+      "name": "Lifted",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A lifted creature is restrained.</li>\n<li>The creature is primed. Any detonating attack ends the lifted condition after resolving the\ndetonation effect.</li>\n<li>Any lifted object has no mass and is dangled in the air by a temporary mass effect field. Thus, a lifted creature can be\npushed, pulled, or otherwise manipulated for varying results.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.FnMP7pbkh7LASnoA"
+    },
+    {
+      "_id": "D0ltjf7KTAMag5Ub",
+      "name": "Paralyzed",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A paralyzed creature is incapacitated and can't move or speak.</li>\n<li>The creature automatically fails Strength and Dexterity saving throws. Attack rolls against the creature have advantage.</li>\n<li>Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.D0ltjf7KTAMag5Ub"
+    },
+    {
+      "_id": "R9Y8IzkAO7guIDKU",
+      "name": "Poisoned",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A poisoned creature has disadvantage on attack rolls and ability checks.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.R9Y8IzkAO7guIDKU"
+    },
+    {
+      "_id": "EV8V9Tz9xtQUNFLB",
+      "name": "Primed",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>When a primed creature is hit with a power or ability that <strong>detonates</strong>, the primed condition explodes, resulting\nin one of the following effects. After resolving the effect, the primed condition ends.</li>\n<li>A creature can be primed with multiple types at once. When detonated, the order in which the effects are resolved is random (the GM can roll a dice to determine the order or resolution).</li>\n<li>At higher levels, the effect of the explosion changes. This increase is based on the level of creature who caused the primed condition.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.EV8V9Tz9xtQUNFLB"
+    },
+    {
+      "_id": "dvTFicGrvf0naT95",
+      "name": "Prone",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.</li>\n<li>The creature has disadvantage on attack rolls.</li>\n<li>An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the\nattack roll has disadvantage.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.dvTFicGrvf0naT95"
+    },
+    {
+      "_id": "YqfN0HqaT0DR5gEN",
+      "name": "Restrained",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.</li>\n<li>Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.</li>\n<li>The creature has disadvantage on Dexterity saving throws.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.YqfN0HqaT0DR5gEN"
+    },
+    {
+      "_id": "PmrQ9itMDsGOhOGx",
+      "name": "Stunned",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A stunned creature is incapacitated, can't move, and can speak only falteringly.</li>\n<li>The creature automatically fails Strength and Dexterity saving throws.</li>\n<li>Attack rolls against the creature have advantage.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.PmrQ9itMDsGOhOGx"
+    },
+    {
+      "_id": "QL51IaCS0qP5lIJs",
+      "name": "Targeting",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>A targeting creature's speed is reduced by half and it cannot take actions and or reactions, except to end this condition.</li>\n<li>The creature automatically fails Dexterity saving throws. Attack rolls against the creature have advantage.</li>\n<li>Targeting ends if one of the following occurs:\n<ul>\n<li>The creature uses a bonus action or reaction to end the condition. The reaction is taken which the creature sees another creature make an attack or cast a power.</li>\n<li>When the creature gains full or three-quarter cover</li>\n<li>When the creature is knocked prone, lifted, or incapacitated.</li>\n</ul>\n</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.QL51IaCS0qP5lIJs"
+    },
+    {
+      "_id": "TyAPEBewXT8ijrKI",
+      "name": "Unconscious",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<ul>\n<li>An unconscious creature is incapacitated (see the condition), can't move or speak, and is unaware of its surroundings</li>\n<li>The creature drops whatever it's holding and falls prone.</li>\n<li>The creature automatically fails Strength and Dexterity saving throws.</li>\n<li>Attack rolls against the creature have advantage.</li>\n<li>Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.</li>\n</ul>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!70X9GRiXi5NOUAXT.TyAPEBewXT8ijrKI"
+    }
+  ]
+}

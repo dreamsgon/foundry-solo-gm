@@ -1,0 +1,60 @@
+{
+  "_id": "8MzcPx3hs07Gx9JV",
+  "name": "Bioluminescence",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "7YK32PLrQgrLliCw",
+  "system": {
+    "description": {
+      "value": "<p>Glowing veins run under your skin. As a bonus action, you can make yourself shed dim light in a 10-foot radius, or stop doing so. You can also flash simple messages in light to any creature that can see you and knows your light-speech, which is silent and can carry as far as the creature can see you.</p>",
+      "chat": ""
+    },
+    "identifier": "bioluminescence",
+    "source": {
+      "custom": "Homebrew species (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Amalgamate",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "homebrew": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!8MzcPx3hs07Gx9JV"
+}

@@ -1,0 +1,71 @@
+{
+  "_id": "PaHGIIlZcHRrcMxR",
+  "name": "High-Velocity Barrel II",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "wBY7EmybIR4Lym3C",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Barrel · </em></p><p><strong>Fits:</strong> Assault Rifle, Heavy Pistol, Smg, Shotgun, Sniper Rifle</p><blockquote>Increase bullet velocity to ensure bullets pierce armor.</blockquote><p>When you roll a 1 or 2 on a damage die for an attack you make with this weapon, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "high-velocity-barrel-ii",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 50000,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "weapon"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "barrel",
+        "availability": [
+          "assault_rifle",
+          "heavy_pistol",
+          "smg",
+          "shotgun",
+          "sniper_rifle"
+        ],
+        "fx": {}
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!PaHGIIlZcHRrcMxR"
+}

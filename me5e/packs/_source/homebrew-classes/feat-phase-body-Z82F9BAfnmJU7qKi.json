@@ -1,0 +1,46 @@
+{
+  "_id": "Z82F9BAfnmJU7qKi",
+  "name": "Phase Body",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 6th level, you gain a special reaction you can use only when your barrier is up. If you would take damage\nfrom an area of effect power or an attack, you can use your reaction to roll 1d6. If you roll a 4 or more,\nyou avoid the damage completely. You can use this reaction a number of times equal to your\nWisdom modifier, and regain all uses on a long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "phase-body",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Phasic 6",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Z82F9BAfnmJU7qKi"
+}

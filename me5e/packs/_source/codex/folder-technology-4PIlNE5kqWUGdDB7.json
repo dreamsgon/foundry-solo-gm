@@ -1,0 +1,490 @@
+{
+  "_id": "4PIlNE5kqWUGdDB7",
+  "name": "Technology",
+  "folder": null,
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!4PIlNE5kqWUGdDB7",
+  "pages": [
+    {
+      "_id": "rdwFnJPacQRiorzx",
+      "name": "Element Zero",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Eezo, when charged with electricity, raises or lowers the mass of everything inside its field. It powers starship drives, mass relays, weapons, kinetic barriers and biotics. Exposure before birth can give a child biotic potential, or tumors.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.rdwFnJPacQRiorzx"
+    },
+    {
+      "_id": "wtRVJckUTqNC7nJo",
+      "name": "Mass Effect Fields",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Fields that change mass make it possible to fly faster than light, to fire tiny slugs at extreme speed, and to produce artificial gravity. Nearly every piece of modern technology depends on them.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.wtRVJckUTqNC7nJo"
+    },
+    {
+      "_id": "a4wEizBNdyRTCu53",
+      "name": "FTL Travel and Drive Discharge",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A ship's eezo core builds up static charge in flight. Ships must discharge it at a planet's magnetic field or a special station, or risk frying their crew. Long trips are a string of short hops.</p><p><strong>At the table:</strong> a discharge stop is a natural place for an encounter or a planetside detour.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.a4wEizBNdyRTCu53"
+    },
+    {
+      "_id": "6dAj7UsyWSjIGyee",
+      "name": "Kinetic Barriers",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Personal shields that push away fast-moving objects. They stop bullets, not slow objects, so a knife or a punch goes straight through. In ME5e they are your shield points, regenerating at the start of your turn.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.6dAj7UsyWSjIGyee"
+    },
+    {
+      "_id": "wQtyPL8TPgjfJPzJ",
+      "name": "Biotics",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>People with eezo nodules in their nervous system can create mass effect fields with their minds, boosted by an implanted amp. Humans with early L2 implants suffer headaches and worse; later L3 and L4 implants are safer. Biotics are feared and envied in equal measure.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.wQtyPL8TPgjfJPzJ"
+    },
+    {
+      "_id": "e06jh2288rVHP5re",
+      "name": "Omni-tools",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A wrist-mounted computer and fabricator. It hacks, scans, decrypts, repairs, cooks up omni-gel and, in the right hands, throws fire and frost. Almost everyone carries one.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.e06jh2288rVHP5re"
+    },
+    {
+      "_id": "gvwqEp6NtNs0G5nv",
+      "name": "Medi-gel and Omni-gel",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Medi-gel seals wounds, numbs pain and fights infection; it is regulated and every soldier carries some. Omni-gel is an all-purpose repair compound made by omni-tools from salvaged parts.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.gvwqEp6NtNs0G5nv"
+    },
+    {
+      "_id": "IvNX5KbjKjsIfiRl",
+      "name": "Thermal Clips",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Mass effect guns once cooled themselves and never ran out of ammunition. After the geth showed what disposable heat sinks could do, militaries switched to thermal clips, which let guns fire faster at the cost of carrying spares. This is the heat mechanic in ME5e.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.IvNX5KbjKjsIfiRl"
+    },
+    {
+      "_id": "z76fFmOk2ptxnK4l",
+      "name": "Virtual and Artificial Intelligence",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Virtual intelligences are helpful programs with no self-awareness. True AI is illegal in Council space after the geth uprising, and AI researchers risk prison. A VI that seems a little too clever is always a good mystery.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.z76fFmOk2ptxnK4l"
+    },
+    {
+      "_id": "4pI7b5OuwJfEIBgK",
+      "name": "Prothean Beacons and Ruins",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Protheans left beacons, archives and cities scattered across the galaxy. Beacons can push images and memories into a living mind, often without permission and with considerable pain.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.4pI7b5OuwJfEIBgK"
+    },
+    {
+      "_id": "A2uba8SOHJKYYpyc",
+      "name": "Credits and the Extranet",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The galactic credit is backed by the Citadel and used almost everywhere. The extranet links worlds through comm buoys at each relay, so news travels as fast as ships do.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.A2uba8SOHJKYYpyc"
+    },
+    {
+      "_id": "cCYXiAv8PImL16z6",
+      "name": "Dextro and Levo Chemistry",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Turians and quarians are built on dextro-amino acids; most other species on levo-amino acids. Each cannot digest the other's food, which makes supply, medicine and even dinner invitations complicated.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.cCYXiAv8PImL16z6"
+    },
+    {
+      "_id": "wm6p2saOB0zpG3Wy",
+      "name": "Cybernetics and Gene Therapy",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Implants that fix eyesight, boost reflexes or replace lost limbs are common. Genetic tailoring removes diseases, and on the black market it does much more.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!4PIlNE5kqWUGdDB7.wm6p2saOB0zpG3Wy"
+    }
+  ]
+}

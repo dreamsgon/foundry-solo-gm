@@ -1,0 +1,124 @@
+{
+  "_id": "6xtji4Vd0u7O9p4j",
+  "name": "Stalker",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "AXGlH6TEjSUkeH22",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Tech Knight</em></p><p>Somewhere in the Attican Traverse, lies the hidden human majority colony of Crimsonbank. This colony invites those\nthat want a life away from the Citadel and all, and a life of nothing but independence, fortune and glory with\nchallenging environmental conditions and dangerous wildlife.</p>\n<p>The &quot;Night Stalkers&quot; resided in the dense forests and jungles that had the most food and water within a short\ndistance to sustain themselves for potentially many generations. The increased challenge of the creatures of this\nregion have given them the incentive to improve their hunting methods for survival, using equipment and stealth to\ntheir advantage, up to the point of being able to attack and still remain hidden to strike again from the shadows.</p>",
+      "chat": ""
+    },
+    "identifier": "stalker",
+    "classIdentifier": "infiltrator",
+    "advancement": {
+      "FpUNGymcNHgge9tj": {
+        "_id": "FpUNGymcNHgge9tj",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.q83Z9sdP7SYTFliZ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.ZFiqd50K5B5AojHN",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "8XY0Qy0qnC7NZjTO": {
+        "_id": "8XY0Qy0qnC7NZjTO",
+        "type": "ItemGrant",
+        "level": 9,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.gEUNm0FNHDht2uFg",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "echSbOzkEuTsSX26": {
+        "_id": "echSbOzkEuTsSX26",
+        "type": "ItemGrant",
+        "level": 13,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.79TYciiqR7JzDKAJ",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "HJXE1CMOcWUuwajM": {
+        "_id": "HJXE1CMOcWUuwajM",
+        "type": "ItemGrant",
+        "level": 17,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.3f6hZO7wvQezclo1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!6xtji4Vd0u7O9p4j"
+}

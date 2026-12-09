@@ -1,0 +1,170 @@
+{
+  "_id": "LXUqGQ6AdS2C8XQl",
+  "name": "Geth",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The geth (\"Servant of the People\" in Khelish) are a species of networked artificial intelligences that reside beyond the Perseus Veil.</em></p>\n<p>Former automatons build by the quarians to function as soldiers and laborers, geth are constructs that have\nunintentionally consciousness and sentience. Geth, meaning &quot;Servant of the People&quot; in the quarian language of Khelish,\nare fundamentally different than other constructs and are designed with humanoid thought and emotion in mind.\nGeth think, feel, and experience the world in a totally unique way.</p>\n<h3>The Morning War</h3>\n<p>&quot;Does this unit have a soul?&quot; asked the geth. That question would change the relationship of quarians and geth forever.\nThe quarians responded with an attempted termination of all geth. The newly sentient geth resisted the genocide of\ntheir masters in a war dubbed &quot;the Morning War&quot;. As many geth were designed as tools of war, the quarians were quickly\nand easily defeated. Because the constructs were acting out of self-defense, when the enemy began retreating from their\nhomeland of Rannoch, the geth did not pursue and allowed their masters to leave in peace.</p>\n<h3>Incomprehensible Mind</h3>\n<p>Geth minds are quite anomalous. As they were designed to follow predetermined steps and commands, and with their minds\npowered from a centralized network, their way of thinking is essentially unique and different than the chaotic organic\nminds of humanoids. Their thoughts can be compared to a program or process which systematically follows steps to come\nto a conclusion, run many times in different ways until the geth comes to a consensus of the correct course of action.\nGeth do not experience emotion or desire - not in the same way a humanoid does, anyway. Additionally, due to their\ninnate ability to network with other geth, geth see themselves as a unit of a larger and more complex whole and even\nthe individual processes that make up a single geth as being equal constituents that contribute to that geth unit.</p>\n<h3>Beyond the Veil</h3>\n<p>Geth primarily remain in the Perseus Veil: huge nebula of opaque gas and dust that separates geth space from the\nTerminus Systems. They live in peace, but some geth find themselves seeking knowledge of what is beyond their realm.\nThe primary motivation of the geth who leave Rannoch is to acquire and compile information, though some geth pursue other\nquests.</p>\n<h3>Geth Names</h3>\n<p>Geth have no use for names among themselves but will adopt names for the sake of interacting with other species.\nHowever, the geth do not often see themselves as individuals. Many geth use plural pronouns such as &quot;us&quot; and &quot;we&quot;.\nAs a result, the names geth take are normally synonyms or words for groups. Geth with individuality, especially those\nwho have been separated from their kind for an extended time, do exist. Those geth still use words for names, though\nthey give themselves a more personally fitting name.</p>\n<p><strong>Geth Names</strong>: Armada, Army, Batallion, Brigade, Cabal, Caucus, Congregate, Coterie, Guild, Horde, Host, Legion, Myriad, Phalanx, Proletariat, Throng, Troop, Union</p>\n<p><strong>'Individual' Geth Names</strong>: Alpha, Apex, Beta, Centurion, Enigma, Eternity, Genesis, Obelisk, Oblivion, Omega, Oracle, Pinnacle, Terminus, Vortex, Zenith</p>\n<p><me-source-reference pages=\"4-5\" source=\"races\" :additional=\"[{source: 'wiki', pages: 'Geth'}]\"></me-source-reference></p>\n<p><strong>Age.</strong> Geth do not age, as they are constructs, and live as long as their bodies are not destroyed.</p>\n<p><strong>Alignment.</strong> Your standard Geth platform is neutral good, wanting to prosper and communicate with others, defending themselves only if threatened. Heretics are lawful evil, serving the Reapers and slavishly accomplishing their will.</p>\n<p><strong>Size.</strong> Standard geth are around 2 meters tall (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Infrared Vision.</strong> Your optic sensors have built-in enhancements. As a bonus action on each of your turns, you can toggle your\ninfrared vision on or off.</p>\n<p>While on, your sight becomes a gradient map of the heat produced by your surroundings (hotter\nobjects appear brighter and cooler objects appear darker; you cannot discern color). You can see creatures and objects\nin darkness as well as creatures and objects hidden by technological means within ,\nas long those elements are few degrees cooler or warmer than its surroundings.</p><p><strong>Integrated Protection.</strong> Your body has built-in defensive layers, which can be enhanced with armor:</p>\n<ul>\n<li>You can equip only armor with which you have proficiency. To equip armor other than a shield,\nyou must incorporate it into your body over the course of 1 hour, during which you remain in\ncontact with the armor. To unequip armor, you must spend 1 hour removing it.</li>\n<li>You can rest while equipping or unequipping armor in this way.</li>\n</ul>\n<p>While you inhabit this mobile platform, the armor incorporated into your body can’t be removed against your will.</p><p><strong>Repair Matrix.</strong> You have internal failsafes and repair protocols to assist with your longevity. You can expend one or more Hit Dice\nas an Action, roll the die, and gain that many hit points.</p>\n<p>Additionally, you regain all spent Hit Dice during a long rest, instead of the usual amount.</p><p><strong>Sentry Mode.</strong> When you take a long rest, you must spend at least six hours in an inactive, motionless state, rather than sleeping.\nIn this state, you appear inert, but it doesn’t render you unconscious, and you can see and hear as normal.</p><p><strong>Synthetic Construct.</strong> As a synthetic creature you gain the benefits and detriments of not being composed of biological material.\nYour creature type is synthetic and you cannot be the target of any power, item, or feature that\nindicates an organic target. You gain the following:</p>\n<ul>\n<li>You are immune to psychic and poison damage</li>\n<li>You are immune to disease and the poisoned condition</li>\n<li>You are vulnerable to lightning damage.</li>\n<li>Being stabilized requires a successful DC 10 Intelligence (Engineering) or\nIntelligence (Electronics) check instead of Wisdom (Medicine).</li>\n<li>You do not need to eat, drink, or breathe.</li>\n<li>You do not need to sleep.</li>\n</ul></p><h3>Mobile Platform</h3><p>Your mobile platform is your “body”, a mechanical structure that your consciousness inhabits. The platform provides\nadditional benefits based on its model. You can change your platform provided you have a new platform to inhabit\nand spend 8 hours in an unconscious state as you transfer your programs from one platform to another.</p>\n<v-alert value type=\"info\"><p>Should your platform become damaged beyond repair, the persistence of your consciousness is dependent\non numerous variables, such as the time since your most recent back-up, network availability to a hub,\nand the location(s) of your consciousness’ storage. Work with your GM to decide if your consciousness\nis recoverable and the process in which you will need to be loaded into a new platform.</p>\n</v-alert>",
+      "chat": ""
+    },
+    "identifier": "geth",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "19dSlb8ofYP9nqR4": {
+        "_id": "19dSlb8ofYP9nqR4",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 2,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "kEkDuiZr1eb5Buvr": {
+        "_id": "kEkDuiZr1eb5Buvr",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Standard geth are around 2 meters tall (6'5\"). Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "l68jcIhZ8rbg5Fze": {
+        "_id": "l68jcIhZ8rbg5Fze",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.QomZCrVyAh4mt4GQ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.HiwfIhz9ReB32aum",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.wP2fruuMlzyeRYwT",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Jbr9zrpDepDgbt8H",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.gOO9nfW8m8lSJSWB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Lm5BFepfDWthAvke": {
+        "_id": "Lm5BFepfDWthAvke",
+        "type": "ItemChoice",
+        "name": "Mobile Platform",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.odhsCPmUKjS9Meg5"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.5pyz8QNPxK2QlcXj"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.YaJZUupQUfqlWeT1"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {},
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "construct",
+      "subtype": "Geth",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "villainous",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!LXUqGQ6AdS2C8XQl"
+}

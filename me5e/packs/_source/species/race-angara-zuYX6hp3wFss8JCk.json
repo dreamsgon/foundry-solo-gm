@@ -1,0 +1,129 @@
+{
+  "_id": "zuYX6hp3wFss8JCk",
+  "name": "Angara",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>The Angara are the only known extant sapient species native to the Heleus Cluster of the Andromeda galaxy and arose on the planet Havarl.</em></p>\n<p>The angara are warm-blooded mammals with relatively broad shoulders, narrow waists and skin colors of blue or mauve,\nsometimes shading into green or tan. They are the only known extant\nsapient species native to the Heleus Cluster of the Andromeda galaxy, and arose on the planet Havarl. Their unique\nphysiology is dependant on sunlight and allows them to produce natural bioelectrical fields. The angara as a people\nare very free with their emotions, demonstrative and &quot;larger than life&quot;. If they love you they hug you, if\nthey hate you or if you make them mad, they punch you.</p>\n<h3>Creatures of the Sun</h3>\n<p>The angara are dependant on electromagnetic radiation that is emitted from a sun to survive. Lack of real or artificial\nsunlight causes them to &quot;go dark&quot;, which weakens their immune systems and bio-energy significantly. Prolonged lack of\nsunlight can lead to a coma and then death. To supplement their sunlight intake when natural light is not readily\navailable, the angara make use of powerful ultraviolet lamps that give them both heat and light.</p>\n<h3>Family Oriented</h3>\n<p>While they have only one true mother and father, the angara share their parents with the community. Their\nfamilies are very large, consisting of multiple mothers and many siblings and cousins. This close-knit society\nmakes angara very mistrustful of other species.</p>\n<p>While the angara have many different religions, all share the same basic tenet: that when an angara dies, he or she is\nreincarnated and the reincarnated soul stays in the family, making their lineage stronger.</p>\n<h3>Angara Names</h3>\n<p>Little is known about angaran names. But it is assumed that they do not use family names given the collective nature\nof their families.</p>\n<p><strong>Male names</strong>: Afray De If, Dadh Qjavaf, Gorsa Afe Ol, Jahkis Tora Sje, Jef De Gan, Khahnos De Ivraan, Kjojey Sheda Af,\nOrvfiy Qirshae Ak, Nel Sja, Qos De Ivfre, Sihris De Or, Tashed De Kjerad, Val Gafa</p>\n<p><strong>Female Names</strong>: Afihia De Xana, Avfaarian, Dhahfrin Sa, Fohfania, Hefrehal Ven, Inil Sefe, Jalshaye, Janvfe Sje,\nNalvi Sjarshev, Noshfa Seme Tavfal, Oni Vor, Onne De Tiv, Ovih Qjana In, Sohnani Sirshav, Yihvref</p>\n<p><me-source-reference pages=\"Angara\" source=\"wiki\"></me-source-reference></p>\n<p><strong>Age.</strong> Angara have a standard lifespan of about 150 years, although some have been known to live past 200.</p>\n<p><strong>Alignment.</strong> Angara are emotional creatures and strongly community oriented. Their emotion-driven tendencies make them often chaotic neutral or chaotic good.</p>\n<p><strong>Size.</strong> Angara are slightly taller, on average, than humans, ranging from 174cm (5'8\") to 204cm (6'8\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Bio-Electric Ward.</strong> Your innate bioelectricity provides resistance to both cold and lightning damage. This resistance is only\napplied to damage done to your hit points.</p><p><strong>Electrogenesis.</strong> When you are hit by a melee weapon attack by a creature you can see, you may use your reaction to release a powerful\nbioelectrical charge. The attacking creature suffers 2d4 lightning damage and cannot take reactions until the end of its next turn.</p>\n<p>Alternatively, you may use your Action to touch one creature and end the stunned condition or stabilize it.</p>\n<p>You may use this feature between long rests equal to your Constitution modifier (minimum 1).</p><p><strong>Solar Dependency.</strong> In addition to food and water, you must also immerse yourself in a source of UV radiation for at least 1 hour per\nday. If you do not, you automatically suffer one level of exhaustion at the end of that day.</p><p><strong>Survivalist.</strong> Angara have a knack for living in harsh environments. You have proficiency in the Survival skill.</p>",
+      "chat": ""
+    },
+    "identifier": "angara",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "M0oQE7KzYCZq6KjE": {
+        "_id": "M0oQE7KzYCZq6KjE",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 2
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ikEy5Bfg3OH8y3U1": {
+        "_id": "ikEy5Bfg3OH8y3U1",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Angara are slightly taller, on average, than humans, ranging from 174cm (5'8\") to 204cm (6'8\"). Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "SjKcfDDEp8LsjZ1Y": {
+        "_id": "SjKcfDDEp8LsjZ1Y",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.0DlOufhVHjyZpDNd",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.ahcFyMPAmNmYAlpW",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.8wlMsWWd70es5fv7",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.enV9jMetBw1DP5Pi",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Angara",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "andromeda",
+      "galaxy": "andromeda"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zuYX6hp3wFss8JCk"
+}

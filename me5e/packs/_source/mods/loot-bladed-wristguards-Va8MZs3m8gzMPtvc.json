@@ -1,0 +1,69 @@
+{
+  "_id": "Va8MZs3m8gzMPtvc",
+  "name": "Bladed Wristguards",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "ATgTbzgnzbjTBUuW",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Armor mod · Arms · Batarian State Arms</em></p><p><strong>Fits:</strong> Light, Medium, Heavy</p><blockquote>Reinforce armor with razor-sharp blades that deal damage to melee attackers.</blockquote><p>When you are hit with a melee attack, deal 1d6 piercing damage back at the attacker.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "bladed-wristguards",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 5000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "armor"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "armor",
+        "placement": "arms",
+        "availability": [
+          "light",
+          "medium",
+          "heavy"
+        ],
+        "fx": {}
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Va8MZs3m8gzMPtvc"
+}

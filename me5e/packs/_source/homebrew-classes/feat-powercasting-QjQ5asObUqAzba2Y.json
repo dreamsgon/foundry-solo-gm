@@ -1,0 +1,46 @@
+{
+  "_id": "QjQ5asObUqAzba2Y",
+  "name": "Powercasting",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<h3>Casting powers</h3>\n<p>The Engi Knight Powers table shows how many Tech Points you have to cast your powers of 1st level or higher. To cast one\nof these powers using the Engineer's power list, you must expend a number of Tech Points equal to the power's level or\nhigher. You regain all expended Tech Points when you finish a long rest.</p>\n<p>You are limited in the number of Tech Points you can spend to use a power as indicated in the Tech Point\nLimit column of the Engi Knight table.</p>\n<p>For example, a 9th level Engi Knight can cast powers for 1 or 2 Tech Points</p>\n<h3>Powers Known of 1st Level and Higher</h3>\n<p>Starting at 3rd level, you know two 1st-level powers of your choice from the Engineer power list. The Powers Known\ncolumn of the Engi Knight table shows when you learn more Engineer powers of your choice. Each of these powers must\nbe of a level for which you have Tech Points. For instance, when you reach 10th level in this subclass,\nyou can learn one new power of 1st or 2nd level.</p>\n<p>Engi Knights cannot use advancements to Engineer Powers, nor can your choice of learned powers be changed after\nlearning them as your AI is utilising these abilities on the Soldier's behalf, not the Soldier\nmaintaining the Omni-tool like an Engineer would.</p>\n<h3>Powercasting Ability</h3>\n<p>Engi Knights use a modified Omni-tool, maintained by your onboard Armor/Suit AI. As a Engi Knight, you use your\nIntelligence whenever a Tech Power refers to your Powercasting ability. In addition, you use your Intelligence\nmodifier when setting the saving throw DC for a Tech Power you cast and when making an attack roll with one.</p>\n<p><strong>Power save DC</strong> = 8 + your proficiency bonus + your Intelligence modifier</p>\n<p><strong>Power attack modifier</strong> = your proficiency bonus + your Intelligence modifier</p>\n<h4>Engi Knight Powers</h4>\n<p>Level|Powers Known|Tech Points|Tech Point Limit\n--|--|--\n3rd|2|2|1\n4th|3|3|1\n5th|3|3|1\n6th|3|3|1\n7th|4|6|1\n8th|5|6|1\n9th|5|8|2\n10th|6|10|2\n11th|7|10|2\n12th|7|10|2\n13th|8|12|2\n14th|9|12|2\n15th|9|12|2\n16th|10|14|2\n17th|10|16|3\n18th|10|16|3\n19th|11|20|3\n20th|12|20|3</p>",
+      "chat": ""
+    },
+    "identifier": "powercasting-engi-knight",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Engi Knight 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!QjQ5asObUqAzba2Y"
+}

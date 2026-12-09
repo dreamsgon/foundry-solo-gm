@@ -1,0 +1,121 @@
+{
+  "_id": "0v3XW9liDE1RF3Kd",
+  "name": "Human Variant",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "744jybheIdXbH6GH",
+  "system": {
+    "description": {
+      "value": "<p>If you wish to play a Variant: Human, replace the Ability Score Increase, Skill Expertise, Skill Proficiencies, and Tool\nproficiency traits with the following.</p>\n<p><strong>Age.</strong> Humans reach adulthood in their late teens and live between 125 and 150 years.</p>\n<p><strong>Alignment.</strong> Humans tend toward no particular alignment. The best and the worst are found among them.</p>\n<p><strong>Size.</strong> Humans vary widely in height and build, from barely 1.5 meters to well over 2 meters tall. Regardless of your position in that range, your size is Medium.</p>\n<h3>Traits</h3><p><strong>Feat.</strong> You gain one feat of your choice.</p><p><strong>Skill Proficiency.</strong> Your choice of skill proficiency.</p>",
+      "chat": ""
+    },
+    "identifier": "human-variant",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "FiKVbWF8A4yTxWjl": {
+        "_id": "FiKVbWF8A4yTxWjl",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 2
+        },
+        "value": {},
+        "flags": {}
+      },
+      "gqzlpmeSCFSOmZsg": {
+        "_id": "gqzlpmeSCFSOmZsg",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Humans vary widely in height and build, from barely 1.5 meters to well over 2 meters tall. Regardless of your position in that range, your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "RdYvxlJljigLe1Lt": {
+        "_id": "RdYvxlJljigLe1Lt",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.2UBFejXJCpjwaFlS",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.MMRfAtp9fCfGUork",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Human",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!0v3XW9liDE1RF3Kd"
+}

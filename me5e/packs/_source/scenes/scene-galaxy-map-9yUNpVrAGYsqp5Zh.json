@@ -1,0 +1,64 @@
+{
+  "_id": "9yUNpVrAGYsqp5Zh",
+  "name": "Galaxy Map",
+  "navName": "Galaxy Map",
+  "active": false,
+  "navigation": true,
+  "navOrder": 3,
+  "width": 1920,
+  "height": 1080,
+  "padding": 0,
+  "backgroundColor": "#050c18",
+  "background": {
+    "src": null
+  },
+  "grid": {
+    "type": 0,
+    "size": 100
+  },
+  "tokenVision": false,
+  "fog": {
+    "exploration": false
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "initial": {
+    "x": 960,
+    "y": 540,
+    "scale": 1
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [],
+  "journal": null,
+  "playlist": null,
+  "folder": "HxZYsE2joQOF4vq6",
+  "sort": 300,
+  "flags": {
+    "me5e-dnd5e": {
+      "missionComputer": "galaxy"
+    }
+  },
+  "ownership": {
+    "default": 2
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!scenes!9yUNpVrAGYsqp5Zh"
+}

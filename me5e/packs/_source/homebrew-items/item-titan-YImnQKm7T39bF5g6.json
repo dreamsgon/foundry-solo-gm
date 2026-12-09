@@ -1,0 +1,20 @@
+{
+  "_id": "YImnQKm7T39bF5g6",
+  "name": "Titan",
+  "type": "Item",
+  "folder": "bn92lVjr8ZkYfjFI",
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!YImnQKm7T39bF5g6"
+}

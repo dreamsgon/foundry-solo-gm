@@ -1,0 +1,801 @@
+{
+  "_id": "PdNrkxgCHKg9JyuY",
+  "name": "Tracker",
+  "type": "class",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "Hv2yH6n4evZoNBvi",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Helios</em></p><p>While infiltrators may excel at taking down high priority sapient targets, Trackers are experts at finding all sorts of\nother prey. Be it footprints, remains of their food, scratches or markings on trees or whatever else, they are\nrelentless when it comes to finding whatever beast, or man, it is they are pursuing.</p><h3>Hit Points</h3><p><strong>Hit Dice:</strong> 1d10 per Tracker level</p><h3>Proficiencies</h3><ul><li><strong>Armor:</strong> Light Armor, Medium Armor</li><li><strong>Weapon:</strong> Heavy Pistols, and choose 2 from Melee, Sniper Rifles, and Shotguns</li><li><strong>Tool:</strong> Cook's Utensils</li><li><strong>Skill:</strong> Choose three from Acrobatics, Athletics, Deception, Intimidation, Medicine, Perception, Persuasion, Science, Sleight of Hand, Stealth, Survival, and Vehicle Handling</li><li><strong>Saving Throw:</strong> Strength, Dexterity</li></ul><h3>Starting Equipment</h3><ul><li>(a) Monomolecular Blade (b) Omni-Blade or (c) Omni-Claws</li><li>(a) M-3 Predator or (b) M-92 Mantis or (c) M-27 Scimitar</li><li>(a) Light Stock Armor or (b) Medium Stock Armor</li><li>Cook's Utensils</li></ul><h3>The Tracker</h3><table><thead><tr><th>Level</th><th>Prof.</th><th>Features</th></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>Animal Companion, Powercasting, Tracker Affinity</td></tr><tr><td>2nd</td><td>+2</td><td>Combat Powers, Training Regimens</td></tr><tr><td>3rd</td><td>+2</td><td>Subclass feature</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score Improvement</td></tr><tr><td>5th</td><td>+3</td><td>Seamless Command, Training Regimens</td></tr><tr><td>6th</td><td>+3</td><td>Tracker Affinity Improvement</td></tr><tr><td>7th</td><td>+3</td><td>Training Regimens, Subclass feature</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score Improvement</td></tr><tr><td>9th</td><td>+4</td><td>Training Regimens</td></tr><tr><td>10th</td><td>+4</td><td>Subclass feature</td></tr><tr><td>11th</td><td>+4</td><td>Second Tracker Affinity, Training Regimens</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score Improvement</td></tr><tr><td>13th</td><td>+5</td><td>Training Regimens</td></tr><tr><td>14th</td><td>+5</td><td>Second Tracker Affinity Improvement, Subclass feature</td></tr><tr><td>15th</td><td>+5</td><td>Training Regimens</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score Improvement</td></tr><tr><td>17th</td><td>+6</td><td>Training Regimens</td></tr><tr><td>18th</td><td>+6</td><td>Wild Senses</td></tr><tr><td>19th</td><td>+6</td><td>Training Regimens, Ability Score Improvement</td></tr><tr><td>20th</td><td>+6</td><td>Ultimate Evolution</td></tr></tbody></table>",
+      "chat": ""
+    },
+    "identifier": "tracker",
+    "levels": 1,
+    "hd": {
+      "denomination": "d10",
+      "spent": 0,
+      "additional": ""
+    },
+    "primaryAbility": {
+      "value": [
+        "str",
+        "dex"
+      ],
+      "all": false
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "wis",
+      "preparation": {
+        "formula": "max(1, floor(@classes.tracker.levels * 0.5) + @abilities.wis.mod)"
+      }
+    },
+    "advancement": {
+      "tW0B2orhimL4TiEc": {
+        "_id": "tW0B2orhimL4TiEc",
+        "type": "HitPoints",
+        "configuration": {},
+        "value": {},
+        "flags": {},
+        "name": "",
+        "hint": ""
+      },
+      "RIc5qqungNpRUFdt": {
+        "_id": "RIc5qqungNpRUFdt",
+        "type": "ItemGrant",
+        "level": 1,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.9BDMjt7hEa7vEGcw",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.FTO8dvSup5FnzsU9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.uStpIYo1JZiFFZL4",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "xCkyebsvQCrwVYVg": {
+        "_id": "xCkyebsvQCrwVYVg",
+        "type": "ItemGrant",
+        "level": 2,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.dii459iZLRGutMvk",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.QTS5UtU48spOxAz8",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "BTnbPR4toi9AT2yh": {
+        "_id": "BTnbPR4toi9AT2yh",
+        "type": "ItemGrant",
+        "level": 5,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.ahqDzkq8ihjnbyFa",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.z4bFHwSu3NzZKJaF",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "30wk7BGjCVo6Ty4r": {
+        "_id": "30wk7BGjCVo6Ty4r",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.d8rNLSi8NanTNO5q",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "COOlqAZWM74Ag3SS": {
+        "_id": "COOlqAZWM74Ag3SS",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.4k0u9yhAJRb8jZVb",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "hPyY3vkcKbVGhMDz": {
+        "_id": "hPyY3vkcKbVGhMDz",
+        "type": "ItemGrant",
+        "level": 9,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Sidm0yvs6b9JANeJ",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "0ldr2KQC8DeyExOI": {
+        "_id": "0ldr2KQC8DeyExOI",
+        "type": "ItemGrant",
+        "level": 11,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.mfcyFANKNmjPySnl",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.QZpa8B67jY7p8ntH",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "RJgNZgz777EVE5K9": {
+        "_id": "RJgNZgz777EVE5K9",
+        "type": "ItemGrant",
+        "level": 13,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.InnF4sY2n4EDWuMO",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "UdSyi6yKSQazgla5": {
+        "_id": "UdSyi6yKSQazgla5",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.nKeUXrcmJDOuQqis",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "iN6ukUM0rSiCnmSf": {
+        "_id": "iN6ukUM0rSiCnmSf",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.RTM4nhCp9BNzLATg",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "QNbS7htahl3BMXJi": {
+        "_id": "QNbS7htahl3BMXJi",
+        "type": "ItemGrant",
+        "level": 17,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.pPr4vhpUOUESdKDJ",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "9ZzS23J8luEvTu5o": {
+        "_id": "9ZzS23J8luEvTu5o",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.rq3IQCLNaJgL8vpF",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "k2efQaw1r057FNkY": {
+        "_id": "k2efQaw1r057FNkY",
+        "type": "ItemGrant",
+        "level": 19,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.wfBehA7PFuqJlIrd",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ONzz7KfhG5IHCMXG": {
+        "_id": "ONzz7KfhG5IHCMXG",
+        "type": "ItemGrant",
+        "level": 20,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.oPI7H3hpYIpMFlq7",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "TDHHqduA9ATCyEeB": {
+        "_id": "TDHHqduA9ATCyEeB",
+        "type": "ItemChoice",
+        "level": 0,
+        "name": "Combat Powers",
+        "hint": "",
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "2": {
+              "count": 1,
+              "replacement": false
+            },
+            "6": {
+              "count": 1,
+              "replacement": true
+            },
+            "10": {
+              "count": 1,
+              "replacement": true
+            },
+            "16": {
+              "count": 1,
+              "replacement": true
+            }
+          },
+          "type": "spell",
+          "sorting": "a",
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.v9MhIhyA4hdUPbkQ",
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.LxSkQIjUjQyZyaTV",
+              "sort": 1
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.IzaYKPAzUv4wxqhd",
+              "sort": 2
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.Z3ij1WMzISxyogDi",
+              "sort": 3
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.UZ6QbrRqry4lrIC3",
+              "sort": 4
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.mBtkNT227UPV30Sg",
+              "sort": 5
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.iAPXfMNDSejSWOd3",
+              "sort": 6
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-powers.Item.Vv53FL1qJpzBo7Kt",
+              "sort": 7
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.Gl0cQCLaSouZctXH",
+              "sort": 8
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.Kz5EJVMmQnaWn1gF",
+              "sort": 9
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.2EOQmAl42MbCAjul",
+              "sort": 10
+            }
+          ],
+          "restriction": {
+            "level": "0",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "spell": {
+            "ability": [
+              "wis",
+              "int",
+              "cha"
+            ],
+            "method": "spell",
+            "prepared": 1,
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            }
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "flags": {}
+      },
+      "u3b0K3ihTVivvNzF": {
+        "_id": "u3b0K3ihTVivvNzF",
+        "type": "Trait",
+        "level": 1,
+        "name": "Saving Throw Proficiencies",
+        "hint": "",
+        "classRestriction": "primary",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:str",
+            "saves:dex"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "DwHGeuC9kL7sxYTW": {
+        "_id": "DwHGeuC9kL7sxYTW",
+        "type": "Trait",
+        "level": 1,
+        "name": "Skill Proficiencies",
+        "hint": "",
+        "classRestriction": "primary",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 3,
+              "pool": [
+                "skills:acr",
+                "skills:ath",
+                "skills:dec",
+                "skills:itm",
+                "skills:med",
+                "skills:prc",
+                "skills:per",
+                "skills:slt",
+                "skills:ste",
+                "skills:sur",
+                "skills:veh"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "saTxy10ue3nBE1D3": {
+        "_id": "saTxy10ue3nBE1D3",
+        "type": "Trait",
+        "level": 1,
+        "name": "Armor Proficiencies",
+        "hint": "",
+        "classRestriction": "primary",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "ZL27rmUPahPjZKkb": {
+        "_id": "ZL27rmUPahPjZKkb",
+        "type": "Trait",
+        "level": 1,
+        "name": "Weapon Proficiencies",
+        "hint": "",
+        "classRestriction": "primary",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:heavyPistol"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "weapon:melee",
+                "weapon:shotgun",
+                "weapon:sniperRifle"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "uTjyOjNSlCdU9MYH": {
+        "_id": "uTjyOjNSlCdU9MYH",
+        "type": "AbilityScoreImprovement",
+        "level": 4,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": []
+        },
+        "value": {
+          "type": "asi"
+        },
+        "flags": {}
+      },
+      "f8m5GDRvhwlNWCIP": {
+        "_id": "f8m5GDRvhwlNWCIP",
+        "type": "AbilityScoreImprovement",
+        "level": 8,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": []
+        },
+        "value": {
+          "type": "asi"
+        },
+        "flags": {}
+      },
+      "g0eFYjMP1TkKgBtG": {
+        "_id": "g0eFYjMP1TkKgBtG",
+        "type": "AbilityScoreImprovement",
+        "level": 12,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": []
+        },
+        "value": {
+          "type": "asi"
+        },
+        "flags": {}
+      },
+      "QsvW9WK1xcwaKXso": {
+        "_id": "QsvW9WK1xcwaKXso",
+        "type": "AbilityScoreImprovement",
+        "level": 16,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": []
+        },
+        "value": {
+          "type": "asi"
+        },
+        "flags": {}
+      },
+      "mOyeHPmLlKm3pGP7": {
+        "_id": "mOyeHPmLlKm3pGP7",
+        "type": "AbilityScoreImprovement",
+        "level": 19,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": []
+        },
+        "value": {
+          "type": "asi"
+        },
+        "flags": {}
+      },
+      "0CnLEZfZecxAoH9J": {
+        "_id": "0CnLEZfZecxAoH9J",
+        "type": "Subclass",
+        "level": 3,
+        "configuration": {},
+        "value": {
+          "document": null,
+          "uuid": null
+        },
+        "flags": {},
+        "name": "",
+        "hint": ""
+      }
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "properties": [],
+    "startingEquipment": [
+      {
+        "_id": "1Xr7VAb5AI24UQLz",
+        "group": null,
+        "sort": 100000,
+        "type": "OR",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "zj306uBXYpUyMaN9",
+        "group": "1Xr7VAb5AI24UQLz",
+        "sort": 100000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.weapons.Item.GcBwQllOY6wrtVFV",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "86T2dRUzVNZNtUE1",
+        "group": "1Xr7VAb5AI24UQLz",
+        "sort": 200000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.weapons.Item.oBBhgdNKNro6g6Ob",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "rUeoJRuSsUhXjHe6",
+        "group": "1Xr7VAb5AI24UQLz",
+        "sort": 300000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.homebrew-items.Item.0Nk4z7rMvfGobKdR",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "Um7xAtVyaPZv4vNT",
+        "group": null,
+        "sort": 200000,
+        "type": "OR",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "rwcwHH7VtufVislA",
+        "group": "Um7xAtVyaPZv4vNT",
+        "sort": 100000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.weapons.Item.r6t8UyOIM35CzZ15",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "jPBXVgrW2robh1n2",
+        "group": "Um7xAtVyaPZv4vNT",
+        "sort": 200000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.weapons.Item.VSQ3vJFvNAGAZHfY",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "vcNOgrMJi6ow7c24",
+        "group": "Um7xAtVyaPZv4vNT",
+        "sort": 300000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.weapons.Item.7Su1O3udEUFgzmE1",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "rHNGrGyQbDx8tClt",
+        "group": null,
+        "sort": 300000,
+        "type": "OR",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "hU0n3K2imQHNwr6d",
+        "group": "rHNGrGyQbDx8tClt",
+        "sort": 100000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.armor.Item.PJ3NYaHFBccjlBBY",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "WvVFHjKpfMIZMB0x",
+        "group": "rHNGrGyQbDx8tClt",
+        "sort": 200000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.armor.Item.EK6OhNtGfpH8Rifq",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "Qvcr4sufesewgfYu",
+        "group": null,
+        "sort": 400000,
+        "type": "linked",
+        "count": 1,
+        "key": "Compendium.me5e-dnd5e.tools.Item.S86mtFnG7EX6EF0C",
+        "requiresProficiency": false
+      }
+    ],
+    "wealth": ""
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!PdNrkxgCHKg9JyuY"
+}

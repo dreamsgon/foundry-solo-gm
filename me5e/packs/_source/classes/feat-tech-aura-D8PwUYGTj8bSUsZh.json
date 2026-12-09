@@ -1,0 +1,46 @@
+{
+  "_id": "D8PwUYGTj8bSUsZh",
+  "name": "Tech Aura",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>In addition to the standard defensive VI, you've augmented your Tech Armor to run different VI packages.</p>\n<p>At 7th level, when you activate tech armor, you can choose to run a different VI package instead. When you activate an\nalternate package, you do not gain hit points. Instead, you and any friendly creature within 30 ft. of you gain\nthe effect of the package for 1 hour. You may only have one tech armor active at once.</p>\n<table>\n<thead>\n<tr>\n<th>Package</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Defensive</td>\n<td>This is the standard Tech Armor package. It does not affect friendly creatures within 30 ft..</td>\n</tr>\n<tr>\n<td>Anti-biotic</td>\n<td>Resistance to force and necrotic damage.</td>\n</tr>\n<tr>\n<td>Anti-tech</td>\n<td>Resistance to fire and cold damage.</td>\n</tr>\n<tr>\n<td>Grounded</td>\n<td>Resistance to lightning damage.</td>\n</tr>\n<tr>\n<td>Reactive</td>\n<td>Add your powercasting modifier to Strength or Dexterity saving throws.</td>\n</tr>\n<tr>\n<td>Speed</td>\n<td>Increase speed by 15 ft.. Can take the Disengage action as a bonus action.</td>\n</tr>\n<tr>\n<td>Regen</td>\n<td>Regenerate shield points equal to your powercasting modifier on the start of each of your turns.</td>\n</tr>\n<tr>\n<td>Inspiring Music</td>\n<td>Advantage on saving throws against becoming frightened or charmed.</td>\n</tr>\n<tr>\n<td>Brute force</td>\n<td>Friendly creatures within your aura deal an additional 1d8 bludgeoning damage with melee attacks.</td>\n</tr>\n<tr>\n<td>Negation Field</td>\n<td>Friendly creatures within your aura can't be primed.</td>\n</tr>\n</tbody>\n</table>",
+      "chat": ""
+    },
+    "identifier": "tech-aura-1",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Guardian 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!D8PwUYGTj8bSUsZh"
+}

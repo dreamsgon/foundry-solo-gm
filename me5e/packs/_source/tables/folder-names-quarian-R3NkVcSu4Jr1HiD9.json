@@ -1,0 +1,486 @@
+{
+  "_id": "R3NkVcSu4Jr1HiD9",
+  "name": "Names: Quarian",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Add \"vas\" and the current ship, or \"nar\" and the birth ship (table: Quarian Ships).",
+  "folder": "ObUvm0HnrLSuNHVB",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!R3NkVcSu4Jr1HiD9",
+  "results": [
+    {
+      "_id": "xWoms2u2pPWdR50Y",
+      "type": "text",
+      "name": "Aela'Venn",
+      "description": "Aela'Venn",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.xWoms2u2pPWdR50Y"
+    },
+    {
+      "_id": "B2VXJ3vBbTkRAK0v",
+      "type": "text",
+      "name": "Bira'Ossan",
+      "description": "Bira'Ossan",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.B2VXJ3vBbTkRAK0v"
+    },
+    {
+      "_id": "Jeh9oAV61y9Js0pg",
+      "type": "text",
+      "name": "Dano'Ketar",
+      "description": "Dano'Ketar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.Jeh9oAV61y9Js0pg"
+    },
+    {
+      "_id": "DJtkem58Bnj6lCdv",
+      "type": "text",
+      "name": "Essa'Rolan",
+      "description": "Essa'Rolan",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.DJtkem58Bnj6lCdv"
+    },
+    {
+      "_id": "3NYXRt8IIvAVfSPD",
+      "type": "text",
+      "name": "Fira'Lendo",
+      "description": "Fira'Lendo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.3NYXRt8IIvAVfSPD"
+    },
+    {
+      "_id": "nIBcmRxFQqirnPTH",
+      "type": "text",
+      "name": "Hado'Mirr",
+      "description": "Hado'Mirr",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.nIBcmRxFQqirnPTH"
+    },
+    {
+      "_id": "y30lepRiw8Gq4HWh",
+      "type": "text",
+      "name": "Ilen'Tavo",
+      "description": "Ilen'Tavo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.y30lepRiw8Gq4HWh"
+    },
+    {
+      "_id": "JW1uAnTAzwYFwQwI",
+      "type": "text",
+      "name": "Jora'Sev",
+      "description": "Jora'Sev",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.JW1uAnTAzwYFwQwI"
+    },
+    {
+      "_id": "EUy6zSo164pnZp9e",
+      "type": "text",
+      "name": "Kael'Danno",
+      "description": "Kael'Danno",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.EUy6zSo164pnZp9e"
+    },
+    {
+      "_id": "PtlVPCfaT1HDyI9i",
+      "type": "text",
+      "name": "Lisa'Nevo",
+      "description": "Lisa'Nevo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.PtlVPCfaT1HDyI9i"
+    },
+    {
+      "_id": "A4xoHBh1jRCvY1nw",
+      "type": "text",
+      "name": "Mira'Tolen",
+      "description": "Mira'Tolen",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.A4xoHBh1jRCvY1nw"
+    },
+    {
+      "_id": "kW7p9JOIzyCgfRre",
+      "type": "text",
+      "name": "Nedo'Vasa",
+      "description": "Nedo'Vasa",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.kW7p9JOIzyCgfRre"
+    },
+    {
+      "_id": "LLRm3YB5rDNZ9pEN",
+      "type": "text",
+      "name": "Oren'Halla",
+      "description": "Oren'Halla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.LLRm3YB5rDNZ9pEN"
+    },
+    {
+      "_id": "OJNX2K0rZ5Da30l6",
+      "type": "text",
+      "name": "Pala'Dirin",
+      "description": "Pala'Dirin",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.OJNX2K0rZ5Da30l6"
+    },
+    {
+      "_id": "BoJpGUcLCWViDB4l",
+      "type": "text",
+      "name": "Raan'Sola",
+      "description": "Raan'Sola",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.BoJpGUcLCWViDB4l"
+    },
+    {
+      "_id": "oRfrsI3bi0eMLo04",
+      "type": "text",
+      "name": "Sela'Vorn",
+      "description": "Sela'Vorn",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.oRfrsI3bi0eMLo04"
+    },
+    {
+      "_id": "V6WAPiOzqho8ab2p",
+      "type": "text",
+      "name": "Tavi'Ressa",
+      "description": "Tavi'Ressa",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.V6WAPiOzqho8ab2p"
+    },
+    {
+      "_id": "AqFPHKzLPVPDpDcM",
+      "type": "text",
+      "name": "Uri'Kanno",
+      "description": "Uri'Kanno",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.AqFPHKzLPVPDpDcM"
+    },
+    {
+      "_id": "mfkbxIvuyUrTDtmf",
+      "type": "text",
+      "name": "Vael'Shedda",
+      "description": "Vael'Shedda",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.mfkbxIvuyUrTDtmf"
+    },
+    {
+      "_id": "FQdQizavNk8RGqIt",
+      "type": "text",
+      "name": "Zaal'Peri",
+      "description": "Zaal'Peri",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!R3NkVcSu4Jr1HiD9.FQdQizavNk8RGqIt"
+    }
+  ]
+}

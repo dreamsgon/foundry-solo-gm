@@ -1,0 +1,62 @@
+{
+  "_id": "XWA9Vjz1Tp9xNYOk",
+  "name": "Hacking Tools",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>Hacking tools are used to override security systems in order to gain access to encrypted files, open locked doors, or\nsabotage security devices such as cameras, turrets, or mechs. Proficiency with the tools also grants you a general knowledge\nof VIs, encryption techniques, and cryptography.</p>\n<p><strong>Perception</strong>. You're understanding of patterns and cryptography gives you insight when discerning information from unknown languages.</p>\n<p><strong>Investigation</strong>. You gain additional insight when utilizing networked systems (such as the exonet) to find information.</p>\n<p><strong>Fortify</strong>. Just as you can break down security, you can also fortify it. For each hour of work,\nyou can further encrypt an electronic data package, rebuff a security device, or harden a network to attack, increasing\nthe DC to hack it by 1 (maximum 5).</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Disable a security system</td>\n<td>Varies</td>\n</tr>\n<tr>\n<td>Decrypt a data package</td>\n<td>Varies</td>\n</tr>\n<tr>\n<td>Falsify electronic documents</td>\n<td>Varies</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "hacking-tools",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "int",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "",
+      "baseItem": "hacking"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!XWA9Vjz1Tp9xNYOk"
+}

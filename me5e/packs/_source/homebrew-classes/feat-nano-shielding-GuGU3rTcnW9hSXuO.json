@@ -1,0 +1,46 @@
+{
+  "_id": "GuGU3rTcnW9hSXuO",
+  "name": "Nano Shielding",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, your nanomachines emit an electromagnetic field strong enough to project a shield around you. You gain a\nspecial kind of shield, with shield points equal to your Soldier level. These shields are not considered\nvulnerable to Lightning damage, and melee weapons do not bypass it. Every turn at the beginning of your turn,\nyou recover your Proficiency modifier shield points, even if you attacked in the previous round.</p>\n<p>Your Nanite Armor's AC is now 13+Con Modifier.</p>",
+      "chat": ""
+    },
+    "identifier": "nano-shielding",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Nanobreaker 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GuGU3rTcnW9hSXuO"
+}

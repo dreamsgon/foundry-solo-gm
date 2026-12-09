@@ -1,0 +1,46 @@
+{
+  "_id": "wpv2ppPRWTitj7lx",
+  "name": "Judgement",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>Your might and ability to hold your ground against difficult odds start to weaken the resolve of lesser\ngangs and other troublemakers.</p>\n<p>At 7th level, whenever a failed attack roll is made against you (The attack missed), you may use a reaction to make\nthat same enemy creature succeed on a Wisdom saving throw (DC= 8 + Constitution modifier + Proficiency Bonus) or become\nFrightened of you for 1 minute. The affected creature may roll another Wisdom saving throw at the end of each of\ntheir next turns. On a success, they're no longer Frightened.</p>\n<p>Additionally, if you have 0 charges of Justice when you roll for initiative, you regain one use of Justice.</p>",
+      "chat": ""
+    },
+    "identifier": "judgement",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Legionnaire 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wpv2ppPRWTitj7lx"
+}

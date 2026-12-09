@@ -1,0 +1,90 @@
+{
+  "_id": "BkHs1zgtVWhaFqIh",
+  "name": "Gym & Training Room",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/recruit.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>Weights, a sparring ring and a firing range with a holographic target generator. Crew who stay in shape stay alive. <strong>Ship effect.</strong> A character who trains here for a long rest can swap one tool or weapon proficiency for another that a hireling here knows, the same as downtime Training. <strong>Order: Recruit.</strong> The trainers recruit up to four defenders, who arrive with basic combat training.</p><p><em>Roomy: about 16 squares of deck space. Install cost 1,000 cr and 45 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 9+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "gym-training-room",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "roomy"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": 4
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 1
+    },
+    "level": 9,
+    "order": "recruit",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "roomy",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "trainingArea"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!BkHs1zgtVWhaFqIh"
+}

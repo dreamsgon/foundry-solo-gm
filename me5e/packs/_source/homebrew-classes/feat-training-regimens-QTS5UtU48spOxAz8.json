@@ -1,0 +1,178 @@
+{
+  "_id": "QTS5UtU48spOxAz8",
+  "name": "Training Regimens",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/tracker.svg",
+  "folder": "xACGer6ThhuHpgqW",
+  "system": {
+    "description": {
+      "value": "<p>No one ever stops learning, least of all the pets in the employ of a skilled Tracker.</p>\n<p>Starting at 2nd level, your pet is able to learn two training regimens, choosing from the list below.</p>\n<p>If a regimen has prerequisites, you must meet them to learn it. You can learn the regimen at the same time that you\nmeet its prerequisites. A level prerequisite refers to your level in this class.</p>\n<p>You gain 2 training regimens at level 2, gaining another at levels 5, 7, 9, 11, 13, 15, 17 and 19.</p>\n<p>When you gain a level in the Tracker class, you may replace one of the regimen you've taught your pet with another.</p>",
+      "chat": ""
+    },
+    "identifier": "training-regimens",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Tracker 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "fpqwEZJHsgi07D3I": {
+        "_id": "fpqwEZJHsgi07D3I",
+        "type": "ItemChoice",
+        "name": "Training Regimens",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 2,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.PuPskUJgn0yt1cPV"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.QH4pHpYC0lUFABSS"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.skjmAH1GMNQkFBkk"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.fTlVhHtWE65fi1Sg"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.BXJbkplhGN5hDeZU"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.1LcAXHAEIgIwlu6N"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.zt4oiI6aOIM5iA1Y"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.0ShwCqHwMhkidViv"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.R9iwArrpDmeTBUuP"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.yxarvnB05v244pAw"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.HYfOMkTxYkFSIJ2B"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.isBICwnxCy5Cb8ww"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.mcGbgzpnBL0AMDUL"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.gyyCTGRPQkIKn079"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.GQTgQrM27arlpbWv"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.2XWz3Es2kt8fxHRD"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.96dVBw23zAPakYel"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.UqFOMbbT17BaO1J3"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.TqmRgiwhXqBuurCA"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.QehDIsvX7pUGoKks"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.8ViJrSc0SYK3jRU2"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.NOByzfP5olCj3t1k"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.Nn2LIorC9Hg39A2x"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.QVgMnHSQUv4qoxvV"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.DZ5ENC6pAWpdMlzA"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.uwZw7yxi7eeZp4xv"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.PIEJurrV670uQhr8"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.N0dbEeDG7VKaEHut"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.5QhG2bX4DyyjwNNN"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.4kKY79Q0KKlJYBKb"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.1knHaogycKroM3KI"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.paTfZ3LfKV92Dzc7"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!QTS5UtU48spOxAz8"
+}

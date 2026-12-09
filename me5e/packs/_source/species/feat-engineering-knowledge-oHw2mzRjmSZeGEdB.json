@@ -1,0 +1,140 @@
+{
+  "_id": "oHw2mzRjmSZeGEdB",
+  "name": "Engineering Knowledge",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "2jtmmcdO0sJXfu8H",
+  "system": {
+    "description": {
+      "value": "<p>You gain proficiency in one tool of your choice from the following: Amorsmith’s Workbench, Tailor’s Tools, Tinker’s\nTools, or Weaponsmith’s Workbench.</p>\n<p>Additionally, you gain proficiency in one skill and expertise in another skill from the following: Electronics,\nEngineering, Investigation, or Science.</p>",
+      "chat": ""
+    },
+    "identifier": "engineering-knowledge",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "u5FoFJJpfRUuaaEN": {
+        "_id": "u5FoFJJpfRUuaaEN",
+        "type": "Trait",
+        "name": "Tool Proficiency",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:armorsmith",
+                "tool:art:tailor",
+                "tool:art:tinker",
+                "tool:art:weaponsmith"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "rtRU0nuPJaJx5zCP": {
+        "_id": "rtRU0nuPJaJx5zCP",
+        "type": "Trait",
+        "name": "Skill Proficiency",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ele",
+                "skills:eng",
+                "skills:inv",
+                "skills:sci"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "GPyruHlslxHHMx13": {
+        "_id": "GPyruHlslxHHMx13",
+        "type": "Trait",
+        "name": "Expertise",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "expertise",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ele",
+                "skills:eng",
+                "skills:inv",
+                "skills:sci"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Engineering Corps",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!oHw2mzRjmSZeGEdB"
+}

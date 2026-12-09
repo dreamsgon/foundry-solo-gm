@@ -1,0 +1,46 @@
+{
+  "_id": "KOPgiLdhqgjy6SLK",
+  "name": "Piercing Sweep",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 15th level, you don't need to spend a bonus action to switch targets with Tactical Sweep. Additionally, when you use\nTactical Sweep, you learn any damage immunities, damage resistances and vulnerabilities that your targets have.\nAgainst targets marked by Tactical Sweep, vulnerability triples the damage they receive instead of doubling it.</p>",
+      "chat": ""
+    },
+    "identifier": "piercing-sweep",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Migrant Marine 15",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 15
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!KOPgiLdhqgjy6SLK"
+}

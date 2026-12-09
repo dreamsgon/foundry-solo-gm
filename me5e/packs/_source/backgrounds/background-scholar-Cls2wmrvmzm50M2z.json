@@ -1,0 +1,136 @@
+{
+  "_id": "Cls2wmrvmzm50M2z",
+  "name": "Scholar",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Medicine, Science</p>\n<p><strong>Equipment</strong>. A VI that assists in looking up, recalling, storing information. It is intelligent enough to have conversations\nwith, providing a sounding board for your ideas and hypotheses. Additionally, you have 2,000 credits.</p>\n<p><strong>Feature: Researcher</strong>. When you attempt to learn or recall information, if you do not know it immediately, you often\nknow where and from whom you can obtain it. Usually, this information comes from the exonet or other learned person or\ncreature, Your GM might rule that the knowledge you seek is secreted away in an almost inaccessible place, or that it\nsimply cannot be found.</p>\n<p><strong>Specialty</strong>. To determine the nature of your scholarly training, roll a d8 or choose from the options in the table below.\nYou gain a tool proficiency based on your choice.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Field of Study</th>\n<th>Proficiency</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Chemistry</td>\n<td>Chemist's supplies or brewer's supplies</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Astronomy</td>\n<td>Starship system (navigation)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Engineering</td>\n<td>Tinker's tools</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Physics</td>\n<td>Starship system (drive)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Computer Science</td>\n<td>Starship system (EWS)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Biology</td>\n<td>Medical kit</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Philosophy</td>\n<td>choose either one musical instrument or one gaming set</td>\n</tr>\n<tr>\n<td>8</td>\n<td>General Studies</td>\n<td>choose either brewer's supplies, hacking tools, or starship system (SSC)</td>\n</tr>\n</tbody>\n</template></v-simple-table><hr>\n<h3>Suggested Characteristics</h3>\n<p>Scholars are defined by their extensive studies, and their characteristics reflect this life of study. A scholar values\nknowledge highly — sometimes in its own right, sometimes as a means toward other ideals.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Personality Trait</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I use polysyllabic words that convey the impression of great erudition.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I’ve read every book about every scientific study — or I like to boast that I have.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I’m used to helping out those who aren’t as smart as I am, and I patiently explain anything and everything to others.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>There’s nothing I like more than a good mystery.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I’m willing to listen to every side of an argument before I make my own judgment.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I … speak … slowly … when talking … to idiots, … which … almost … everyone … is … compared … to me.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>I am horribly, horribly awkward in social situations.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>I’m convinced that people are always trying to steal my secrets.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Ideal</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Knowledge. The path to power and self-improvement is through knowledge. (Neutral)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Beauty. What is beautiful points us beyond itself toward what is true. (Good)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Logic. Emotions must not cloud our logical thinking. (Lawful)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>No Limits. Nothing should fetter the infinite possibility inherent in all existence. (Chaotic)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Power. Knowledge is the path to power and domination. (Evil)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Self-Improvement. The goal of a life of study is the betterment of oneself. (Any)</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Bond</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>It is my duty to protect my students.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I have an ancient text or artifact that holds terrible secrets about the galaxy and must not fall into the wrong hands.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I work to preserve a library, university, or specialized school.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>My life’s work is a series of articles related to a specific field.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I’ve been searching my whole life for the answer to a certain question.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I owe a powerful person a great debt for a piece of knowledge they provided.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Flaw</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I am easily distracted by the promise of information.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Most people scream and run when they see a thresher maw. I stop and take notes on its anatomy.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Unlocking an ancient mystery is worth the price of a civilization.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I overlook obvious solutions in favor of complicated ones.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I speak without really thinking through my words, invariably insulting others.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I can’t keep a secret to save my life, or anyone else’s.</td>\n</tr>\n</tbody>\n</template></v-simple-table><p><me-source-reference pages=\"41\" source=\"basic\"></me-source-reference></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "scholar",
+    "advancement": {
+      "IyWOZQ1PdEnWVEdV": {
+        "_id": "IyWOZQ1PdEnWVEdV",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:med",
+            "skills:sci"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "wE7PxlX7dcgGm1y7": {
+        "_id": "wE7PxlX7dcgGm1y7",
+        "type": "ItemChoice",
+        "name": "Choose a specialty",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.QR1TiX6r5DuXYoR2",
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.3eaFZHoEHoeOILg7",
+              "sort": 1
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.4Sm2NLMXTfMiyYBO",
+              "sort": 2
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.q7XIaLsxpKE7wwXt",
+              "sort": 3
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.hLGwzYwab3zoEIBR",
+              "sort": 4
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.ubHxYlcgs8FnjJRb",
+              "sort": 5
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.klTP5bzhNcG8tfSy",
+              "sort": 6
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.backgrounds.Item.FzMXMtlt14EUS4cY",
+              "sort": 7
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": "",
+            "subtype": "",
+            "type": "background"
+          },
+          "sorting": "",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "aflXQvz9keSoxZkT",
+        "type": "currency",
+        "count": 2000,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "scholar"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Cls2wmrvmzm50M2z"
+}

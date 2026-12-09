@@ -1,0 +1,20 @@
+{
+  "_id": "HxZYsE2joQOF4vq6",
+  "name": "Mission Computer",
+  "type": "Scene",
+  "folder": null,
+  "sorting": "m",
+  "sort": 0,
+  "color": "#1f4f86",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!HxZYsE2joQOF4vq6"
+}

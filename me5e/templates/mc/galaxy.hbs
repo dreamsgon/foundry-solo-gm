@@ -1,0 +1,163 @@
+<section class="mc-page mc-page-galaxy{{#if edit}} is-edit{{/if}}{{#if linkMode}} is-linking{{/if}}">
+  <div class="gx-map"{{#if tintStyle}} style="{{tintStyle}}"{{/if}}>
+    <svg class="gx-svg {{svgClass}}" viewBox="{{viewBox}}" preserveAspectRatio="none" role="group" aria-label="{{localize 'ME5E.Galaxy.Map'}}">
+      <defs>
+        <radialGradient id="gx-core" cx="50%" cy="50%" r="50%">
+          <stop offset="0" class="gx-core-a" />
+          <stop offset=".35" class="gx-core-b" />
+          <stop offset="1" class="gx-core-c" />
+        </radialGradient>
+      </defs>
+      {{#if background}}
+        <image class="gx-bg-image" href="{{background}}" x="{{map.x}}" y="{{map.y}}" width="{{map.w}}" height="{{map.h}}" preserveAspectRatio="xMidYMid slice" />
+        <rect class="gx-bg-dim" x="{{map.x}}" y="{{map.y}}" width="{{map.w}}" height="{{map.h}}" />
+      {{else}}
+        <g class="gx-backdrop" aria-hidden="true">
+          {{#if showCore}}<ellipse cx="{{cx}}" cy="{{cy}}" rx="560" ry="330" fill="url(#gx-core)" />{{/if}}
+          {{#if showRings}}<g class="gx-rings">
+            <ellipse cx="{{cx}}" cy="{{cy}}" rx="150" ry="90" />
+            <ellipse cx="{{cx}}" cy="{{cy}}" rx="300" ry="180" />
+            <ellipse cx="{{cx}}" cy="{{cy}}" rx="450" ry="270" />
+            <ellipse cx="{{cx}}" cy="{{cy}}" rx="600" ry="360" />
+            <path d="M{{map.x}} {{cy}}H1120M{{cx}} {{map.y}}V790" />
+          </g>{{/if}}
+          {{#each stars}}<path class="gx-stars" d="{{d}}" stroke-width="{{w}}" opacity="{{o}}" />{{/each}}
+        </g>
+      {{/if}}
+
+      <g class="gx-regions">
+        {{#each regions}}
+        <g class="gx-region{{#if isCurrent}} is-current{{/if}}{{#if isSelected}} is-selected{{/if}}{{#if hidden}} is-hidden{{/if}}"
+           data-id="{{id}}" transform="translate({{x}} {{y}})" tabindex="0" role="button" aria-label="{{name}}, {{kindLabel}}"
+           {{#if color}}style="--gx-rc: {{color}}"{{/if}}>
+          <ellipse class="gx-region-fill" rx="{{rx}}" ry="{{ry}}" />
+          <ellipse class="gx-region-hit" rx="{{rx}}" ry="{{ry}}" />
+          <text class="gx-region-name" text-anchor="middle" dy="{{#if isCurrent}}-4{{else}}0{{/if}}">{{name}}</text>
+          {{#if isCurrent}}<text class="gx-here" text-anchor="middle" dy="10">{{../hereLabel}}</text>{{/if}}
+        </g>
+        {{/each}}
+      </g>
+
+      <g class="gx-links">
+        {{#each links}}<line class="gx-link{{#if active}} is-active{{/if}}" data-a="{{a}}" data-b="{{b}}" x1="{{x1}}" y1="{{y1}}" x2="{{x2}}" y2="{{y2}}" />{{/each}}
+      </g>
+
+      <g class="gx-nodes">
+        {{#each nodes}}
+        <g class="gx-node gx-kind-{{kind}}{{#if isCurrent}} is-current{{/if}}{{#if isSelected}} is-selected{{/if}}{{#if isLinkFrom}} is-linkfrom{{/if}}{{#if hidden}} is-hidden{{/if}}"
+           data-id="{{id}}" transform="translate({{x}} {{y}})" tabindex="0" role="button" aria-label="{{name}}, {{kindLabel}}"
+           {{#if color}}style="--gx-c: {{color}}"{{/if}}>
+          <circle class="gx-hit" r="{{hitR}}" />
+          {{#if isCurrent}}<circle class="gx-pulse" r="{{r}}" /><circle class="gx-pulse gx-pulse-2" r="{{r}}" />{{/if}}
+          {{#if img}}
+            <clipPath id="gx-clip-{{id}}"><circle r="{{imgR}}" /></clipPath>
+            <circle class="gx-img-back" r="{{imgR}}" />
+            <image class="gx-img" href="{{img}}" x="-{{imgR}}" y="-{{imgR}}" width="{{imgD}}" height="{{imgD}}" clip-path="url(#gx-clip-{{id}})" preserveAspectRatio="xMidYMid slice" />
+            <circle class="gx-ring gx-img-ring" r="{{imgRing}}" />
+          {{else}}
+          <g class="gx-shape" transform="scale({{scale}})">
+          {{#if isCluster}}
+            <circle class="gx-disc" r="20" /><circle class="gx-disc gx-disc-in" r="{{inner}}" />
+            <circle class="gx-core" r="4.5" />
+          {{else if isRelay}}
+            <circle class="gx-ring" r="9" />
+            <path class="gx-relay-mark" d="M0 -5L4.4 3L-4.4 3Z" />
+          {{else if isStation}}
+            <rect class="gx-core gx-diamond" x="-5.5" y="-5.5" width="11" height="11" transform="rotate(45)" />
+          {{else if isPlanet}}
+            <circle class="gx-core" r="6" />
+            <circle class="gx-orbit" r="{{orbitR}}" />
+          {{else}}
+            <circle class="gx-core" r="7" />
+          {{/if}}
+          </g>
+          {{/if}}
+          <g class="gx-label is-{{labelAnchor}}" transform="translate({{labelX}} {{labelY}})">
+            <text class="gx-name" dy="-1">{{name}}</text>
+            {{#if isCurrent}}<text class="gx-here" dy="12">{{../hereLabel}}</text>{{/if}}
+          </g>
+        </g>
+        {{/each}}
+      </g>
+    </svg>
+    {{#if linkMode}}<div class="gx-banner">{{localize "ME5E.Galaxy.LinkHint"}}</div>{{/if}}
+    {{#if isGM}}
+    <div class="gx-toolbar">
+      {{#if edit}}
+      <div class="gx-toolbar-row gx-tools-row" role="group" aria-label="{{localize 'ME5E.Galaxy.MapTools'}}">
+        <button type="button" class="mc-action is-small" data-gx="background">{{localize "ME5E.Galaxy.Background"}}</button>
+        {{#if background}}<button type="button" class="mc-action is-small" data-gx="clear-background">{{localize "ME5E.Galaxy.ClearBackground"}}</button>{{/if}}
+        <button type="button" class="mc-action is-small" data-gx="export">{{localize "ME5E.Galaxy.Export"}}</button>
+        <button type="button" class="mc-action is-small" data-gx="import">{{localize "ME5E.Galaxy.Import"}}</button>
+        <button type="button" class="mc-action is-small is-danger" data-gx="clear">{{localize "ME5E.Galaxy.Clear"}}</button>
+        <button type="button" class="mc-action is-small is-danger" data-gx="reset">{{localize "ME5E.Galaxy.Reset"}}</button>
+      </div>
+      {{/if}}
+      <div class="gx-toolbar-row">
+        <button type="button" class="mc-action is-small{{#if edit}} is-on{{/if}}" data-gx="toggle-edit">{{#if edit}}{{localize "ME5E.Galaxy.DoneEditing"}}{{else}}{{localize "ME5E.Galaxy.EditMap"}}{{/if}}</button>
+        {{#if edit}}<button type="button" class="mc-action is-small" data-gx="settings">{{localize "ME5E.Galaxy.MapSettings"}}</button>{{/if}}
+      </div>
+    </div>
+    {{/if}}
+  </div>
+
+  <aside class="gx-info mc-panel">
+    {{#if panel}}
+      <header class="gx-info-head">
+        <div class="gx-kind">{{panel.kindLabel}}{{#if panel.hidden}} <span class="gx-badge" title="{{localize 'ME5E.Galaxy.HiddenHint'}}">{{localize "ME5E.Galaxy.Hidden"}}</span>{{/if}}{{#if panel.isCurrent}} <span class="gx-badge is-here">{{localize "ME5E.Galaxy.PartyHere"}}</span>{{/if}}</div>
+        <h3 class="gx-title">{{panel.name}}</h3>
+      </header>
+      <div class="gx-body">
+        <p class="gx-desc">{{#if panel.description}}{{panel.description}}{{else}}<span class="mc-muted">{{localize "ME5E.Galaxy.NoDescription"}}</span>{{/if}}</p>
+        {{#if panel.linked.length}}
+          <div class="mc-panel-title">{{localize "ME5E.Galaxy.Links"}}</div>
+          <div class="gx-chips">{{#each panel.linked}}<button type="button" class="gx-chip" data-gx="pick" data-id="{{id}}">{{name}}</button>{{/each}}</div>
+        {{/if}}
+      </div>
+      <div class="gx-actions">
+        {{#if panel.hasScene}}<button type="button" class="mc-action" data-gx="scene" title="{{panel.sceneName}}">{{localize "ME5E.Galaxy.ViewScene"}}</button>{{/if}}
+        {{#if panel.hasJournal}}<button type="button" class="mc-action" data-gx="journal" title="{{panel.journalName}}">{{localize "ME5E.Galaxy.OpenJournal"}}</button>{{/if}}
+        {{#if edit}}
+          <div class="gx-actions-row">
+            <button type="button" class="mc-action is-small" data-gx="edit">{{localize "ME5E.Galaxy.Edit"}}</button>
+            {{#unless panel.isRegion}}<button type="button" class="mc-action is-small" data-gx="link">{{localize "ME5E.Galaxy.LinkTo"}}</button>{{/unless}}
+            <button type="button" class="mc-action is-small" data-gx="current">{{localize "ME5E.Galaxy.SetCurrent"}}</button>
+            <button type="button" class="mc-action is-small" data-gx="hidden">{{localize "ME5E.Galaxy.ToggleHidden"}}</button>
+            <button type="button" class="mc-action is-small is-danger" data-gx="delete">{{localize "ME5E.Galaxy.Delete"}}</button>
+          </div>
+        {{/if}}
+        <button type="button" class="mc-action is-small" data-gx="deselect">{{localize "ME5E.Galaxy.Close"}}</button>
+      </div>
+    {{else}}
+      <header class="gx-info-head">
+        <div class="gx-kind">{{localize "ME5E.Galaxy.Legend"}}</div>
+        <h3 class="gx-title">{{#if title}}{{title}}{{else}}{{localize "ME5E.Galaxy.Title"}}{{/if}}</h3>
+      </header>
+      <div class="gx-body">
+        <p class="gx-desc">{{#if edit}}{{localize "ME5E.Galaxy.IntroEdit"}}{{else}}{{localize "ME5E.Galaxy.Intro"}}{{/if}}</p>
+        <div class="gx-legend">
+          {{#each kindLegend}}
+            <span class="gx-legend-item"><svg viewBox="-12 -12 24 24" width="20" height="20" class="gx-legend-icon gx-kind-{{kind}}" aria-hidden="true">
+              {{#if isCluster}}<circle class="gx-disc" r="10" /><circle class="gx-core" r="3.5" />
+              {{else if isRelay}}<circle class="gx-ring" r="8" /><path class="gx-relay-mark" d="M0 -4.5L4 2.7L-4 2.7Z" />
+              {{else if isRegion}}<ellipse class="gx-region-fill" rx="10" ry="6" /><ellipse class="gx-region-edge" rx="10" ry="6" />
+              {{else if isStation}}<rect class="gx-core" x="-4.5" y="-4.5" width="9" height="9" transform="rotate(45)" />
+              {{else if isPlanet}}<circle class="gx-core" r="5" /><circle class="gx-orbit" r="9" />
+              {{else}}<circle class="gx-core" r="5" />{{/if}}
+            </svg>{{label}}</span>
+          {{/each}}
+        </div>
+        <div class="mc-panel-title">{{localize "ME5E.Galaxy.Locations"}}</div>
+        <div class="gx-list">
+          {{#each list}}
+            <button type="button" class="gx-list-item{{#if isCurrent}} is-current{{/if}}{{#if hidden}} is-hidden{{/if}}" data-gx="pick" data-id="{{id}}">
+              <span class="gx-list-name">{{name}}</span><span class="gx-list-kind">{{kindLabel}}</span>
+            </button>
+          {{else}}
+            <p class="mc-muted">{{localize "ME5E.Galaxy.NoLocations"}}</p>
+          {{/each}}
+        </div>
+      </div>
+    {{/if}}
+  </aside>
+</section>

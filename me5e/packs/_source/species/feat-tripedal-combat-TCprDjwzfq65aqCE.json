@@ -1,0 +1,58 @@
+{
+  "_id": "TCprDjwzfq65aqCE",
+  "name": "Tripedal Combat",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "2jtmmcdO0sJXfu8H",
+  "system": {
+    "description": {
+      "value": "<p>Due to their massive size, Elcor can only use one forelimb to use objects. You cannot wield more than one\nweapon or object (such as a riot shield) at a time and you must stow your weapon to use items\n(such as grenades and medi-gel) or interact with objects.</p>\n<p>However, you ignore the heavy and two-handed property of all weapons and when you deal damage\nwith a weapon that has the versatile property, you deal damage as if you were attacking with two hands.\nAdditionally, you may cast powers while wielding a weapon.</p>",
+      "chat": ""
+    },
+    "identifier": "tripedal-combat",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Elcor",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TCprDjwzfq65aqCE"
+}

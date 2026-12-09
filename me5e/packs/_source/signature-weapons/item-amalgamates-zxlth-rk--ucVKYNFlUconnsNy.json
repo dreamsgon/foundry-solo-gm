@@ -1,0 +1,20 @@
+{
+  "_id": "ucVKYNFlUconnsNy",
+  "name": "Amalgamates (Zxlth'rk)",
+  "type": "Item",
+  "folder": "hjNQQ5ggpcvO8KaE",
+  "sorting": "a",
+  "sort": 5000,
+  "color": null,
+  "description": "<p>Amalgamates do not forge weapons; they grow them. Their arms are cultivated in resonance chambers from living tissue laced with crystal and bio-alloy, and each one is tuned to the harmonics of the Confluence. Most are tools first and weapons second, which suits a people who prefer to defend rather than attack. Grown weapons don't overheat the way machines do; they tire, and recover with rest.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!ucVKYNFlUconnsNy"
+}

@@ -1,0 +1,605 @@
+{
+  "id": "me5e-dnd5e",
+  "title": "Mass Effect 5e for dnd5e",
+  "description": "Personal-use module that layers the Mass Effect 5e (n7.world) rules onto the dnd5e system: ME5e skills, weapon types, heat and thermal clips, shields, biotic barrier, tech points, primed and other conditions, and credits.",
+  "version": "0.26.0",
+  "authors": [
+    {
+      "name": "Dreams"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/me5e.css",
+    "styles/npc-base.css",
+    "styles/theme.css",
+    "styles/shapes.css",
+    "styles/layout.css",
+    "styles/sidebar.css",
+    "styles/content.css",
+    "styles/combat.css",
+    "styles/reputation.css",
+    "styles/inventory.css",
+    "styles/npc.css",
+    "styles/vehicle.css",
+    "styles/multi-actor.css",
+    "styles/items.css",
+    "styles/chat.css",
+    "styles/mission-computer.css",
+    "styles/mc-pages.css",
+    "styles/mc-galaxy.css",
+    "styles/mc-config.css",
+    "styles/sheet-colors.css",
+    "styles/fixes.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en-powers.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "classes",
+      "label": "Classes & Features",
+      "path": "packs/official/classes-0.18",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "class",
+            "subclass",
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "class-options",
+      "label": "Class Options",
+      "path": "packs/official/class-options-0.18",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "species",
+      "label": "Species",
+      "path": "packs/official/species-0.15",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "race",
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "bestiary",
+      "label": "Bestiary",
+      "path": "packs/official/bestiary-0.20",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rules",
+      "label": "Rules (Player's Manual)",
+      "path": "packs/official/rules-0.14",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "powers",
+      "label": "Powers",
+      "path": "packs/official/powers",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "spell"
+          ]
+        }
+      }
+    },
+    {
+      "name": "power-lists",
+      "label": "Power Lists",
+      "path": "packs/official/power-lists-0.18",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "homebrew-classes",
+      "label": "Homebrew Classes & Features",
+      "path": "packs/homebrew/classes-0.18",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "class",
+            "subclass",
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "homebrew-powers",
+      "label": "Homebrew Powers",
+      "path": "packs/homebrew/powers",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "spell"
+          ]
+        }
+      }
+    },
+    {
+      "name": "feats",
+      "label": "Feats",
+      "path": "packs/official/feats-0.11",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "backgrounds",
+      "label": "Backgrounds",
+      "path": "packs/official/backgrounds-0.11",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "background",
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "tools",
+      "label": "Tools",
+      "path": "packs/official/tools-0.11",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "tool"
+          ]
+        }
+      }
+    },
+    {
+      "name": "weapons",
+      "label": "Weapons",
+      "path": "packs/official/weapons-0.12",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "weapon"
+          ]
+        }
+      }
+    },
+    {
+      "name": "armor",
+      "label": "Armor",
+      "path": "packs/official/armor-0.12",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "equipment"
+          ]
+        }
+      }
+    },
+    {
+      "name": "gear",
+      "label": "Gear",
+      "path": "packs/official/gear-0.12",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "consumable",
+            "equipment",
+            "weapon",
+            "tool"
+          ]
+        }
+      }
+    },
+    {
+      "name": "mods",
+      "label": "Mods",
+      "path": "packs/official/mods-0.12",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "loot"
+          ]
+        }
+      }
+    },
+    {
+      "name": "vehicles",
+      "label": "Vehicles",
+      "path": "packs/official/vehicles-0.21",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ship-upgrades",
+      "label": "Ship Upgrades",
+      "path": "packs/official/ship-upgrades-0.21",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "equipment"
+          ]
+        }
+      }
+    },
+    {
+      "name": "ship-facilities",
+      "label": "Ship Facilities",
+      "path": "packs/official/ship-facilities-0.19",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "facility"
+          ]
+        }
+      }
+    },
+    {
+      "name": "starship-ops",
+      "label": "Starship Operations",
+      "path": "packs/official/starship-ops-0.19",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "homebrew-items",
+      "label": "Homebrew Items (ME1 Arsenal)",
+      "path": "packs/homebrew/items-0.12",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "weapon",
+            "equipment",
+            "loot"
+          ]
+        }
+      }
+    },
+    {
+      "name": "signature-weapons",
+      "label": "Signature Weapons (Headcanon)",
+      "path": "packs/homebrew/signature-weapons-0.20",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "weapon",
+            "loot"
+          ]
+        }
+      }
+    },
+    {
+      "name": "homebrew-species",
+      "label": "Homebrew Species",
+      "path": "packs/homebrew/homebrew-species-0.20",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "race",
+            "feat",
+            "consumable"
+          ]
+        }
+      }
+    },
+    {
+      "name": "homebrew-codex",
+      "label": "Homebrew Codex",
+      "path": "packs/homebrew/homebrew-codex-0.20",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiary-extended",
+      "label": "Expanded Bestiary (Headcanon)",
+      "path": "packs/homebrew/bestiary-extended-0.20",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "codex",
+      "label": "Codex (Mass Effect Lore)",
+      "path": "packs/official/codex-0.17",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "lore-items",
+      "label": "Lore Items",
+      "path": "packs/official/lore-items-0.17",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tables",
+      "label": "Roll Tables",
+      "path": "packs/official/tables-0.17",
+      "type": "RollTable",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "scenes",
+      "label": "ME5e Scenes",
+      "path": "packs/official/scenes-0.26",
+      "type": "Scene",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Mass Effect 5e",
+      "sorting": "m",
+      "color": "#0b1a2c",
+      "packs": [
+        "scenes"
+      ],
+      "folders": [
+        {
+          "name": "Official",
+          "sorting": "m",
+          "color": "#14365c",
+          "packs": [
+            "rules",
+            "classes",
+            "class-options",
+            "species",
+            "bestiary",
+            "powers",
+            "power-lists",
+            "feats",
+            "backgrounds",
+            "tools",
+            "weapons",
+            "armor",
+            "gear",
+            "mods",
+            "vehicles",
+            "ship-upgrades",
+            "ship-facilities",
+            "starship-ops"
+          ]
+        },
+        {
+          "name": "Lore",
+          "sorting": "m",
+          "color": "#5c3a14",
+          "packs": [
+            "codex",
+            "lore-items",
+            "tables"
+          ]
+        },
+        {
+          "name": "Homebrew Extras",
+          "sorting": "m",
+          "color": "#3a1d5c",
+          "packs": [
+            "homebrew-classes",
+            "homebrew-powers",
+            "homebrew-items",
+            "signature-weapons",
+            "homebrew-species",
+            "homebrew-codex",
+            "bestiary-extended"
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dnd5e": {
+      "spellLists": [
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.5HHM1xtEc9QL5zbC",
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.j5wOsXrbBQnf9ez2",
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.CTJDtjs4ZDMfkWl7",
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.pxnpLYu89KlH0HBo",
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.fpZYvotfjlNviDep",
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.tf5Q46Ss0ke6wDBE",
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.3LGadu2ESJP482DM",
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.IxFhtrjloXCkAAZB",
+        "Compendium.me5e-dnd5e.power-lists.JournalEntry.dcy4DVq1BudtQCVD.JournalEntryPage.mmrB5X8ayx6HhIxf"
+      ]
+    }
+  },
+  "socket": true,
+  "url": "https://github.com/dreamsgon/foundry-solo-gm",
+  "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/me5e/module.json",
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/me5e-dnd5e-v0.26.0/me5e-dnd5e.zip"
+}

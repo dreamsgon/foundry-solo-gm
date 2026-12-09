@@ -1,0 +1,103 @@
+{
+  "_id": "54IcuGwF1kg6M6ok",
+  "name": "Cerberus Prototype Implant",
+  "type": "equipment",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "sCgsLi0e6igbS0gd",
+  "system": {
+    "description": {
+      "value": "<p>Reaper-derived cybernetics from a Cerberus lab. While installed, you have resistance to necrotic damage and disadvantage on saving throws against indoctrination.</p><p><em>Lore: Cerberus's Reaper-tech experiments (Retribution, Mass Effect 3).</em></p>",
+      "chat": ""
+    },
+    "identifier": "cerberus-prototype-implant",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 3000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "equipped": false,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    }
+  },
+  "effects": [
+    {
+      "_id": "6Lm2r0Zl6Uq3RPrH",
+      "name": "Cerberus Prototype Implant",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "necrotic",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!54IcuGwF1kg6M6ok.6Lm2r0Zl6Uq3RPrH"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: Cerberus's Reaper-tech experiments (Retribution, Mass Effect 3)."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!54IcuGwF1kg6M6ok"
+}

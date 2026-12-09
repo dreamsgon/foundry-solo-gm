@@ -1,0 +1,158 @@
+{
+  "_id": "ttp0cFIbpA1QcKym",
+  "name": "Cybernetic",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/experiment.svg",
+  "folder": "qe62d8ModQne6gs5",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>Something implanted you. Something put metal inside your flesh, and you've learned to embrace it. Embrace the new\nelectricity running along your systems, giving you options and helping your exploits. You are more machine than man, and you love it.</p>",
+      "chat": ""
+    },
+    "identifier": "cybernetic",
+    "classIdentifier": "experiment",
+    "advancement": {
+      "SaIVQUiH6BX7Vpob": {
+        "_id": "SaIVQUiH6BX7Vpob",
+        "type": "ItemGrant",
+        "level": 1,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.FPrq8qes6EoBTZNH",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Uyz6WLuM5PMy7ZTk": {
+        "_id": "Uyz6WLuM5PMy7ZTk",
+        "type": "ItemGrant",
+        "level": 2,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.FyfuKsf4U9PXzVsE",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "0CCHgES2IbyU2kq5": {
+        "_id": "0CCHgES2IbyU2kq5",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.UT6PfUdHrZmP2DmI",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "kIypqBHQUQGKdZZy": {
+        "_id": "kIypqBHQUQGKdZZy",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.E0PaK10D3owQkCkg",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "25vcBtSgemfufzRA": {
+        "_id": "25vcBtSgemfufzRA",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Uoh8QvLqh9MasT1m",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "vXLJDDdXU7DdzfIc": {
+        "_id": "vXLJDDdXU7DdzfIc",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.ImovFkNp443hc4oJ",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ttp0cFIbpA1QcKym"
+}

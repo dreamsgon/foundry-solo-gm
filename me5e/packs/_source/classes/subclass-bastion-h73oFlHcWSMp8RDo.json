@@ -1,0 +1,159 @@
+{
+  "_id": "h73oFlHcWSMp8RDo",
+  "name": "Bastion",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "EwseimRYGDxzLtHJ",
+  "system": {
+    "description": {
+      "value": "<p>Bastion sentinels are battlefield leaders. They can easily turn the tides by calling out orders, inspiring troops, and synchronizing troop movements.</p>",
+      "chat": ""
+    },
+    "identifier": "bastion",
+    "classIdentifier": "sentinel",
+    "advancement": {
+      "xD8uy52ZjdL0hjfb": {
+        "_id": "xD8uy52ZjdL0hjfb",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.3LOK7jkYnWxdpKfy",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.lTaoaa77smS9g7Dl",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "qobIm7w4bVtcc0qJ": {
+        "_id": "qobIm7w4bVtcc0qJ",
+        "type": "ItemGrant",
+        "level": 7,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.TvvfzbNYd0A7tQgq",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.vy8suWumOjOxiElV",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.2FLEjJRpchMLEsdC",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "XkC3LDTmFKTCd08n": {
+        "_id": "XkC3LDTmFKTCd08n",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.viE5QsSd2GugFG2s",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.g6xKLUHalvCdHNEt",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "92L7SNmHBrPmOIXe": {
+        "_id": "92L7SNmHBrPmOIXe",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.WAr9U5vLs2C2Z5kk",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.XZxVTEk8CuTKX9th",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Drf0PqaDenctX8oe": {
+        "_id": "Drf0PqaDenctX8oe",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.rRdWIIyhut9Pegbd",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!h73oFlHcWSMp8RDo"
+}

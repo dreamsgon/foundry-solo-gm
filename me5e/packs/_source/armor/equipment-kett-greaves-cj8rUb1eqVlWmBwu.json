@@ -1,0 +1,130 @@
+{
+  "_id": "cj8rUb1eqVlWmBwu",
+  "name": "Kett Greaves",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "qqGglu1W4alQs5oe",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Heavy legs · Kett</em></p><blockquote>Although this hardsuit's basic materials-ceramic armor plating and kinetic padding-are Initiative standard, kett biotech permeates the overall design and feeds directly into the user's nervous system. Kett armor enhances combat prowess through chemical regulation and stimulation.</blockquote><ul>\n<li>Increase walking speed by .</li>\n</ul><h3>Kett Set (4 pieces)</h3><ul><li><strong>2 pieces:</strong> Your Strength score is 19 while you wear this armor. There is no effect on you if your Strength is 19 or higher without it.</li><li><strong>3 pieces:</strong> Your Strength score is 21 while you wear this armor. There is no effect on you if your Strength is 21 or higher without it.</li><li><strong>4 pieces:</strong> Your Strength score is 23 while you wear this armor. There is no effect on you if your Strength is 23 or higher without it.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "kett-greaves",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 30400,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eLegs",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [
+    {
+      "_id": "gqmpPENBnmzVo8a4",
+      "name": "Speed Bonus",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "type": "add",
+            "value": "10",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!cj8rUb1eqVlWmBwu.gqmpPENBnmzVo8a4"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "legs",
+        "weight": "heavy",
+        "bonus": 0
+      },
+      "set": "kett"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cj8rUb1eqVlWmBwu"
+}

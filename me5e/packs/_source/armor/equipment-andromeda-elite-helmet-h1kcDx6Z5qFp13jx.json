@@ -1,0 +1,93 @@
+{
+  "_id": "h1kcDx6Z5qFp13jx",
+  "name": "Andromeda Elite Helmet",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "7C3qx2o6XAvAO3JU",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Light head · Andromeda Initiative</em></p><blockquote>This special-issue Andromeda Initiative helmet is custom designed for explorers who excel in the Initiative training programs taken on prior to departing for Andromeda. Its Pathfinder-grade construction is strong enough to protect the wearer from the dangers of unexplored space while remaining light enough to allow full mobility.</blockquote><ul>\n<li>+2 AC.</li>\n<li>+5 Shields and +5 Shield Regen</li>\n</ul>",
+      "chat": ""
+    },
+    "identifier": "andromeda-elite-helmet",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 62050,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eHead",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "head",
+        "weight": "light",
+        "bonus": 2
+      },
+      "shields": {
+        "max": 5,
+        "regen": 5
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!h1kcDx6Z5qFp13jx"
+}

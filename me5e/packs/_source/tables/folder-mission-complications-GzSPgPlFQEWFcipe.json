@@ -1,0 +1,302 @@
+{
+  "_id": "GzSPgPlFQEWFcipe",
+  "name": "Mission Complications",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Zu4QCHvnxkWzHfFr",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!GzSPgPlFQEWFcipe",
+  "results": [
+    {
+      "_id": "IEC7mRilXkftxBC9",
+      "type": "text",
+      "name": "A second team was hired for the same job.",
+      "description": "A second team was hired for the same job.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.IEC7mRilXkftxBC9"
+    },
+    {
+      "_id": "AfYqAIXSb00v10nd",
+      "type": "text",
+      "name": "The client lied about the target.",
+      "description": "The client lied about the target.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.AfYqAIXSb00v10nd"
+    },
+    {
+      "_id": "uLKPVyp1SGh8ukpI",
+      "type": "text",
+      "name": "A storm or relay outage cuts off extraction.",
+      "description": "A storm or relay outage cuts off extraction.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.uLKPVyp1SGh8ukpI"
+    },
+    {
+      "_id": "KSukcSd7vAMXdysG",
+      "type": "text",
+      "name": "The target is a child, a civilian or an old friend.",
+      "description": "The target is a child, a civilian or an old friend.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.KSukcSd7vAMXdysG"
+    },
+    {
+      "_id": "9yhQ1yQ5ZEEoAyJJ",
+      "type": "text",
+      "name": "C-Sec or the Alliance shows up at the worst time.",
+      "description": "C-Sec or the Alliance shows up at the worst time.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.9yhQ1yQ5ZEEoAyJJ"
+    },
+    {
+      "_id": "ViUZOsJ2qxJ2MCs6",
+      "type": "text",
+      "name": "The loot is a living creature.",
+      "description": "The loot is a living creature.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.ViUZOsJ2qxJ2MCs6"
+    },
+    {
+      "_id": "K0EMf4JCol53Pbsq",
+      "type": "text",
+      "name": "A mercenary company claims the area.",
+      "description": "A mercenary company claims the area.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.K0EMf4JCol53Pbsq"
+    },
+    {
+      "_id": "eokNUbckF9Upqyzt",
+      "type": "text",
+      "name": "Someone on the team is being paid by the other side.",
+      "description": "Someone on the team is being paid by the other side.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.eokNUbckF9Upqyzt"
+    },
+    {
+      "_id": "Eq7qRF9KMxDd6Q74",
+      "type": "text",
+      "name": "The building is rigged to blow.",
+      "description": "The building is rigged to blow.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.Eq7qRF9KMxDd6Q74"
+    },
+    {
+      "_id": "hAHG5Jpur2fpm3SU",
+      "type": "text",
+      "name": "A Reaper artifact is involved and it is affecting people's minds.",
+      "description": "A Reaper artifact is involved and it is affecting people's minds.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.hAHG5Jpur2fpm3SU"
+    },
+    {
+      "_id": "f2G64k5l2mu0ZxXe",
+      "type": "text",
+      "name": "The extraction shuttle is shot down.",
+      "description": "The extraction shuttle is shot down.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.f2G64k5l2mu0ZxXe"
+    },
+    {
+      "_id": "mgK9HFNa55Jrfr32",
+      "type": "text",
+      "name": "The real prize is information, and someone else is copying it.",
+      "description": "The real prize is information, and someone else is copying it.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GzSPgPlFQEWFcipe.mgK9HFNa55Jrfr32"
+    }
+  ]
+}

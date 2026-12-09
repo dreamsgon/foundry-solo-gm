@@ -1,0 +1,46 @@
+{
+  "_id": "Iu6Ks77JloVZ8s7e",
+  "name": "Shootdodge",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>Also at 3rd level, you know that the key to winning a gunfight is staying mobile and having more shots down range\nthan the other guy. When you use your Bonus Action to make an attack with a second weapon you are holding,\nyou also perform the Disengage action and can move 10 ft. in any direction.</p>",
+      "chat": ""
+    },
+    "identifier": "shootdodge",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Painkiller 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Iu6Ks77JloVZ8s7e"
+}

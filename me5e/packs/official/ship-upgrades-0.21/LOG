@@ -1,0 +1,5 @@
+2026/12/09-05:28:28.408442 7f160b7fe6c0 Delete type=3 #1
+2026/12/09-05:28:28.412282 7f160a7fc6c0 Level-0 table #5: started
+2026/12/09-05:28:28.412884 7f160a7fc6c0 Level-0 table #5: 21523 bytes OK
+2026/12/09-05:28:28.413032 7f160a7fc6c0 Delete type=0 #3
+2026/12/09-05:28:28.413106 7f160a7fc6c0 Manual compaction at level-0 from '!folders!78IHVxHiD5rlqYcX' @ 72057594037927935 : 1 .. '!items.effects!upgrade.multicore-shielding.sGMvMQSzFzwPlPE6' @ 0 : 0; will stop at (end)

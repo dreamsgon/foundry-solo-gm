@@ -1,0 +1,226 @@
+{
+  "_id": "KNJb3FgWkQki6YGQ",
+  "name": "ET3",
+  "type": "vehicle",
+  "img": "systems/dnd5e/icons/svg/actors/vehicle.svg",
+  "folder": "evge4TgrNFR9T9IZ",
+  "system": {
+    "attributes": {
+      "ac": {
+        "flat": 16,
+        "calc": "natural",
+        "formula": ""
+      },
+      "hp": {
+        "value": 150,
+        "max": 150,
+        "temp": 0,
+        "tempmax": 0,
+        "dt": null
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true
+      },
+      "capacity": {
+        "cargo": {
+          "value": 2,
+          "units": "tn"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": 10000,
+        "denomination": "cr"
+      },
+      "movement": {
+        "speeds": {
+          "walk": 40
+        },
+        "units": "ft",
+        "hover": false
+      },
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {
+          "land": "24"
+        },
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "max": 1,
+      "value": []
+    },
+    "passengers": {
+      "max": 7,
+      "value": []
+    },
+    "details": {
+      "type": "land",
+      "biography": {
+        "value": "<p>The ET3 is a civilian vehicle. This six-wheeled transport has a cockpit for the driver on the right front of the\nvehicle.</p><h3>Statistics</h3><ul><li><strong>Armor Class:</strong> 16</li><li><strong>Hit Points:</strong> 150</li><li><strong>Shield Points:</strong> None</li><li><strong>Speed:</strong> 4</li><li><strong>Range:</strong> 500 km</li><li><strong>Crew:</strong> 1 minimum, 8 maximum</li><li><strong>Cargo:</strong> 2</li><li><strong>Challenge:</strong> 3</li><li><strong>Cost:</strong> 10,000 cr</li></ul><h3>Systems</h3><ul><li>Helm (1 crew)</li></ul>",
+        "public": ""
+      }
+    },
+    "traits": {
+      "size": "lg",
+      "dimensions": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "WYb8WL60NmWJg2xp",
+      "name": "Helm Station",
+      "type": "equipment",
+      "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+      "folder": null,
+      "system": {
+        "source": {
+          "custom": "Mass Effect 5e (n7.world)",
+          "book": "ME5e",
+          "page": "",
+          "license": "OGL 1.0a",
+          "rules": "2014",
+          "revision": 1
+        },
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "cr"
+        },
+        "rarity": "",
+        "attunement": "",
+        "equipped": true,
+        "container": null,
+        "identifier": "station-0",
+        "description": {
+          "value": "<p>Handles the ship's Helm system. Staffed by 1 crew.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "activities": {},
+        "cover": null,
+        "crew": {
+          "max": 1,
+          "value": []
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "conditions": "",
+          "units": "ft",
+          "value": null
+        }
+      },
+      "effects": [],
+      "flags": {
+        "me5e-dnd5e": {
+          "ship": {
+            "systems": [
+              "Helm"
+            ]
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!KNJb3FgWkQki6YGQ.WYb8WL60NmWJg2xp"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "shields": {
+        "max": 0,
+        "regen": 0,
+        "value": 0
+      },
+      "vehicle": {
+        "class": "large",
+        "kind": "transport",
+        "speed": 4,
+        "range": {
+          "distance": 500,
+          "units": "km"
+        },
+        "challenge": "3",
+        "crewMaxText": "8",
+        "cargoText": "2"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "ET3",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 2,
+    "height": 2,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "texture": {
+      "src": "systems/dnd5e/icons/svg/actors/vehicle.svg"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "_key": "!actors!KNJb3FgWkQki6YGQ"
+}

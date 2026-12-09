@@ -1,0 +1,90 @@
+{
+  "_id": "0kNzLvbec0e3OzQA",
+  "name": "Initiative Gauntlets",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "9GOSDdNbtct1JW7f",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Medium arms · Andromeda Initiative</em></p><blockquote>Standard-issue Andromeda Initiative hardsuits are designed for exploration as much as combat, combining jump-jets, high-grade external and internal sensors, and a variety of atmospheric filters with the usual kinetic barrier generators and ceramic armor plating. Personnel equipped in these suits can enter and leave alien biomes without fear of contamination or hostile wildlife.</blockquote><ul>\n<li>+2 medi-gel capacity</li>\n</ul><h3>Initiative Set (4 pieces)</h3><ul><li><strong>2 pieces:</strong> You have 7 levels of exhaustion, you suffer no negative effects at the first level.</li><li><strong>4 pieces:</strong> You have 8 levels of exhaustion, you suffer no negative effects at the first two levels.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "initiative-gauntlets",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 11750,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eArms",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "arms",
+        "weight": "medium",
+        "bonus": 0
+      },
+      "set": "initiative"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!0kNzLvbec0e3OzQA"
+}

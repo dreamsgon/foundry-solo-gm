@@ -1,0 +1,76 @@
+{
+  "_id": "dac6gm8poVRm5mVK",
+  "name": "Urchin",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Sleight of Hand, Stealth</p>\n<p><strong>Tool Proficiencies</strong>. Disguise kit, thieves' tools</p>\n<p><strong>Equipment</strong>. A small shiv, an electronic map of your city, a pet vermin, a set of poor clothes, and 100 credits</p>\n<p><strong>Feature: City Secrets</strong>. You know the secret patterns and flow to cities and can find passages through the urban sprawl\nthat others would miss. When you are not in combat, you (and companions you lead) can travel between any two locations\nin the city twice as fast as your speed would normally allow.</p>\n<hr>\n<h3>Suggested Characteristics</h3>\n<p>Use the Urchin background's suggested characteristics in the D&amp;D Player's Handbook, pg. 141</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "urchin",
+    "advancement": {
+      "RbIZLEh9FSgDSTnw": {
+        "_id": "RbIZLEh9FSgDSTnw",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:slt",
+            "skills:ste",
+            "tool:disg",
+            "tool:thief"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "Fe87wofFMDPvUx7B",
+        "type": "currency",
+        "count": 1000,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "urchin"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!dac6gm8poVRm5mVK"
+}

@@ -1,0 +1,490 @@
+{
+  "_id": "NMr2pozz2cvqvnnf",
+  "name": "From the Novels and Comics",
+  "folder": null,
+  "sort": 700,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!NMr2pozz2cvqvnnf",
+  "pages": [
+    {
+      "_id": "qYdsvEwknN0doLrD",
+      "name": "Using These Notes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Short summaries of setting details from the Mass Effect novels and comics, adapted as places, factions and NPC ideas for your table. Plot spoilers are kept light.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.qYdsvEwknN0doLrD"
+    },
+    {
+      "_id": "kpkVb0285Az3RGjX",
+      "name": "The Sidon Affair (Revelation)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Before the first game, a secret Alliance research base on the world of Sidon was destroyed by mercenaries. The base had been studying artificial intelligence, which is illegal, and the trail led to a turian Spectre and an ancient ship. A young Alliance officer, David Anderson, and the base's only survivor, Kahlee Sanders, followed it into the Terminus Systems.</p><p><strong>At the table:</strong> a hidden lab, illegal AI research and a Spectre who should not be trusted are a perfect pre-2183 campaign.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.kpkVb0285Az3RGjX"
+    },
+    {
+      "_id": "AjfMZzaWUE3s0RMN",
+      "name": "Grissom Academy and the Ascension Project (Ascension)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Grissom Academy is a school station near Elysium that trains young human biotics. Its Ascension Project teaches biotic children, many of whom were exposed to eezo before birth, to control their powers through new techniques. Cerberus wants those children. One student, a gifted girl named Gillian Grayson, was smuggled out by her father, a Cerberus agent, and ended up among the quarians.</p><p><strong>At the table:</strong> Grissom Academy is a great base for biotic characters, and a great target for kidnappers, recruiters and spies.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.AjfMZzaWUE3s0RMN"
+    },
+    {
+      "_id": "eNSKmnO77n1Wm4Il",
+      "name": "Cerberus Experiments (Retribution and Deception)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Cerberus captured one of its own former operatives and implanted Reaper technology in him to study indoctrination. It went badly. Later, Cerberus also tried to recruit or steal students from Grissom Academy.</p><p><strong>At the table:</strong> a Cerberus test subject who escaped, half-human and half-machine, makes a tragic villain or an ally on borrowed time.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.eNSKmnO77n1Wm4Il"
+    },
+    {
+      "_id": "X2RNFhIblJsgVsQu",
+      "name": "The Shanxi Incident (Evolution comic)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>During the First Contact War, a human soldier named Jack Harper and his squad found a Reaper artifact on Shanxi. The turian general Desolas Arterius, brother of Saren, tried to use it, and the artifact changed everyone who touched it. Harper later became the Illusive Man.</p><p><strong>At the table:</strong> Reaper artifacts do not need a Reaper nearby to be dangerous. Anyone who handles one starts to change.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.X2RNFhIblJsgVsQu"
+    },
+    {
+      "_id": "4UwOPCFxCFrP0j9V",
+      "name": "Redemption (comic)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>After the Normandy was destroyed, Liara hunted for her commander's body with a drell information broker, racing the Shadow Broker's agents and the Collectors across Omega. She gave the body to Cerberus, which promised to bring Shepard back.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.4UwOPCFxCFrP0j9V"
+    },
+    {
+      "_id": "8QA8eLu5nni00pd7",
+      "name": "Invasion (comic)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Cerberus struck Omega with adjutants, Reaper-altered creatures that turn their victims into more of their kind. Aria T'Loak fought back, and lost her station for a while.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.8QA8eLu5nni00pd7"
+    },
+    {
+      "_id": "IqFg2sXrZeKMc4tY",
+      "name": "Foundation and Homeworlds (comics)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Short stories about the crew's pasts: a girl freed from child labor who becomes a thief, a biotic camp called Jump Zero where human children trained under a cruel turian instructor, a salarian STG mission involving a new genophage strain, and stories from James Vega's, Tali's, Garrus's and Liara's homeworlds.</p><p><strong>At the table:</strong> Jump Zero and the early BAaT program are perfect backgrounds for older human biotics with L2 implants.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.IqFg2sXrZeKMc4tY"
+    },
+    {
+      "_id": "1ls1yaPwjRpBEqsb",
+      "name": "Paragon Lost (anime)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Alliance marines under James Vega defended the colony of Fehl Prime, first from Blood Pack mercenaries and then from the Collectors. In the end Vega had to choose between saving colonists and getting intelligence that could stop the Collectors.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.1ls1yaPwjRpBEqsb"
+    },
+    {
+      "_id": "7bhnUZxw7o2plk8f",
+      "name": "Discovery (comic)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>A turian soldier, Tiran Kandros, goes undercover before the Andromeda Initiative launches, and ends up heading to a new galaxy.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.7bhnUZxw7o2plk8f"
+    },
+    {
+      "_id": "EVUVVHt8iBIhVWWD",
+      "name": "The Nexus Uprising",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>When the Nexus reached Andromeda it was badly damaged, the Initiative's founder was dead and food was running out. Security chief Sloane Kelly led a rebellion, lost, and took the exiles with her. They later founded the outlaw port on Kadara.</p><p><strong>At the table:</strong> Nexus loyalists and Kadara exiles make good rival patrons in an Andromeda game.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.EVUVVHt8iBIhVWWD"
+    },
+    {
+      "_id": "klwNMQyMZY4dJUHD",
+      "name": "The Hyperion and Its Crew (Initiation)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Before the human ark launched, Alec Ryder recruited Cora Harper, a human biotic trained by asari commandos, to protect it. Her story covers a theft of Initiative technology on the eve of departure.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.klwNMQyMZY4dJUHD"
+    },
+    {
+      "_id": "9y9mVtulJKbQnE99",
+      "name": "The Quarian Ark (Annihilation)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>The Keelah Si'yah carried around twenty thousand colonists, including quarians, drell, elcor, batarians and others, toward Andromeda. On the way a plague that drove people to violence broke out, and it turned out to be murder. An elcor doctor and a drell investigator are among those trying to stop it.</p><p><strong>At the table:</strong> a sealed ark, a sickness and a killer among the crew make a tense mystery for any group.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!NMr2pozz2cvqvnnf.9y9mVtulJKbQnE99"
+    }
+  ]
+}

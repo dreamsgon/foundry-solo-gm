@@ -1,0 +1,94 @@
+{
+  "_id": "RIb2qjEr9CTFlW1w",
+  "name": "Terminus Assault Chestpiece",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "ZiyJz1Ju0e3l8KTG",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Heavy chest · Hahne Kedar</em></p><blockquote>The Terminus Armor is environmentally sealed with an independent air supply for use in space and extreme planetary conditions. Its onboard microframe computer runs a suite of battle management software. To prevent detection by passive thermal sensors, body heat is channeled to the base of the feet and dispersed into the ground.</blockquote><ul>\n<li>10 shields (regen 5).</li>\n</ul><h3>Terminus Assault Set (4 pieces)</h3><ul><li><strong>2 pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>4 pieces:</strong> You have resistance to cold and fire damage. You have advantage on stealth checks against thermal sensors and creatures or devices using infrared vision.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "terminus-assault-chestpiece",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 27075,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eChest",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "chest",
+        "weight": "heavy",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 10,
+        "regen": 5
+      },
+      "set": "terminus-assault"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!RIb2qjEr9CTFlW1w"
+}

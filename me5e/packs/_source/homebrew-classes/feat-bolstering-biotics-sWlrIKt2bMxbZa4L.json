@@ -1,0 +1,46 @@
+{
+  "_id": "sWlrIKt2bMxbZa4L",
+  "name": "Bolstering Biotics",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>At 6th level, the surge of your biotic powers has become wild enough to arc into others and rejuvenate their own stamina\nto use more biotics when they need them.</p>\n<p>As an Action, you can touch a creature and that creature rolls a d3 (roll a d6 and halve the result, rounded up). That creature\nregains an expended Biotic Power slot of the number rolled or lower (Sentinels however will simply regain a single\nexpended power slot, no roll required). Once a creature receives this benefit, that creature can't\nreceive it again until after a long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "bolstering-biotics",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Ravager 6",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!sWlrIKt2bMxbZa4L"
+}

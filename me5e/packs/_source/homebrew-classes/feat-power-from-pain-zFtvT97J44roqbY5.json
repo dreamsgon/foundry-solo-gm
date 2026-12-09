@@ -1,0 +1,46 @@
+{
+  "_id": "zFtvT97J44roqbY5",
+  "name": "Power from Pain",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>Your greatest strength lies in inflicting pain on others. Especially enemies that are already wounded are prime targets\nfor your agonizing strikes.</p>\n<p>Starting at 3rd level, once per turn when you hit a creature below their maximum hit points, you deal bonus damage\nequal to 1d6 damage of the same type as your weapon’s. This damage scales to 2d6 at level 7, 3d6 at\nlevel 10, 4d6 at level 15, and 5d6 at level 18.</p>",
+      "chat": ""
+    },
+    "identifier": "power-from-pain",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Incubus 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zFtvT97J44roqbY5"
+}

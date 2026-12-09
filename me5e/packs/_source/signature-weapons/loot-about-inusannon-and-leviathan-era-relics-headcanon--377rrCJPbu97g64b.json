@@ -1,0 +1,63 @@
+{
+  "_id": "377rrCJPbu97g64b",
+  "name": "About Inusannon and Leviathan-Era Relics (Headcanon)",
+  "type": "loot",
+  "img": "icons/svg/book.svg",
+  "folder": "AE81Ldj6pr3sOtAF",
+  "system": {
+    "source": {
+      "custom": "Signature Weapons (headcanon)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p>Deep-sea relics and ancient halls are the stuff of rumour. This headcanon posits that relics from the Inusannon and the Leviathan era can still be found in sealed vaults, slow to wake and hard to understand. They are rare, strange and best treated as plot hooks rather than shop stock.</p><p><em>Headcanon/homebrew note for this group of weapons.</em></p>",
+      "chat": ""
+    },
+    "identifier": "about-inusannon-and-leviathan-era-relics-headcanon",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!377rrCJPbu97g64b"
+}

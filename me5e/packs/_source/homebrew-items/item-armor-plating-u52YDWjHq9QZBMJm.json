@@ -1,0 +1,20 @@
+{
+  "_id": "u52YDWjHq9QZBMJm",
+  "name": "Armor Plating",
+  "type": "Item",
+  "folder": "SADoeunftS4CLIpq",
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!u52YDWjHq9QZBMJm"
+}

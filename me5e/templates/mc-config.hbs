@@ -1,0 +1,222 @@
+<div class="mcc">
+  <nav class="mcc-tabs">
+    <button type="button" class="{{#if (eq tab "look")}}active{{/if}}" data-action="tab" data-tab="look"><i class="fa-solid fa-palette"></i> {{localize "ME5E.MC.Config.Tab.Look"}}</button>
+    <button type="button" class="{{#if (eq tab "buttons")}}active{{/if}}" data-action="tab" data-tab="buttons"><i class="fa-solid fa-table-cells"></i> {{localize "ME5E.MC.Config.Tab.Buttons"}}</button>
+    <button type="button" class="{{#if (eq tab "squad")}}active{{/if}}" data-action="tab" data-tab="squad"><i class="fa-solid fa-users"></i> {{localize "ME5E.MC.Config.Tab.Squad"}}</button>
+    <button type="button" class="{{#if (eq tab "ship")}}active{{/if}}" data-action="tab" data-tab="ship"><i class="fa-solid fa-shuttle-space"></i> {{localize "ME5E.MC.Config.Tab.Ship"}}</button>
+    <button type="button" class="{{#if (eq tab "tips")}}active{{/if}}" data-action="tab" data-tab="tips"><i class="fa-solid fa-lightbulb"></i> {{localize "ME5E.MC.Config.Tab.Tips"}}</button>
+  </nav>
+
+  <div class="mcc-body">
+    <section class="mcc-tab{{#if (eq tab "look")}} active{{/if}}" data-tab="look">
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.Text"}}</legend>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.TitleField"}}</label>
+          <div class="form-fields"><input type="text" name="title" value="{{cfg.title}}" placeholder="{{defaults.title}}"></div>
+        </div>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.Greeting"}}</label>
+          <div class="form-fields"><input type="text" name="greeting" value="{{cfg.greeting}}" placeholder="{{defaults.greeting}}"></div>
+          <p class="hint">{{localize "ME5E.MC.Config.GreetingHint"}}</p>
+        </div>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.GreetingGM"}}</label>
+          <div class="form-fields"><input type="text" name="greetingGM" value="{{cfg.greetingGM}}" placeholder="{{defaults.greetingGM}}"></div>
+        </div>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.ShipLine"}}</label>
+          <div class="form-fields"><input type="text" name="shipLine" value="{{cfg.shipLine}}" placeholder="{{defaults.shipLine}}"></div>
+          <p class="hint">{{localize "ME5E.MC.Config.ShipLineHint"}}</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.Colors"}}</legend>
+        <div class="mcc-presets">
+          {{#each presets}}
+          <button type="button" data-action="preset" data-preset="{{key}}"><span class="mcc-swatch" style="{{swatch}}"></span>{{label}}</button>
+          {{/each}}
+        </div>
+        <div class="mcc-colors">
+          {{#each colors}}
+          <label class="mcc-color"><input type="color" name="colors.{{key}}" value="{{value}}"><span>{{label}}</span></label>
+          {{/each}}
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.Fonts"}}</legend>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.FontDisplay"}}</label>
+          <div class="form-fields"><select name="fonts.display">{{#each fonts}}<option value="{{this}}" {{#if (eq this ../cfg.fonts.display)}}selected{{/if}}>{{this}}</option>{{/each}}</select></div>
+        </div>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.FontBody"}}</label>
+          <div class="form-fields"><select name="fonts.body">{{#each fonts}}<option value="{{this}}" {{#if (eq this ../cfg.fonts.body)}}selected{{/if}}>{{this}}</option>{{/each}}</select></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.Backdrop"}}</legend>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.BackdropImage"}}</label>
+          <div class="form-fields">
+            <input type="text" name="background" value="{{cfg.background}}" placeholder="{{localize "ME5E.MC.Config.BackdropNone"}}">
+            <button type="button" class="icon fa-solid fa-file-import" data-action="browse" data-target="background" data-tooltip="{{localize "ME5E.MC.Config.Browse"}}"></button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.BackdropDim"}}</label>
+          <div class="form-fields"><input type="range" name="backgroundDim" min="0" max="95" step="5" value="{{dimPct}}"><span class="mcc-range-value">{{dimPct}}%</span></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.LayoutLegend"}}</legend>
+        <div class="mcc-checks">
+          {{#each layout}}
+          <label><input type="checkbox" name="layout.{{key}}" {{#if on}}checked{{/if}}> {{label}}</label>
+          {{/each}}
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="mcc-tab{{#if (eq tab "buttons")}} active{{/if}}" data-tab="buttons">
+      <p class="hint">{{localize "ME5E.MC.Config.ButtonsHint"}}</p>
+      <div class="mcc-slots">
+        <div class="mcc-slot mcc-slot-head"><span>{{localize "ME5E.MC.Config.PositionHeader"}}</span><span>{{localize "ME5E.MC.Config.Label"}}</span><span>{{localize "ME5E.MC.Config.Action"}}</span><span>{{localize "ME5E.MC.Config.DocumentUuid"}}</span></div>
+        {{#each slots}}
+        <div class="mcc-slot">
+          <span class="mcc-pos">{{position}}</span>
+          <input type="text" name="buttons.{{slot}}.label" value="{{label}}" placeholder="{{placeholder}}">
+          <select name="buttons.{{slot}}.action">{{#each actions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+          <input type="text" name="buttons.{{slot}}.uuid" value="{{uuid}}" placeholder="{{localize "ME5E.MC.Config.DropHere"}}">
+        </div>
+        {{/each}}
+      </div>
+    </section>
+
+    <section class="mcc-tab{{#if (eq tab "squad")}} active{{/if}}" data-tab="squad">
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.SquadMembers"}}</legend>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.SquadMode"}}</label>
+          <div class="form-fields">
+            <select name="squad.mode">
+              <option value="auto" {{#if (eq squadMode "auto")}}selected{{/if}}>{{localize "ME5E.MC.Config.SquadAuto"}}</option>
+              <option value="custom" {{#if (eq squadMode "custom")}}selected{{/if}}>{{localize "ME5E.MC.Config.SquadCustom"}}</option>
+            </select>
+          </div>
+          <p class="hint">{{localize "ME5E.MC.Config.SquadModeHint"}}</p>
+        </div>
+        <div class="mcc-roster">
+          <div class="mcc-roster-row mcc-roster-head"><span></span><span>{{localize "ME5E.MC.Config.Include"}}</span><span>{{localize "ME5E.MC.Config.Order"}}</span><span>{{localize "ME5E.MC.Config.Name"}}</span><span>{{localize "ME5E.MC.Config.Role"}}</span></div>
+          {{#each squadRows}}
+          <div class="mcc-roster-row">
+            <img src="{{img}}" alt="">
+            <input type="checkbox" name="squad.rows.{{id}}.include" {{#if include}}checked{{/if}}>
+            <input type="number" name="squad.rows.{{id}}.order" value="{{order}}" min="1" step="1">
+            <span class="mcc-roster-name">{{name}}{{#if sub}} <small>{{sub}}</small>{{/if}}</span>
+            <input type="text" name="squad.rows.{{id}}.role" value="{{role}}" placeholder="{{localize "ME5E.MC.Config.RolePlaceholder"}}">
+          </div>
+          {{else}}
+          <p class="hint">{{localize "ME5E.MC.Config.NoActors"}}</p>
+          {{/each}}
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.SquadDisplay"}}</legend>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.Portrait"}}</label>
+          <div class="form-fields">
+            <select name="squad.portrait">
+              <option value="actor" {{#if (eq squadPortrait "actor")}}selected{{/if}}>{{localize "ME5E.MC.Config.PortraitActor"}}</option>
+              <option value="token" {{#if (eq squadPortrait "token")}}selected{{/if}}>{{localize "ME5E.MC.Config.PortraitToken"}}</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.SkillsShown"}}</label>
+          <div class="form-fields">
+            <select name="squad.skills">
+              <option value="all" {{#if (eq squadSkills "all")}}selected{{/if}}>{{localize "ME5E.MC.Config.SkillsAll"}}</option>
+              <option value="proficient" {{#if (eq squadSkills "proficient")}}selected{{/if}}>{{localize "ME5E.MC.Config.SkillsProficient"}}</option>
+            </select>
+          </div>
+        </div>
+        <div class="mcc-checks">
+          {{#each squadPanels}}<label><input type="checkbox" name="squad.panels.{{key}}" {{#if on}}checked{{/if}}> {{label}}</label>{{/each}}
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="mcc-tab{{#if (eq tab "ship")}} active{{/if}}" data-tab="ship">
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.ShipPage"}}</legend>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.PrimaryShip"}}</label>
+          <div class="form-fields">
+            <select name="shipUuid">
+              <option value="">{{localize "ME5E.MC.Config.NoShip"}}</option>
+              {{#each ships}}<option value="{{uuid}}" {{#if selected}}selected{{/if}}>{{name}}</option>{{/each}}
+            </select>
+          </div>
+          <p class="hint">{{localize "ME5E.MC.Config.PrimaryShipHint"}}</p>
+        </div>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.FleetMode"}}</label>
+          <div class="form-fields">
+            <select name="fleet.mode">
+              <option value="auto" {{#if (eq fleetMode "auto")}}selected{{/if}}>{{localize "ME5E.MC.Config.FleetAuto"}}</option>
+              <option value="custom" {{#if (eq fleetMode "custom")}}selected{{/if}}>{{localize "ME5E.MC.Config.FleetCustom"}}</option>
+            </select>
+          </div>
+        </div>
+        <div class="mcc-roster mcc-fleet">
+          <div class="mcc-roster-row mcc-roster-head"><span></span><span>{{localize "ME5E.MC.Config.Include"}}</span><span>{{localize "ME5E.MC.Config.Order"}}</span><span>{{localize "ME5E.MC.Config.Name"}}</span><span>{{localize "ME5E.MC.Config.Tagline"}}</span><span>{{localize "ME5E.MC.Config.ShipImage"}}</span></div>
+          {{#each fleetRows}}
+          <div class="mcc-roster-row">
+            <img src="{{img}}" alt="">
+            <input type="checkbox" name="fleet.rows.{{id}}.include" {{#if include}}checked{{/if}}>
+            <input type="number" name="fleet.rows.{{id}}.order" value="{{order}}" min="1" step="1">
+            <span class="mcc-roster-name">{{name}}</span>
+            <input type="text" name="fleet.rows.{{id}}.tagline" value="{{tagline}}" placeholder="{{localize "ME5E.MC.Config.TaglinePlaceholder"}}">
+            <div class="form-fields">
+              <input type="text" name="fleet.rows.{{id}}.image" value="{{image}}" placeholder="{{localize "ME5E.MC.Config.ShipImagePlaceholder"}}">
+              <button type="button" class="icon fa-solid fa-file-import" data-action="browse" data-target="fleet.rows.{{id}}.image" data-tooltip="{{localize "ME5E.MC.Config.Browse"}}"></button>
+            </div>
+          </div>
+          {{else}}
+          <p class="hint">{{localize "ME5E.MC.Config.NoShips"}}</p>
+          {{/each}}
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.ShipDisplay"}}</legend>
+        <div class="mcc-checks">
+          {{#each fleetPanels}}<label><input type="checkbox" name="fleet.panels.{{key}}" {{#if on}}checked{{/if}}> {{label}}</label>{{/each}}
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="mcc-tab{{#if (eq tab "tips")}} active{{/if}}" data-tab="tips">
+      <fieldset>
+        <legend>{{localize "ME5E.MC.Config.Tips"}}</legend>
+        <div class="form-group">
+          <label>{{localize "ME5E.MC.Config.TipModeLabel"}}</label>
+          <div class="form-fields"><select name="tipsMode">{{#each tipModes}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></div>
+        </div>
+        <textarea name="tips" rows="8" placeholder="{{localize "ME5E.MC.Config.TipsPlaceholder"}}">{{cfg.tips}}</textarea>
+        <p class="hint">{{localize "ME5E.MC.Config.TipsHint"}}</p>
+      </fieldset>
+      <p class="hint">{{localize "ME5E.MC.Config.GalaxyHint"}}</p>
+    </section>
+  </div>
+
+  <footer class="mcc-footer">
+    <button type="button" data-action="reset"><i class="fa-solid fa-rotate-left"></i> {{localize "ME5E.MC.Config.Reset"}}</button>
+    <button type="button" data-action="preview"><i class="fa-solid fa-eye"></i> {{localize "ME5E.MC.Config.Preview"}}</button>
+    <button type="submit"><i class="fa-solid fa-floppy-disk"></i> {{localize "ME5E.MC.Config.Save"}}</button>
+  </footer>
+</div>

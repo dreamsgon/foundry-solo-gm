@@ -1,0 +1,144 @@
+{
+  "_id": "5pyz8QNPxK2QlcXj",
+  "name": "Mobile Platform: Juggernaut",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>Juggernauts tower above the ground and are an intimidating presence on the battlefield. Their size, strength, and armor\nmake them ideal for taking weapon fire, but they are slower than other mobile platforms.</p>\n<p><strong>Age.</strong> Geth do not age, as they are constructs, and live as long as their bodies are not destroyed.</p>\n<p><strong>Alignment.</strong> Your standard Geth platform is neutral good, wanting to prosper and communicate with others, defending themselves only if threatened. Heretics are lawful evil, serving the Reapers and slavishly accomplishing their will.</p>\n<p><strong>Size.</strong> Standard geth are around 2 meters tall (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Asymmetric Defense Plating.</strong> You gain a +1 bonus to Armor Class. Additionally, your hit point maximum increases by 1, and it increases by 1\nevery time you gain a level.</p><p><strong>Jump-start Aura.</strong> As an action, cycle kinetic barriers for yourself and each creature of your choice within 60 feet.\nA creature gains shield points equal to its armor’s regen, to a maximum of its armor’s shield capacity.</p>\n<p>You may use this trait between long rests a number of times equal to your proficiency bonus.</p>",
+      "chat": ""
+    },
+    "identifier": "mobile-platform-juggernaut",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "xVDluonih0qO5dmo": {
+        "_id": "xVDluonih0qO5dmo",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "LXtMNOzH1KGTvCHg": {
+        "_id": "LXtMNOzH1KGTvCHg",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.zTE7FkmpWJW04T9d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.1FwZRiWRWBIP4jqB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Geth",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [
+    {
+      "_id": "qCwVK5w8Q7wrjxRF",
+      "name": "Speed",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "type": "upgrade",
+            "value": "25",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!5pyz8QNPxK2QlcXj.qCwVK5w8Q7wrjxRF"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!5pyz8QNPxK2QlcXj"
+}

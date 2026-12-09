@@ -1,0 +1,186 @@
+{
+  "_id": "0g2A2LEq7J10gQr3",
+  "name": "Heavy Charge",
+  "type": "spell",
+  "img": "modules/me5e-dnd5e/icons/powers/bio.svg",
+  "folder": "kmHLSXwLVe4mfciv",
+  "system": {
+    "description": {
+      "value": "<p>Choose a creature or object within range and use the target's mass to pull yourself to its location\n(this movement does not provoke opportunity attacks). Each creature within 10 ft. of the target must make Dexterity saving\nthrow, taking 4d10 force damage on a failed save, or half as much on a successful one.</p>\n<p>You may transport any number of creatures or objects with you to the target location. To\ndo so, each creature or object must be within 5 ft. of you when you cast this power and the total weight of all creatures and\nobjects cannot exceed twice your carrying capacity. A creature transported this way must be willing and of your\nsize or smaller and the target location must have an unoccupied space for the creature to be transported to. A creature or\nobject brought with you automatically passes the Dexterity saving throw and takes no damage.</p>\n<p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 3rd level or higher, the damage increases by 2d10\nfor each slot level above 2nd.</p><p><strong>Detonates primed targets</strong></p><h3>Advancements</h3><p>When you cast this power at a higher level, you can choose one advancement.</p><ul><li><strong>Stutter Step.</strong> This power's range is decreased to 30 ft., but you may cast this power twice as part of the same action, choosing a different target for each cast. Each cast consumes power slots as normal.</li><li><strong>Heavy Step.</strong> You can transport Large or smaller creatures and objects as long as the total weight does not exceed four times your carrying capacity.</li></ul><p><em>Classes: Vanguard</em></p>",
+      "chat": ""
+    },
+    "identifier": "heavy-charge",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "count": "",
+        "contiguous": false,
+        "type": "sphere",
+        "size": "10",
+        "width": "",
+        "height": "",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "value": "90",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 2,
+    "school": "bio",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "method": "spell",
+    "prepared": 1,
+    "properties": [],
+    "activities": {
+      "me5eactivity0000": {
+        "_id": "me5eactivity0000",
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "type": "save",
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 10,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 2,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "powerType": "biotic",
+      "classes": [
+        "vanguard"
+      ],
+      "primes": null,
+      "detonates": true,
+      "tags": [
+        "damage",
+        "movement"
+      ],
+      "author": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!0g2A2LEq7J10gQr3"
+}

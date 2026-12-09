@@ -1,0 +1,46 @@
+{
+  "_id": "KlFD8H3oC5vsTvL3",
+  "name": "Blindsense",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "x4sYTpAyx9fD1LTN",
+  "system": {
+    "description": {
+      "value": "<p>Starting at 14th level, if you are able to hear, you are aware of the location of any hidden or invisible\ncreature within 10 ft. of you.</p>",
+      "chat": ""
+    },
+    "identifier": "blindsense",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Infiltrator 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!KlFD8H3oC5vsTvL3"
+}

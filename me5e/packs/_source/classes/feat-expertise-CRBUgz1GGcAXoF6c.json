@@ -1,0 +1,46 @@
+{
+  "_id": "CRBUgz1GGcAXoF6c",
+  "name": "Expertise",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "x4sYTpAyx9fD1LTN",
+  "system": {
+    "description": {
+      "value": "<p>At 1st level, choose two of your skill proficiencies. Your proficiency bonus is doubled for any ability check you make that uses either\nof the chosen proficiencies.</p>",
+      "chat": ""
+    },
+    "identifier": "expertise-1",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Infiltrator 1",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!CRBUgz1GGcAXoF6c"
+}

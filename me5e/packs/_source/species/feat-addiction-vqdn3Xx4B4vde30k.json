@@ -1,0 +1,58 @@
+{
+  "_id": "vqdn3Xx4B4vde30k",
+  "name": "Addiction",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "2jtmmcdO0sJXfu8H",
+  "system": {
+    "description": {
+      "value": "<p>All ardat-yakshi feel the urge to mate. Some choose to live in isolation to help reduce this urge, but it never truly abates.</p>\n<p>Addiction is measured in five levels. Once per day, you must make a DC 0 Constitution saving throw. Every day you do\nnot mate, the DC of this saving throw increases by 5. On a failed save, your addiction level increases by 1.</p>\n<p>You suffer the effect of your current addiction level as well as all lower levels. Mating with a creature removes\nall levels of addiction and resets the DC of your addiction saving throw to 0.</p>\n<h5>Addiction Levels</h5>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Level</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Disadvantage on initiative rolls</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Disadvantage on attack rolls</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Disadvantage on ability checks</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Disadvantage on saving throws</td>\n</tr>\n<tr>\n<td>5</td>\n<td>You can no longer distinguish friend from foe. Every creature is considered a hostile creature</td>\n</tr>\n</tbody>\n</template></v-simple-table><v-alert value type=\"info\"><h4>Ardat-Yakshi mating</h4>\n<p>Whether or not your Ardat-Yakshi can successfully mate is at your GMs discretion. A basic rule is that you must\nhave a viable mate (an organic creature with an Intelligence score of 3 or higher) and you must pass a\nCharisma (Persuasion) or Charisma (Performance) check contested by the creature’s Wisdom (Insight).</p>\n<p>Additionally, whether or not the target survives the mating is at the GMs discretion. GMs may have the mated\ntarget roll a Constitution saving throw, apply a flat “unconscious for 1d4 hours”, suffer 1 level of exhaustion,\nany combination, or adjudicate their own result.</p>\n</v-alert>",
+      "chat": ""
+    },
+    "identifier": "addiction",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Ardat-Yakshi",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!vqdn3Xx4B4vde30k"
+}

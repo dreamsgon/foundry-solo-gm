@@ -1,0 +1,93 @@
+{
+  "_id": "IlJ6Ca0Q6h7NaJxB",
+  "name": "Hahne-Kedar Tactical Armor",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "ZiyJz1Ju0e3l8KTG",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Heavy chest · Hahne Kedar</em></p><blockquote>A chest plate that disperses weight in a way that makes carrying more equipment bearable.</blockquote><ul>\n<li>When wearing this armor, treat your Strength ability score as if it were 19 for the purposes of\ncarrying equipment (unless your score is higher, then no effect occurs).</li>\n</ul>",
+      "chat": ""
+    },
+    "identifier": "hahne-kedar-tactical-armor",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 15300,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eChest",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "chest",
+        "weight": "heavy",
+        "bonus": 0
+      },
+      "shields": {
+        "max": 5,
+        "regen": 5
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!IlJ6Ca0Q6h7NaJxB"
+}

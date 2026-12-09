@@ -1,0 +1,69 @@
+{
+  "_id": "Xso8qmsAwRfaq9Hq",
+  "name": "Zoom Enhance",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "IOvcS2gGL5O6OAxX",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Armor mod · Head · Sirta Foundation</em></p><p><strong>Fits:</strong> Light, Medium, Heavy</p><blockquote>Fine-tuned lenses that fit over your armor's optics, enhancing your ability to see minute details.</blockquote><p>You have advantage on Intelligence (Investigation) checks that rely on sight while searching an area or studying\nan object within a range of 5 feet.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "zoom-enhance",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 15000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "armor"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "armor",
+        "placement": "head",
+        "availability": [
+          "light",
+          "medium",
+          "heavy"
+        ],
+        "fx": {}
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Xso8qmsAwRfaq9Hq"
+}

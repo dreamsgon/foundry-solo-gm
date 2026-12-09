@@ -1,0 +1,60 @@
+{
+  "_id": "QVgMnHSQUv4qoxvV",
+  "name": "Resilience",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p>Your beast has become trained in a particular facet of combat. Choose 1 ability score. Your beast becomes proficient\nin the saving throw of that score, allowing it to add its proficiency bonus to those saving throws with that ability score.</p>",
+      "chat": ""
+    },
+    "identifier": "TR_resilience",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!QVgMnHSQUv4qoxvV"
+}

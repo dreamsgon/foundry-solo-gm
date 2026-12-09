@@ -1,0 +1,46 @@
+{
+  "_id": "esQdZZzLlhdew1SL",
+  "name": "Powercasting",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "qPhXhlTClttMre0Y",
+  "system": {
+    "description": {
+      "value": "<h3>Preparing and casting powers</h3>\n<p>The Musician table shows how many tech points you have to cast your powers of 1st level and higher. To cast one of\nthese musician powers, you must expend a number of tech points equal to the power’s level or higher. You regain\nall expended tech points when you finish a long rest.</p>\n<p>You are limited in the number of tech points you can spend to cast a power as indicated in the Tech Point Limit\ncolumn of the Musician table.</p>\n<p>For example, a 9th-level musician can cast powers for 1, or 2 tech points.</p>\n<p>You prepare the list of musician powers that are available for you to cast, choosing from the musician power list.\nWhen you do so, choose a number of musician powers equal to your Charisma modifier + your musician level (minimum of one power).</p>\n<p>You may prepare the advanced version of a power for the cost of 2 regular versions. You may only prepare one advanced version for each power.</p>\n<p>For example, if you are a 4th-level musician with a Charisma of 16, your list of prepared powers can be one of the following:</p>\n<ul>\n<li>seven regular powers</li>\n<li>one advanced power and five regular powers</li>\n<li>two advanced powers and three regular powers</li>\n<li>three advanced powers and one regular power</li>\n</ul>\n<br>\n<p>You can also change your list of prepared powers when you finish a long rest. Preparing a new list of musician powers\nrequires time spent to program them into your omni-tool: at least 1 minute per power level for each power on your list.</p>\n<h3>Powercasting Ability</h3>\n<p>As a musician, you use your Charisma whenever a power refers to your powercasting ability. In addition, you use your\nCharisma modifier when setting the saving throw DC for a tech power you cast and when making an attack roll with one.</p>\n<p><strong>Power save DC</strong> = 8 + your proficiency bonus + your Charisma modifier</p>\n<p><strong>Power attack modifier</strong> = your proficiency bonus + your Charisma modifier</p>",
+      "chat": ""
+    },
+    "identifier": "powercasting-musician",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Musician 1",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!esQdZZzLlhdew1SL"
+}

@@ -1,0 +1,382 @@
+{
+  "_id": "GmJezH0obbkyYv6n",
+  "name": "Species Cultures",
+  "folder": null,
+  "sort": 800,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!journal!GmJezH0obbkyYv6n",
+  "pages": [
+    {
+      "_id": "qGEx96MhvEJ8fIFt",
+      "name": "Asari",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Asari live about a thousand years in three stages: the restless maiden, the matron who settles and raises children, and the matriarch who advises and leads. They reproduce by melding minds with a partner of any species or gender. Justicars follow an ancient, absolute code and hunt lawbreakers. A rare genetic condition makes some asari Ardat-Yakshi, whose meld kills; most live in secluded monasteries.</p><p><strong>At the table:</strong> an asari's age shapes how others treat her, and a two-hundred-year-old \"kid\" is still a kid.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.qGEx96MhvEJ8fIFt"
+    },
+    {
+      "_id": "XJS8zvmcIcr46zqW",
+      "name": "Turians",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Turian society is a hierarchy of citizenship earned through service. Clan face markings show where a turian comes from; a turian without them is \"barefaced\", a term for someone not to be trusted. Many turians honor spirits that dwell in places, groups and ideals, more a philosophy than a faith.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.XJS8zvmcIcr46zqW"
+    },
+    {
+      "_id": "WzQoOOzBOMWFKgs6",
+      "name": "Salarians",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Salarians live about forty years, think fast and talk fast. Females are rare, rarely leave their homeworld and hold political power as dalatrasses; most salarians are male. Loyalty runs to the clan first. Salarians do not dream, and they find the idea strange.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.WzQoOOzBOMWFKgs6"
+    },
+    {
+      "_id": "C7WFMaVMBTrVuNDr",
+      "name": "Krogan",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Krogan grow tougher and more redundant with every organ; a krogan can survive wounds that would kill anyone else. The genophage makes nearly every pregnancy fail, and that grief drives krogan politics. Young krogan prove themselves in a Rite of Passage on Tuchanka, often against a thresher maw. Krogan respect strength, and also respect anyone who earns it.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.C7WFMaVMBTrVuNDr"
+    },
+    {
+      "_id": "eDD3w9NXfwrq4zIS",
+      "name": "Quarians",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Centuries in sealed ships have left quarian immune systems weak, so they live in environmental suits. Names carry the ship: \"vas\" for the current ship, \"nar\" for the birth ship. A young quarian leaves on Pilgrimage and must bring back something useful to the Fleet. Opening a suit, even to a partner, is a serious act of trust.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.eDD3w9NXfwrq4zIS"
+    },
+    {
+      "_id": "TdHAUYqdj88iAf3H",
+      "name": "Geth",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Geth are programs that grow smarter when many run together; a single platform holds hundreds. They decide by consensus. Most geth wanted only to be left alone; the \"heretics\" chose the Reapers.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.TdHAUYqdj88iAf3H"
+    },
+    {
+      "_id": "w2nHvSKYX0GEykHr",
+      "name": "Hanar and Drell",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Hanar speak with bioluminescence and use a formal \"this one\" with strangers. They keep a private soul name and a public face name. Hanar revere the Protheans as the Enkindlers. The drell were saved from their dying world by the hanar and serve them under the Compact; many work as agents and assassins. Drell have near-perfect memory and can relive memories vividly, and Kepral's Syndrome, a lung disease caused by Kahje's humid air, is common among them.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.w2nHvSKYX0GEykHr"
+    },
+    {
+      "_id": "W7tCRcttW95iR4Ix",
+      "name": "Elcor and Volus",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Elcor communicate with scent and subtle movement, so when they speak to other species they say their emotion out loud first: \"With great sincerity: thank you.\" They move slowly and carefully because of their heavy-gravity homeworld. The volus are master traders and bankers; the Vol Protectorate is a client state of the turians. Both need suits off their homeworlds.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.W7tCRcttW95iR4Ix"
+    },
+    {
+      "_id": "IxhaiDEkgFcHmrUf",
+      "name": "Batarians, Vorcha and Others",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>Batarians have four eyes and a rigid caste system; tilting the head to the left is an insult. Vorcha live short, violent lives, adapt to almost any environment by regrowing tissue, and are shunned by nearly everyone. The yahg are predators from a quarantined world. The rachni sing; a rachni queen's song shows the health of her children's minds. The raloi are a bird-like species who reached space just as the Reapers arrived.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.IxhaiDEkgFcHmrUf"
+    },
+    {
+      "_id": "cwOlEwhv1m74BKmY",
+      "name": "The Leviathans",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<p>An ancient aquatic species that once ruled the galaxy by dominating minds, and the original creators of the Reapers' intelligence. They hide in deep oceans and use thralls and artifacts, polished orbs, to control others.</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "category": null,
+      "_key": "!journal.pages!GmJezH0obbkyYv6n.cwOlEwhv1m74BKmY"
+    }
+  ]
+}

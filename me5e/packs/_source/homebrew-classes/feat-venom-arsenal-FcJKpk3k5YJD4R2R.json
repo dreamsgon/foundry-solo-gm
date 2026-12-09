@@ -1,0 +1,46 @@
+{
+  "_id": "FcJKpk3k5YJD4R2R",
+  "name": "Venom Arsenal",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, you gain proficiency and expertise in the Poisoner's Kit. If you are already proficient in the Poisoner's\nKit, gain Expertise for it and proficiency in another kit of your choice. If you have both, you gain proficiency and\nexpertise on another kit of your choice. Additionally, you cannot poison yourself by accident when using the poisoner's kit.</p>\n<p>When you deal Poison damage, ignore resistance to Poison Damage. Treat Immunity to Poison damage as Resistance to Poison damage.</p>",
+      "chat": ""
+    },
+    "identifier": "venom-arsenal",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Poisoner 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!FcJKpk3k5YJD4R2R"
+}

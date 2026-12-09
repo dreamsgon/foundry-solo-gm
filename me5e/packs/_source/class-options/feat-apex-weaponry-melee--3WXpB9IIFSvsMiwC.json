@@ -1,0 +1,60 @@
+{
+  "_id": "3WXpB9IIFSvsMiwC",
+  "name": "Apex Weaponry (melee)",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "kzXrxnbAmglO3LIy",
+  "system": {
+    "description": {
+      "value": "<p>Your weapon deals an additional 1d8 radiant damage. Whenever you damage an enemy with your weapon, that enemy takes half the damage you dealt again at the start of their next turn.</p>",
+      "chat": ""
+    },
+    "identifier": "AA_weaponry-melee",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Apex Augment",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "apex-augments"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!3WXpB9IIFSvsMiwC"
+}

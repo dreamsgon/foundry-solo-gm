@@ -1,0 +1,105 @@
+{
+  "_id": "k4F4Ntqa2np003yh",
+  "name": "Integrated Processor",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "MDakE9Uz60CPLLOJ",
+  "system": {
+    "description": {
+      "value": "<p>You have an integrated processor installed inside of your brain, that helps modulate responses to your nervous\nsystem and parses information for you, allowing you to better focus on your tasks. You gain proficiency in\nDexterity and Wisdom saving throws, and you gain Expertise in two skills you are already proficient in.</p>",
+      "chat": ""
+    },
+    "identifier": "MA_processor",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "FluqcsNYpG4TDa3K": {
+        "_id": "FluqcsNYpG4TDa3K",
+        "type": "Trait",
+        "name": "Expertise",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "expertise",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "kDMKvgUhjflkpaSO": {
+        "_id": "kDMKvgUhjflkpaSO",
+        "type": "Trait",
+        "name": "Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:dex",
+            "saves:wis"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Main Augment",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "main-augments"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!k4F4Ntqa2np003yh"
+}

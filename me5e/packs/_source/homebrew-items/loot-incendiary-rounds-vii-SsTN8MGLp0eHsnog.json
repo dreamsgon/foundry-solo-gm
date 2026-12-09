@@ -1,0 +1,80 @@
+{
+  "_id": "SsTN8MGLp0eHsnog",
+  "name": "Incendiary Rounds VII",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "BKhKi7EQTHgvedZK",
+  "system": {
+    "source": {
+      "custom": "ME1 Arsenal (homebrew)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Ammo upgrade · Tier VII · ammo slot</em></p><p>+1d6 fire damage.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p><p><em>ME1 Arsenal (homebrew).</em> The Mass Effect 1 armory converted to ME5e: every model comes in tiers I to X. As a guide, tiers I-II suit levels 1-4, III-IV levels 5-8, V-VII levels 9-14, VIII-IX levels 15-18 and X levels 19-20. Stats are derived from each model's ME1 damage, heat and accuracy.</p>",
+      "chat": ""
+    },
+    "identifier": "incendiary-rounds-vii",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 13600,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "ammo"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "tier": 7,
+      "mod": {
+        "type": "weapon",
+        "placement": "ammo",
+        "availability": [
+          "assault_rifle",
+          "heavy_pistol",
+          "shotgun",
+          "sniper_rifle",
+          "smg"
+        ],
+        "fx": {
+          "dice": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "type": "fire"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!SsTN8MGLp0eHsnog"
+}

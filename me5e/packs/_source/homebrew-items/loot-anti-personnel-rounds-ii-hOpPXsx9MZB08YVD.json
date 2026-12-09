@@ -1,0 +1,81 @@
+{
+  "_id": "hOpPXsx9MZB08YVD",
+  "name": "Anti-Personnel Rounds II",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "Txeue9ItAwD8oNFv",
+  "system": {
+    "source": {
+      "custom": "ME1 Arsenal (homebrew)",
+      "book": "Homebrew",
+      "page": "",
+      "license": "",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Ammo upgrade · Tier II · ammo slot</em></p><p>+1d4 piercing damage with the \"Anti-Personnel Rounds (vs organics)\" attack.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p><p><em>ME1 Arsenal (homebrew).</em> The Mass Effect 1 armory converted to ME5e: every model comes in tiers I to X. As a guide, tiers I-II suit levels 1-4, III-IV levels 5-8, V-VII levels 9-14, VIII-IX levels 15-18 and X levels 19-20. Stats are derived from each model's ME1 damage, heat and accuracy.</p>",
+      "chat": ""
+    },
+    "identifier": "anti-personnel-rounds-ii",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 1200,
+      "denomination": "cr"
+    },
+    "rarity": "common",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "ammo"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "tier": 2,
+      "mod": {
+        "type": "weapon",
+        "placement": "ammo",
+        "availability": [
+          "assault_rifle",
+          "heavy_pistol",
+          "shotgun",
+          "sniper_rifle",
+          "smg"
+        ],
+        "fx": {
+          "conditional": [
+            {
+              "label": "Anti-Personnel Rounds (vs organics)",
+              "number": 1,
+              "denomination": 4,
+              "type": "piercing"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!hOpPXsx9MZB08YVD"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "55zo8tNUgpypnEpk",
+  "name": "Atomic Powers",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 2nd level, when you learn a power, you can chose to learn an Atomic version of that power. Instead of dealing it's\nnormal damage, it now deals Radiant damage. You also add your proficiency modifier to powers that deal Radiant Damage.</p>",
+      "chat": ""
+    },
+    "identifier": "atomic-powers",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Nuclear 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!55zo8tNUgpypnEpk"
+}

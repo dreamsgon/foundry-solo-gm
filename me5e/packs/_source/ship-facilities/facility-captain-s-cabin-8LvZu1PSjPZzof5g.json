@@ -1,0 +1,90 @@
+{
+  "_id": "8LvZu1PSjPZzof5g",
+  "name": "Captain's Cabin",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/build.svg",
+  "folder": "PqchKNC2AjfnrmnA",
+  "system": {
+    "description": {
+      "value": "<p>A private cabin with a desk, a terminal with encrypted channels and, if the captain has any taste at all, a fish tank full of something calming. Enlarge it and add a couch, a bar and a view. <strong>Ship effect.</strong> A long rest here gives you a quiet hour to think. Once per long rest you may reroll a failed Intelligence, Wisdom or Charisma check made aboard the ship during the next day, and the cabin counts as a private space for conversations the GM would otherwise treat as overheard.</p><p><em>Cramped: about 4 squares of deck space. Install cost 500 cr and 20 days (basic facilities and special facilities share the dnd5e size table). Available to the first Bastion basic slots at level 5.</em></p>",
+      "chat": ""
+    },
+    "identifier": "captain-s-cabin",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "cramped"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": null
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": null
+    },
+    "level": 5,
+    "order": "",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "cramped",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "basic",
+      "subtype": "bedroom"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!8LvZu1PSjPZzof5g"
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "n2Hzs6OOaW7lgx7H",
+  "name": "Exaltation: Ascendant",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>The Ascendant are the highest caste of kett known. Element zero cores throughout\nits armor allow an Ascendant to levitate off the ground. They also have biological\ncontrol over electromagnetic force.</p>\n<p><strong>Age.</strong> The Kett lifespan is currently undetermined. The only known datapoint is that the Archon of the Heleus contingent has been active in cluster affairs for over seven decades. Due to their unique reproduction process via exaltation, Kett are fully mature when the exaltation is complete.</p>\n<p><strong>Alignment.</strong> Kett view all other species as inferior, but follow a strict hierarchy, generally making them Lawful Evil.</p>\n<p><strong>Size.</strong> Kett have a similar height to humans with slightly bulkier builds due to the external bones. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Electromagnetic Blast.</strong> You know the Overload power and it doesn’t count against your powers known or\nprepared. Once per long rest, you may cast a 1-tech-point version of it. Wisdom\nis your powercasting modifier for it.</p>\n<p>You cannot learn an advancement for it, but you may prepare another version of\nOverload with advancements as you class permits.</p><p><strong>Geneticism.</strong> You are trained in genetic manipulation and bio-engineering. You have proficiency\nin Medicine or Science.</p><p><strong>Levitate.</strong> You have a flying speed of 4 meters.</p><p><strong>Orb.</strong> As an action, you may summon a protective orb that floats around you,\nintercepting incoming fire. Gain 5 temporary hit points.</p>\n<p>You can summon the orb a number of times between long rests equal to your\nproficiency bonus.</p>",
+      "chat": ""
+    },
+    "identifier": "exaltation-ascendant",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "qau1xXG2duP10h1H": {
+        "_id": "qau1xXG2duP10h1H",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.FXV5ngsrW971DDer",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.zH6DGd6SAPcjEgS6",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.btpe6c9f0zxwS2Je",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.GISKPswJudVr1aZL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Kett",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!n2Hzs6OOaW7lgx7H"
+}

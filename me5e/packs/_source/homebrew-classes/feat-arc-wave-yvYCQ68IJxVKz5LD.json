@@ -1,0 +1,46 @@
+{
+  "_id": "yvYCQ68IJxVKz5LD",
+  "name": "Arc Wave",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>Your mastery of the Cardinal Blades have now given you the capability to push your focus to unleash further\nenergy against the prey's pack.</p>\n<p>At 14th level, whenever you land a successful hit with your Cardinal Blades, you may spend 1 Focus Point to deal\nhalf of the total damage result (rounded down) to all creatures within a 15 ft. cone originating from your target\nin the direction you are currently facing when making this attack.</p>\n<p>In Addition, your Cardinal Blades will now gain a Focus Point if you roll an 8-10 result\non the damage die (Or a 5-6 on either d6 when using Versatile)</p>",
+      "chat": ""
+    },
+    "identifier": "arc-wave",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Cardinal 14",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 14
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!yvYCQ68IJxVKz5LD"
+}

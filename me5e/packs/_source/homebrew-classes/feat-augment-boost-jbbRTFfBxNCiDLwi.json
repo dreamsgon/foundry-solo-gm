@@ -1,0 +1,94 @@
+{
+  "_id": "jbbRTFfBxNCiDLwi",
+  "name": "Augment Boost",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/experiment.svg",
+  "folder": "kjt4EN4OIM2i1T3b",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level, you've been with your Main Augment enough that you feel even more comfortable while using it.\nDepending on your choice of Augment at 3rd level, you gain new features.</p>\n<p><strong>Boosted Weaponry</strong>: If your weapon was melee, you can now either grant it the Reach property or change its damage type to Lightning or Fire. If your weapon was ranged, you can give it the Arc property or change its damage type to Force or Radiant. You can change your choice at the end of each short rest.</p>\n<p><strong>Boosted Processor</strong>: Your processor now grants you expertise in one other skill of your choice, and you have advantage on Wisdom and Dexterity saving throws.</p>\n<p><strong>Boosted Plating</strong>: Whenever you would suffer physical damage (slashing, bludgeoning or piercing) to your health, you subtract an amount of damage from each hit equal to your proficiency modifier.</p>",
+      "chat": ""
+    },
+    "identifier": "augment-boost",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Experiment 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "m4YxZqTEuhRzW6Dj": {
+        "_id": "m4YxZqTEuhRzW6Dj",
+        "type": "ItemChoice",
+        "name": "Augment Boosts",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.BiijWYOAKXAgfDsZ"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.NEB10z764eQ6qSyP"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.YpqJ6To6oquHDQGg"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.Lzu39yFn0llqWZqS"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!jbbRTFfBxNCiDLwi"
+}

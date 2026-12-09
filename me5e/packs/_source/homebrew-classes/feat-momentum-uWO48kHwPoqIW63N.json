@@ -1,0 +1,46 @@
+{
+  "_id": "uWO48kHwPoqIW63N",
+  "name": "Momentum",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 5th level, you can attack twice instead of once when you take the attack action, but only if you moved half or\nmore of your movement during your turn.</p>",
+      "chat": ""
+    },
+    "identifier": "momentum",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of the Voidhopper 5",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 5
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!uWO48kHwPoqIW63N"
+}

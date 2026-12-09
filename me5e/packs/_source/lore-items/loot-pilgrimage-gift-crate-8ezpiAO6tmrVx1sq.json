@@ -1,0 +1,57 @@
+{
+  "_id": "8ezpiAO6tmrVx1sq",
+  "name": "Pilgrimage Gift Crate",
+  "type": "loot",
+  "img": "systems/dnd5e/icons/svg/items/loot.svg",
+  "folder": "QPOjK2DoE3Qq4Z9E",
+  "system": {
+    "description": {
+      "value": "<p>Salvaged parts, star charts and medical supplies, packed by a quarian for their return to the Fleet. Giving it to a quarian on Pilgrimage earns a friend for life.</p><p><em>Lore: the quarian Pilgrimage.</em></p>",
+      "chat": ""
+    },
+    "identifier": "pilgrimage-gift-crate",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "kg"
+    },
+    "price": {
+      "value": 2000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "treasure",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Lore: the quarian Pilgrimage."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!8ezpiAO6tmrVx1sq"
+}

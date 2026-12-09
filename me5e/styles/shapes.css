@@ -1,0 +1,172 @@
+/* ==========================================================================
+   Holo shapes: AC shield, level hexagon, stat lozenges, ability cards, CR.
+   Each shape is two clipped layers: ::before is the outline colour and ::after
+   is the dark fill, inset by the outline width. Corner cuts are in pixels, so the
+   outline is the same thickness on every edge at any size. The glow is a filter on
+   the element itself, so the clip never cuts it off.
+   ========================================================================== */
+
+.dnd5e2.me5e-sheet.me5e-sheet {
+  --me5e-bw: 1.5px;
+  --me5e-shape-fill: radial-gradient(circle at 50% 25%, color-mix(in srgb, var(--me5e-primary) 30%, var(--me5e-bg-2)), var(--me5e-bg-0) 80%);
+  --me5e-shape-glow: drop-shadow(0 0 4px color-mix(in srgb, var(--me5e-primary) 55%, transparent));
+  /* Pointy-top hexagon (square boxes). */
+  --me5e-hex: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  /* Flat lozenge with pointed ends. */
+  --me5e-lozenge: polygon(11px 0, calc(100% - 11px) 0, 100% 50%, calc(100% - 11px) 100%, 11px 100%, 0 50%);
+  /* Shield: chamfered top, pointed bottom. */
+  --me5e-shield: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% 58%, 50% 100%, 0 58%, 0 14px);
+  /* Card with two opposite cut corners. */
+  --me5e-chamfer: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  --me5e-chamfer-sm: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+
+/* Shared two-layer construction */
+.dnd5e2.me5e-sheet :is(.level-badge, .ac-badge, .cr-badge, .boon-badge, .ability-score, .lozenges .lozenge) {
+  position: relative;
+  isolation: isolate;
+  background: none;
+  border: none;
+  filter: var(--me5e-shape-glow);
+}
+.dnd5e2.me5e-sheet :is(.level-badge, .ac-badge, .cr-badge, .boon-badge, .ability-score, .lozenges .lozenge)::before,
+.dnd5e2.me5e-sheet :is(.level-badge, .ac-badge, .cr-badge, .boon-badge, .ability-score, .lozenges .lozenge)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transform: none;
+  clip-path: var(--me5e-shape);
+  border: none;
+  box-shadow: none;
+}
+.dnd5e2.me5e-sheet :is(.level-badge, .ac-badge, .cr-badge, .boon-badge, .ability-score, .lozenges .lozenge)::before {
+  z-index: -2;
+  background: var(--me5e-shape-stroke, var(--me5e-primary));
+}
+.dnd5e2.me5e-sheet :is(.level-badge, .ac-badge, .cr-badge, .boon-badge, .ability-score, .lozenges .lozenge)::after {
+  z-index: -1;
+  inset: var(--me5e-bw);
+  background: var(--me5e-shape-fill);
+}
+
+/* Level: hexagon */
+.dnd5e2.me5e-sheet .level-badge {
+  --me5e-shape: var(--me5e-hex);
+  --me5e-bw: 2px;
+  display: grid;
+  place-content: center;
+  font-family: var(--me5e-font);
+  font-weight: bold;
+  color: var(--me5e-text);
+  text-shadow: var(--me5e-glow);
+}
+
+/* Epic boons: small hexagon in the accent colour */
+.dnd5e2.me5e-sheet .boon-badge {
+  --me5e-shape: var(--me5e-hex);
+  --me5e-shape-stroke: var(--me5e-secondary);
+  color: var(--me5e-secondary-bright);
+}
+
+/* AC: shield */
+.dnd5e2.me5e-sheet .ac-badge {
+  --me5e-shape: var(--me5e-shield);
+  --me5e-bw: 2px;
+  color: var(--me5e-text);
+  font-family: var(--me5e-font);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet .ac-badge::marker { content: none; }
+
+/* NPC challenge rating: hexagon */
+.dnd5e2.me5e-sheet .cr-badge {
+  --me5e-shape: var(--me5e-hex);
+  --me5e-bw: 2px;
+  color: var(--me5e-text);
+}
+
+/* Initiative / Speed / Proficiency lozenges: the shape covers only the value strip */
+.dnd5e2.me5e-sheet .lozenges .lozenge {
+  --me5e-shape: var(--me5e-lozenge);
+}
+.dnd5e2.me5e-sheet .lozenges .lozenge::before { inset: 0 0 auto 0; block-size: 32px; }
+.dnd5e2.me5e-sheet .lozenges .lozenge::after { inset: var(--me5e-bw) var(--me5e-bw) auto var(--me5e-bw); block-size: calc(32px - var(--me5e-bw) * 2); }
+.dnd5e2.me5e-sheet .lozenges .lozenge .value {
+  block-size: 32px;
+  flex: 0 0 32px;
+  inline-size: 100%;
+  display: grid;
+  place-content: center;
+  line-height: 32px;
+  background: none;
+  clip-path: none;
+  color: var(--me5e-text);
+  font-family: var(--me5e-font);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet .lozenges .lozenge .value::before,
+.dnd5e2.me5e-sheet .lozenges .lozenge .value::after { display: none; }
+.dnd5e2.me5e-sheet .lozenges .lozenge.rollable:hover { --me5e-shape-stroke: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet .lozenges .lozenge.rollable:hover .value > span { display: inline; }
+.dnd5e2.me5e-sheet .lozenges .lozenge .label {
+  color: var(--me5e-secondary);
+  font-family: var(--me5e-font);
+  font-size: 10px;
+  letter-spacing: .1em;
+  margin-block-start: 4px;
+  text-shadow: none;
+}
+
+/* Ability scores: chamfered cards */
+.dnd5e2.me5e-sheet .ability-score {
+  --me5e-shape: var(--me5e-chamfer);
+  font-family: var(--me5e-font);
+}
+.dnd5e2.me5e-sheet .ability-score:is(:hover, :focus-within) { --me5e-shape-stroke: var(--me5e-primary-bright); }
+.dnd5e2.me5e-sheet .ability-score.flipped::before,
+.dnd5e2.me5e-sheet .ability-score.flipped::after { transform: none; }
+
+/* ==========================================================================
+   Frames for panels and cards. Same two-layer idea: ::before draws the outline
+   (with an optional accent strip on the left), ::after the fill. The element
+   itself is not clipped, so the cut corners keep a visible edge and nothing
+   inside gets cut off.
+   Set --me5e-frame-accent / -accent-w / -line / -fill / -shape per element.
+   ========================================================================== */
+.dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop)) {
+  --me5e-frame-line: var(--me5e-line);
+  --me5e-frame-accent: var(--me5e-frame-line);
+  --me5e-frame-accent-w: 1px;
+  --me5e-frame-fill: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 7%, var(--me5e-bg-1)), var(--me5e-bg-0));
+  --me5e-frame-shape: var(--me5e-chamfer);
+  position: relative;
+  isolation: isolate;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  clip-path: none;
+}
+.dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop))::before,
+.dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop))::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  clip-path: var(--me5e-frame-shape);
+}
+.dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop))::before {
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(90deg, var(--me5e-frame-accent) 0 var(--me5e-frame-accent-w), var(--me5e-frame-line) 0);
+}
+.dnd5e2.me5e-sheet :is(.me5e-panel, .items-section.card, .pill-lg, .me5e-reputation, .spellcasting.card,
+  .encumbrance.card, .sidebar .favorites > ul li:not(.drop))::after {
+  inset: 1px 1px 1px var(--me5e-frame-accent-w);
+  z-index: -1;
+  background: var(--me5e-frame-fill);
+}

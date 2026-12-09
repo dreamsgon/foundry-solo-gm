@@ -1,0 +1,162 @@
+{
+  "_id": "rILLHyB9WS444RRT",
+  "name": "Shock Trooper",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "41wzlwe7QbK9LMD5",
+  "system": {
+    "description": {
+      "value": "<p>Shock troopers like to fight up close and personal, using charge to dash around the battlefield and ripping enemies apart with shotgun blasts.</p>",
+      "chat": ""
+    },
+    "identifier": "shock-trooper",
+    "classIdentifier": "vanguard",
+    "advancement": {
+      "aoRiPPNC2RZQEGbW": {
+        "_id": "aoRiPPNC2RZQEGbW",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.Rkw04SzPA8rBuaTo",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "wnzdOpgtAnwr3H0X": {
+        "_id": "wnzdOpgtAnwr3H0X",
+        "type": "ItemGrant",
+        "level": 6,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.W4Etty1vg9bMGGjO",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "fFe3E2cwk01Yxkt1": {
+        "_id": "fFe3E2cwk01Yxkt1",
+        "type": "ItemGrant",
+        "level": 10,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.IOI9Nu6utkwLnaTz",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.c0AzBdVA1zncwXM2",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "QV8r0lEjOkfmJFzm": {
+        "_id": "QV8r0lEjOkfmJFzm",
+        "type": "ItemGrant",
+        "level": 14,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.Gh0bo8lJJb9QLdyL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "nrtaKgDTgo7Bar97": {
+        "_id": "nrtaKgDTgo7Bar97",
+        "type": "ItemGrant",
+        "level": 18,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.classes.Item.HdC1iwo9hmFxOZeg",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "NXBpI3EB92uHA4DF": {
+        "_id": "NXBpI3EB92uHA4DF",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "Biotic Bull Rush: Power",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.powers.Item.OFa2oVgvnBTWaDtL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!rILLHyB9WS444RRT"
+}

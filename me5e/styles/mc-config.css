@@ -1,0 +1,35 @@
+/* Customize Mission Computer and Sheet Colors windows */
+:is(.me5e-mc-config, .me5e-sheet-colors) .window-content { padding: 0; display: flex; flex-direction: column; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.me5e-mc-config .mcc-tabs { display: flex; gap: 4px; padding: 8px 12px 0; border-bottom: 1px solid var(--color-border, #444); flex: none; }
+.me5e-mc-config .mcc-tabs button { flex: none; width: auto; border-radius: 4px 4px 0 0; border-bottom: 0; padding: 0 14px; opacity: .7; }
+.me5e-mc-config .mcc-tabs button.active { opacity: 1; box-shadow: inset 0 -2px 0 #ff9a3c; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-body { flex: 1; min-height: 0; overflow-y: auto; padding: 12px 14px; }
+.me5e-mc-config .mcc-tab { display: none; }
+.me5e-mc-config .mcc-tab.active { display: block; }
+:is(.me5e-mc-config, .me5e-sheet-colors) fieldset { margin: 0 0 12px; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-presets { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-presets button { flex: none; width: auto; display: inline-flex; align-items: center; gap: 6px; padding: 0 10px; height: 28px; font-size: 12px; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-swatch { width: 26px; height: 12px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .3); }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-colors { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-color { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-color input[type="color"] { width: 40px; height: 28px; padding: 0 2px; flex: none; cursor: pointer; }
+.me5e-mc-config .mcc-range-value { flex: 0 0 44px; text-align: right; }
+.me5e-mc-config .mcc-slots { display: flex; flex-direction: column; gap: 4px; }
+.me5e-mc-config .mcc-slot { display: grid; grid-template-columns: 110px 1fr 170px 1.2fr; gap: 6px; align-items: center; }
+.me5e-mc-config .mcc-slot-head { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; opacity: .7; }
+.me5e-mc-config .mcc-pos { font-size: 12px; opacity: .85; }
+.me5e-mc-config textarea[name="tips"] { width: 100%; min-height: 140px; font-family: inherit; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-footer { display: flex; gap: 6px; padding: 10px 14px; border-top: 1px solid var(--color-border, #444); flex: none; }
+:is(.me5e-mc-config, .me5e-sheet-colors) .mcc-footer button { flex: 1; }
+.me5e-sheet-colors .mcc-toggle { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.me5e-mc-config .mcc-checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px 12px; }
+.me5e-mc-config .mcc-checks label { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.me5e-mc-config .mcc-roster { display: flex; flex-direction: column; gap: 4px; margin-top: 8px; }
+.me5e-mc-config .mcc-roster-row { display: grid; grid-template-columns: 30px 52px 56px 1fr 1fr; gap: 6px; align-items: center; }
+.me5e-mc-config .mcc-fleet .mcc-roster-row { grid-template-columns: 30px 52px 56px 1fr 1fr 1.2fr; }
+.me5e-mc-config .mcc-roster-row img { width: 28px; height: 28px; object-fit: cover; border: 0; border-radius: 3px; }
+.me5e-mc-config .mcc-roster-row input[type="checkbox"] { justify-self: center; }
+.me5e-mc-config .mcc-roster-head { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; opacity: .7; }
+.me5e-mc-config .mcc-roster-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
+.me5e-mc-config .mcc-roster-name small { opacity: .6; }

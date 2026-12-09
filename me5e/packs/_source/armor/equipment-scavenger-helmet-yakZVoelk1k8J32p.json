@@ -1,0 +1,90 @@
+{
+  "_id": "yakZVoelk1k8J32p",
+  "name": "Scavenger Helmet",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "folder": "7C3qx2o6XAvAO3JU",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Light head · Hahne Kedar</em></p><blockquote>The Auto-Recycling Technical and Combat Interface Armor-a name only slightly less awkward in the original turian-is better known as the Scavenger Hardsuit. Originally built by Armax Arsenal in the Milky Way, the Scavenger incorporates quarian technology that allows the user to better analyze, interface, and integrate foreign components.</blockquote><ul>\n<li>You have advantage on Intelligence (Investigation) and Intelligence (Science) rolls when analyzing\nobjects.</li>\n</ul><h3>Scavenger Set (2 pieces)</h3><ul><li><strong>2 pieces:</strong> You are immune to disease and the poisoned condition and you have resistance to poison damage.</li></ul>",
+      "chat": ""
+    },
+    "identifier": "scavenger-helmet",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 48625,
+      "denomination": "cr"
+    },
+    "rarity": "rare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eHead",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "armor": {
+        "placement": "head",
+        "weight": "light",
+        "bonus": 0
+      },
+      "set": "scavenger"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!yakZVoelk1k8J32p"
+}

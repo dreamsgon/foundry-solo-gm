@@ -1,0 +1,129 @@
+{
+  "_id": "o5ttBbi8ovQ1VBhw",
+  "name": "Salarian (Lystheni)",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "744jybheIdXbH6GH",
+  "system": {
+    "description": {
+      "value": "<p>The Lystheni are an &quot;offshoot&quot; of the salarians, unwelcome in Council space. They may be found living among batarians,\nexiled quarians, and other galactic refuse at the Omega station. Little is known about Lystheni other than they are\nconsiderably stronger, durable, and live longer lives. There are rumors on the extranet that their genes have\nbeen spliced with Krogan DNA, though there is no evidence to support the claim.</p>\n<p>If you choose to play a Lystheni, replace the Ability Score Increase, High-Speed Metabolism, and Twice as Bright\nwith the following.</p>\n<p><strong>Age.</strong> Salarians have an extremely high metabolism that causes a short life span. Salarians rarely reach ages over 40 years of age.</p>\n<p><strong>Alignment.</strong> Salarians can have dubious morals, especially when it comes to experiments and advancing technology. Neutrality is a common alignment for salarians.</p>\n<p><strong>Size.</strong> Salarians are tall with elongated bodies, with a height between 180 and 210 cm (6 to 7 feet), yet a weight below 100 lbs. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Aggressive.</strong> As a bonus action, you can move up to your speed toward an enemy of your choice that you can see or hear. You must end\nthis move closer to the enemy than you started.</p><p><strong>Amphibious.</strong> Can breathe both air and water.</p><p><strong>Lystheni Resilience.</strong> You have advantage on saving throws against poison, and you have resistance against poison damage.</p><p><strong>Photographic Memory.</strong> Whenever you make an Intelligence (Engineering, Electronics, History, or Science) check to recall information, add\ntwice your proficiency bonus even if you are not proficient in that skill.</p>",
+      "chat": ""
+    },
+    "identifier": "lystheni",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "uWDQ0zWRTzr2Qp35": {
+        "_id": "uWDQ0zWRTzr2Qp35",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 1,
+            "int": 1,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "S5oHIOrF7X6vxTm4": {
+        "_id": "S5oHIOrF7X6vxTm4",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Salarians are tall with elongated bodies, with a height between 180 and 210 cm (6 to 7 feet), yet a weight below 100 lbs. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "3jxYQ34cs9GSdGTR": {
+        "_id": "3jxYQ34cs9GSdGTR",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.3Bsao1JGBQhEqX57",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.8pFDPGL0o5soxaw9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.kEBm26IgL9MhHDPH",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.0JPBbDdxhW6Siapk",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Salarian",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!o5ttBbi8ovQ1VBhw"
+}

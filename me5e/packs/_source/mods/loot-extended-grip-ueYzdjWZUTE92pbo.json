@@ -1,0 +1,77 @@
+{
+  "_id": "ueYzdjWZUTE92pbo",
+  "name": "Extended Grip",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "JzkKu4z3zATPCMyv",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Grip · </em></p><p><strong>Fits:</strong> Melee</p><blockquote>This grip adheres to any existing weapon providing additional power or reach.</blockquote><p>The weapon loses the Finesse and Light properties. Add the Two-handed, Reach, and Versatile properties.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "extended-grip",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 8000,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "weapon"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "grip",
+        "availability": [
+          "melee"
+        ],
+        "fx": {
+          "addProps": [
+            "two",
+            "rch",
+            "ver"
+          ],
+          "removeProps": [
+            "fin",
+            "lgt"
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ueYzdjWZUTE92pbo"
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "GQTgQrM27arlpbWv",
+  "name": "Gun Mount",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "folder": "cjMLNHYuFnz8NMvs",
+  "system": {
+    "description": {
+      "value": "<p>Your beast becomes familiar with the sensation and becomes trained in carrying guns into the field, and becomes equipped\nwith a gun mount. A targeting VI takes care of the firing of the weapon (+4 to hit).</p>\n<p>On a long rest, you are able to change the mounted gun, if you have the new weapon at the ready. The old weapon can be\nsafely dismounted with a DC 13 Weaponsmith's Bench check. On a fail, the removed weapon breaks, and becomes unusable.</p>\n<p>If an allied character is within 2m of the beast it can also manually use the weapon using their own stats.</p>",
+      "chat": ""
+    },
+    "identifier": "TR_gun-mount",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {},
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Training Regimen",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "edgeType": "training-regimens"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GQTgQrM27arlpbWv"
+}

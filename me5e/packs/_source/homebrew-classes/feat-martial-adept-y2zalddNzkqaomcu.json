@@ -1,0 +1,46 @@
+{
+  "_id": "y2zalddNzkqaomcu",
+  "name": "Martial Adept",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "021IZY42imLts14F",
+  "system": {
+    "description": {
+      "value": "<p>At 2nd level, you receive training in Assault Rifles and Medium Armor. You can use your Powercasting Modifier instead\nof your standard modifer for attack and damage with weapons. You also gain 2 hit points, and an additional 1\nhit point per level up.</p>",
+      "chat": ""
+    },
+    "identifier": "martial-adept",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Justicar 2",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!y2zalddNzkqaomcu"
+}

@@ -1,0 +1,126 @@
+{
+  "_id": "FYAc4B4hLVpYcWjZ",
+  "name": "Heavy Ship Armor I",
+  "type": "equipment",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "AG4wRQk3JizzoI1p",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 300000,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": true,
+    "container": null,
+    "identifier": "heavy-ship-armor-i",
+    "description": {
+      "value": "<p>+1 AC</p><p><em>Ship system:</em> General. <em>Cost:</em> 300,000 cr.</p><p>While this upgrade is equipped on a vehicle, its bonus is applied automatically.</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": null
+    },
+    "properties": [],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {},
+    "cover": null,
+    "crew": {
+      "max": null,
+      "value": []
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "conditions": "",
+      "units": "ft",
+      "value": null
+    }
+  },
+  "effects": [
+    {
+      "_id": "sNQrZF1xbbHtQtXI",
+      "name": "Heavy Ship Armor I",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "type": "add",
+            "value": "1",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!upgrade.heavy-ship-armor-i.sNQrZF1xbbHtQtXI"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {
+      "shipSystem": "-",
+      "prerequisite": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!FYAc4B4hLVpYcWjZ"
+}

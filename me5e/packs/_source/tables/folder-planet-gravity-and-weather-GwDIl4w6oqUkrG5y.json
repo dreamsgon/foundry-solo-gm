@@ -1,0 +1,302 @@
+{
+  "_id": "GwDIl4w6oqUkrG5y",
+  "name": "Planet: Gravity and Weather",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "6BcHiTQISolXIjxA",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!GwDIl4w6oqUkrG5y",
+  "results": [
+    {
+      "_id": "MUPq8kNuYo0TOkR5",
+      "type": "text",
+      "name": "Low gravity (0.4 g): long jumps, slow falls",
+      "description": "Low gravity (0.4 g): long jumps, slow falls",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.MUPq8kNuYo0TOkR5"
+    },
+    {
+      "_id": "vF9lhz54HHttRLBF",
+      "type": "text",
+      "name": "Light gravity (0.7 g)",
+      "description": "Light gravity (0.7 g)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.vF9lhz54HHttRLBF"
+    },
+    {
+      "_id": "4p4yUTkP82mmchKe",
+      "type": "text",
+      "name": "Earth-like gravity",
+      "description": "Earth-like gravity",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.4p4yUTkP82mmchKe"
+    },
+    {
+      "_id": "gpGe7aUAAb1pf8S3",
+      "type": "text",
+      "name": "Earth-like gravity",
+      "description": "Earth-like gravity",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.gpGe7aUAAb1pf8S3"
+    },
+    {
+      "_id": "NC1FdEp1tlu4zfhI",
+      "type": "text",
+      "name": "Heavy gravity (1.6 g): Strength checks to climb",
+      "description": "Heavy gravity (1.6 g): Strength checks to climb",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.NC1FdEp1tlu4zfhI"
+    },
+    {
+      "_id": "JR31URZ1rKMyJO3s",
+      "type": "text",
+      "name": "Crushing gravity (2.5 g): heavy armor only",
+      "description": "Crushing gravity (2.5 g): heavy armor only",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.JR31URZ1rKMyJO3s"
+    },
+    {
+      "_id": "FpW5QkkkVD89POR2",
+      "type": "text",
+      "name": "Constant storms",
+      "description": "Constant storms",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.FpW5QkkkVD89POR2"
+    },
+    {
+      "_id": "dSsM7dehpkwVvCMa",
+      "type": "text",
+      "name": "Acid rain",
+      "description": "Acid rain",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.dSsM7dehpkwVvCMa"
+    },
+    {
+      "_id": "6ZUMcGgSBMUtLgJr",
+      "type": "text",
+      "name": "Ion storms that scramble comms",
+      "description": "Ion storms that scramble comms",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.6ZUMcGgSBMUtLgJr"
+    },
+    {
+      "_id": "a77693tW40dfY0WW",
+      "type": "text",
+      "name": "Extreme cold at night",
+      "description": "Extreme cold at night",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.a77693tW40dfY0WW"
+    },
+    {
+      "_id": "tD0WLUgE37JO8RNL",
+      "type": "text",
+      "name": "Dust storms",
+      "description": "Dust storms",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.tD0WLUgE37JO8RNL"
+    },
+    {
+      "_id": "YieZ8ZbUUvO9KAL0",
+      "type": "text",
+      "name": "Calm and clear",
+      "description": "Calm and clear",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!GwDIl4w6oqUkrG5y.YieZ8ZbUUvO9KAL0"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "dw4AgcPs6vuhzUYj",
+  "name": "Disruptor Field",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/engineer.svg",
+  "folder": "B31AyvM8rHJ9vZtU",
+  "system": {
+    "description": {
+      "value": "<p>At 10th level, your Power Armor can emit a field of electromagnetic radiation that helps divert attacks aimed at it.\nOn your turn, you can chose to spend your bonus action activating the field. If you do so, attacks made against you\nhave disadvantage until the beginning of your next turn.</p>\n<p>If you activate this ability, you cannot attack twice with your Integrated Weaponry. If you have already\nattacked twice with your Integrated Weaponry during this turn, you cannot activate Disruptor Field.</p>",
+      "chat": ""
+    },
+    "identifier": "disruptor-field",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Armorer 10",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!dw4AgcPs6vuhzUYj"
+}

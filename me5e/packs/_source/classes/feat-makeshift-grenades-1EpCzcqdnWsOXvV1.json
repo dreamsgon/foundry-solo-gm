@@ -1,0 +1,46 @@
+{
+  "_id": "1EpCzcqdnWsOXvV1",
+  "name": "Makeshift Grenades",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 15th level, you can have 4 grenades programmed into your Omni-tool at once.</p>\n<p>In addition, you can create a grenade with this ability as a bonus action and you can use a grenade as an attack action.</p>",
+      "chat": ""
+    },
+    "identifier": "makeshift-grenades-2",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Havoc 15",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 15
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1EpCzcqdnWsOXvV1"
+}

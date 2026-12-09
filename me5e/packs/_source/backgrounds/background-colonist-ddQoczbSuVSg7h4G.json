@@ -1,0 +1,126 @@
+{
+  "_id": "ddQoczbSuVSg7h4G",
+  "name": "Colonist",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Survival, plus your choice of one from among Medicine, Science, and Vehicle Handling.</p>\n<p><strong>Tool Proficiencies</strong>. Choose one from among an artisan tool, medical kit, tinker's tools, vehicles (air), vehicles (land), or vehicles (water)</p>\n<p><strong>Equipment</strong>. A set of clothes, 500 credits, and choose one tool among an artisan tool, a medical kit, or tinker's tools.</p>\n<p><strong>Feature: Colony's Bond</strong>. While within your colony, you can find a place to hide, rest, or recuperate, unless you have shown yourself to be a danger to them.\nThey will shield you from the law or anyone else searching for you, though they will not risk their lives for you.</p>\n<hr>\n<h3>Suggested Characteristics</h3>\n<p>A colonist is generally not far traveled and has lived most their life on a single planet. However, colonies can vary in size,\ngovernmental structure, and socioeconomic status. Colonists see their humble origins as a virtue, not a shortcoming,\nand their home communities remain very important to them.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Personality Trait</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I judge people by their actions, not their words.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>If someone is in trouble, I’m always ready to lend help.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>When I set my mind to something, I follow through no matter what gets in my way.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I have a strong sense of fair play and always try to find the most equitable solution to arguments.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I’m confident in my own abilities and do what I can to instill confidence in others.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Thinking is for other people. I prefer action.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>I misuse long words in an attempt to sound smarter.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>I get bored easily. When am I going to get on with my destiny?</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Ideal</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Respect. People deserve to be treated with dignity and respect. (Good)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Fairness. No one should get preferential treatment before the law, and no one is above the law. (Lawful)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Freedom. Tyrants must not be allowed to oppress the people. (Chaotic)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Might. If I become strong, I can take what I want — what I deserve. (Evil)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Sincerity. There’s no good in pretending to be something I’m not. (Neutral)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Destiny. Nothing and no one can steer me away from my higher calling. (Any)</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Bond</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I have a family, but I have no idea where they are. They left me on a colony and I don't know why. One day, I hope to find out.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I worked the land, I love the land, and I will protect the land from abuse.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>A official once gave me a horrible beating, and I will take my revenge on any bully I encounter.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>My tools are symbols of my past life, and I carry them so that I will never forget my roots.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I protect those who cannot protect themselves.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I wish my childhood sweetheart had come with me to pursue my destiny.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Flaw</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>There is a dictator who rules my colony and will stop at nothing to see me killed.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I’m convinced of the significance of my destiny, and blind to my shortcomings and the risk of failure.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>The people who knew me when I was young know my shameful secret, so I can never go home again.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I have a weakness for the vices of the city, especially hard drink.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Secretly, I believe that things would be better if I ruled the galaxy.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I have trouble trusting in my allies.</td>\n</tr>\n</tbody>\n</template></v-simple-table><p><me-source-reference pages=\"39\" source=\"basic\"></me-source-reference></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "colonist",
+    "advancement": {
+      "lFc4cGESOspQMo3g": {
+        "_id": "lFc4cGESOspQMo3g",
+        "type": "Trait",
+        "name": "Tool Choice",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:*",
+                "tool:medkit",
+                "tool:art:tinker",
+                "tool:vehicle:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "vm2hfVKLSQ2zAs4d": {
+        "_id": "vm2hfVKLSQ2zAs4d",
+        "type": "Trait",
+        "name": "Skill Choice",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:med",
+                "skills:sci",
+                "skills:veh"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "aVptk89AKSWHEets": {
+        "_id": "aVptk89AKSWHEets",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:sur"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "hH4MtSQZIV71bUpO",
+        "type": "currency",
+        "count": 500,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "colonist"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ddQoczbSuVSg7h4G"
+}

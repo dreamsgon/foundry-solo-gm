@@ -1,0 +1,124 @@
+<section class="mc-page mc-page-character{{#unless panels.actions}} no-actions{{/unless}}">
+  <div class="mc-panel mc-roster">
+    <h3 class="mc-panel-title">{{localize "ME5E.MC.Squad.Roster"}}</h3>
+    <div class="mc-roster-list mc-scroll">
+      {{#each roster}}
+      <button type="button" class="mc-pick{{#if active}} is-active{{/if}}" data-action="pickCharacter" data-id="{{id}}">
+        <img src="{{img}}" alt="">
+        <span class="mc-pick-name">{{name}}</span>
+        <span class="mc-pick-sub">{{sub}}</span>
+      </button>
+      {{else}}
+      <p class="mc-muted">{{localize "ME5E.MC.Squad.Empty"}}</p>
+      {{/each}}
+    </div>
+  </div>
+
+  {{#if actor}}
+  <div class="mc-portrait">
+    <img src="{{actor.img}}" alt="">
+    <div class="mc-nameplate">
+      <h2>{{actor.name}}</h2>
+      <p>{{actor.line}}</p>
+    </div>
+  </div>
+
+  {{#if panels.actions}}
+  <div class="mc-char-actions">
+    <button type="button" class="mc-action" data-action="openSheet" data-id="{{actor.id}}">{{localize "ME5E.MC.Squad.OpenSheet"}}</button>
+    {{#if actor.full}}
+    <button type="button" class="mc-action" data-action="openSheet" data-id="{{actor.id}}" data-tab="inventory">{{localize "ME5E.MC.Squad.Inventory"}}</button>
+    <button type="button" class="mc-action" data-action="openSheet" data-id="{{actor.id}}" data-tab="spells">{{localize "ME5E.MC.Squad.Powers"}}</button>
+    <button type="button" class="mc-action" data-action="openSheet" data-id="{{actor.id}}" data-tab="features">{{localize "ME5E.MC.Squad.Features"}}</button>
+    {{/if}}
+  </div>
+  {{/if}}
+
+  <div class="mc-char-right">
+  {{#if actor.full}}
+  {{#if panels.vitals}}
+  <div class="mc-panel mc-vitals">
+    <h3 class="mc-panel-title">{{localize "ME5E.MC.Squad.Vitals"}}</h3>
+    <div class="mc-vitals-grid">
+      <div>
+        <div class="mc-meter is-hp" style="--pct:{{actor.hp.pct}}%">
+          <span class="mc-meter-label">{{localize "ME5E.MC.HP"}}</span>
+          <span class="mc-meter-track"><span class="mc-meter-fill"></span></span>
+          <span class="mc-meter-value">{{actor.hp.value}} <small>/ {{actor.hp.max}}{{#if actor.hp.temp}} +{{actor.hp.temp}}{{/if}}</small></span>
+        </div>
+        <div class="mc-meter is-shield" style="--pct:{{actor.shields.pct}}%">
+          <span class="mc-meter-label">{{localize "ME5E.MC.Shields"}}</span>
+          <span class="mc-meter-track"><span class="mc-meter-fill"></span></span>
+          <span class="mc-meter-value">{{#if actor.shields.max}}{{actor.shields.value}} <small>/ {{actor.shields.max}}</small>{{else}}<small>{{localize "ME5E.MC.None"}}</small>{{/if}}</span>
+        </div>
+        {{#if actor.isCharacter}}
+        <div class="mc-meter is-xp" style="--pct:{{actor.xp.pct}}%" data-tooltip="{{localize "ME5E.MC.Squad.Experience"}}">
+          <span class="mc-meter-label">{{localize "ME5E.MC.Squad.Level"}} {{actor.level}}</span>
+          <span class="mc-meter-track"><span class="mc-meter-fill"></span></span>
+          <span class="mc-meter-value">{{#if actor.xp.max}}{{actor.xp.value}} <small>/ {{actor.xp.max}}</small>{{else}}{{actor.xp.value}} <small>XP</small>{{/if}}</span>
+        </div>
+        {{/if}}
+      </div>
+      <div class="mc-chips">
+        <div class="mc-chip"><b>{{actor.ac}}</b><span>{{localize "ME5E.MC.AC"}}</span></div>
+        <div class="mc-chip"><b>{{actor.init}}</b><span>{{localize "ME5E.MC.Squad.Initiative"}}</span></div>
+        <div class="mc-chip"><b>{{actor.prof}}</b><span>{{localize "ME5E.MC.Squad.Proficiency"}}</span></div>
+        <div class="mc-chip"><b>{{actor.speed}}<small>{{actor.speedUnits}}</small></b><span>{{localize "ME5E.MC.Speed"}}</span></div>
+        <div class="mc-chip"><b>{{actor.special.value}}</b><span>{{actor.special.label}}</span></div>
+        <div class="mc-chip"><b>{{actor.credits}}</b><span>{{localize "ME5E.MC.Squad.Credits"}}</span></div>
+      </div>
+    </div>
+  </div>
+
+  {{/if}}
+
+  {{#if panels.abilities}}
+  <div class="mc-panel mc-abilities">
+    <div class="mc-chips">
+      {{#each actor.abilities}}
+      <div class="mc-chip" data-tooltip="{{label}}"><span>{{abbr}}</span><b>{{mod}}</b><em>{{value}}</em></div>
+      {{/each}}
+    </div>
+  </div>
+
+  {{/if}}
+
+  {{#if showBottom}}
+  <div class="mc-char-bottom">
+  {{#if panels.skills}}
+  <div class="mc-panel mc-skills">
+    <h3 class="mc-panel-title">{{localize "ME5E.MC.Squad.Skills"}}</h3>
+    <ul class="mc-rows mc-scroll">
+      {{#each actor.skills}}
+      <li><span class="mc-dot-prof is-{{prof}}"></span><span class="mc-row-name">{{label}}</span><span class="mc-row-val">{{total}}</span></li>
+      {{/each}}
+    </ul>
+  </div>
+
+  {{/if}}
+  {{#if panels.loadout}}
+  <div class="mc-panel mc-loadout">
+    <h3 class="mc-panel-title">{{localize "ME5E.MC.Squad.Loadout"}}</h3>
+    <ul class="mc-rows mc-scroll">
+      {{#each actor.loadout}}
+      <li class="is-block"><span class="mc-row-name">{{name}}</span>{{#if note}}<span class="mc-row-note">{{note}}</span>{{/if}}</li>
+      {{else}}
+      <li><span class="mc-muted">{{localize "ME5E.MC.Squad.NothingEquipped"}}</span></li>
+      {{/each}}
+      {{#if actor.powers}}
+      <li><span class="mc-row-name">{{localize "ME5E.MC.Squad.PowersKnown"}}</span><span class="mc-row-val">{{actor.powers}}</span></li>
+      {{/if}}
+    </ul>
+  </div>
+  {{/if}}
+  </div>
+  {{/if}}
+  {{else}}
+  <div class="mc-panel mc-limited">
+    <h3 class="mc-panel-title">{{localize "ME5E.MC.Squad.Restricted"}}</h3>
+    <p class="mc-muted">{{localize "ME5E.MC.Squad.RestrictedHint"}}</p>
+  </div>
+  {{/if}}
+  </div>
+  {{/if}}
+</section>

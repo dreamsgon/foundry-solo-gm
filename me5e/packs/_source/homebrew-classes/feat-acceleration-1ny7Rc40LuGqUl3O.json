@@ -1,0 +1,46 @@
+{
+  "_id": "1ny7Rc40LuGqUl3O",
+  "name": "Acceleration",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, your focus is on positioning and distraction rather than standing your ground. Your movement speed\nincreases by half. If you move half or more of your movement in a turn, you gain a bonus +1 to AC, as your\nquick feet make you unpredictable to your enemies.</p>",
+      "chat": ""
+    },
+    "identifier": "acceleration",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of the Voidhopper 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1ny7Rc40LuGqUl3O"
+}

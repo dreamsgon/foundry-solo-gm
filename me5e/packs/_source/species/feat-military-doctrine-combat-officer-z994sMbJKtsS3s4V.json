@@ -1,0 +1,104 @@
+{
+  "_id": "z994sMbJKtsS3s4V",
+  "name": "Military Doctrine: Combat Officer",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>Combat officers are typically infantry who have served long enough to become officers and/or bright, young turians\nthat have an aptitude for leadership. In addition to their military training, they also serve in a variety of\nadministrative roles.</p>\n<p><strong>Age.</strong> Turians have natural lifespans comparable to humans.</p>\n<p><strong>Alignment.</strong> Turians are a highly militaristic and disciplined species. Turians are born and raised in strict law and order and as a result are inclined towards lawful alignments, but it is not uncommon for neutral or chaotic turians to leave Palaven in search of freedom from command.</p>\n<p><strong>Size.</strong> Turians are taller than humans, standing over 2 meters tall (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Battlefield Awareness.</strong> You gain proficiency in Perception or Insight skill (your choice).</p><p><strong>Leadership.</strong> Whenever a friendly creature you can see makes an attack roll or saving throw,\nyou may use your reaction to issue a special warning or command. The creature can add a d4 to its roll,\nprovided it can hear you.</p>\n<p>You can use this trait between short or long rests a number of times equal to your Charisma modifier (minimum once).</p>",
+      "chat": ""
+    },
+    "identifier": "military-doctrine-combat-officer",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "PQIOMv6VCLiflkpX": {
+        "_id": "PQIOMv6VCLiflkpX",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 1
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "rRsOadNcKRSJeMeY": {
+        "_id": "rRsOadNcKRSJeMeY",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Hw48P0x5eDu4YbTH",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.S9u1keQHS5O52MgP",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Turian",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!z994sMbJKtsS3s4V"
+}

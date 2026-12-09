@@ -1,0 +1,78 @@
+{
+  "_id": "ieHWtYiannXeYHCw",
+  "name": "Beam Emitter",
+  "type": "loot",
+  "img": "icons/svg/clockwork.svg",
+  "folder": "uG2kmAFj15jv7LeL",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "description": {
+      "value": "<p><em>Weapon mod · Ammo · </em></p><p><strong>Fits:</strong> Assault Rifle, Heavy Pistol, Smg, Shotgun, Sniper Rifle</p><blockquote>The weapon now fires a sustained energy beam that accurately deals rapid damage to the target.</blockquote><p>+2 on ranged attack rolls made with this weapon. It loses the Burst Fire and Double Tap properties and its damage type\nbecomes radiant. After successfully hitting a target with a ranged attack with this weapon, you may use your bonus\naction to begin targeting. Until the targeting condition ends, you deal weapon damage to the target at each of the\nfollowing combat phases: the end of your turn, the beginning of the target's turn, the end of the target's turn, and\nthe beginning of your turn. Each time you deal damage, remove 1 heat. In addition to standard targeting rules, this\ntargeting condition can end when this weapon's heat becomes 0, when the targeted creature gains three-quarter or\nfull cover, the target uses an action and succeeds on an opposed Dexterity check (you may add your proficiency bonus\nif you are proficient with this weapon type), or you use a bonus action on your turn to end the condition.</p><p><em>To install:</em> put the mod in the inventory of the character who owns the weapon or armor, then right-click that weapon or armor and choose <strong>Install Mod</strong>. Right-click again to remove it.</p>",
+      "chat": ""
+    },
+    "identifier": "beam-emitter",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 52000,
+      "denomination": "cr"
+    },
+    "rarity": "veryRare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "type": {
+      "value": "me5eMod",
+      "subtype": "ammo"
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "mod": {
+        "type": "weapon",
+        "placement": "ammo",
+        "availability": [
+          "assault_rifle",
+          "heavy_pistol",
+          "smg",
+          "shotgun",
+          "sniper_rifle"
+        ],
+        "fx": {
+          "attack": 2,
+          "addProps": [],
+          "removeProps": [
+            "bst",
+            "dtp"
+          ]
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ieHWtYiannXeYHCw"
+}

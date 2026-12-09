@@ -1,0 +1,94 @@
+{
+  "_id": "9KyiDS8yqsHoXe3f",
+  "name": "Apex Augments",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/experiment.svg",
+  "folder": "tIr3UndwVS336JP6",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, the true power of the Reaper's augmentations shows itself to you now. You now count as an Indoctrinated\ndevice for the purposes of Indoctrinating other people around you. In addition, your augments improve.\nThis only applies to your Main Augment.</p>\n<p><strong>Apex Weaponry</strong>: Your weapon deals an additional 1d8 radiant damage. Whenever you damage an enemy with your weapon,\nthat enemy takes half the damage you dealt again at the start of their next turn.</p>\n<p><strong>Apex Processor</strong>: You gain proficiency in all saving throws. You regenerate hit points equal to 5 + your constitution\nmodifier each turn as long as you are below half your max hit points and still have at least one hit point.</p>\n<p><strong>Apex Plating</strong>: You become resistant to Slashing, Piercing, Bludgeoning and Psychic damage. You are\nimmune to critical hits.</p>\n<p>You become Indoctrinated 5, and you are not immune to this Indoctrination level's negative effects.</p>",
+      "chat": ""
+    },
+    "identifier": "apex-augments",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Reaper 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "EqiCTSFji4TZev8A": {
+        "_id": "EqiCTSFji4TZev8A",
+        "type": "ItemChoice",
+        "name": "Apex Augments",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.dXDbBEgC2WYxmtNz"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.1ragfonsR9PMpFzE"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.3WXpB9IIFSvsMiwC"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.kLLVA87yThz07uRl"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!9KyiDS8yqsHoXe3f"
+}

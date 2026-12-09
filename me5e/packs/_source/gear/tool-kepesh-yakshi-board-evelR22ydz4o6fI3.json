@@ -1,0 +1,63 @@
+{
+  "_id": "evelR22ydz4o6fI3",
+  "name": "Kepesh-Yakshi Board",
+  "type": "tool",
+  "img": "icons/svg/item-bag.svg",
+  "folder": "9fx1m5yYbIWzb2RD",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "kg"
+    },
+    "price": {
+      "value": 200,
+      "denomination": "cr"
+    },
+    "rarity": "common",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "identifier": "kepesh-yakshi",
+    "description": {
+      "value": "<p>An asari game that has been translated into portable, virtual form. This complex game requires strategy and incisive thinking\nto command a small fleet to take your opponent's &quot;homeworld.&quot; Some versions include &quot;neural feedback&quot; which\ndelivers a mild shock to the player when they lose a piece, which serves to disincentive casually sacrificing pieces.</p>",
+      "chat": ""
+    },
+    "ability": "wis",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "game",
+      "baseItem": "gaming"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!evelR22ydz4o6fI3"
+}

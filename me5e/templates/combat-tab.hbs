@@ -1,0 +1,357 @@
+<section class="tab me5e-combat {{ tab.cssClass }}" data-tab="{{ tab.id }}" data-group="{{ tab.group }}">
+{{#with me5e}}
+
+    {{!-- Defense systems --}}
+    <div class="me5e-panel-row">
+
+        {{!-- Shields --}}
+        <div class="me5e-panel me5e-shields {{#if shields.recharging}}recharging{{/if}}">
+            <h3 class="me5e-panel-title">
+                <i class="fa-solid fa-shield" inert></i>
+                <span>{{ localize "ME5E.Shields.Label" }}</span>
+                {{#if shields.recharging}}<span class="me5e-badge">{{ localize "ME5E.Shields.Recharging" }}</span>{{/if}}
+            </h3>
+            <div class="me5e-bigbar" style="--pct: {{ shields.pct }}%">
+                <div class="me5e-bigbar-fill"></div>
+                <div class="me5e-bigbar-label">
+                    <input type="number" name="{{ flagPath }}.shields.value" value="{{ shields.value }}" min="0"
+                           {{#unless editable}}disabled{{/unless}}>
+                    <span class="sep">/</span>
+                    {{#if (and shields.manual editable)}}
+                    <input type="number" name="{{ flagPath }}.shields.max" value="{{ shields.max }}" min="0">
+                    {{else}}
+                    <span>{{ shields.max }}</span>
+                    {{/if}}
+                </div>
+            </div>
+            <div class="me5e-panel-foot">
+                <label class="me5e-stat">
+                    <span>{{ localize "ME5E.Shields.Regen" }}</span>
+                    {{#if (and shields.manual editable)}}
+                    <input type="number" name="{{ flagPath }}.shields.regen" value="{{ shields.regen }}" min="0">
+                    {{else}}
+                    <strong>{{ shields.regen }}</strong>
+                    {{/if}}
+                </label>
+                {{#if editable}}
+                <button type="button" class="me5e-btn" data-action="me5eRecharge"
+                        data-tooltip="ME5E.Shields.Recharge">
+                    <i class="fa-solid fa-battery-half" inert></i> {{ localize "ME5E.Shields.RegenButton" }}
+                </button>
+                <button type="button" class="me5e-btn icon" data-action="me5eRestoreShields"
+                        data-tooltip="ME5E.Shields.Restore" aria-label="{{ localize 'ME5E.Shields.Restore' }}">
+                    <i class="fa-solid fa-battery-full" inert></i>
+                </button>
+                {{/if}}
+            </div>
+        </div>
+
+        {{!-- Barrier --}}
+        {{#if barrier.show}}
+        <div class="me5e-panel me5e-barrier {{#if barrier.active}}active{{/if}}">
+            <h3 class="me5e-panel-title">
+                <i class="fa-solid fa-circle-radiation" inert></i>
+                <span>{{ localize "ME5E.Barrier.Label" }}</span>
+                {{#if barrier.usesLabel}}<span class="me5e-badge">{{ barrier.usesLabel }}</span>{{/if}}
+            </h3>
+            <div class="me5e-pips">
+                {{#each barrier.pips}}<span class="pip {{#if filled}}filled{{/if}}"></span>{{/each}}
+            </div>
+            <div class="me5e-panel-foot">
+                <label class="me5e-stat">
+                    <span>{{ localize "ME5E.Barrier.Ticks" }}</span>
+                    <input type="number" name="{{ flagPath }}.barrier.ticks" value="{{ barrier.ticks }}" min="0"
+                           {{#unless editable}}disabled{{/unless}}>
+                    <span>/</span>
+                    {{#if (and barrier.manual editable)}}
+                    <input type="number" name="{{ flagPath }}.barrier.maxTicks" value="{{ barrier.maxTicks }}" min="0">
+                    {{else}}
+                    <strong>{{ barrier.maxTicks }}</strong>
+                    {{/if}}
+                </label>
+                {{#if (and barrier.manual editable)}}
+                <label class="me5e-stat" data-tooltip="ME5E.Barrier.UsesHint">
+                    <span>{{ localize "ME5E.Barrier.UsesShort" }}</span>
+                    <input type="number" name="{{ flagPath }}.barrier.maxUses" value="{{ barrier.manualUses }}" min="0">
+                </label>
+                {{/if}}
+                {{#if editable}}
+                {{#if barrier.active}}
+                <button type="button" class="me5e-btn" data-action="me5eEndBarrier">
+                    <i class="fa-solid fa-xmark" inert></i> {{ localize "ME5E.Barrier.End" }}
+                </button>
+                {{else}}
+                <button type="button" class="me5e-btn" data-action="me5eBarrier" data-tooltip="ME5E.Barrier.Activate">
+                    <i class="fa-solid fa-shield-halved" inert></i> {{ localize "ME5E.Barrier.Raise" }}
+                </button>
+                {{/if}}
+                {{/if}}
+            </div>
+        </div>
+        {{/if}}
+
+        {{!-- Tech points --}}
+        {{#if tech.show}}
+        <div class="me5e-panel me5e-tech">
+            <h3 class="me5e-panel-title">
+                <i class="fa-solid fa-microchip" inert></i>
+                <span>{{ localize "ME5E.Tech.Label" }}</span>
+                {{#if tech.limit}}<span class="me5e-badge">{{ localize "ME5E.Tech.Limit" limit=tech.limit }}</span>{{/if}}
+            </h3>
+            <div class="me5e-bigbar" style="--pct: {{ tech.pct }}%">
+                <div class="me5e-bigbar-fill"></div>
+                <div class="me5e-bigbar-label">
+                    <input type="number" data-me5e-tech value="{{ tech.value }}" min="0"
+                           {{#unless editable}}disabled{{/unless}}>
+                    <span class="sep">/</span>
+                    {{#if (and tech.manual editable)}}
+                    <input type="number" name="{{ flagPath }}.tech.max" value="{{ tech.max }}" min="0">
+                    {{else}}
+                    <span>{{ tech.max }}</span>
+                    {{/if}}
+                </div>
+            </div>
+            <div class="me5e-panel-foot"><span class="hint">{{ localize "ME5E.Tech.Hint" }}</span></div>
+        </div>
+        {{/if}}
+    </div>
+
+    {{!-- Weapons --}}
+    <div class="me5e-panel me5e-weapons">
+        <h3 class="me5e-panel-title">
+            <i class="fa-solid fa-gun" inert></i>
+            <span>{{ localize "ME5E.Sheet.Weapons" }}</span>
+        </h3>
+        {{#if weapons.length}}
+        <div class="me5e-table-head me5e-weapon">
+            <span></span>
+            <span>{{ localize "ME5E.Sheet.Weapon" }}</span>
+            <span class="c">{{ localize "ME5E.Sheet.ToHit" }}</span>
+            <span>{{ localize "ME5E.Sheet.Damage" }}</span>
+            <span class="c">{{ localize "ME5E.Sheet.Range" }}</span>
+            <span>{{ localize "ME5E.Heat.Label" }}</span>
+            <span></span>
+        </div>
+        <ol class="me5e-weapon-list">
+            {{#each weapons}}
+            <li class="me5e-weapon {{#unless equipped}}unequipped{{/unless}}" data-item-id="{{ id }}">
+                <img src="{{ img }}" alt="" class="me5e-weapon-img" data-action="me5eEditItem">
+                <div class="me5e-weapon-main">
+                    <div class="me5e-weapon-name">
+                        <a data-action="me5eEditItem">{{ name }}</a>
+                        {{#if @root.me5e.editable}}
+                        <button type="button" class="me5e-equip unbutton {{#if equipped}}active{{/if}}" data-action="me5eEquip"
+                                data-tooltip="{{#if equipped}}DND5E.ContextMenuActionUnequip{{else}}DND5E.ContextMenuActionEquip{{/if}}">
+                            <i class="fa-solid fa-shield-halved" inert></i>
+                        </button>
+                        {{/if}}
+                    </div>
+                    <div class="me5e-chips">
+                        <span class="me5e-chip type">{{ type }}</span>
+                        {{#each properties}}<span class="me5e-chip">{{ this }}</span>{{/each}}
+                        {{#each mods}}<span class="me5e-chip mod" data-tooltip="{{ placement }}"><i class="fa-solid fa-screwdriver-wrench" inert></i> {{ name }}</span>{{/each}}
+                    </div>
+                </div>
+                <div class="me5e-weapon-stat c"><strong>{{ toHit }}</strong></div>
+                <div class="me5e-weapon-stat"><strong>{{ damage }}</strong></div>
+                <div class="me5e-weapon-stat c"><strong>{{ range }}</strong></div>
+                <div class="me5e-weapon-heat">
+                    {{#if heat}}
+                    <span class="me5e-heat-pips {{#if heat.empty}}empty{{/if}}">
+                        {{#each heat.pips}}<span class="pip {{#if filled}}filled{{/if}}"></span>{{/each}}
+                    </span>
+                    <span class="label">{{ heat.value }}/{{ heat.max }}</span>
+                    {{else}}
+                    <span class="me5e-chip muted">{{ localize "ME5E.Heat.None" }}</span>
+                    {{/if}}
+                </div>
+                <div class="me5e-weapon-actions">
+                    {{#if canAttack}}
+                    <button type="button" class="me5e-btn primary" data-action="me5eAttack"
+                            {{#if heat.empty}}disabled{{/if}}>
+                        <i class="fa-solid fa-crosshairs" inert></i> {{ localize "ME5E.Sheet.Fire" }}
+                    </button>
+                    {{/if}}
+                    {{#each extra}}
+                    <button type="button" class="me5e-btn" data-action="me5eActivity" data-activity-id="{{ id }}"
+                            data-tooltip="{{ tooltip }}" {{#if disabled}}disabled{{/if}}>
+                        <i class="{{ icon }}" inert></i> {{ label }}
+                    </button>
+                    {{/each}}
+                    {{#if heat}}{{#if @root.me5e.editable}}
+                    <button type="button" class="me5e-btn" data-action="me5eReload"
+                            data-tooltip="{{#if vented}}ME5E.Heat.VentHint{{else if @root.me5e.overheat}}ME5E.Heat.VentHint{{else}}ME5E.Heat.ReloadHint{{/if}}">
+                        {{#if (or vented @root.me5e.overheat)}}
+                        <i class="fa-solid fa-fan" inert></i> {{ localize "ME5E.Heat.Vent" }}
+                        {{else}}
+                        <i class="fa-solid fa-rotate" inert></i> {{ localize "ME5E.Heat.Reload" }}
+                        {{/if}}
+                    </button>
+                    {{/if}}{{/if}}
+                    {{#if (and canMod @root.me5e.editable)}}
+                    <button type="button" class="me5e-btn icon" data-action="me5eInstallMod"
+                            data-tooltip="ME5E.Mods.Install" aria-label="{{ localize 'ME5E.Mods.Install' }}">
+                        <i class="fa-solid fa-screwdriver-wrench" inert></i>
+                    </button>
+                    {{/if}}
+                </div>
+            </li>
+            {{/each}}
+        </ol>
+        {{else}}
+        <p class="me5e-empty">{{ localize "ME5E.Sheet.NoWeapons" }}</p>
+        {{/if}}
+        <div class="me5e-panel-foot me5e-weapon-foot">
+            <span class="me5e-stat">
+                <span>{{ localize "ME5E.Sheet.WeaponSlotsLabel" }}</span>
+                <span class="me5e-slot-pips {{#if slots.over}}over{{/if}}">
+                    {{#each slots.pips}}<span class="pip {{#if filled}}filled{{/if}} {{#if over}}over{{/if}}"></span>{{/each}}
+                </span>
+                <strong>{{ slots.used }} / {{ slots.max }}</strong>
+            </span>
+            <span class="me5e-stat me5e-heatmode">
+                <span>{{ localize "ME5E.Sheet.HeatMode" }}</span>
+                <strong>{{#if overheat}}{{ localize "ME5E.Settings.HeatMode.Overheat" }}{{else}}{{ localize "ME5E.Settings.HeatMode.Clips" }}{{/if}}</strong>
+            </span>
+            {{#unless overheat}}
+            <span class="me5e-stat {{#unless clips}}warn{{/unless}}">
+                <span>{{ localize "ME5E.Sheet.ThermalClips" }}</span>
+                <strong>{{ clips }}</strong>
+            </span>
+            {{/unless}}
+        </div>
+    </div>
+
+    {{!-- Armor --}}
+    <div class="me5e-panel me5e-armor">
+        <h3 class="me5e-panel-title">
+            <i class="fa-solid fa-vest" inert></i>
+            <span>{{ localize "ME5E.Sheet.Armor" }}</span>
+            <span class="me5e-badge">{{ localize "ME5E.Sheet.ArmorAC" ac=armor.ac }}</span>
+        </h3>
+        <div class="me5e-armor-grid">
+            {{#each armor.slots}}
+            <div class="me5e-armor-slot {{ key }} {{#if item}}filled {{ item.weight }}{{/if}}" {{#if item}}data-item-id="{{ item.id }}"{{/if}}>
+                <span class="me5e-armor-place">{{ label }}</span>
+                {{#if item}}
+                <a class="me5e-armor-name" data-action="me5eEditItem">{{ item.name }}</a>
+                <span class="me5e-armor-sub">
+                    {{ item.weightLabel }}{{#if item.bonus}} · +{{ item.bonus }} AC{{/if}}{{#if item.shields}} · {{ item.shields }} {{ localize "ME5E.Shields.Label" }}{{/if}}
+                </span>
+                {{#if item.mods.length}}
+                <span class="me5e-chips">{{#each item.mods}}<span class="me5e-chip mod"><i class="fa-solid fa-screwdriver-wrench" inert></i> {{ name }}</span>{{/each}}</span>
+                {{/if}}
+                {{#if (and item.canMod @root.me5e.editable)}}
+                <button type="button" class="me5e-armor-mod unbutton" data-action="me5eInstallMod" data-tooltip="ME5E.Mods.Install">
+                    <i class="fa-solid fa-screwdriver-wrench" inert></i>
+                </button>
+                {{/if}}
+                {{else}}
+                <span class="me5e-armor-empty">{{ localize "ME5E.Sheet.ArmorEmpty" }}</span>
+                {{/if}}
+            </div>
+            {{/each}}
+        </div>
+        <div class="me5e-panel-foot">
+            <span class="me5e-stat"><span>{{ localize "ME5E.Sheet.ArmorType" }}</span><strong>{{ armor.type }}</strong></span>
+            <span class="me5e-stat"><span>{{ localize "ME5E.Sheet.DexCap" }}</span><strong>{{ armor.dexCap }}</strong></span>
+            {{#if armor.strength}}
+            <span class="me5e-stat {{#unless armor.strengthMet}}warn{{/unless}}" data-tooltip="ME5E.Sheet.StrengthHint">
+                <span>{{ localize "ME5E.Sheet.StrengthReq" }}</span><strong>{{ armor.strength }}</strong>
+            </span>
+            {{/if}}
+            {{#if armor.stealth}}
+            <span class="me5e-stat warn"><span>{{ localize "ME5E.Sheet.StealthDis" }}</span></span>
+            {{/if}}
+        </div>
+    </div>
+
+    {{!-- Powercasting --}}
+    {{#if powers.show}}
+    <div class="me5e-panel me5e-powers">
+        <h3 class="me5e-panel-title">
+            <i class="fa-solid fa-atom" inert></i>
+            <span>{{ localize "ME5E.Sheet.Powercasting" }}</span>
+            {{#if powers.dc}}<span class="me5e-badge">{{ localize "ME5E.Sheet.PowerDC" dc=powers.dc attack=powers.attack }}</span>{{/if}}
+        </h3>
+        <div class="me5e-slot-rows">
+            {{#each powers.slots}}
+            <div class="me5e-slot-row {{ css }}">
+                <span class="me5e-slot-label">{{ label }}</span>
+                <span class="me5e-power-pips">
+                    {{#each pips}}<span class="pip {{#if filled}}filled{{/if}}"></span>{{/each}}
+                </span>
+                <span class="me5e-slot-count">{{ value }}/{{ max }}</span>
+            </div>
+            {{/each}}
+        </div>
+        <div class="me5e-panel-foot">
+            <span class="hint">{{ powers.prepared }}</span>
+            <button type="button" class="me5e-btn" data-action="me5eGoTab" data-tab="spells">
+                <i class="fa-solid fa-book" inert></i> {{ localize "ME5E.Sheet.OpenPowers" }}
+            </button>
+        </div>
+    </div>
+    {{/if}}
+
+    <div class="me5e-panel-row">
+        {{!-- Quick gear: grenades, medi-gel, omni-gel, clips --}}
+        <div class="me5e-panel me5e-gear">
+            <h3 class="me5e-panel-title">
+                <i class="fa-solid fa-briefcase-medical" inert></i>
+                <span>{{ localize "ME5E.Sheet.Gear" }}</span>
+            </h3>
+            {{#if gear.length}}
+            <ul class="me5e-gear-list">
+                {{#each gear}}
+                <li data-item-id="{{ id }}" class="{{ css }} {{#unless quantity}}warn{{/unless}}">
+                    <img src="{{ img }}" alt="" data-action="me5eEditItem">
+                    <span class="name" data-action="me5eEditItem">{{ name }}</span>
+                    {{#if uses}}<span class="uses">{{ uses }}</span>{{/if}}
+                    <span class="count">&times;{{ quantity }}</span>
+                    {{#if canUse}}
+                    <button type="button" class="me5e-btn" data-action="me5eUseItem" {{#unless quantity}}disabled{{/unless}}>
+                        {{ localize "ME5E.Sheet.Use" }}
+                    </button>
+                    {{/if}}
+                </li>
+                {{/each}}
+            </ul>
+            {{else}}
+            <p class="me5e-empty">{{ localize "ME5E.Sheet.NoGear" }}</p>
+            {{/if}}
+        </div>
+
+        {{!-- Combat statuses --}}
+        <div class="me5e-panel me5e-statuses">
+            <h3 class="me5e-panel-title">
+                <i class="fa-solid fa-burst" inert></i>
+                <span>{{ localize "ME5E.Sheet.Statuses" }}</span>
+            </h3>
+            <div class="me5e-status-grid">
+                {{#each statuses}}
+                <button type="button" class="me5e-status {{#if active}}active{{/if}}" data-action="me5eToggleStatus"
+                        data-status-id="{{ id }}" {{#unless @root.me5e.editable}}disabled{{/unless}}>
+                    <img src="{{ img }}" alt="" inert>
+                    <span>{{ name }}</span>
+                </button>
+                {{/each}}
+            </div>
+        </div>
+    </div>
+
+    {{!-- Optional trackers for characters without the matching class --}}
+    {{#if (and editable optional.length)}}
+    <div class="me5e-optional">
+        <span class="me5e-optional-label">{{ localize "ME5E.Sheet.OptionalTrackers" }}</span>
+        {{#each optional}}
+        <label class="me5e-check">
+            <input type="checkbox" name="{{ @root.me5e.flagPath }}.{{ key }}.enabled" {{ checked enabled }}>
+            <span>{{ localize label }}</span>
+        </label>
+        {{/each}}
+    </div>
+    {{/if}}
+
+{{/with}}
+</section>

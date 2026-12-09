@@ -1,0 +1,457 @@
+/* ==========================================================================
+   Group, encounter and faction sheets (dnd5e MultiActorSheet, themed by render hook).
+   Same family as the character / NPC sheets: holo header with a ringed portrait,
+   glowing uppercase name, chamfered framed cards, text tabs.
+   ========================================================================== */
+
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) {
+  --me5e-multi-line: color-mix(in srgb, var(--me5e-primary) 35%, transparent);
+  --me5e-multi-fill: linear-gradient(180deg, color-mix(in srgb, var(--me5e-primary) 7%, var(--me5e-bg-1)), var(--me5e-bg-0));
+  --dnd5e-sheet-banner-image: none;
+  --dnd5e-sheet-banner-content: none;
+  --npc-header-input-background: rgb(0 0 0 / 35%);
+  --group-control-border: var(--me5e-line);
+  --group-control-hover-border: var(--me5e-primary);
+  --item-control-active-color: var(--me5e-primary-bright);
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .window-content { container: me5e-sheet / inline-size; }
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .window-content::before,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .window-content::after { background-image: none; }
+
+/* ---------- Header ---------- */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header {
+  position: relative;
+  padding-block: 4px 0;
+  padding-inline: 18px;
+  background: none;
+  border: none;
+}
+.dnd5e2.me5e-sheet:is(.encounter, .faction) .sheet-header { gap: 18px; align-items: center; }
+
+/* Round portrait with a glowing ring */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .portrait {
+  position: relative;
+  aspect-ratio: 1;
+  inline-size: 96px;
+  block-size: 96px;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 2px solid var(--me5e-primary);
+  background: radial-gradient(circle, color-mix(in srgb, var(--me5e-primary) 18%, transparent) 0 55%, transparent 72%), linear-gradient(180deg, rgb(4 10 22), rgb(2 6 14));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--me5e-primary) 65%, transparent), inset 0 0 12px rgb(0 0 0 / 70%);
+  overflow: hidden;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .portrait::after { display: none; }
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .portrait img {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  border: none;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+}
+.dnd5e2.me5e-sheet.group .sheet-header .portrait { inline-size: 150px; block-size: 150px; margin-block: 6px 0; }
+.dnd5e2.me5e-sheet.group .sheet-header > .left { display: grid; place-items: start center; }
+
+/* Name */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .document-name {
+  font-family: var(--me5e-font);
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 1.15;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-align: start;
+  color: var(--me5e-text);
+  text-shadow: var(--me5e-glow);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-inline-size: 100%;
+  padding: 2px 6px;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header input.document-name {
+  padding: 2px 6px;
+  border-radius: 0;
+  inline-size: 100%;
+}
+.dnd5e2.me5e-sheet.group .sheet-header .document-name { font-size: 31px; }
+.dnd5e2.me5e-sheet:is(.encounter, .faction) .sheet-header > .middle { align-items: stretch; justify-content: center; gap: 4px; min-inline-size: 0; }
+.dnd5e2.me5e-sheet:is(.encounter, .faction) .sheet-header .subtitles {
+  display: flex;
+  gap: 8px;
+  font-family: var(--me5e-font);
+  font-size: 14px;
+  letter-spacing: .04em;
+  text-align: start;
+  padding-inline-start: 6px;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet:is(.encounter, .faction) .sheet-header .subtitles select { border-radius: 0; background: rgb(0 0 0 / 35%); color: var(--me5e-text); }
+.dnd5e2.me5e-sheet.group .sheet-header > .right { padding-inline-start: 14px; justify-content: center; gap: 12px; }
+.dnd5e2.me5e-sheet.group .sheet-header > .right > .top { border-block-end: 1px solid var(--me5e-multi-line); padding-block-end: 8px; }
+.dnd5e2.me5e-sheet.group .sheet-header > .right > .bottom { justify-content: flex-start; }
+.dnd5e2.me5e-sheet:is(.encounter, .faction) .sheet-header > .right { justify-content: flex-end; flex: 0 0 auto; }
+
+/* Header buttons: the same chamfered buttons as the character header */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header :is(.gold-button) {
+  inline-size: 30px;
+  block-size: 30px;
+  min-block-size: 0;
+  border-radius: 0;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-primary-bright);
+  clip-path: var(--me5e-chamfer-sm);
+  box-shadow: none;
+  --button-size: 30px;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .gold-button:hover {
+  border-color: var(--me5e-primary);
+  color: #fff;
+  background: color-mix(in srgb, var(--me5e-primary) 35%, transparent);
+}
+.dnd5e2.me5e-sheet.group .sheet-header .sheet-header-buttons {
+  inset-block-start: 30px;
+  inset-inline: auto 18px;
+  inline-size: auto;
+  justify-content: flex-end;
+  z-index: 2;
+}
+.dnd5e2.me5e-sheet.group .sheet-header > .right > .top { padding-inline-end: 124px; }
+
+/* ---------- Framed cards ---------- */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) :is(.sheet-header .card, .member > .vitals.card, .member > .stats, .tab[data-tab=members] .bottom .difficulty, .tab[data-tab=members] .formula > div) {
+  --me5e-frame-line: var(--me5e-line);
+  --me5e-frame-accent: var(--me5e-frame-line);
+  --me5e-frame-accent-w: 1px;
+  --me5e-frame-fill: var(--me5e-multi-fill);
+  --me5e-frame-shape: var(--me5e-chamfer);
+  position: relative;
+  isolation: isolate;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  clip-path: none;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) :is(.sheet-header .card, .member > .vitals.card, .member > .stats, .tab[data-tab=members] .bottom .difficulty, .tab[data-tab=members] .formula > div)::before,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) :is(.sheet-header .card, .member > .vitals.card, .member > .stats, .tab[data-tab=members] .bottom .difficulty, .tab[data-tab=members] .formula > div)::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  clip-path: var(--me5e-frame-shape);
+  background-image: none;
+  background-size: auto;
+  filter: none;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) :is(.sheet-header .card, .member > .vitals.card, .member > .stats, .tab[data-tab=members] .bottom .difficulty, .tab[data-tab=members] .formula > div)::before {
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(90deg, var(--me5e-frame-accent) 0 var(--me5e-frame-accent-w), var(--me5e-frame-line) 0);
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) :is(.sheet-header .card, .member > .vitals.card, .member > .stats, .tab[data-tab=members] .bottom .difficulty, .tab[data-tab=members] .formula > div)::after {
+  inset: 1px 1px 1px var(--me5e-frame-accent-w);
+  z-index: -1;
+  background: var(--me5e-frame-fill);
+}
+/* Member rows get the orange accent strip, like favorites */
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member > .vitals.card {
+  --me5e-frame-accent: var(--me5e-secondary);
+  --me5e-frame-accent-w: 3px;
+  --me5e-frame-shape: var(--me5e-chamfer-sm);
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member > .vitals.card:hover { --me5e-frame-line: var(--me5e-primary); }
+.dnd5e2.me5e-sheet.group .member > .stats { --me5e-frame-shape: var(--me5e-chamfer-sm); }
+
+/* Movement / XP cards */
+.dnd5e2.me5e-sheet.group .sheet-header .card { inline-size: 206px; block-size: 84px; --me5e-frame-shape: var(--me5e-chamfer-sm); }
+.dnd5e2.me5e-sheet.group .sheet-header .card .header {
+  border-block-end: 1px solid var(--me5e-multi-line);
+  background: none;
+}
+.dnd5e2.me5e-sheet.group .sheet-header .card .header h3 {
+  font-family: var(--me5e-font);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--me5e-secondary);
+  border: none;
+}
+.dnd5e2.me5e-sheet.group .sheet-header .card .header :is(.config-button, [data-action=changePace]) { color: var(--me5e-primary-bright); }
+.dnd5e2.me5e-sheet.group .sheet-header .card .header :is(.config-button, [data-action=changePace]):hover { color: #fff; text-shadow: var(--me5e-glow); }
+.dnd5e2.me5e-sheet.group .sheet-header .card .header .pace {
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet.group .sheet-header .card .info > div { min-inline-size: 0; }
+.dnd5e2.me5e-sheet.group .sheet-header .card .info .label { white-space: nowrap; }
+.dnd5e2.me5e-sheet.group .sheet-header .card.xp input { inline-size: 80px; }
+.dnd5e2.me5e-sheet.group .sheet-header .card .info .label {
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet.group .sheet-header .card .info .value {
+  font-family: var(--me5e-font);
+  font-weight: bold;
+  color: var(--me5e-text);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet.group .sheet-header .card input {
+  border-radius: 0;
+  background: rgb(0 0 0 / 45%);
+  border: 1px solid var(--me5e-line);
+  color: var(--me5e-secondary-bright);
+  text-align: center;
+}
+
+/* ---------- Tabs: text tabs, uppercase with an accent underline ---------- */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) [data-application-part=tabs] { padding: 8px 14px 0; }
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) [data-application-part=tabs] hr.ampersand { display: none; }
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) nav.tabs {
+  position: static;
+  inline-size: auto;
+  z-index: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: none;
+  border-block-end: 1px solid var(--me5e-line);
+  border-radius: 0;
+  contain: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) nav.tabs > [data-tab] {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 10px;
+  min-block-size: 34px;
+  border-radius: 0;
+  border: none;
+  border-block-end: 2px solid transparent;
+  background: none;
+  box-shadow: none;
+  color: var(--me5e-muted);
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-shadow: none;
+  transition: color 150ms ease, background 150ms ease;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) nav.tabs > [data-tab] :is(span, label) { border: none !important; padding: 0; }
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) nav.tabs > [data-tab]:hover {
+  color: var(--me5e-text);
+  background: linear-gradient(0deg, color-mix(in srgb, var(--me5e-primary) 18%, transparent), transparent);
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) nav.tabs > [data-tab].active {
+  color: var(--me5e-text);
+  background: linear-gradient(0deg, color-mix(in srgb, var(--me5e-secondary) 22%, transparent), transparent);
+  border-block-end-color: var(--me5e-secondary);
+  text-shadow: 0 0 6px color-mix(in srgb, var(--me5e-secondary) 60%, transparent);
+}
+
+/* ---------- Section headings ---------- */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .tab h3.sabers {
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  letter-spacing: .16em;
+  color: var(--me5e-secondary);
+  text-shadow: none;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .tab h3.sabers::before,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .tab h3.sabers::after { background: linear-gradient(90deg, transparent, var(--me5e-line)); border: none; }
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .tab h3.sabers::after { background: linear-gradient(270deg, transparent, var(--me5e-line)); }
+
+/* ---------- Member rows (group, encounter) ---------- */
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals { background-image: none; }
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals .portrait {
+  border: 1px solid var(--me5e-primary);
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 6px color-mix(in srgb, var(--me5e-primary) 60%, transparent);
+  background: rgb(4 10 22);
+  aspect-ratio: 1;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals .portrait :is(img, video) {
+  inline-size: 100%;
+  block-size: 100%;
+  border: none;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals :is(.name, .name-stacked .title) {
+  font-family: var(--me5e-font);
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals .name a:hover,
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals .title:hover { color: #fff; text-shadow: var(--me5e-glow); }
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals .name-stacked .subtitle { color: var(--me5e-muted); letter-spacing: .03em; }
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals .bar > label {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--me5e-secondary);
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals .values { font-family: var(--me5e-font); color: var(--me5e-text); }
+.dnd5e2.me5e-sheet:is(.group, .encounter) .member .vitals .values :is(.separator, .max) { color: var(--me5e-muted); }
+.dnd5e2.me5e-sheet.group .member .vitals .classes img {
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  clip-path: var(--me5e-chamfer-sm);
+  box-shadow: none;
+}
+.dnd5e2.me5e-sheet.group .member .vitals .classes img:hover { border-color: var(--me5e-primary); }
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .member .controls .config-button {
+  color: var(--me5e-muted);
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 14px;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .member .controls .config-button:hover { color: var(--me5e-danger); }
+
+/* Group member stat panel */
+.dnd5e2.me5e-sheet.group .member > .stats .info:first-child { border-inline-end: 1px solid var(--me5e-multi-line); }
+.dnd5e2.me5e-sheet.group .member > .stats i { color: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet.group .member > .stats a:is(.proficient, .expertise) i { color: var(--me5e-primary-bright); }
+.dnd5e2.me5e-sheet.group .member > .stats .value,
+.dnd5e2.me5e-sheet.group .member > .stats .skill {
+  font-family: var(--me5e-font);
+  color: var(--me5e-text);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet.group .member > .stats .passive { color: var(--me5e-muted); text-shadow: none; }
+
+/* ---------- Encounter specifics ---------- */
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .formula > div {
+  --me5e-frame-shape: var(--me5e-chamfer-sm);
+  color: var(--me5e-secondary-bright);
+  --input-text-color: var(--me5e-secondary-bright);
+  background: none;
+}
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .formula > div > * { position: relative; }
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .slot {
+  background: rgb(0 0 0 / 45%);
+  border: 1px solid var(--me5e-line);
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--me5e-text);
+  font-family: var(--me5e-font);
+  clip-path: var(--me5e-chamfer-sm);
+}
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .quantity .slot:is(input:focus, input:hover) { border-color: var(--me5e-primary); }
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity] {
+  border-radius: 0;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-primary-bright);
+  clip-path: var(--me5e-chamfer-sm);
+}
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity]:hover { border-color: var(--me5e-primary); background: color-mix(in srgb, var(--me5e-primary) 35%, transparent); color: #fff; }
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .bottom .difficulty { --me5e-frame-shape: var(--me5e-chamfer-sm); padding: 3px; }
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .bottom .difficulty .meter {
+  border-radius: 0;
+  background: var(--me5e-bg-0);
+  border: 1px solid color-mix(in srgb, var(--me5e-secondary) 45%, var(--me5e-line));
+  --meter-background: var(--me5e-bg-0);
+}
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .bottom .difficulty .meter::before {
+  border-radius: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 14px, rgb(0 0 0 / 40%) 14px 16px),
+              linear-gradient(90deg, #8a4210, var(--me5e-secondary) 80%, var(--me5e-secondary-bright));
+  border-inline-end: 2px solid var(--me5e-secondary-bright);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--me5e-secondary) 50%, transparent);
+}
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .bottom .difficulty .meter .label {
+  font-family: var(--me5e-font);
+  font-weight: bold;
+  letter-spacing: .1em;
+  color: var(--me5e-text);
+  text-shadow: 0 0 4px #000;
+}
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .difficulty .breakpoint { color: var(--me5e-primary-bright); }
+
+/* Add-member dropzone */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .tab .pill-lg.empty {
+  min-block-size: 44px;
+  opacity: .85;
+  display: grid;
+  place-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  font-family: var(--me5e-font);
+  letter-spacing: .14em;
+  color: var(--me5e-muted);
+  --me5e-frame-shape: var(--me5e-chamfer-sm);
+  cursor: pointer;
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .tab .pill-lg.empty:hover { color: var(--me5e-text); --me5e-frame-line: var(--me5e-primary); }
+
+/* ---------- Faction members and renown ---------- */
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] :is(.member, .renown) .portrait {
+  border: 2px solid var(--me5e-primary);
+  border-radius: 50%;
+  background: rgb(4 10 22);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--me5e-primary) 55%, transparent);
+  overflow: visible;
+  transition: box-shadow 200ms ease, border-color 200ms ease;
+}
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] :is(.member, .renown) .portrait:hover {
+  border-color: var(--me5e-secondary);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--me5e-secondary) 70%, transparent);
+}
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] :is(.member, .renown) .portrait :is(img, video) { border-radius: 50%; }
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] .renown .portrait .score {
+  background: var(--me5e-bg-0);
+  border: 1px solid var(--me5e-primary);
+  border-radius: 0;
+  clip-path: var(--me5e-chamfer-sm);
+  color: var(--me5e-primary-bright);
+  font-family: var(--me5e-font);
+  box-shadow: none;
+  padding: 1px 6px;
+}
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] .renown .portrait .score.negative { background: color-mix(in srgb, var(--me5e-danger) 40%, var(--me5e-bg-0)); border-color: var(--me5e-danger); color: #fff; }
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] .caption {
+  font-family: var(--me5e-font);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--me5e-text);
+}
+
+/* ---------- Biography / description ---------- */
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .tab:is([data-tab=biography], [data-tab=description]) h3.icon {
+  font-family: var(--me5e-font);
+  font-size: 12px;
+  letter-spacing: .16em;
+  color: var(--me5e-secondary);
+}
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .tab:is([data-tab=biography], [data-tab=description]) .editor-content { color: var(--me5e-text); }

@@ -1,0 +1,46 @@
+{
+  "_id": "cThGOa91CivoT3Of",
+  "name": "Carnal Savagery",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>You perfect your killing techniques, and become a spinning top of pain and death, racing across the battlefield.</p>\n<p>Starting at level 18, you gain a new ability. As an action, select one creature within 15 ft. of\nyou. You move up to the creature at high speed, then make a melee weapon attack. Regardless of whether the\ncreature fulfills the conditions, it takes the bonus damage from Power From Pain. Afterwards,\nselect another creature within 15 ft. of your new position, and repeat.</p>\n<p>You can repeat this until you’ve attacked a number of creatures equal to your proficiency bonus. You cannot\ntarget the same creature with this attack twice. Every time you hit with an attack from this action,\nRevel in Carnage activates, regardless of whether you scored a critical hit or reduced it to 0 hit points.</p>\n<p>You can use this action once. To regain the use of this action, you must complete a long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "carnal-savagery",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Incubus 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cThGOa91CivoT3Of"
+}

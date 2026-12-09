@@ -1,0 +1,55 @@
+{
+  "_id": "YpEotCt9Y69Np9eK",
+  "name": "Salvage Crate",
+  "type": "loot",
+  "img": "systems/dnd5e/icons/svg/items/loot.svg",
+  "folder": "QPOjK2DoE3Qq4Z9E",
+  "system": {
+    "description": {
+      "value": "<p>Recovered parts from a derelict. An Engineering check can tell you if anything inside is worth more.</p>",
+      "chat": ""
+    },
+    "identifier": "salvage-crate",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "kg"
+    },
+    "price": {
+      "value": 400,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "treasure",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!YpEotCt9Y69Np9eK"
+}

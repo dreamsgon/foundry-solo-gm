@@ -1,0 +1,67 @@
+{
+  "_id": "kbzUzZfIwhgICe09",
+  "name": "Cyclonic Modulator",
+  "type": "equipment",
+  "img": "systems/dnd5e/icons/svg/items/equipment.svg",
+  "folder": "sCgsLi0e6igbS0gd",
+  "system": {
+    "description": {
+      "value": "<p>A shield booster that clips onto any armor. While equipped it adds 2 to your shield points (counted with your armor's shields).</p><p><em>Nod to the Cyclonic Modulator ops pack and armor mod from Mass Effect 3.</em></p>",
+      "chat": ""
+    },
+    "identifier": "cyclonic-modulator",
+    "source": {
+      "custom": "Mass Effect setting (module homebrew)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "kg"
+    },
+    "price": {
+      "value": 1500,
+      "denomination": "cr"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "equipped": false,
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "lore": "Nod to the Cyclonic Modulator ops pack and armor mod from Mass Effect 3.",
+      "shields": {
+        "max": 2,
+        "regen": 0
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!kbzUzZfIwhgICe09"
+}

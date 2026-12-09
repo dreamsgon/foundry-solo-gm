@@ -1,0 +1,104 @@
+{
+  "_id": "i8LlzNgDSQjQDK9F",
+  "name": "Military Doctrine: Recon",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>The recon teams are divided into three categories. Field recon focuses on mapping terrain and advantageous positioning.\nForce recon specializes in gaining knowledge about enemy strength and threats. Special Operations recon is tasked\nwith bespoke intelligence missions and are generally deployed behind enemy lines.</p>\n<p><strong>Age.</strong> Turians have natural lifespans comparable to humans.</p>\n<p><strong>Alignment.</strong> Turians are a highly militaristic and disciplined species. Turians are born and raised in strict law and order and as a result are inclined towards lawful alignments, but it is not uncommon for neutral or chaotic turians to leave Palaven in search of freedom from command.</p>\n<p><strong>Size.</strong> Turians are taller than humans, standing over 2 meters tall (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Constant Patrol.</strong> Constantly monitoring battlefields has made you keenly aware of when combat is about to break out. You can add your\nproficiency bonus to your initiative rolls.</p><p><strong>Recon Training.</strong> You gain proficiency in the Perception, Stealth, or Survival skill (your choice).</p>",
+      "chat": ""
+    },
+    "identifier": "military-doctrine-recon",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "pRHL82ahRIP6sGAJ": {
+        "_id": "pRHL82ahRIP6sGAJ",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 1,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "MchImosVzNBiNuqW": {
+        "_id": "MchImosVzNBiNuqW",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.ivyWHbwC6NyTHHCt",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.jwaA5uRhB9vhpjtE",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Turian",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!i8LlzNgDSQjQDK9F"
+}

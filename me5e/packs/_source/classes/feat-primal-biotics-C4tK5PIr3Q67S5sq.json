@@ -1,0 +1,46 @@
+{
+  "_id": "C4tK5PIr3Q67S5sq",
+  "name": "Primal Biotics",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "PysnrELSUbP3XRX5",
+  "system": {
+    "description": {
+      "value": "<p>At 20th level, your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24.</p>",
+      "chat": ""
+    },
+    "identifier": "primal-biotics",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Vanguard 20",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 20
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!C4tK5PIr3Q67S5sq"
+}

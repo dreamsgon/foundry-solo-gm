@@ -1,0 +1,90 @@
+{
+  "_id": "efO9kXMGGy4c2Csp",
+  "name": "Intel Room",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/research.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>A sealed room with cork boards, string and a very tired information broker. <strong>Ship effect.</strong> A character working in the Intel Room has Advantage on Investigation checks to analyze documents, comm logs or surveillance footage. <strong>Order: Research.</strong> The analyst compiles a dossier on one person, faction or location. When the order completes, the GM reveals a secret, a weakness or a hidden connection.</p><p><em>Cramped: about 4 squares of deck space. Install cost 500 cr and 20 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 9+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "intel-room",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "cramped"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": null
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 1
+    },
+    "level": 9,
+    "order": "research",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "cramped",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "trophyRoom"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!efO9kXMGGy4c2Csp"
+}

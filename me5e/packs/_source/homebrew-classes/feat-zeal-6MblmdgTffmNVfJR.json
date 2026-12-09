@@ -1,0 +1,46 @@
+{
+  "_id": "6MblmdgTffmNVfJR",
+  "name": "Zeal",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/infiltrator.svg",
+  "folder": "tGyVmGZ3619Ncdp3",
+  "system": {
+    "description": {
+      "value": "<p>At 13th level, your prayers have become more sincere, and the gods grant you more benefits for them. During a short\nrest, you can chose one of the three gods you worship - Amonkira, Arashu or Kalahira - to become your focus, which\nstrengthens the effects of their respective Prayers.</p>\n<p><strong>Kalahira</strong>: The prayers of a zealous devotee of the Goddess of the Afterlife are a powerful thing.\nWhen an ally within 25 ft. of you loses their last hit point, you can spend your reaction to\ncause them to instead be reduced to 1 hit point. This effect only works once per long rest per ally.</p>\n<p><strong>Arashu</strong>: The zealous prayers of Arashu nurture and grow your companions to let them reach new heights. When an ally\nwithin 25 ft. suffers a hit from an attack roll, you can spend your reaction to grant them a\nbonus to AC equal to your Wisdom modifier. This can only work once per short rest per ally.</p>\n<p><strong>Amonkira</strong>: Amonkira's prayers make you an even more effective hunter, striking fear into your enemies.\nWhen you succeed at an attack roll, you can use your reaction to cause bonus damage to your target equal to\n1d6+your level. This can only work a number of times equal to your Wisdom modifier per short rest.</p>\n<p>The prayer you focused on becomes the Zealous prayer, and you cannot benefit from the effects of the normal prayer\nfor that god while you have the effects of Zeal on them.</p>",
+      "chat": ""
+    },
+    "identifier": "zeal",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Devotee of the Old Ways 13",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 13
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 13000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!6MblmdgTffmNVfJR"
+}

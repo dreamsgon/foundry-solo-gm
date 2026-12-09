@@ -1,0 +1,20 @@
+{
+  "_id": "WPNlQnUhAAIMffnm",
+  "name": "Keeper-Scavenged Gear",
+  "type": "Item",
+  "folder": "7M7HInV95VdZ70YY",
+  "sorting": "a",
+  "sort": 5000,
+  "color": null,
+  "description": "<p>Keepers tidy and maintain the Citadel, and in this headcanon they hoard lost things from the maintenance ducts and weld them into odd, patched-together tools that wandering salvagers sometimes buy. Reliable? Rarely. Memorable? Always.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!WPNlQnUhAAIMffnm"
+}

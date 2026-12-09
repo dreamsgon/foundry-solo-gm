@@ -1,0 +1,90 @@
+{
+  "_id": "uf5W1kvRjpbrQSMm",
+  "name": "Brig & Security Station",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/recruit.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>Holding cells with kinetic barrier doors, a locked armory cabinet and a staging area for the ship's security detachment. <strong>Ship effect.</strong> Prisoners are held securely. If the ship is boarded, security defenders delay the invaders and give the crew time to react: add 1 to every defender's survival roll during a Bastion Attack. <strong>Order: Recruit.</strong> The security chief recruits up to four defenders (marines, mercenaries or turian ex-army). They take the form of crew NPCs placed in the Defenders list.</p><p><em>Roomy: about 16 squares of deck space. Install cost 1,000 cr and 45 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 5+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "brig-security-station",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "roomy"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": 4
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 2
+    },
+    "level": 5,
+    "order": "recruit",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "roomy",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "barrack"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!uf5W1kvRjpbrQSMm"
+}

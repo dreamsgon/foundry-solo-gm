@@ -1,0 +1,141 @@
+{
+  "_id": "6MUSzGYDlMpWpxGh",
+  "name": "Kett",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>Kett are a dangerous race native to the Andromeda galaxy. They prize physical supremacy and genetic dominance, assimilating conquered peoples.</em></p>\n<p>Kett are a dangerous race native to the Andromeda galaxy. They are brutal conquerors from an unknown area of Andromeda\nbeyond the borders of the Heleus Cluster. Seemingly genderless, they prize physical supremacy and genetic dominance,\nassimilating conquered peoples. The kett believe their species is superior to all others, and as such, the conquered\nhave two fates: either become Exalted, altered on a genetic level to become kett, or enslaved for the glory of the\nempire.</p>\n<h3>Threat from the Void</h3>\n<p>The kett are not native to the Heleus Cluster, which they call Sector 1-19-NYKZ, and began invading it in 2744.\nWhen the angara encountered them, the kett lured them into a false sense of security with gifts and offers of\nfriendship, before kidnapping their leadership and providing information which provoked arguments between angaran\nworlds. Little is known about how large the Kett empire truly is, but the advance on the Heleus Cluster represents\nonly a portion of their invading force.</p>\n<h3>Masters of Bioengineering</h3>\n<p>The kett possess technology that is comparable in advancement to the Andromeda Initiative, but have an unparalleled\nmastery of biotechnology and medical technology. Bio-engineered components are used in all of their machines and\ndevices. Instead of conventional research and development programs, kett prefer to improve their technology\nincrementally by taking features and designs from other species' technology.</p>\n<h3>Exaltation</h3>\n<p>Kett possess no reproductive organs, and they reproduce only through an artificial process called exaltation. It is\nspeculated that exaltation arose long ago in kett history when their genetics reached a point of stagnation, leaving\nthe species unable to breed through natural means. The kett began adding beneficial genes from other species into their\nown genome in order to continually improve themselves, which they refer to as harmonization. Kett mastery over genetic\nmanipulation enabled them to develop a serum to rapidly convert other species into obedient kett, which became the\nbasis for exaltation.</p>\n<p>Kett biology retains traits taken from many other species. One such trait is that kett can survive for limited periods\nin inhospitable environments without protective suits, including vacuum. However, nothing from the original species'\nbody is left: a kett exalted from an angara, for example, only has traces of angaran genome remaining. Internal scans\nshow kett organs, not angaran ones. They are physically kett, for all intents and purposes, and exaltation appears to\nbe permanent and irreversible thus far.</p>\n<p>The kett revere exaltation as a sacred ritual, believing that the species selected to undergo exaltation are ascending\nto greatness while helping the kett do the same. These subjugated species are initially called &quot;Chosen&quot;, and may later\nadvance to higher tiers with the kett hierarchy, such as &quot;Anointed&quot;.</p>\n<h3>Kett Names</h3>\n<p>Kett are mostly known through titles related to their position in society. Their personal names as translated appear\nto consist of barely pronounceable strings of consonants with no vowels.</p>\n<p><strong>Kett names</strong>: Bxckr, Chbcd, Jtksb, Ksmzh, Pqtk, Pcnht, Rkshq, Xjbrk, Zgtt</p>\n<p><strong>Age.</strong> The Kett lifespan is currently undetermined. The only known datapoint is that the Archon of the Heleus contingent has been active in cluster affairs for over seven decades. Due to their unique reproduction process via exaltation, Kett are fully mature when the exaltation is complete.</p>\n<p><strong>Alignment.</strong> Kett view all other species as inferior, but follow a strict hierarchy, generally making them Lawful Evil.</p>\n<p><strong>Size.</strong> Kett have a similar height to humans with slightly bulkier builds due to the external bones. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Exalted Lineage.</strong> You are an exalted version of another species. Pick an organic species (or synthetic at you\nGM's discretion) and gain the following elements from it: any ability score increases, any resistances,\nany immunities, any senses, and any climbing, flying, or swimming speed.</p>\n<p>If you are not using an exalted version, you may instead gain +2 Constitution,\n+1 to another ability score of your choice, and proficiency in two skills of\nyour choice.</p><p><strong>Exoskeleton.</strong> You have an exoskeleton which contains fluid-filled sacs that capture dissolved\ngasses from the circulatory system, slowly releasing them if you are oxygen-deprived\nand can stabilize internal body pressure.</p>\n<p>Your AC when not wearing armor is 12 + your Constitution modifier. You can use your\nnatural armor to determine your AC if the armor you wear would leave you with a\nlower AC. A held shield’s benefits apply as normal while you use your natural armor.</p>\n<p>Additionally, you can hold your breath or survive in the vacuum of space for up to one hour.</p><h3>Exaltation</h3><p>Kett DNA is implanted into subjects through several rounds of injections,\nbuilding up the subject's systems, while kett scientists take the opportunity\nto run further tests upon the subject's genetic structure in hopes of isolating\nvaluable traits to be harvested and applied to the rest of the species.</p>\n<p>As kett gain rank and the patronage of their superiors, so too do they receive\nfurther genetic modifications, up to and including traits acquired from newer\nspecies encountered and assimilated into the Empire.</p>",
+      "chat": ""
+    },
+    "identifier": "kett",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "Dg7lVUgtwLix1Mbx": {
+        "_id": "Dg7lVUgtwLix1Mbx",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Kett have a similar height to humans with slightly bulkier builds due to the external bones. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "COdpaCVCq3MMMXLh": {
+        "_id": "COdpaCVCq3MMMXLh",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.zy7h7J1TDMChuXKB",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yCmD9nWhHmWrY7RT",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "EGuoZ15SRXy8ToKD": {
+        "_id": "EGuoZ15SRXy8ToKD",
+        "type": "ItemChoice",
+        "name": "Exaltation",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.KMopInH6TNmDtYu8"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.n2Hzs6OOaW7lgx7H"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Xp4ZtjE3doiFnidJ"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.lBFl5tCyE2MxcqjP"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Kett",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "andromeda",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!6MUSzGYDlMpWpxGh"
+}

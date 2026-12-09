@@ -1,0 +1,46 @@
+{
+  "_id": "JxBNdtMzbCnR1LCt",
+  "name": "Riot Strike",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, you halve the amount of fuel needed to cast Havoc Strike as a bonus action. Your Havoc\nStrike now also detonates targets caught in the radius. You are immune to detonations caused by your Havoc Strike.</p>",
+      "chat": ""
+    },
+    "identifier": "riot-strike",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Armiger 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!JxBNdtMzbCnR1LCt"
+}

@@ -1,0 +1,302 @@
+{
+  "_id": "t5dxyNPgDvDVlfaf",
+  "name": "Street Rumors",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "Zu4QCHvnxkWzHfFr",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!tables!t5dxyNPgDvDVlfaf",
+  "results": [
+    {
+      "_id": "NBsdWX9csMQ1dL7T",
+      "type": "text",
+      "name": "The keepers watch everything on the Citadel.",
+      "description": "The keepers watch everything on the Citadel.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.NBsdWX9csMQ1dL7T"
+    },
+    {
+      "_id": "vxkQfw9xu2bTzJ2u",
+      "type": "text",
+      "name": "A Spectre is investigating the docks.",
+      "description": "A Spectre is investigating the docks.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.vxkQfw9xu2bTzJ2u"
+    },
+    {
+      "_id": "JVzuRnPeDQAST5C0",
+      "type": "text",
+      "name": "Someone is buying Prothean junk at double price.",
+      "description": "Someone is buying Prothean junk at double price.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.JVzuRnPeDQAST5C0"
+    },
+    {
+      "_id": "5KguHMFhdjSMTPk9",
+      "type": "text",
+      "name": "A biotic gang is recruiting in the lower Wards.",
+      "description": "A biotic gang is recruiting in the lower Wards.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.5KguHMFhdjSMTPk9"
+    },
+    {
+      "_id": "2GXclwTnnOoLsese",
+      "type": "text",
+      "name": "There is a gun dealer who can get military mods.",
+      "description": "There is a gun dealer who can get military mods.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.2GXclwTnnOoLsese"
+    },
+    {
+      "_id": "NEs6pxQt6EsSBUx5",
+      "type": "text",
+      "name": "The Shadow Broker's agents meet behind a noodle stand.",
+      "description": "The Shadow Broker's agents meet behind a noodle stand.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.NEs6pxQt6EsSBUx5"
+    },
+    {
+      "_id": "4LQlQx8FyGuFT6kS",
+      "type": "text",
+      "name": "A krogan battlemaster is hiring for something big.",
+      "description": "A krogan battlemaster is hiring for something big.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.4LQlQx8FyGuFT6kS"
+    },
+    {
+      "_id": "wdtAiMlvCeiIEKWS",
+      "type": "text",
+      "name": "A quarian ship has been docked for weeks and nobody leaves it.",
+      "description": "A quarian ship has been docked for weeks and nobody leaves it.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.wdtAiMlvCeiIEKWS"
+    },
+    {
+      "_id": "RQwo1xUbqDdS6UsP",
+      "type": "text",
+      "name": "C-Sec is paying for information on red sand dealers.",
+      "description": "C-Sec is paying for information on red sand dealers.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.RQwo1xUbqDdS6UsP"
+    },
+    {
+      "_id": "nSAXoqkx01UgzoW5",
+      "type": "text",
+      "name": "A turian ex-soldier is training squads for a price.",
+      "description": "A turian ex-soldier is training squads for a price.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.nSAXoqkx01UgzoW5"
+    },
+    {
+      "_id": "7xkX2AbQiREjehyE",
+      "type": "text",
+      "name": "Cerberus took over a dead colony and is building something.",
+      "description": "Cerberus took over a dead colony and is building something.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.7xkX2AbQiREjehyE"
+    },
+    {
+      "_id": "Jr6kFlwdfSwbIV6C",
+      "type": "text",
+      "name": "Someone saw a Reaper in a dream, and so did their neighbor.",
+      "description": "Someone saw a Reaper in a dream, and so did their neighbor.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!tables.results!t5dxyNPgDvDVlfaf.Jr6kFlwdfSwbIV6C"
+    }
+  ]
+}

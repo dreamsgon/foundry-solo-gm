@@ -1,0 +1,46 @@
+{
+  "_id": "1UsIDmqJZYqCTFOQ",
+  "name": "Assault Mastery",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>At 18th level, you are a walking siege engine. When you expend a power slot to cast a power while Tech Cannon active,\nit now counts as two levels higher than their actual level. In addition, once per short rest, you can cast two\npowers with a single action. You take recoil damage equal to twice the level of your maximum power level. You cannot\ncast powers granted by your L5n Implant feature this way.</p>",
+      "chat": ""
+    },
+    "identifier": "assault-mastery",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Artillerist 18",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 18
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1UsIDmqJZYqCTFOQ"
+}

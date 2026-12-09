@@ -1,0 +1,46 @@
+{
+  "_id": "D6kL5RGBh1ZvJCLv",
+  "name": "Combat Powers",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "y6r34UWe41Cll3tl",
+  "system": {
+    "description": {
+      "value": "<p>At 1st level, you know three combat powers of your choice from the soldier power list. You learn additional combat powers of\nyour choice at higher levels, as shown in the Combat Powers column of the Soldier table.</p>\n<p>Instead of learning a new combat power, you may instead learn the advanced version of a combat power you already know.</p>",
+      "chat": ""
+    },
+    "identifier": "combat-power-soldier",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Soldier 1",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!D6kL5RGBh1ZvJCLv"
+}

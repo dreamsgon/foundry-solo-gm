@@ -1,0 +1,83 @@
+{
+  "_id": "wBj6zDGrOHBs8xd2",
+  "name": "Terra_Angelis.exe",
+  "type": "equipment",
+  "img": "icons/svg/lightning.svg",
+  "folder": "FFhCgHyqpZHHraxg",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "veryRare",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "identifier": "terra-angelis-exe",
+    "description": {
+      "value": "<p><em>Can only be used by humans</em></p>\n<p>This is an experimental, Cerberus-funded VI was created in the pursuit of a perfect AI that will put the protection of\nhumanity first and foremost. While it never achieved true AI status, this VI is highly advanced and single-mindedly\ndevoted to protecting &amp; enabling humanity.</p>\n<p>When you activate this program, designate one ranged weapon to install Terra Angelis onto. This weapon now has +3 to\nattack and damage rolls. The first time you attack with this weapon on each of your turns, you can choose to transfer\nsome or all of the weapon's bonus to your AC, instead of using the bonus on any of your attacks for that turn\n(i.e., add +2 to AC and +1 to attack/damage rolls). The adjusted bonuses remain until the start of your next turn,\nalthough you must be wielding the weapon to gain the benefits.</p>",
+      "chat": ""
+    },
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "strength": null,
+    "type": {
+      "value": "me5eProgram",
+      "baseItem": ""
+    },
+    "properties": [],
+    "proficient": null,
+    "cover": null,
+    "crewed": false,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wBj6zDGrOHBs8xd2"
+}

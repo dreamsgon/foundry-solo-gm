@@ -1,0 +1,212 @@
+/* ==========================================================================
+   Mission Computer landing overlay
+   A clean, glassy hub menu: two mirrored columns of angled panels around a
+   central disc, a hint bar along the bottom. Original shapes only.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Orbitron";
+  src: url("../fonts/Orbitron-latin.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/Archivo-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+#me5e-mission-computer.me5e-mc { --mc-ease: cubic-bezier(.22, .8, .24, 1); }
+
+/* Every color and font comes from a handful of base values. The GM can change
+   the base values in "Customize Mission Computer"; they are set inline on .mc-root,
+   so the derived values below must be declared on the same element. */
+.me5e-mc .mc-root {
+  --mc-panel: #4e96d2;
+  --mc-hover: #ff9a3c;
+  --mc-text: #d7ecff;
+  --mc-hover-text: #1c0d02;
+  --mc-backdrop: #3896eb;
+  --mc-display: "Orbitron", "Roboto Condensed", sans-serif;
+  --mc-body: "Archivo", "Roboto", sans-serif;
+  --mc-bg-image: none;
+  --mc-bg-dim: .55;
+
+  --mc-ease: cubic-bezier(.22, .8, .24, 1);
+  --mc-font: var(--mc-body);
+  --mc-text-hot: #ffffff;
+  --mc-text-dim: color-mix(in srgb, var(--mc-text) 62%, transparent);
+  --mc-fill-top: color-mix(in srgb, var(--mc-panel) 36%, transparent);
+  --mc-fill-bot: color-mix(in srgb, color-mix(in srgb, var(--mc-panel), black 30%) 34%, transparent);
+  --mc-fill-deep: color-mix(in srgb, color-mix(in srgb, var(--mc-panel), black 70%) 70%, transparent);
+  --mc-line: color-mix(in srgb, color-mix(in srgb, var(--mc-panel), white 45%) 60%, transparent);
+  --mc-line-soft: color-mix(in srgb, color-mix(in srgb, var(--mc-panel), white 45%) 28%, transparent);
+  --mc-line-hot: color-mix(in srgb, var(--mc-panel), white 85%);
+  --mc-hover-hi: color-mix(in srgb, var(--mc-hover), white 45%);
+  --mc-hover-lo: color-mix(in srgb, var(--mc-hover), #5a2000 22%);
+  --mc-hover-rim: color-mix(in srgb, var(--mc-hover), white 75%);
+  --mc-glow: color-mix(in srgb, var(--mc-hover) 60%, transparent);
+  --mc-title-glow: color-mix(in srgb, var(--mc-panel) 70%, transparent);
+  --mc-orange: var(--mc-hover);
+  color: var(--mc-text);
+  font-family: var(--mc-body);
+}
+
+#me5e-mission-computer.me5e-mc {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  z-index: 60 !important;
+  overflow: hidden;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.me5e-mc .mc-root { position: absolute; inset: 0; overflow: hidden; animation: mc-fade .6s ease-out both; }
+/* Part of a scene: beneath Foundry's interface (it is placed just before #interface), above the canvas. */
+#me5e-mission-computer.me5e-mc.is-embedded { z-index: 0 !important; }
+
+/* Background: dark navy above, a wash of blue light rising from below. */
+.me5e-mc .mc-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(120% 70% at 50% 118%, color-mix(in srgb, var(--mc-backdrop) 85%, transparent) 0%, color-mix(in srgb, color-mix(in srgb, var(--mc-backdrop), black 40%) 55%, transparent) 32%, transparent 62%),
+    radial-gradient(70% 55% at 50% 48%, color-mix(in srgb, color-mix(in srgb, var(--mc-backdrop), black 55%) 55%, transparent) 0%, transparent 70%),
+    linear-gradient(180deg, color-mix(in srgb, var(--mc-backdrop), black 92%) 0%, color-mix(in srgb, var(--mc-backdrop), black 82%) 55%, color-mix(in srgb, var(--mc-backdrop), black 68%) 100%);
+}
+/* Optional custom backdrop image, dimmed so the panels stay readable. */
+.me5e-mc .mc-bg-image {
+  position: absolute; inset: 0; background: var(--mc-bg-image) center / cover no-repeat;
+}
+.me5e-mc .mc-bg-image::after { content: ""; position: absolute; inset: 0; background: #02060d; opacity: var(--mc-bg-dim); }
+.me5e-mc .mc-glow { position: absolute; border-radius: 2px; filter: blur(40px); opacity: .18; background: var(--mc-backdrop); }
+.me5e-mc .mc-glow-a { width: 22vw; height: 6vh; left: 5vw; top: 16vh; }
+.me5e-mc .mc-glow-b { width: 18vw; height: 5vh; right: 4vw; top: 30vh; }
+.me5e-mc .mc-glow-c { width: 30vw; height: 4vh; left: 35vw; bottom: 3vh; opacity: .25; }
+.me5e-mc .mc-grid {
+  position: absolute; inset: 0;
+  background:
+    repeating-linear-gradient(0deg, rgba(160, 215, 255, .025) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at center, transparent 50%, rgba(0, 0, 0, .55) 100%);
+}
+
+/* Stage: a fixed 1600x900 canvas scaled to the window. */
+.me5e-mc .mc-stage {
+  --mc-scale: 1;
+  position: absolute; left: 50%; top: 50%;
+  width: 1600px; height: 900px;
+  transform: translate(-50%, -50%) scale(var(--mc-scale));
+  transform-origin: center;
+}
+.me5e-mc :is(.mc-rings, .mc-hub) { position: absolute; inset: 0; width: 1600px; height: 900px; overflow: visible; pointer-events: none; }
+
+/* Rings */
+.me5e-mc .mc-arc { fill: none; stroke: color-mix(in srgb, var(--mc-line) 40%, transparent); stroke-width: 2; }
+.me5e-mc .mc-arc-faint { stroke: color-mix(in srgb, var(--mc-line) 12%, transparent); stroke-width: 1; stroke-dasharray: none; }
+.me5e-mc .mc-arc-thick { stroke: color-mix(in srgb, var(--mc-line) 22%, transparent); stroke-width: 10; }
+.me5e-mc .mc-ring { transform-box: view-box; transform-origin: 800px 450px; }
+.me5e-mc .mc-ring-slow { animation: mc-spin 160s linear infinite; }
+.me5e-mc .mc-ring-rev { animation: mc-spin 120s linear infinite reverse; }
+.me5e-mc .mc-ring-mid { animation: mc-spin 200s linear infinite; }
+
+/* Hub */
+.me5e-mc .mc-hub { animation: mc-hub-in .9s .1s var(--mc-ease) both; transform-origin: 800px 450px; }
+.me5e-mc .mc-hub-ring { fill: var(--mc-fill-deep); stroke: var(--mc-line); stroke-width: 1.5; }
+.me5e-mc .mc-hub-disc { stroke: var(--mc-line-soft); stroke-width: 1; }
+.me5e-mc .mc-hub-groove { fill: none; stroke: var(--mc-line-soft); stroke-width: 1; }
+.me5e-mc .mc-hub-core { stroke: var(--mc-line); stroke-width: 1.5; }
+.me5e-mc .mc-hub-ticks path { fill: var(--mc-line); }
+.me5e-mc .mc-hub-mark { fill: var(--mc-orange); filter: drop-shadow(0 0 5px var(--mc-glow)); }
+
+/* Title */
+.me5e-mc .mc-header { position: absolute; top: 140px; left: 0; right: 0; text-align: center; animation: mc-drop .8s .05s var(--mc-ease) both; }
+.me5e-mc .mc-title {
+  margin: 0; border: 0;
+  font: 600 44px/1 var(--mc-display); letter-spacing: .1em;
+  color: var(--mc-text-hot); text-shadow: 0 0 18px var(--mc-title-glow);
+}
+.me5e-mc .mc-subtitle {
+  margin: 14px 0 0; font: 500 14px/1 var(--mc-body); letter-spacing: .28em; text-transform: uppercase;
+  color: var(--mc-text-dim);
+}
+.me5e-mc .mc-subtitle .mc-dot { display: none; }
+.me5e-mc .mc-subtitle .mc-sep { margin: 0 .6em; opacity: .5; }
+
+/* Buttons ---------------------------------------------------------------- */
+.me5e-mc .mc-btn {
+  position: absolute; display: flex; align-items: center; justify-content: center;
+  margin: 0; padding: 0; border: 0; background: none; box-shadow: none; outline: none;
+  color: var(--mc-text); cursor: pointer; line-height: 1;
+  font: 500 21px/1 var(--mc-display); letter-spacing: .08em;
+  animation: mc-in .7s calc(.15s + var(--i, 0) * .06s) var(--mc-ease) both;
+}
+.me5e-mc .mc-btn.mc-left { --dx: 40px; }
+.me5e-mc .mc-btn.mc-right { --dx: -40px; }
+.me5e-mc .mc-btn.mc-lower { --dx: 0px; font-size: 16px; animation-delay: .5s; }
+.me5e-mc .mc-shape { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.me5e-mc .mc-fill { fill: var(--mc-fill-top); transition: fill .18s ease; }
+.me5e-mc .mc-stroke { fill: none; stroke: var(--mc-line); stroke-width: 1.5; vector-effect: non-scaling-stroke; transition: stroke .18s ease; }
+.me5e-mc .mc-btn .mc-shape { filter: drop-shadow(0 2px 6px rgba(0, 10, 30, .35)); }
+.me5e-mc .mc-btn::before {
+  /* soft vertical shading over the flat fill */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 55%, rgba(0, 20, 50, .12));
+  clip-path: var(--clip, none); opacity: 0;
+}
+.me5e-mc .mc-label {
+  position: relative; z-index: 1; flex: 1; text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 10, 30, .6);
+  transition: color .18s ease, text-shadow .18s ease;
+}
+
+/* Selected (hover or keyboard focus): omni-tool orange */
+.me5e-mc .mc-btn:is(:hover, :focus-visible, :focus) .mc-fill { fill: url(#mc-grad-orange); }
+.me5e-mc .mc-btn:is(:hover, :focus-visible, :focus) .mc-stroke { stroke: var(--mc-hover-rim); stroke-width: 2; }
+.me5e-mc .mc-btn:is(:hover, :focus-visible, :focus) .mc-shape { filter: drop-shadow(0 0 16px var(--mc-glow)); }
+.me5e-mc .mc-btn:is(:hover, :focus-visible, :focus) .mc-label { color: var(--mc-hover-text); text-shadow: 0 1px 0 color-mix(in srgb, var(--mc-hover-rim) 45%, transparent); }
+.me5e-mc .mc-btn:is(:hover, :focus-visible, :focus) .mc-icon { stroke: var(--mc-hover-text); }
+.me5e-mc .mc-btn:active .mc-fill { fill: var(--mc-hover-rim); }
+
+/* Hint bar */
+.me5e-mc .mc-hint {
+  position: absolute; left: 360px; top: 790px; width: 880px; height: 80px;
+  display: flex; align-items: center; justify-content: center; padding: 0 70px; box-sizing: border-box;
+  animation: mc-rise .8s .55s var(--mc-ease) both;
+}
+.me5e-mc .mc-hint .mc-fill { fill: var(--mc-fill-bot); }
+.me5e-mc .mc-hint .mc-stroke { stroke: var(--mc-line-soft); }
+.me5e-mc .mc-hint-tag { display: none; }
+.me5e-mc .mc-tip-text {
+  position: relative; z-index: 1; text-align: center;
+  font: 400 18px/1.4 var(--mc-body); letter-spacing: .01em; color: var(--mc-text);
+  transition: opacity .35s ease;
+}
+.me5e-mc .mc-tip-text.is-out { opacity: 0; }
+
+/* Back */
+.me5e-mc .mc-back { animation: mc-rise .8s .6s var(--mc-ease) both; }
+.me5e-mc .mc-back .mc-icon {
+  position: relative; z-index: 1; width: 22px; height: 22px;
+  fill: none; stroke: var(--mc-text); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
+}
+.me5e-mc .mc-icon:not(.mc-back .mc-icon) { display: none; }
+
+/* Photo mode: hide the interface. */
+body:is(.hide-ui, .me5e-photo-mode) #interface { display: none !important; }
+
+/* Animations */
+@keyframes mc-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes mc-spin { to { transform: rotate(360deg); } }
+@keyframes mc-drop { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
+@keyframes mc-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes mc-in { from { opacity: 0; transform: translateX(var(--dx, 0)); } to { opacity: 1; transform: none; } }
+@keyframes mc-hub-in { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .me5e-mc *, .me5e-mc .mc-root { animation: none !important; transition: none !important; }
+}

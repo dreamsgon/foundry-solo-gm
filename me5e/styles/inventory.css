@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Inventory
+   ========================================================================== */
+
+/* Attunement is a D&D concept: hide the counter */
+.me5e-sheet .inventory-element .middle .attunement { display: none; }
+
+/* Weight / encumbrance card */
+.dnd5e2.me5e-sheet .encumbrance.card,
+.dnd5e2.me5e-sheet .sheet-footer .encumbrance {
+  --me5e-frame-shape: var(--me5e-chamfer-sm);
+}
+.dnd5e2.me5e-sheet .encumbrance .meter {
+  --meter-background: var(--me5e-bg-0);
+  background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 14%, transparent) 0 10px, transparent 10px 12px), var(--me5e-bg-0);
+  border-radius: 0;
+  border-block-end: 1px solid var(--me5e-primary);
+}
+.dnd5e2.me5e-sheet .encumbrance .meter.progress::before {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 10px, rgb(0 0 0 / 30%) 10px 12px),
+    linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 55%, black), var(--me5e-primary-bright));
+  border-inline-end: 2px solid var(--me5e-primary-bright);
+}
+.dnd5e2.me5e-sheet .encumbrance .meter .breakpoint.arrow-up { border-block-end-color: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet .encumbrance .meter .breakpoint.arrow-down { border-block-start-color: var(--me5e-secondary); }
+.dnd5e2.me5e-sheet .encumbrance .info .label { color: var(--me5e-muted); letter-spacing: .06em; }
+.dnd5e2.me5e-sheet .encumbrance .info .value { color: var(--me5e-text); }
+
+/* Credits */
+.dnd5e2.me5e-sheet section.currency input {
+  border-radius: 0;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-accent-green-bright);
+  font-size: 13px;
+  max-inline-size: 140px;
+  min-inline-size: 110px;
+  padding-inline-start: 26px;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+}
+.dnd5e2.me5e-sheet section.currency label i.currency {
+  inset: 50% auto auto 6px;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  filter: drop-shadow(0 0 3px var(--me5e-accent-green));
+}
+.dnd5e2.me5e-sheet section.currency button:not(.split-control) {
+  border-radius: 0;
+  border: 1px solid var(--me5e-line);
+  background: rgb(0 0 0 / 35%);
+  color: var(--me5e-primary-bright);
+}
+
+/* Search / filter bar */
+.dnd5e2.me5e-sheet item-list-controls search,
+.dnd5e2.me5e-sheet item-list-controls .search,
+.dnd5e2.me5e-sheet item-list-controls {
+  --input-background-color: transparent;
+}
+.dnd5e2.me5e-sheet item-list-controls > * {
+  border-radius: 0;
+  border-color: var(--me5e-line);
+}
+

@@ -1,0 +1,46 @@
+{
+  "_id": "MVEWUpswVjJUzYiU",
+  "name": "Soothing Music",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/musician.svg",
+  "folder": "qPhXhlTClttMre0Y",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, your allies are soothed or pumped up by the music you play for them during relaxation.</p>\n<p>When you finish a short rest, you and your allies add one roll of your Inspiration die to the amount of hit points\nthey recovered. If they don't spend hit die during a short rest, they can recover one roll of\nyour Inspiration die + their Constitution modifier hit points.</p>",
+      "chat": ""
+    },
+    "identifier": "soothing-music",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Musician 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!MVEWUpswVjJUzYiU"
+}

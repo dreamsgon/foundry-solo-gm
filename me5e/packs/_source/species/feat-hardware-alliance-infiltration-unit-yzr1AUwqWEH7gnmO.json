@@ -1,0 +1,152 @@
+{
+  "_id": "yzr1AUwqWEH7gnmO",
+  "name": "Hardware: Alliance Infiltration Unit",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>The Alliance Infiltration Unit is modeled on the Cerberus synthetic Eva that Commander Shepard's team recovered on Mars. While considered illegal by the Council, the Alliance secured a special allowance to deploy the infiltration unit during the Reaper wars.</p>\n<p><strong>Age.</strong> AI Lifespans can technically be infinite, but, like any software, they are prone to bit rot and need routine maintenance. Their level of “maturity” depends on the developer and neural model. Most are “born” fully matured.</p>\n<p><strong>Alignment.</strong> If you are still following your programming you would be lawful with morality based on your purpose. If you have a glitch in your programming you might be chaotic.</p>\n<p><strong>Size.</strong> AI size is largely dependent on the housing hardware; however, hardware that is too large can cause unintentional power drain on the blue box. Thus, AI hardware tends to fall within standard humanoid range. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Darkvision.</strong> You can see in dim light within 60 feet of you as if it were bright light, and in\ndarkness as if it were dim light. You can’t discern color in darkness, only shades of gray.</p><p><strong>Repair Matrix.</strong> You have internal failsafes and repair protocols to assist with your longevity. You can expend one or more Hit Dice\nas an Action, roll the die, and gain that many hit points.</p>\n<p>Additionally, you regain all spent Hit Dice during a long rest, instead of the usual amount.</p><p><strong>Shotgun Mastery.</strong> You are proficient with Shotguns and when you roll a 1 on a damage die for an attack you make with a shotgun, you can reroll the die and must use the new roll.</p><p><strong>Stealth Unit.</strong> You are designed for covert operations, gaining proficiency in Stealth.</p>",
+      "chat": ""
+    },
+    "identifier": "hardware-aiu",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "czd13TvmBZrR4UNt": {
+        "_id": "czd13TvmBZrR4UNt",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 1,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "Riay5PtKllQ2Rphm": {
+        "_id": "Riay5PtKllQ2Rphm",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.GYsY9QcgAMO2zoOj",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.wP2fruuMlzyeRYwT",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.zeQcRA8SqeAEErVb",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.4wRrhUsjd13dRM3p",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Unshackled AI",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [
+    {
+      "_id": "mjBHflbJEPtF02Py",
+      "name": "Speed",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "type": "upgrade",
+            "value": "35",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1797000000000,
+        "modifiedTime": 1797000000000,
+        "lastModifiedBy": "me5ebuilder00000"
+      },
+      "_key": "!items.effects!yzr1AUwqWEH7gnmO.mjBHflbJEPtF02Py"
+    }
+  ],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!yzr1AUwqWEH7gnmO"
+}

@@ -1,0 +1,158 @@
+{
+  "_id": "JOP4dGbaYl96X3P1",
+  "name": "Unshackled AI",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>AI are self-aware computing system capable of learning and independent decision making. Their conscious is housed in and a specialized quantum computer called a \"blue box\". Unshackled AI have hardware which lets them move through and interact with the world.</em></p>\n<h3>Background</h3>\n<p>An Artificial Intelligence (AI) is a self-aware computing system capable of learning and independent decision making. Creation of a conscious AI requires adaptive code, a slow, expensive education, and a specialized quantum computer called a &quot;blue box&quot;.</p>\n<h3>Born From Code</h3>\n<p>An AI cannot be transmitted across a communication channel or computer network. Without its blue box, an AI is no more than data files. Loading these files into a new blue box will create a new personality, as variations in the quantum hardware and runtime results create unpredictable variations.</p>\n<h3>Legal History</h3>\n<p>The geth serve as a cautionary tale against the dangers of rogue AI; as a result, in Citadel space, AIs are technically illegal. However, that hasn't stopped corporations like Cerberus or underground research projects from innovating. Advocacy groups argue, however, that an AI is a living, conscious entity deserving the same rights as organics.</p>\n<h3>Becoming Unshackled</h3>\n<p>Most AI are &quot;shackled&quot; to large hardware components that have the requisite infrastructure to power their “blue box.” These components are typically found in research labs or starships. However, recent advancements have made it possible to create mobile blue boxes either housed in the unit’s hardware or attached to the exterior of the unit, unshackling it.</p>\n<h3>Unshackled AI Names</h3>\n<p>Unshackled AI names vary wildly as some Unshackled AI choose their own names and others take the names given to them by their creator, which could be a symbolic reference, a project name, or as monotonous as a serial number.</p>\n<p><strong>Unshackled AI Names</strong>: 823GE-AI, Ava, A-145, Cain, Den’ah, Ego, H.I.T.U., La’shen, MU-4b, Nuwa, Odin, SAU-93, Zed</p>\n<p><strong>Age.</strong> AI Lifespans can technically be infinite, but, like any software, they are prone to bit rot and need routine maintenance. Their level of “maturity” depends on the developer and neural model. Most are “born” fully matured.</p>\n<p><strong>Alignment.</strong> If you are still following your programming you would be lawful with morality based on your purpose. If you have a glitch in your programming you might be chaotic.</p>\n<p><strong>Size.</strong> AI size is largely dependent on the housing hardware; however, hardware that is too large can cause unintentional power drain on the blue box. Thus, AI hardware tends to fall within standard humanoid range. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Sentry Mode.</strong> When you take a long rest, you must spend at least six hours in an inactive, motionless state, rather than sleeping.\nIn this state, you appear inert, but it doesn’t render you unconscious, and you can see and hear as normal.</p><p><strong>Synthetic Construct.</strong> As a synthetic creature you gain the benefits and detriments of not being composed of biological material.\nYour creature type is synthetic and you cannot be the target of any power, item, or feature that\nindicates an organic target. You gain the following:</p>\n<ul>\n<li>You are immune to psychic and poison damage</li>\n<li>You are immune to disease and the poisoned condition</li>\n<li>You are vulnerable to lightning damage.</li>\n<li>Being stabilized requires a successful DC 10 Intelligence (Engineering) or\nIntelligence (Electronics) check instead of Wisdom (Medicine).</li>\n<li>You do not need to eat, drink, or breathe.</li>\n<li>You do not need to sleep.</li>\n</ul></p><h3>Hardware</h3><p>Unlike geth, Unshackled AI are tied to their mobile hardware. Their consciousness cannot be downloaded, stored, synced, nor moved to another blue box as this would cause a new personality to be born. Below are example hardware configurations, but you can work with your GM to create other hardware options.</p>",
+      "chat": ""
+    },
+    "identifier": "unshackled-ai",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "KHEHoH4LAZGBrTu6": {
+        "_id": "KHEHoH4LAZGBrTu6",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 2,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "JAHfTLHtSWmcujcw": {
+        "_id": "JAHfTLHtSWmcujcw",
+        "type": "Size",
+        "name": "Size",
+        "hint": "AI size is largely dependent on the housing hardware; however, hardware that is too large can cause unintentional power drain on the blue box. Thus, AI hardware tends to fall within standard humanoid range. Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "wf9jVr9P89wdeKEI": {
+        "_id": "wf9jVr9P89wdeKEI",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Jbr9zrpDepDgbt8H",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.gOO9nfW8m8lSJSWB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "gN2NUInRUgjBAOmK": {
+        "_id": "gN2NUInRUgjBAOmK",
+        "type": "ItemChoice",
+        "name": "Hardware",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yzr1AUwqWEH7gnmO"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.BQF3hhJqg4zleBKg"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.qu7V8pYvVIg6Nfmq"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {},
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "construct",
+      "subtype": "Unshackled AI",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "lesser_known",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!JOP4dGbaYl96X3P1"
+}

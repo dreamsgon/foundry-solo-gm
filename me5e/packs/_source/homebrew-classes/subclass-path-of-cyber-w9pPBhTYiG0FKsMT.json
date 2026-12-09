@@ -1,0 +1,120 @@
+{
+  "_id": "w9pPBhTYiG0FKsMT",
+  "name": "Path of Cyber",
+  "type": "subclass",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "ywVvTaT6LiwVzZzx",
+  "system": {
+    "description": {
+      "value": "<p><em>Homebrew by Spagheddy</em></p><p>The latest tech, the latest gadget, the latest advantage. You look for and develop creative new tools for your travels,\nand they give you the edge you need.</p>",
+      "chat": ""
+    },
+    "identifier": "path-of-cyber",
+    "classIdentifier": "explorer",
+    "advancement": {
+      "Zb6NTfRZ27EoLrDy": {
+        "_id": "Zb6NTfRZ27EoLrDy",
+        "type": "ItemGrant",
+        "level": 3,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.4wuCHKWPrTthT0yn",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "RlRcL5avgGpLtj6Q": {
+        "_id": "RlRcL5avgGpLtj6Q",
+        "type": "ItemGrant",
+        "level": 5,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.0jWydtLlMZxbZSQQ",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "TbcELAHdj73vDkv6": {
+        "_id": "TbcELAHdj73vDkv6",
+        "type": "ItemGrant",
+        "level": 9,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.Xae0JHR5zqKWv7ct",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "ChhqQzrkAjZsYW6I": {
+        "_id": "ChhqQzrkAjZsYW6I",
+        "type": "ItemGrant",
+        "level": 15,
+        "name": "",
+        "hint": "",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.homebrew-classes.Item.a9NiOGdDo5mY4DCi",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!w9pPBhTYiG0FKsMT"
+}

@@ -1,0 +1,101 @@
+{
+  "_id": "Slbd3H0z42sGUxUB",
+  "name": "Experiment",
+  "type": "background",
+  "img": "icons/svg/village.svg",
+  "folder": "SfHeIXC4U88nPitF",
+  "system": {
+    "description": {
+      "value": "<p><strong>Skill Proficiencies</strong>. Science and Survival.</p>\n<p><strong>Tool Proficiencies</strong>. Tinker's tools and your choice of medical kit, disguise kit, or chemist's supplies.</p>\n<p><strong>Equipment</strong>. A set of common clothes, a trinket from your program of origin, tinker's tools, and 300 credits.</p>\n<h3>Choose one of the following features</h3>\n<p><strong>Feature: What Doesn't Kill You</strong>. You were the subject of experimentation in your youth, with the goal of stripping\naway the old you and turning you into a weapon. The program could have been funded by your species' government, a\nshadow organization, or a single mad scientist who kidnapped you. It could have had the goal of turning you into the\nultimate soldier, perhaps an unrivaled biotic, or even a genius tech engineer.</p>\n<p>Regardless of the program's nature or success, you survived your difficult trials and came out tougher for it. You've\nbeen pushed to the edge of death before, so it doesn't scare you. Once per long rest, you can choose to make a death\nsaving throw with advantage due to your strong drive to survive.</p>\n<hr>\n<h3>Suggested Characteristics</h3>\n<p>Experiments are all maladjusted to society, but not all experiments are unable to adapt. Most experiments prefer to be loners\nand come off as aloof or emotionless. Over time, with a close-knit group, some experiments tend to open up and show a softer side.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d8</th>\n<th>Personality Trait</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I only have one friend I care about, the one who talks to me in my head.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I intentionally try to shock people with my behavior.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I rarely talk, but I'm always watching and listening.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I secretly hate being alone, but I'll never tell anyone.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I don't expect to live long, so I live life to the fullest.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Someone is watching me. I swear, I can sense these things.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>I treat every child as if they were my own.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>I'll try anything once.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Ideal</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Desire: You only live once! (Chaotic)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Kindness: The Golden Rule is the only way to prevent more horrors like my past. (Good)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Power: I was designed to destroy, so that's what I'll do. (Evil)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Neutrality: I have no predispositions or mental stereotypes. Everyone is equal in my eyes until proven otherwise. (Neutral)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Order: My past was caused by those who bent the rules in their favor. I will never fight the law. (Lawful)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Purpose: I want to find a greater cause for my life. (Any)</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Bond</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I have a friend who did not escape the experimental program. I need to find out what happened to them.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>One of the scientists in my program gave me a toy that I never go anywhere without.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I will destroy every person who had any involvement with my program.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>After I escaped my program, someone adopted me and showed me how to survive in the world. I would lay down my life for them.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I barely remember my time as an experiment. I'm desperately trying to find more information about it.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I secretly believe that I was a success and want to recreate the program that created me.</td>\n</tr>\n</tbody>\n</template></v-simple-table><br>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>d6</th>\n<th>Flaw</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>I have a phobia of large crowds.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>I overreact when people insult me or don't listen to me.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>I am constantly worried about what might happen.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>I hate all types of authority and actively seek to subvert it.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>I have an addiction to a drug and can't cope without it.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>I constantly brag about how powerful I am.</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "experiment",
+    "advancement": {
+      "Pd6OWi3PSfgAJkLP": {
+        "_id": "Pd6OWi3PSfgAJkLP",
+        "type": "Trait",
+        "name": "Tool Choice",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:medkit",
+                "tool:disg",
+                "tool:art:chemist"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      },
+      "XTJyrM2oBV309sGP": {
+        "_id": "XTJyrM2oBV309sGP",
+        "type": "Trait",
+        "name": "Background Proficiencies",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:sci",
+            "skills:sur",
+            "tool:art:tinker"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "weDo287Y1iias2OD",
+        "type": "currency",
+        "count": 5000,
+        "key": "cr",
+        "requiresProficiency": false,
+        "group": "",
+        "sort": 100000
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "slug": "experiment"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Slbd3H0z42sGUxUB"
+}

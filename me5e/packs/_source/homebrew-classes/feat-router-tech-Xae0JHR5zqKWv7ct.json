@@ -1,0 +1,46 @@
+{
+  "_id": "Xae0JHR5zqKWv7ct",
+  "name": "Router Tech",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 9th level your Maximum Shields and Shield Regen increase by a value equal to your Intelligence modifier.\nIn addition, whenever an ally within 25 ft. takes damage to their shields, you can use your\nreaction to immediately boost their shield capacitors, fully restoring their shields. You can use this feature a\nnumber of times equal to your Intelligence modifier (min. of 1) and regain all expended uses on a long rest.</p>",
+      "chat": ""
+    },
+    "identifier": "router-tech",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of Cyber 9",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 9
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Xae0JHR5zqKWv7ct"
+}

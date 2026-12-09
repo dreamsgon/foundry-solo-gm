@@ -1,0 +1,208 @@
+/* ==========================================================================
+   Mass Effect 5e sheet theme
+   Dark navy "holo" UI, blue primary, orange omni-tool accents.
+   Themes: default (blue/orange), paragon (blue/cyan), renegade (red/orange).
+   ========================================================================== */
+
+.dnd5e2.me5e-sheet.me5e-sheet {
+  /* Palette */
+  --me5e-bg-0: #05090f;
+  --me5e-bg-1: #0a1320;
+  --me5e-bg-2: #0f1c2d;
+  --me5e-bg-3: #16283d;
+  --me5e-line: #1f3a57;
+  --me5e-text: #d6e6f5;
+  --me5e-muted: #7d95ad;
+  --me5e-primary: #2b9bff;
+  --me5e-primary-bright: #74c4ff;
+  --me5e-secondary: #ff8a1f;
+  --me5e-secondary-bright: #ffb066;
+  --me5e-danger: #ff4d3d;
+  /* Accents with meaning: orange = interactive/active/heat/tech/XP, green = ready/positive/healing/credits, red = danger only */
+  --me5e-accent-orange: var(--me5e-secondary);
+  --me5e-accent-orange-bright: var(--me5e-secondary-bright);
+  --me5e-accent-green: #3fd18a;
+  --me5e-accent-green-bright: #8ff0c0;
+  --me5e-accent-green-dark: #14583a;
+  --me5e-glow: 0 0 8px color-mix(in srgb, var(--me5e-primary) 55%, transparent);
+  --me5e-glow-2: 0 0 8px color-mix(in srgb, var(--me5e-secondary) 55%, transparent);
+  --me5e-glow-green: 0 0 8px color-mix(in srgb, var(--me5e-accent-green) 55%, transparent);
+  --me5e-font: "Roboto Condensed", "Arial Narrow", sans-serif;
+
+  color-scheme: dark;
+
+  /* Re-map the dnd5e variables onto the palette */
+  --color-text-primary: var(--me5e-text);
+  --color-text-secondary: var(--me5e-muted);
+  --color-text-hyperlink: var(--me5e-secondary);
+  --color-text-emphatic: var(--me5e-primary-bright);
+  --color-border: var(--me5e-line);
+  --color-scrollbar: var(--me5e-primary);
+  --dnd5e-color-scrollbar: var(--me5e-primary);
+  --dnd5e-color-gold: var(--me5e-primary);
+  --dnd5e-color-blue-gray-1: var(--me5e-bg-1);
+  --dnd5e-color-blue-gray-2: var(--me5e-bg-2);
+  --dnd5e-color-blue-gray-3: var(--me5e-line);
+  --dnd5e-color-blue-gray-4: var(--me5e-bg-3);
+  --dnd5e-color-dark-gray: var(--me5e-bg-0);
+  --dnd5e-color-maroon: color-mix(in srgb, var(--me5e-danger) 45%, var(--me5e-bg-1));
+  --dnd5e-color-crimson: color-mix(in srgb, var(--me5e-primary) 30%, var(--me5e-bg-1));
+  --dnd5e-color-green: var(--me5e-accent-green-dark);
+  --dnd5e-color-red: var(--me5e-danger);
+  --dnd5e-color-orange: var(--me5e-secondary);
+  /* Foundry core variables that would otherwise leak its own orange/red */
+  --color-warm-1: var(--me5e-secondary-bright);
+  --color-warm-2: var(--me5e-secondary);
+  --color-warm-3: color-mix(in srgb, var(--me5e-secondary) 60%, var(--me5e-bg-0));
+  --color-underline-active: var(--me5e-secondary);
+  --color-underline-hover: var(--me5e-primary);
+  --color-shadow-primary: var(--me5e-primary);
+  --color-shadow-highlight: var(--me5e-secondary);
+  --color-level-success: var(--me5e-accent-green);
+  --color-level-warning: var(--me5e-secondary);
+  --color-level-error: var(--me5e-danger);
+  --color-level-info: var(--me5e-primary);
+  --color-border-highlight: var(--me5e-secondary);
+  --color-border-highlight-alt: var(--me5e-primary);
+  --tab-active-color: var(--me5e-secondary);
+  --tab-hover-color: var(--me5e-primary-bright);
+  --dnd5e-color-card: var(--me5e-bg-2);
+  --dnd5e-background-card: var(--me5e-bg-2);
+  --dnd5e-background-parchment: var(--me5e-bg-2);
+  --dnd5e-background-alt-1: var(--me5e-bg-1);
+  --dnd5e-background-alt-2: var(--me5e-bg-3);
+  --dnd5e-border-gold: 1px solid var(--me5e-line);
+  --dnd5e-ability-color: var(--me5e-primary-bright);
+  --filigree-background-color: color-mix(in srgb, var(--me5e-bg-2) 88%, transparent);
+  --filigree-border-color: var(--me5e-line);
+  --filigree-drop-shadow: drop-shadow(0 0 6px color-mix(in srgb, var(--me5e-primary) 25%, transparent));
+  --dnd5e-font-modesto: var(--me5e-font);
+  --dnd5e-font-roboto-slab: var(--me5e-font);
+  --dnd5e-block-header-font: var(--me5e-font);
+  --dnd5e-card-header-1: color-mix(in srgb, var(--me5e-primary) 35%, var(--me5e-bg-2));
+  --dnd5e-card-header-2: var(--me5e-bg-2);
+
+  /* Holo background: subtle grid over a navy gradient */
+  --dnd5e-background-texture-denim:
+    linear-gradient(color-mix(in srgb, var(--me5e-primary) 5%, transparent) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 5%, transparent) 1px, transparent 1px) 0 0 / 24px 24px,
+    radial-gradient(ellipse at top left, var(--me5e-bg-3), var(--me5e-bg-0) 70%);
+  --dnd5e-application-background: var(--dnd5e-background-texture-denim);
+  --dnd5e-character-background-image: none;
+  --dnd5e-npc-header-image: none;
+  --dnd5e-sheet-banner-image: none;
+
+  font-family: var(--me5e-font);
+  border: 1px solid var(--me5e-primary);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--me5e-primary) 35%, transparent), inset 0 0 40px rgb(0 0 0 / 50%);
+}
+
+/* Theme variants */
+.dnd5e2.me5e-sheet.me5e-theme-paragon {
+  --me5e-primary: #2f8cff;
+  --me5e-primary-bright: #8fd0ff;
+  --me5e-secondary: #ff9d33;
+  --me5e-secondary-bright: #ffc47a;
+  --me5e-accent-green: #35e0a0;
+  --me5e-accent-green-bright: #9af5d2;
+  --me5e-accent-green-dark: #0f5a46;
+}
+.dnd5e2.me5e-sheet.me5e-theme-renegade {
+  --me5e-bg-1: #160c0d;
+  --me5e-bg-2: #1f1012;
+  --me5e-bg-3: #2d1517;
+  --me5e-line: #5a2020;
+  --me5e-primary: #e5372b;
+  --me5e-primary-bright: #ff7a6b;
+  --me5e-secondary: #ff8a1f;
+  --me5e-secondary-bright: #ffb066;
+  --me5e-accent-green: #5bd67a;
+  --me5e-accent-green-bright: #a6efb6;
+  --me5e-accent-green-dark: #1d5a2c;
+}
+
+/* Window header */
+.dnd5e2.me5e-sheet .window-header {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--me5e-primary) 30%, var(--me5e-bg-0)), var(--me5e-bg-0));
+  border-bottom: 1px solid var(--me5e-primary);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+/* Headings & labels: condensed, uppercase, tracking, blue glow */
+.dnd5e2.me5e-sheet :is(h1, h2, h3, h4, .roboto-upper, .roboto-condensed-upper) {
+  font-family: var(--me5e-font);
+  letter-spacing: .06em;
+}
+.dnd5e2.me5e-sheet .sheet-header .document-name,
+.dnd5e2.me5e-sheet .sheet-header input[name="name"] {
+  font-family: var(--me5e-font);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--me5e-text);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet filigree-box h3,
+.dnd5e2.me5e-sheet .items-section .items-header h3 {
+  color: var(--me5e-primary-bright);
+  text-shadow: var(--me5e-glow);
+}
+
+/* Meters (HP etc.) */
+.dnd5e2.me5e-sheet .meter {
+  --meter-background: var(--me5e-bg-0);
+  border-color: var(--me5e-primary);
+  border-radius: 2px;
+}
+.dnd5e2.me5e-sheet .meter.hit-points .progress::before,
+.dnd5e2.me5e-sheet .meter.hit-points.progress::before {
+  background: linear-gradient(90deg, #8c1f1f, #e04646);
+  border-color: #ff7a7a;
+}
+
+/* Ability scores & badges pick up the accent */
+.dnd5e2.me5e-sheet .ability-score .score,
+.dnd5e2.me5e-sheet .ac-badge,
+.dnd5e2.me5e-sheet .lozenge .value {
+  color: var(--me5e-text);
+  text-shadow: var(--me5e-glow);
+}
+.dnd5e2.me5e-sheet .ability-score .label,
+.dnd5e2.me5e-sheet .lozenge .label {
+  color: var(--me5e-secondary);
+}
+
+/* Right-hand tabs */
+.dnd5e2.me5e-sheet nav.tabs-right .item {
+  background: var(--me5e-bg-1);
+  border-color: var(--me5e-line);
+  color: var(--me5e-muted);
+}
+.dnd5e2.me5e-sheet nav.tabs-right .item.active {
+  background: var(--me5e-bg-3);
+  border-color: var(--me5e-secondary);
+  color: var(--me5e-secondary);
+  box-shadow: var(--me5e-glow-2);
+}
+
+/* Item lists */
+.dnd5e2.me5e-sheet .items-section .items-header {
+  border-bottom: 1px solid var(--me5e-primary);
+}
+.dnd5e2.me5e-sheet .item-list .item:hover {
+  background: color-mix(in srgb, var(--me5e-primary) 10%, transparent);
+}
+
+/* Inputs */
+.dnd5e2.me5e-sheet input:not([type=checkbox], [type=radio], [type=range]),
+.dnd5e2.me5e-sheet select {
+  --input-background-color: rgb(0 0 0 / 35%);
+  --input-border-color: var(--me5e-line);
+  --input-text-color: var(--me5e-text);
+}
+.dnd5e2.me5e-sheet input:focus,
+.dnd5e2.me5e-sheet select:focus {
+  --input-border-color: var(--me5e-primary);
+  box-shadow: var(--me5e-glow);
+}
+

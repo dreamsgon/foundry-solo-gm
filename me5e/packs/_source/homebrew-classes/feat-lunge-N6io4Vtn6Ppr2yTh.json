@@ -1,0 +1,46 @@
+{
+  "_id": "N6io4Vtn6Ppr2yTh",
+  "name": "Lunge",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/soldier.svg",
+  "folder": "lHDrwj7DsctQEPZ0",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, when you start your turn without a creature within melee range and your Blade Armor is active, you can\ntry to lunge at a creature you can see. Make an Athletics check, opposed by your target's own Athletics check.\nIf you succeed, you can move up to double your movement speed towards your target. If you fail, you move\nonly half your speed towards your target. If you end this movement adjacent to your target, you\ngain advantage on your first melee attack against them this turn.</p>",
+      "chat": ""
+    },
+    "identifier": "lunge",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Reaver/Enforcer 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!N6io4Vtn6Ppr2yTh"
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "mAqsTNGp3FVwDP84",
+  "name": "Rachni",
+  "type": "Item",
+  "folder": "7M7HInV95VdZ70YY",
+  "sorting": "a",
+  "sort": 2000,
+  "color": null,
+  "description": "<p>Rachni do not use firearms. In this headcanon, the brood grows weapons as living extensions of its own biology and seeds them in the hands of its allies, so they behave more like trained organs than machines. They regrow, spit acid and tire rather than overheat.</p>",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!mAqsTNGp3FVwDP84"
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "wE0QxLpt906wMlPI",
+  "name": "Galley",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/build.svg",
+  "folder": "PqchKNC2AjfnrmnA",
+  "system": {
+    "description": {
+      "value": "<p>A compact kitchen with a food synthesizer, a real stove that nobody is supposed to use, and a cook with opinions about dextro-safe cutlery. <strong>Ship effect.</strong> The galley feeds the whole crew from ship stores. Meals prepared here count as Mid-Grade Provisions at no cost, and a character proficient with cook's utensils can use them to prepare a meal that grants Advantage on the next Constitution saving throw made before the end of the following day.</p><p><em>Cramped: about 4 squares of deck space. Install cost 500 cr and 20 days (basic facilities and special facilities share the dnd5e size table). Available to the first Bastion basic slots at level 5.</em></p>",
+      "chat": ""
+    },
+    "identifier": "galley",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "cramped"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": null
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": null
+    },
+    "level": 5,
+    "order": "",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "cramped",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "basic",
+      "subtype": "kitchen"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wE0QxLpt906wMlPI"
+}

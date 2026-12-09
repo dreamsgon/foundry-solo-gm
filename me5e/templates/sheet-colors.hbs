@@ -1,0 +1,25 @@
+<div class="mcc">
+  <div class="mcc-body">
+    <p class="hint">{{localize "ME5E.SheetColors.Hint"}}</p>
+    <fieldset>
+      <legend>{{localize "ME5E.SheetColors.Presets"}}</legend>
+      <div class="mcc-presets">
+        {{#each presets}}
+        <button type="button" data-action="preset" data-preset="{{key}}"><span class="mcc-swatch" style="{{swatch}}"></span>{{label}}</button>
+        {{/each}}
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>{{localize "ME5E.SheetColors.Custom"}}</legend>
+      <div class="mcc-colors">
+        {{#each colors}}
+        <label class="mcc-color"><input type="color" name="{{key}}" value="{{value}}"><span>{{label}}</span></label>
+        {{/each}}
+      </div>
+    </fieldset>
+  </div>
+  <footer class="mcc-footer">
+    <button type="button" data-action="reset"><i class="fa-solid fa-rotate-left"></i> {{localize "ME5E.SheetColors.Reset"}}</button>
+    <button type="submit"><i class="fa-solid fa-floppy-disk"></i> {{localize "ME5E.SheetColors.Save"}}</button>
+  </footer>
+</div>

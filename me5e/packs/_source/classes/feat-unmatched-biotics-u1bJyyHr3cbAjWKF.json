@@ -1,0 +1,46 @@
+{
+  "_id": "u1bJyyHr3cbAjWKF",
+  "name": "Unmatched Biotics",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/adept.svg",
+  "folder": "rg5wtJXIEYShPSXU",
+  "system": {
+    "description": {
+      "value": "<p>By 20th level, your control over mass rivals no other. Your Wisdom score increases by 4 and your maximum Wisdom is now 24.</p>",
+      "chat": ""
+    },
+    "identifier": "unmatched-biotics",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Adept 20",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 20
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!u1bJyyHr3cbAjWKF"
+}

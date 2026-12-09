@@ -1,0 +1,86 @@
+{
+  "_id": "KMopInH6TNmDtYu8",
+  "name": "Exaltation: Anointed",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "86IHWeFKTUiG2Mqm",
+  "system": {
+    "description": {
+      "value": "<p>The kett soldiers known as Anointed appear to be of similar caste to the Chosen:\ninfantry equipped with light armor. Anointed, however, are slightly larger and\nwield heavy plasma cannons, making them a rallying point for other kett forces.</p>\n<p><strong>Age.</strong> The Kett lifespan is currently undetermined. The only known datapoint is that the Archon of the Heleus contingent has been active in cluster affairs for over seven decades. Due to their unique reproduction process via exaltation, Kett are fully mature when the exaltation is complete.</p>\n<p><strong>Alignment.</strong> Kett view all other species as inferior, but follow a strict hierarchy, generally making them Lawful Evil.</p>\n<p><strong>Size.</strong> Kett have a similar height to humans with slightly bulkier builds due to the external bones. Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Powerful Build.</strong> You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.</p><p><strong>Rally Point.</strong> At the start of your turn, you may reduce your speed to 0 to increase the DC of\nthe next Burst Fire action you take this turn by your proficiency bonus.</p><p><strong>Weapon Training.</strong> You gain proficiency in one weapon type of your choice.</p>",
+      "chat": ""
+    },
+    "identifier": "exaltation-anointed",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "oCfr2ad5DWl0TEzs": {
+        "_id": "oCfr2ad5DWl0TEzs",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.tzVA2KE8AJ4NoPVD",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Bf0zPHfg1joJKXqJ",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.yRXorC1a4XqFV4n7",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Kett",
+    "properties": [],
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!KMopInH6TNmDtYu8"
+}

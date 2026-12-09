@@ -1,0 +1,20 @@
+{
+  "_id": "xVrCmHKNV2vf9Ker",
+  "name": "Ammo Upgrades",
+  "type": "Item",
+  "folder": "lVL0MI9VAySeuICh",
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "_key": "!folders!xVrCmHKNV2vf9Ker"
+}

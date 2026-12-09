@@ -1,0 +1,62 @@
+{
+  "_id": "EccfjUcpqw7PnVix",
+  "name": "Starship System (Helm)",
+  "type": "tool",
+  "img": "icons/svg/clockwork.svg",
+  "folder": null,
+  "system": {
+    "description": {
+      "value": "<p>A Starship's helm is the pilot seat. While most ships can be piloted by VI, the pilot monitors an array of sensors\nand subroutines to optimize the ship's flight, make smooth landings, and avoid enemy fire. Pilots can also\noverride subsystems and take full control of the craft.</p>\n<p><strong>Vehicle Handling</strong>. Your ability in the pilot seat gives you additional insight when taking the Maneuver or Hard Maneuver\naction during starship combat.</p>\n<p><strong>Insight</strong>. Gain additional insight when assessing the tales of others' piloting feats.</p>\n<p><strong>Performance</strong>. Gain additional insight when using Air or Space transports or Starships to make fantastic maneuvers\nor awe-inspiring piloting feats.</p>\n<p><strong>Practiced Maneuver</strong>. Once per long rest, you can execute a practiced maneuver. Gain the benefits of a Hard Maneuver.\nCreatures on board your ship automatically succeed their Constitution saving throws.</p>\n<v-simple-table class=\"mb-8\"><template v-slot:default><thead>\n<tr>\n<th>Activity</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Hastily leave orbit under duress</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Crash land</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Navigate an asteroid field or through obstacles</td>\n<td>varies</td>\n</tr>\n</tbody>\n</template></v-simple-table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "starship-system-helm",
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cr"
+    },
+    "rarity": "",
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "ability": "dex",
+    "bonus": "",
+    "chatFlavor": "",
+    "proficient": null,
+    "properties": [],
+    "type": {
+      "value": "starship",
+      "baseItem": "shipHelm"
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!EccfjUcpqw7PnVix"
+}

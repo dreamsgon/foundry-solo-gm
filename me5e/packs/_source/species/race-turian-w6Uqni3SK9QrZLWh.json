@@ -1,0 +1,165 @@
+{
+  "_id": "w6Uqni3SK9QrZLWh",
+  "name": "Turian",
+  "type": "race",
+  "img": "systems/dnd5e/icons/svg/items/race.svg",
+  "folder": "FbOrUykI6beDaFU4",
+  "system": {
+    "description": {
+      "value": "<p><em>Known for their militaristic and disciplined culture, the turians were the third species to join the Citadel Council. They gained their Council seat after defeating the hostile krogan for the Council during the Krogan Rebellions.</em></p>\n<p>A highly militaristic species, turians are a force to be feared. These warriors are easily distinguished by an\nappearance containing a strange mix of insectoid and avian features. The turian army is substantial, and every member\nof the turian species is obligated to attend combat training in adolescence. Even citizens and artisans are a force to\nbe reckoned with. Despite such an emphasis on combat, however, turians are an honorable and noble species.</p>\n<h3>Discipline and Honor</h3>\n<p>The entire turian culture revolves around a strict code of conduct which highly emphasizes strong discipline and personal\nresponsibility. Turians are highly inclined towards self-sacrifice and will put the good of society over their own\npersonal desires. As such, they are passionate about public and social service and make poor merchants and entrepreneurs.\nThey are taught to own their decisions, good or bad, and if confronted with accusations it is considered heinous to\nlie about their actions. Because of this, many species attribute to them a &quot;turian honor&quot; seen rarely outside the turian species.</p>\n<h3>Proud Warrior Species</h3>\n<p>At the center of turian society is their military. Turians are sent to basic training in their teenage years\nand are obligated to serve time in the military, if physically able. This develops respect for\nauthority as well as imparting control and restraint among the turians. Though some turians do not continue their\nservice in the armed forces, they continue to serve their community through other branches of the military which serve\nthe whole by providing public services.</p>\n<h3>Hierarchal Meritocracy</h3>\n<p>Turian government is entwined with its military, as so many parts of society are. There are tiers of citizenship, with\nthe lowest being a regular citizen, often held by client species and children, climbing all the way up to the Primarchs\nwhich lead each turian colony. Lower ranking citizens are expected to obey and support superiors while higher ranking\nones are expected to lead and protect lower ranks. Promotion to a new tier is based on personal ability and merit and\nare given due to assessments from one's superiors.</p>\n<p>Despite the ranked structure, turians entertain many freedoms as long as they perform their duties and do not infringe\non others' freedoms or responsibilities.</p>\n<h3>Reflective Carapace</h3>\n<p>The homeland of the turians, Palaven, has a high level of solar radiation. Turians have evolved semi-metallic\ncarapaces that reflect the dangerous radiation, protecting their inners from the solar rays. These exoskeletons, however,\ndo not protect the turian from physical damage such as wounds and do not provide any natural armor.</p>\n<h3>Mission or Desertion</h3>\n<p>Most turians who leave Palaven or another colony do so by order of their superiors to accomplish special missions. Some,\nhowever, abandon the society for various reasons, most commonly a desire for freedom from the unyielding law and command.\nThose who desert their military post or other assigned position are exiled from Palaven, as this is seen as the ultimate\nbetrayal.</p>\n<h3>Turian Names</h3>\n<p>Turians are given personal names by their parents and take on a family name. High-ranking turian officers also include\ntheir title in their names, either in addition to their full names or as a replacement of their personal name.\nSometimes turians go by their family name only.</p>\n<p><strong>Male Names</strong>: Adrien, Avitas, Castis, Chellick, Corinthus, Desolas, Garrus, Illo, Jacobus, Joram, Kuril, Lantar, Lilihierax, Lorik, Macen, Mehrkuri, Nihlus, Quentius, Sapartus, Saren, Septimus, Tarquin, Tiran, Tonn, Venari,</p>\n<p><strong>Female Names</strong>: Abrudas, Aciia, Aemicida, Alta, Banrae, Caevea, Cicean, Duronea, Iciria, Juteia, Nyreen, Orinia, Pliras, Quidas, Selone, Sidera, Sipia, Valevas, Vetra</p>\n<p><strong>Family Names</strong>: Actus, Arterius, Barro, Kandros, Kryik, Nazario, Nyx, Oraka, Pallin, Qui'in, Rix, Sidonis, Talid, Vakarian, Victus, Vyrnnus</p>\n<p><me-source-reference pages=\"12-13\" source=\"races\" :additional=\"[{source: 'wiki', pages: 'Turian'}]\"></me-source-reference></p>\n<p><strong>Age.</strong> Turians have natural lifespans comparable to humans.</p>\n<p><strong>Alignment.</strong> Turians are a highly militaristic and disciplined species. Turians are born and raised in strict law and order and as a result are inclined towards lawful alignments, but it is not uncommon for neutral or chaotic turians to leave Palaven in search of freedom from command.</p>\n<p><strong>Size.</strong> Turians are taller than humans, standing over 2 meters tall (6'5\"). Your size is Medium.</p>\n<h3>Traits</h3><p><strong>Thulium Skin.</strong> You have resistance to radiant damage and immunity to diseases caused by radiation.</p><h3>Military Doctrine</h3><p>Boot camp begins on the 15th birthday. Soldiers receive a year of training before being assigned to a field unit;\nofficers train for even longer. Most serve until the age of 30, at which they become part of the Reserves. You might be\ncurrently enlisted, a lifer, part of the reserves, or have moved on to other pursuits. Either way, your dogged service\nand commitment to your field unit has made a lasting impact on you. Choose one of the following military doctrines.</p>",
+      "chat": ""
+    },
+    "identifier": "turian",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "RKsynyS4ZBcT51hy": {
+        "_id": "RKsynyS4ZBcT51hy",
+        "type": "AbilityScoreImprovement",
+        "name": "Ability Score Increase",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 1,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 0
+        },
+        "value": {},
+        "flags": {}
+      },
+      "cXhod5ovuxmgR4Dl": {
+        "_id": "cXhod5ovuxmgR4Dl",
+        "type": "Size",
+        "name": "Size",
+        "hint": "Turians are taller than humans, standing over 2 meters tall (6'5\"). Your size is Medium.",
+        "level": 1,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {}
+      },
+      "HXGrt9O3IQbBxsll": {
+        "_id": "HXGrt9O3IQbBxsll",
+        "type": "ItemGrant",
+        "name": "Traits",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.dQRSHIE3Dm3M7bEm",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "flags": {}
+      },
+      "qNnWdlFU16TRAViq": {
+        "_id": "qNnWdlFU16TRAViq",
+        "type": "ItemChoice",
+        "name": "Military Doctrine",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.z994sMbJKtsS3s4V"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.enYY9CqTiZSHjXDk"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.8c6h22RbFqA6OWuB"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.VSELtCkVqNmT1JcY"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.Wn7Awbo5TubIERE5"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.species.Item.i8LlzNgDSQjQDK9F"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {}
+      }
+    },
+    "movement": {
+      "speeds": {
+        "walk": 30
+      },
+      "units": "ft",
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {},
+      "units": "ft",
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "Turian",
+      "custom": ""
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "group": "primary",
+      "galaxy": "milky_way"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!w6Uqni3SK9QrZLWh"
+}

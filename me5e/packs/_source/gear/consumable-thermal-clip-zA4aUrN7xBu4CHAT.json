@@ -1,0 +1,83 @@
+{
+  "_id": "zA4aUrN7xBu4CHAT",
+  "name": "Thermal Clip",
+  "type": "consumable",
+  "img": "icons/svg/thrust.svg",
+  "folder": "Hobmrf9OSmtXU5TE",
+  "system": {
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "kg"
+    },
+    "price": {
+      "value": 10,
+      "denomination": "cr"
+    },
+    "rarity": "common",
+    "attunement": "",
+    "equipped": false,
+    "container": null,
+    "identifier": "thermal-clip",
+    "description": {
+      "value": "<p>It was discovered that, in an age of kinetic barriers, most firefights were won by the side who could put the most\nrounds downrange the fastest. As such, detachable heat sinks, known as thermal clips, were adopted first by the geth,\nand shortly thereafter by organic arms manufacturers. Ammunition may never be a concern with modern arms, but the\navailability of thermal clips is; weapons without thermal clips have nowhere to disperse their heat and are incapable of\nfiring. Luckily, thermal clips litter modern battlefields and can be obtained from fallen enemies or found around the\nenvironment.</p>\n<p><strong>Use.</strong> You use a thermal clip when you take the Reload action.</p>\n<p>Because thermal clips are so easily attainable, GMs might find it more manageable to simply not keep track of\nthermal clips and assume players will always have a steady supply available to them.</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "ammo",
+      "subtype": "thermalClip"
+    },
+    "properties": [],
+    "magicalBonus": null,
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zA4aUrN7xBu4CHAT"
+}

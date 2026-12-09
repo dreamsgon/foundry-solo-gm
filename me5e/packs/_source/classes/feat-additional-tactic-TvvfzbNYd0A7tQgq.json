@@ -1,0 +1,100 @@
+{
+  "_id": "TvvfzbNYd0A7tQgq",
+  "name": "Additional Tactic",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/sentinel.svg",
+  "folder": "XwCvCprPV7AKHwYn",
+  "system": {
+    "description": {
+      "value": "<p>At 7th level, you learn an additional tactic of your choice.</p>",
+      "chat": ""
+    },
+    "identifier": "additional-tactic-1",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Bastion 7",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "b4s7c9iYl5lvgWQE": {
+        "_id": "b4s7c9iYl5lvgWQE",
+        "type": "ItemChoice",
+        "name": "Bastion Tactics",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.pgboDlmDCcx0pBk9"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.mJ7t3ZxH0b9BsrmP"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.Fn5NwX2GJ9yWKI5s"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.j1WNSHuMj9FUm15g"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.1M0eBaXhm1BVvfu3"
+            },
+            {
+              "uuid": "Compendium.me5e-dnd5e.class-options.Item.DtZKWgFkrpNDx3C2"
+            }
+          ],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "feat"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 7
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!TvvfzbNYd0A7tQgq"
+}

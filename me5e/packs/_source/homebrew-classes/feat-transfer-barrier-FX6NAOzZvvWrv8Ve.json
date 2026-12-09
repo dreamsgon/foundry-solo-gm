@@ -1,0 +1,46 @@
+{
+  "_id": "FX6NAOzZvvWrv8Ve",
+  "name": "Transfer Barrier",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/vanguard.svg",
+  "folder": "Bx7CMlWYRxU5syAH",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, you can now target your Charge cantrip at an ally. When you do so, your ally does not take the\ndamage of the charge. Instead, if you have a barrier active and with 2 or more ticks, you can chose to\ntransfer one tick to your ally. This effect does not allow your ally to use the Tactical Barrier and\nHeavy Barrier class features, unless they themselves have those features.</p>",
+      "chat": ""
+    },
+    "identifier": "transfer-barrier",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Valkyrie 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!FX6NAOzZvvWrv8Ve"
+}

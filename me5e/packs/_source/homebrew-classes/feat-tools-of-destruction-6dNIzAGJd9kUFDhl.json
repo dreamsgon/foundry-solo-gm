@@ -1,0 +1,81 @@
+{
+  "_id": "6dNIzAGJd9kUFDhl",
+  "name": "Tools of Destruction",
+  "type": "feat",
+  "img": "modules/me5e-dnd5e/icons/classes/explorer.svg",
+  "folder": "M0GDw16dG0c2Apsu",
+  "system": {
+    "description": {
+      "value": "<p>At 3rd level, your systems are focused on combat. You gain another cantrip slot that must be occupied by a Combat\nCantrip. You double the uses of your Combat Cantrips before needing to recharge them.</p>",
+      "chat": ""
+    },
+    "identifier": "tools-of-destruction",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Path of War 3",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world)",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2014",
+      "revision": 1
+    },
+    "advancement": {
+      "jePUGGdHTpXGP6Bd": {
+        "_id": "jePUGGdHTpXGP6Bd",
+        "type": "ItemChoice",
+        "name": "Choose a Combat Cantrip",
+        "hint": "",
+        "level": 0,
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "level": "",
+            "list": [],
+            "school": [],
+            "subtype": "",
+            "type": ""
+          },
+          "sorting": "a",
+          "spell": null,
+          "type": "spell"
+        },
+        "value": {},
+        "flags": {
+          "me5e-dnd5e": {
+            "option": true
+          }
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {
+      "level": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!6dNIzAGJd9kUFDhl"
+}

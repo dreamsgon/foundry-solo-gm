@@ -1,0 +1,90 @@
+{
+  "_id": "ePOUrQyHx8Dl23PX",
+  "name": "Defense Battery",
+  "type": "facility",
+  "img": "systems/dnd5e/icons/svg/facilities/empower.svg",
+  "folder": "7aeruBcA2Jvpn1af",
+  "system": {
+    "description": {
+      "value": "<p>The ship's main armament: mass accelerator cannons, GARDIAN point-defense lasers and the gunnery chief who is always certain the next shot will land. <strong>Ship effect.</strong> Once per day the ship can fire an alpha strike that adds an extra damage die to the first Attack action on a turn. Point-defense lasers shoot down incoming missiles and torpedoes as a reaction. <strong>Order: Empower.</strong> The gunners calibrate the battery. Until the next Bastion turn, the first starship Attack action in each combat has +2 to hit.</p><p><em>Vast: about 36 squares of deck space (a hangar-sized compartment). Install cost 3,000 cr and 125 days (basic facilities and special facilities share the dnd5e size table). Requires a captain of level 9+ (Bastion special facility).</em></p>",
+      "chat": ""
+    },
+    "identifier": "defense-battery",
+    "source": {
+      "custom": "Mass Effect 5e (n7.world), ship rules",
+      "book": "ME5e",
+      "page": "",
+      "license": "OGL 1.0a",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activities": {},
+    "building": {
+      "built": false,
+      "size": "vast"
+    },
+    "craft": {
+      "item": null,
+      "quantity": 1
+    },
+    "defenders": {
+      "value": [],
+      "max": 2
+    },
+    "disabled": false,
+    "enlargeable": false,
+    "free": false,
+    "hirelings": {
+      "value": [],
+      "max": 2
+    },
+    "level": 9,
+    "order": "empower",
+    "progress": {
+      "value": 0,
+      "max": null,
+      "order": "",
+      "paid": false
+    },
+    "size": "vast",
+    "trade": {
+      "creatures": {
+        "value": [],
+        "max": null
+      },
+      "pending": {
+        "creatures": [],
+        "operation": null,
+        "stocked": false,
+        "value": null
+      },
+      "profit": null,
+      "stock": {
+        "stocked": false,
+        "value": 0,
+        "max": null
+      }
+    },
+    "type": {
+      "value": "special",
+      "subtype": "armory"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "me5e-dnd5e": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1797000000000,
+    "modifiedTime": 1797000000000,
+    "lastModifiedBy": "me5ebuilder00000"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ePOUrQyHx8Dl23PX"
+}
