@@ -32,6 +32,8 @@ In Foundry's setup screen: Add-on Modules → Install Module → paste this mani
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound-ui/module.json
 ```
 
-The published module leaves out the painted textures and the personal game-art pack; it never needs either.
+"Painted textures" (Configure Settings; the sheet module's setting when it is on) gives windows and the sidebar the
+theme's painted page texture, made with the OpenAI image API. The personal game-art pack is not published here, and
+this module never needs it.
 To release a new version, bump `version` and the `download` URL in `delvebound-ui/module.json` and merge to main.
 The `Release Delvebound UI` workflow publishes it as a release tagged `delvebound-ui-v<version>`, not marked latest.

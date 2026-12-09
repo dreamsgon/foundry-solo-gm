@@ -1,0 +1,99 @@
+/* Painted textures for the Delvebound themes (shared by the sheet and UI modules; edit src/ only).
+   Generated with the OpenAI image API, then turned into neutral detail maps (their average is mid grey), so they
+   add grain, stains and veins to each theme's own colours without changing them or the text contrast.
+   The header skies are used as pictures. Everything here needs the .delve-textures class (the "Painted textures"
+   setting). */
+
+.delve-theme-imperial.delve-theme-imperial {
+  --delve-tex-paper: url("../art/textures/imperial-paper.webp");
+  --delve-tex-panel: url("../art/textures/imperial-panel.webp");
+  --delve-tex-header: url("../art/textures/imperial-header.webp");
+  --delve-tex-blend: soft-light;
+}
+.delve-theme-daedric.delve-theme-daedric {
+  --delve-tex-paper: url("../art/textures/daedric-paper.webp");
+  --delve-tex-panel: url("../art/textures/daedric-panel.webp");
+  --delve-tex-header: url("../art/textures/daedric-header.webp");
+  --delve-tex-blend: overlay;
+}
+.delve-theme-dwemer.delve-theme-dwemer {
+  --delve-tex-paper: url("../art/textures/dwemer-paper.webp");
+  --delve-tex-panel: url("../art/textures/dwemer-panel.webp");
+  --delve-tex-header: url("../art/textures/dwemer-header.webp");
+  --delve-tex-blend: soft-light;
+}
+.delve-theme-daggerfall.delve-theme-daggerfall {
+  --delve-tex-paper: url("../art/textures/daggerfall-paper.webp");
+  --delve-tex-panel: url("../art/textures/daggerfall-panel.webp");
+  --delve-tex-header: url("../art/textures/daggerfall-header.webp");
+  --delve-tex-blend: overlay;
+}
+.delve-theme-morrowind.delve-theme-morrowind {
+  --delve-tex-paper: url("../art/textures/morrowind-paper.webp");
+  --delve-tex-panel: url("../art/textures/morrowind-panel.webp");
+  --delve-tex-header: url("../art/textures/morrowind-header.webp");
+  --delve-tex-blend: overlay;
+}
+.delve-theme-oblivion.delve-theme-oblivion {
+  --delve-tex-paper: url("../art/textures/oblivion-paper.webp");
+  --delve-tex-panel: url("../art/textures/oblivion-panel.webp");
+  --delve-tex-header: url("../art/textures/oblivion-header.webp");
+  --delve-tex-blend: soft-light;
+}
+.delve-theme-skyrim.delve-theme-skyrim {
+  --delve-tex-paper: url("../art/textures/skyrim-paper.webp");
+  --delve-tex-panel: url("../art/textures/skyrim-panel.webp");
+  --delve-tex-header: url("../art/textures/skyrim-header.webp");
+  --delve-tex-blend: overlay;
+}
+
+/* ---------- Windows: the page texture blended into every themed window's own background ----------
+   The texture is a background layer of the window itself (background-blend-mode), not a pseudo-element: a pseudo-element
+   can end up in a stacking context with nothing under it (Foundry gives some window contents container queries), where it
+   shows the raw grey texture, and a positioned .window-content covers the sheet's drag handle. The wash on top keeps the
+   grain gentle so text stays easy to read. */
+:is(.application.delve-themed:not(.delve-sheet):has(> .window-header), .dnd5e2.sheet.delve-sheet).delve-textures {
+  background:
+    linear-gradient(var(--delve-tex-wash), var(--delve-tex-wash)),
+    var(--delve-tex-paper) center / cover no-repeat,
+    var(--delve-paper);
+  background-blend-mode: normal, var(--delve-tex-blend), normal, normal, normal, normal, normal, normal;
+}
+.delve-textures { --delve-tex-wash: color-mix(in srgb, var(--delve-parchment) 55%, transparent); }
+
+/* ---------- Character sheet: the sky picture in the header, the panel texture on the sidebar card ---------- */
+.dnd5e2.sheet.actor.character.delve-sheet.delve-themed.delve-textures .sheet-header {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--delve-night-1) 78%, transparent) 0%,
+      color-mix(in srgb, var(--delve-night-1) 40%, transparent) 62%, color-mix(in srgb, var(--delve-night-1) 15%, transparent)),
+    var(--delve-tex-header) center / cover no-repeat,
+    var(--delve-night-1);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-themed.delve-textures.delve-theme-oblivion .sheet-header {
+  background:
+    linear-gradient(90deg, rgb(240 224 184 / 70%), rgb(240 224 184 / 30%) 62%, rgb(240 224 184 / 5%)),
+    var(--delve-tex-header) center / cover no-repeat,
+    #e6d3a6;
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-themed.delve-textures .sheet-body .sidebar .card { isolation: isolate; }
+.dnd5e2.sheet.actor.character.delve-sheet.delve-themed.delve-textures .sheet-body .sidebar .card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--delve-tex-panel) center / cover no-repeat;
+  mix-blend-mode: overlay;
+  opacity: .45;
+  pointer-events: none;
+}
+
+/* ---------- Interface (Delvebound UI): the sidebar takes the page texture, the same way as the windows ---------- */
+body.delve-ui.delve-textures #sidebar-content .sidebar-tab:not(#chat, .chat-sidebar),
+body.delve-ui.delve-textures .sidebar-popout.delve-themed .sidebar-tab {
+  background:
+    linear-gradient(var(--delve-tex-wash), var(--delve-tex-wash)),
+    var(--delve-tex-paper) center / cover no-repeat,
+    var(--delve-paper);
+  background-blend-mode: normal, var(--delve-tex-blend), normal, normal, normal, normal, normal, normal;
+}

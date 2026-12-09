@@ -228,7 +228,7 @@ export function registerSettings() {
     name: "DELVE.Settings.Textures.Name",
     hint: "DELVE.Settings.Textures.Hint",
     scope: "client",
-    config: false, // the painted textures are not in the published module
+    config: true,
     type: Boolean,
     default: false,
     onChange: rerenderSheets
