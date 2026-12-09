@@ -2,7 +2,7 @@
   "id": "delvebound-dnd5e",
   "title": "Delvebound (UESTRPG) for dnd5e",
   "description": "Personal-use module that layers the Delvebound / UESTRPG rules onto the dnd5e system: Tamriel attribute names, magicka points instead of spell slots, birthsigns, ancestries, and a themed character sheet.",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "authors": [
     {
       "name": "Dreams"
@@ -27,6 +27,11 @@
         "id": "delvebound-ui",
         "type": "module",
         "reason": "Gives the cast, roll and rest dialogs and the chat cards the same theme."
+      },
+      {
+        "id": "delvebound-art",
+        "type": "module",
+        "reason": "Optional personal pack of Elder Scrolls game art for the emblems, birthsigns, attributes and schools. It is not published in this repository."
       }
     ]
   },
@@ -41,7 +46,8 @@
     "styles/themes-games.css",
     "styles/windows.css",
     "styles/item-sheets.css",
-    "styles/art.css"
+    "styles/art.css",
+    "styles/textures.css"
   ],
   "languages": [
     {
@@ -52,5 +58,5 @@
   ],
   "url": "https://github.com/dreamsgon/foundry-solo-gm",
   "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound/module.json",
-  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/delvebound-dnd5e-v0.6.2/delvebound-dnd5e.zip"
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/delvebound-dnd5e-v0.6.3/delvebound-dnd5e.zip"
 }

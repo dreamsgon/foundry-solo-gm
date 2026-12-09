@@ -88,7 +88,7 @@ Hooks.once("init", () => {
   });
   game.settings.register(MODULE_ID, "textures", {
     name: "DELVEUI.Settings.Textures.Name", hint: "DELVEUI.Settings.Textures.Hint",
-    scope: "client", config: false, type: Boolean, default: false, onChange: refresh
+    scope: "client", config: own, type: Boolean, default: false, onChange: refresh
   });
   game.settings.register(MODULE_ID, "interface", {
     name: "DELVEUI.Settings.Interface.Name", hint: "DELVEUI.Settings.Interface.Hint",

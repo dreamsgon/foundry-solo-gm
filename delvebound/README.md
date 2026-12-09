@@ -26,6 +26,7 @@ keeps every 5e feature (advancement, activities, effects, rolls) working.
 | Sheet | **Delvebound Character Sheet**, the default for characters. Seven themes in Configure Settings → "Sheet theme" (a per-user setting): **Imperial** (parchment, leather and gold under a night sky), **Daedric** (black and ember), **Dwemer** (brass and verdigris), and four styled after the games' menus: **Daggerfall** (bevelled steel-blue panels, yellow text), **Morrowind** (black glass, thin bronze frames), **Oblivion** (parchment and brown ink) and **Skyrim** (smoke black, silver rules, tapered bars). Health is red, magicka blue, hit dice gold. |
 | Item sheets | Item, spell and activity sheets wear the same theme and fonts (Configure Settings → "Theme item and spell sheets"). NPC sheets keep dnd5e's look. |
 | Art | Each theme's emblem hangs faintly in the header sky. Saving throws carry an attribute mark, Hit Points and Magicka a vitals mark, and spells a mark for their Tamrielic school (abjuration and transmutation → Alteration, conjuration and necromancy → Conjuration, evocation → Destruction, illusion and enchantment → Illusion, divination → Mysticism, any healing spell → Restoration). The bundled icons are from game-icons.net. A separate personal art pack (`delvebound-art`), which is not published here, can swap in other art; without it the bundled icons are used and birthsigns show their constellations. |
+| Textures | Each theme has three painted textures made with the OpenAI image API: a sky picture behind the sheet header, and page and panel textures that add grain, stains and veins to windows, the sidebar card and the sidebar. They start off: turn them on with Configure Settings → "Painted textures". |
 | Interface, dialogs and chat | The separate **Delvebound UI** module (the [`delvebound-ui`](../delvebound-ui/) folder) themes Foundry's whole interface, the cast, roll and rest dialogs and the chat cards. It follows this module's theme and fonts when both are on. |
 | Fonts | Each theme has its own Google Fonts, bundled in the module so they work offline: Imperial (Cinzel, EB Garamond), Daedric (Grenze Gotisch, Alegreya), Dwemer (Marcellus SC, Spectral), Daggerfall (Jacquard 24, Pixelify Sans, Alegreya), Morrowind (Almendra SC, Sorts Mill Goudy), Oblivion (IM Fell English, Marcellus SC), Skyrim (Jost, Barlow Condensed). Configure Settings → "Sheet fonts" lets you use one theme's fonts with another theme. |
 
@@ -47,8 +48,8 @@ In Foundry's setup screen: Add-on Modules → Install Module → paste this mani
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound/module.json
 ```
 
-The published module leaves out the painted textures and the personal game-art pack. Everything else works the same,
-and the module never needs the art pack. Stand-in icons: game-icons.net (Lorc, Delapouite and contributors), CC BY 3.0,
+The personal game-art pack (`delvebound-art`) is not published here. The module never needs it: without it, the
+bundled icons are used. Stand-in icons: game-icons.net (Lorc, Delapouite and contributors), CC BY 3.0,
 https://game-icons.net.
 
 ## Releasing a new version
