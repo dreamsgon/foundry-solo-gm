@@ -22,7 +22,7 @@ Delvebound UI. "Theme the interface", "Theme dialogs" and "Theme chat cards" swi
 ## Art
 
 Each theme has an emblem: it replaces Foundry's spinning pause icon and sits faintly at the foot of the sidebar.
-Bundled stand-ins come from game-icons.net. A separate personal art pack can swap in other emblems: build it with the sheet module's `tools/fetch-game-art.mjs` (see its README).
+Bundled stand-ins come from game-icons.net. The optional [Delvebound art](../delvebound-art/) pack swaps in original painted emblems.
 
 ## Install
 
@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound-ui/m
 ```
 
 "Painted textures" (Configure Settings; the sheet module's setting when it is on) gives windows and the sidebar the
-theme's painted page texture, made with the OpenAI image API. The personal game-art pack is not published here, and
-this module never needs it.
+theme's painted page texture, made with the OpenAI image API. It never needs an art pack; the
+optional [Delvebound art](../delvebound-art/) pack only swaps in painted emblems.
 To release a new version, bump `version` and the `download` URL in `delvebound-ui/module.json` and merge to main.
 The `Release Delvebound UI` workflow publishes it as a release tagged `delvebound-ui-v<version>`, not marked latest.
