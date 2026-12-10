@@ -97,3 +97,18 @@ body.delve-ui.delve-textures .sidebar-popout.delve-themed .sidebar-tab {
     var(--delve-paper);
   background-blend-mode: normal, var(--delve-tex-blend), normal, normal, normal, normal, normal, normal;
 }
+
+/* ---------- A character's own header picture (its "Sheet style"); wins over the theme's sky and textures ---------- */
+.dnd5e2.sheet.actor.character.delve-sheet.delve-themed.delve-custom-header.delve-custom-header .sheet-header {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--delve-night-1) 74%, transparent) 0%,
+      color-mix(in srgb, var(--delve-night-1) 32%, transparent) 62%, transparent),
+    var(--delve-custom-header) center / cover no-repeat,
+    var(--delve-night-1);
+}
+.dnd5e2.sheet.actor.character.delve-sheet.delve-themed.delve-custom-header.delve-custom-header.delve-theme-oblivion .sheet-header {
+  background:
+    linear-gradient(90deg, rgb(240 224 184 / 78%), rgb(240 224 184 / 36%) 62%, rgb(240 224 184 / 5%)),
+    var(--delve-custom-header) center / cover no-repeat,
+    #e6d3a6;
+}

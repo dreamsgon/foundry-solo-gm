@@ -2,6 +2,7 @@ import { BIRTHSIGNS, MODULE_ID, loc } from "./constants.mjs";
 import { costForLevel, getMagicka, magickaCosts, restoreMagicka, setMagicka } from "./magicka.mjs";
 import { THEMES, applyTheme, currentTheme } from "./theme.mjs";
 import { applyEmblem, artFor, artHTML, tamrielicSchool } from "./art.mjs";
+import { actorStyle, editSheetStyle } from "./sheet-style.mjs";
 import { birthsignHTML, headerSublineHTML, magickaMeterHTML, sortFavorites, spellSectionCostHTML, staminaMeterHTML } from "./sheet-parts.mjs";
 import { getStamina, restoreStamina, setStamina } from "./stamina.mjs";
 
@@ -23,8 +24,22 @@ export function registerSheets() {
 
   class DelveboundCharacterSheet extends CharacterActorSheet {
     static DEFAULT_OPTIONS = {
-      classes: ["delve-sheet", "delve-themed"]
+      classes: ["delve-sheet", "delve-themed"],
+      actions: { delveSheetStyle: DelveboundCharacterSheet.#onSheetStyle }
     };
+
+    /** The character's owners (and the GM) get a "Sheet style" control in the window's menu. */
+    _getHeaderControls() {
+      const controls = super._getHeaderControls();
+      if ( this.actor.isOwner ) controls.unshift({ icon: "fas fa-palette", label: "DELVE.Style.Title", action: "delveSheetStyle" });
+      return controls;
+    }
+
+    /** Open the Sheet style dialog. The actor update re-renders the sheet in its new style. */
+    static #onSheetStyle(event) {
+      event?.preventDefault?.();
+      return editSheetStyle(this.actor);
+    }
 
     /** Favorites get a tab of their own, right after Details, instead of sitting under the sidebar card. */
     static PARTS = (() => {
@@ -70,7 +85,7 @@ export function registerSheets() {
     async _onRender(context, options) {
       await super._onRender(context, options);
       const el = this.element;
-      applyTheme(el);
+      applyTheme(el, actorStyle(this.actor));
       const editMode = this.isEditable && this.isEditMode;
       this.#moveFavorites(el);
       this.#renderHeader(el);
@@ -83,7 +98,7 @@ export function registerSheets() {
 
     /** Theme emblem in the header, attribute and vitals art, and Tamrielic school marks on spells. */
     #renderArt(el) {
-      applyEmblem(MODULE_ID, el, currentTheme().key);
+      applyEmblem(MODULE_ID, el, currentTheme(actorStyle(this.actor)).key);
       for ( const save of el.querySelectorAll(".saves li[data-ability] a.name") ) {
         if ( save.querySelector(".delve-save-art") ) continue;
         save.insertAdjacentHTML("afterbegin", artHTML(MODULE_ID, `attribute-${save.closest("li").dataset.ability}`, "delve-save-art"));
@@ -222,7 +237,7 @@ function rerenderSheets() {
   for ( const app of foundry.applications.instances?.values() ?? [] ) {
     if ( app.element?.classList?.contains("delve-themed") ) app.render();
   }
-  document.querySelectorAll(".chat-message.delve-themed, .message.delve-themed").forEach(applyTheme);
+  document.querySelectorAll(".chat-message.delve-themed, .message.delve-themed").forEach(el => applyTheme(el));
 }
 
 export function registerSettings() {
@@ -253,6 +268,15 @@ export function registerSettings() {
     config: true,
     type: Boolean,
     default: false,
+    onChange: rerenderSheets
+  });
+  game.settings.register(MODULE_ID, "characterStyles", {
+    name: "DELVE.Settings.CharacterStyles.Name",
+    hint: "DELVE.Settings.CharacterStyles.Hint",
+    scope: "client",
+    config: true,
+    type: Boolean,
+    default: true,
     onChange: rerenderSheets
   });
   game.settings.register(MODULE_ID, "themeApps", {
