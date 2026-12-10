@@ -179,5 +179,15 @@
   "DELVE.Perk.support": "Support Perk",
   "DELVE.Perk.utility": "Utility Perk",
   "DELVE.Perk.weapon": "Weapon Perk",
-  "DELVE.Technique.Label": "Weapon Technique"
+  "DELVE.Technique.Label": "Weapon Technique",
+  "DELVE.Condition.Camouflaged": "Camouflaged",
+  "DELVE.Condition.Chilled": "Chilled",
+  "DELVE.Condition.Dazed": "Dazed",
+  "DELVE.Condition.Frenzied": "Frenzied",
+  "DELVE.Condition.Frozen": "Frozen",
+  "DELVE.Condition.Hysterical": "Hysterical",
+  "DELVE.Condition.Intoxicated": "Intoxicated",
+  "DELVE.Condition.Rallied": "Rallied",
+  "DELVE.Condition.Staggered": "Staggered",
+  "DELVE.Condition.Weakened": "Weakened"
 }

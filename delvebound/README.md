@@ -204,6 +204,18 @@ The optional Stamina system, switched on or off with the world setting "Stamina,
   the Legionnaire's Guide both define twelve necromancy spells with the same rules; the Legionnaire's Guide versions
   are kept and Elsweyr's links point to them.
 
+## GM tools (v0.15)
+
+- **Delvebound GM Guide** (rules compendium): every Terrors of Tamriel stat block indexed by challenge rating, by region
+  (Skyrim, Elsweyr, Summerset Isles, Black Marsh, Morrowind, across Tamriel) and by creature type; the named characters;
+  and the magic items by rarity. It is built from the packs, so it always matches them.
+- **Random encounter tables** (tables compendium), one per region and tier (CR 0 to 1, 2 to 4, 5 to 10, 11 and up),
+  without named characters or summoned creatures, and **treasure tables** for common to legendary magic items.
+- **Tamrielic conditions on tokens**: the Legionnaire's Guide's twelve conditions are in dnd5e's condition list, so they
+  appear on the token HUD and in the sheet's effects, each linked to its page in the "Tamrielic Conditions" journal. Halved
+  speed (chilled), disadvantage on attribute checks (burning, chilled, dazed), chilled's -1 AC, frozen's
+  incapacitation and intoxicated's poisoning are applied for you; the rest is in the text.
+
 ## Not done yet
 
 - The Warden and Priest classes: the book says the Warden is coming in version 1.4.1. Their spell lists are already in
@@ -211,9 +223,8 @@ The optional Stamina system, switched on or off with the world setting "Stamina,
 - Multiclassing a Necromancer: its magicka is not added to the multiclass total yet.
 - Spells that aren't in the dnd5e SRD (about 135, many from Xanathar's): only listed by name.
 - Delvebound styling for NPC sheets (NPCs use the stock dnd5e sheet).
-- Tamrielic conditions (bleeding, burning, dazed, staggered, weakened, rallied, camouflaged, frenzied, hysterical,
-  intoxicated, chilled, frozen): the Legionnaire's Guide defines them and its rules journal describes them, but the
-  sheet doesn't apply them as status effects yet. Choking is still undefined.
+- Tamrielic conditions: the parts dnd5e can't apply by itself (attack advantage and disadvantage, per-attribute save
+  disadvantage, halved damage, the d10 hysteria roll) are applied by the GM. Choking is still undefined.
 - Summoned creatures (atronachs, Daedra, ghosts) as actors: for now their stat blocks are in the spell text.
 - Spells from other UESTRPG supplements that NPCs name (Miraak's Mora spells, the Morrowind spells the Tribunal and
   Sixth House use): noted in their Spellcasting text. Flame skull, bone armor and the Legionnaire's Guide spells are
