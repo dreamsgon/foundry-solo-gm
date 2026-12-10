@@ -22,7 +22,7 @@ Delvebound UI. "Theme the interface", "Theme dialogs" and "Theme chat cards" swi
 ## Art
 
 Each theme has an emblem: it replaces Foundry's spinning pause icon and sits faintly at the foot of the sidebar.
-Bundled stand-ins come from game-icons.net. A separate personal art pack, not published here, can swap in other emblems.
+Bundled stand-ins come from game-icons.net. A separate personal art pack can swap in other emblems: build it with the sheet module's `tools/fetch-game-art.mjs` (see its README).
 
 ## Install
 
