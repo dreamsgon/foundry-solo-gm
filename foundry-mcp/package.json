@@ -1,0 +1,25 @@
+{
+  "name": "foundry-gm-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that lets an AI GM run a Foundry VTT game: play-by-post posts and replies, maps and scenes, tokens, journals, dice.",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs",
+    "install-browser": "playwright-core install chromium"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "^1.63.0",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "bin": {
+    "foundry-gm-mcp": "src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "private": true
+}
