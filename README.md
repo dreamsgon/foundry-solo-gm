@@ -76,6 +76,10 @@ See [wands-and-wizards/README.md](wands-and-wizards/README.md) for what it does 
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizards-ui/module.json
 ```
 
+## Foundry GM MCP server
+
+**Foundry GM MCP server** (in the [`foundry-mcp`](foundry-mcp/) folder) is not a Foundry module but an MCP server: it lets an AI GM such as Claude read new play-by-post posts, reply in chat or journals, upload maps as scenes, move tokens and roll dice in a Foundry world, through a headless GM client, with nobody's browser open. See [foundry-mcp/README.md](foundry-mcp/README.md) for setup.
+
 ## Releasing a new version
 
 Bump `version` and the `download` URL in `module.json`, then create a GitHub release tagged `v<version>` with two assets: `module.json` and `solo-gm.zip` (the module's files at the zip's root).
