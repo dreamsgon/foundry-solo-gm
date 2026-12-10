@@ -171,26 +171,26 @@
 }
 .dnd5e2.sheet.delve-sheet .meter.sectioned > .tmp { border-left-color: var(--delve-gold-dark); }
 
-/* Magicka */
-.dnd5e2.sheet.delve-sheet .meter.magicka .progress::before {
+/* Magicka and Stamina meters */
+.dnd5e2.sheet.delve-sheet .meter.delve-pool .progress::before {
   block-size: unset;
   inset-block: 1px;
   inset-inline-start: 1px;
   inline-size: calc(var(--bar-percentage) - 2px);
   border-radius: 2px;
   clip-path: unset;
-  background: linear-gradient(to right, var(--delve-magicka-1), var(--delve-magicka-2));
-  box-shadow: inset 0 1px 0 1px rgb(255 255 255 / 25%), 0 0 10px color-mix(in srgb, var(--delve-magicka-2) 45%, transparent);
+  background: linear-gradient(to right, var(--delve-pool-1), var(--delve-pool-2));
+  box-shadow: inset 0 1px 0 1px rgb(255 255 255 / 25%), 0 0 10px color-mix(in srgb, var(--delve-pool-2) 45%, transparent);
 }
-.dnd5e2.sheet.delve-sheet .meter.magicka .progress { width: 100%; }
-.dnd5e2.sheet.delve-sheet .meter.magicka .progress .label {
+.dnd5e2.sheet.delve-sheet .meter.delve-pool .progress { width: 100%; }
+.dnd5e2.sheet.delve-sheet .meter.delve-pool .progress .label {
   display: flex;
   align-items: center;
   justify-content: flex-start;
   gap: 2px;
   padding-inline: 2px 8px;
 }
-.dnd5e2.sheet.delve-sheet .meter.magicka .label .delve-magicka-value {
+.dnd5e2.sheet.delve-sheet .meter.delve-pool .label .delve-pool-value {
   flex: 0 0 auto;
   width: 2.6em;
   text-align: right;
@@ -202,10 +202,10 @@
   padding: 0;
   height: auto;
 }
-.dnd5e2.sheet.delve-sheet .delve-magicka-value::-webkit-inner-spin-button { display: none; }
-.dnd5e2.sheet.delve-sheet .meter.magicka .label .max,
-.dnd5e2.sheet.delve-sheet .meter.magicka .label .separator { color: rgb(255 255 255 / 80%); font-size: var(--font-size-16); }
-.dnd5e2.sheet.delve-sheet .delve-magicka-group .delve-sub {
+.dnd5e2.sheet.delve-sheet .delve-pool-value::-webkit-inner-spin-button { display: none; }
+.dnd5e2.sheet.delve-sheet .meter.delve-pool .label .max,
+.dnd5e2.sheet.delve-sheet .meter.delve-pool .label .separator { color: rgb(255 255 255 / 80%); font-size: var(--font-size-16); }
+.dnd5e2.sheet.delve-sheet .delve-pool-group .delve-sub {
   color: var(--delve-on-dark-muted);
   font-weight: 400;
   letter-spacing: .02em;
@@ -215,7 +215,7 @@
 .dnd5e2.sheet.delve-sheet .delve-buttons { display: flex; gap: 4px; }
 .dnd5e2.sheet.delve-sheet .delve-buttons .unbutton { color: var(--delve-gold); font-size: 11px; }
 .dnd5e2.sheet.delve-sheet .delve-buttons .unbutton:hover { color: var(--delve-gold-bright); text-shadow: 0 0 6px var(--delve-gold); }
-.dnd5e2.sheet.delve-sheet .delve-magicka-config {
+.dnd5e2.sheet.delve-sheet .delve-pool-config {
   display: flex;
   justify-content: space-between;
   gap: 6px;
@@ -224,8 +224,8 @@
   color: var(--delve-on-dark-muted);
   font-family: var(--delve-display);
 }
-.dnd5e2.sheet.delve-sheet .delve-magicka-config label { display: flex; align-items: center; gap: 4px; }
-.dnd5e2.sheet.delve-sheet .delve-magicka-config input {
+.dnd5e2.sheet.delve-sheet .delve-pool-config label { display: flex; align-items: center; gap: 4px; }
+.dnd5e2.sheet.delve-sheet .delve-pool-config input {
   width: 42px;
   height: 20px;
   text-align: center;
@@ -233,6 +233,8 @@
   border: 1px solid var(--delve-gold-dark);
   color: var(--delve-on-dark);
 }
+.dnd5e2.sheet.delve-sheet .meter.magicka { --delve-pool-1: var(--delve-magicka-1); --delve-pool-2: var(--delve-magicka-2); }
+.dnd5e2.sheet.delve-sheet .meter.stamina { --delve-pool-1: var(--delve-stamina-1, #1f5a2a); --delve-pool-2: var(--delve-stamina-2, #5aa64e); }
 
 /* ---------- Birthsign plaque (stats card, above Hit Points) ---------- */
 .dnd5e2.sheet.delve-sheet .delve-birthsign {

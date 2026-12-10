@@ -2,8 +2,10 @@ import { MODULE_ID } from "./constants.mjs";
 import { configureDND5E } from "./config.mjs";
 import { getMagicka, registerMagickaHooks, restoreMagicka, setMagicka } from "./magicka.mjs";
 import { birthsignOf, registerSettings, registerSheets } from "./sheet.mjs";
+import { getStamina, registerStaminaHooks, restoreStamina, setStamina, staminaDC } from "./stamina.mjs";
 import { registerThemeHooks } from "./theme.mjs";
 import { loadArtPack } from "./art.mjs";
+import { registerSchoolHooks, tamrielicSchoolKey } from "./schools.mjs";
 
 Hooks.once("init", () => {
   if ( game.system.id !== "dnd5e" ) return;
@@ -12,11 +14,14 @@ Hooks.once("init", () => {
   registerSettings();
   registerSheets();
   registerMagickaHooks();
+  registerStaminaHooks();
   registerThemeHooks();
+  registerSchoolHooks();
   loadArtPack();
 
   // Macro API, e.g. game.modules.get("delvebound-dnd5e").api.getMagicka(actor)
-  game.modules.get(MODULE_ID).api = { getMagicka, setMagicka, restoreMagicka, birthsignOf };
+  game.modules.get(MODULE_ID).api = { getMagicka, setMagicka, restoreMagicka, getStamina, setStamina, restoreStamina, staminaDC,
+    birthsignOf, tamrielicSchoolKey };
 });
 
 Hooks.once("ready", async () => {

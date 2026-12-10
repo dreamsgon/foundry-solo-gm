@@ -2,7 +2,7 @@
   "id": "delvebound-dnd5e",
   "title": "Delvebound (UESTRPG) for dnd5e",
   "description": "Personal-use module that layers the Delvebound / UESTRPG rules onto the dnd5e system: Tamriel attribute names, magicka points instead of spell slots, birthsigns, ancestries, and a themed character sheet.",
-  "version": "0.6.3",
+  "version": "0.14.0",
   "authors": [
     {
       "name": "Dreams"
@@ -56,7 +56,307 @@
       "path": "lang/en.json"
     }
   ],
+  "packs": [
+    {
+      "name": "ancestries",
+      "label": "Ancestries",
+      "path": "packs/ancestries",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "race",
+            "feat"
+          ],
+          "sorting": "a"
+        }
+      }
+    },
+    {
+      "name": "birthsigns",
+      "label": "Birthsigns",
+      "path": "packs/birthsigns",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ],
+          "sorting": "a"
+        }
+      }
+    },
+    {
+      "name": "backgrounds",
+      "label": "Backgrounds",
+      "path": "packs/backgrounds",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "background",
+            "feat"
+          ],
+          "sorting": "a"
+        }
+      }
+    },
+    {
+      "name": "feats",
+      "label": "Feats",
+      "path": "packs/feats",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ],
+          "sorting": "a"
+        }
+      }
+    },
+    {
+      "name": "classes",
+      "label": "Classes",
+      "path": "packs/classes",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "class",
+            "subclass"
+          ],
+          "sorting": "a"
+        }
+      }
+    },
+    {
+      "name": "class-features",
+      "label": "Class Features",
+      "path": "packs/class-features",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ],
+          "sorting": "a"
+        }
+      }
+    },
+    {
+      "name": "fighters-guild",
+      "label": "Fighters Guild: Stamina, Perks and Techniques",
+      "path": "packs/fighters-guild",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ],
+          "sorting": "a"
+        }
+      }
+    },
+    {
+      "name": "arcanum",
+      "label": "Mages Guild Arcanum",
+      "path": "packs/arcanum",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "spell"
+          ],
+          "sorting": "m"
+        }
+      }
+    },
+    {
+      "name": "equipment",
+      "label": "Equipment",
+      "path": "packs/equipment",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "weapon",
+            "equipment",
+            "consumable",
+            "loot",
+            "tool",
+            "container"
+          ],
+          "sorting": "a"
+        }
+      }
+    },
+    {
+      "name": "rules",
+      "label": "Rules Reference",
+      "path": "packs/rules",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "display": "table-of-contents"
+        }
+      }
+    },
+    {
+      "name": "terrors",
+      "label": "Terrors of Tamriel",
+      "path": "packs/terrors",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "npc"
+          ],
+          "sorting": "m"
+        }
+      }
+    },
+    {
+      "name": "tables",
+      "label": "Delvebound Tables",
+      "path": "packs/tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Delvebound",
+      "sorting": "m",
+      "color": "#3b2a14",
+      "packs": [],
+      "folders": [
+        {
+          "name": "Character Options",
+          "sorting": "m",
+          "packs": [
+            "ancestries",
+            "birthsigns",
+            "backgrounds",
+            "feats"
+          ]
+        },
+        {
+          "name": "Classes",
+          "sorting": "m",
+          "packs": [
+            "classes",
+            "class-features",
+            "fighters-guild",
+            "arcanum"
+          ]
+        },
+        {
+          "name": "Gear and Rules",
+          "sorting": "m",
+          "packs": [
+            "equipment",
+            "rules"
+          ]
+        },
+        {
+          "name": "Bestiary",
+          "sorting": "m",
+          "packs": [
+            "terrors",
+            "tables"
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dnd5e": {
+      "spellLists": [
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.A8mBydKBTOK7RYeU",
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.BWSHE0oifbacfv7N",
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.BTe2utFyGsYxXjMj",
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.J2iVmqcZ1xr4AgHs",
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.BM7kvKLXdY4W8pkT",
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.tRTooDeYiz9Iks0c",
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.891FleDSzn4srCAf",
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.k6vsRmjxMaHRH8H3",
+        "Compendium.delvebound-dnd5e.rules.JournalEntry.c8Jx6GMeatdF1iXY.JournalEntryPage.yIrbQOUD0FXf3q4O"
+      ],
+      "sourceBooks": {
+        "UESTRPG Basic Rules 1.4": "UESTRPG Basic Rules, version 1.4",
+        "Fighters Guild Training Manual 1.1": "UESTRPG Fighters Guild Training Manual, version 1.1",
+        "Mages Guild Arcanum 1.0": "UESTRPG Mages Guild Arcanum, version 1.0",
+        "Terrors of Tamriel Vol 1 0.1": "UESTRPG Terrors of Tamriel, Volume 1, version 0.1",
+        "Terrors of Tamriel Vol 2 1.0": "Delvebound Terrors of Tamriel, Volume 2, version 1.0",
+        "Terrors of Tamriel Vol 3 1.0": "Delvebound Terrors of Tamriel, Volume 3, version 1.0",
+        "Anthropology Companion 1.0": "Delvebound Anthropology Companion, version 1.0",
+        "Enemies of Elsweyr 1.0": "UESTRPG Enemies of Elsweyr, version 1.0",
+        "Legionnaire's Guide to Cyrodiil 1.0": "UESTRPG Legionnaire's Guide to Cyrodiil, version 1.0",
+        "Shadows Over Skyrim 0.2.5": "UESTRPG Shadows Over Skyrim, version 0.2.5",
+        "Bestiary of Summerset 2019": "UESTRPG Bestiary of Summerset (2019)",
+        "Monsters of Murkmire 2019": "UESTRPG Monsters of Murkmire (2019)"
+      }
+    }
+  },
   "url": "https://github.com/dreamsgon/foundry-solo-gm",
   "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound/module.json",
-  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/delvebound-dnd5e-v0.6.3/delvebound-dnd5e.zip"
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/delvebound-dnd5e-v0.14.0/delvebound-dnd5e.zip"
 }

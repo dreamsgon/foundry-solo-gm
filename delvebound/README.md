@@ -13,7 +13,7 @@ saving throws, hit dice, classes with 5e-style tables. What changes is vocabular
 names, magicka instead of spell slots, birthsigns). That is exactly what a module on top of dnd5e can do, and it
 keeps every 5e feature (advancement, activities, effects, rolls) working.
 
-## Character sheet (v0.6)
+## Character sheet (v0.8)
 
 | Area | What changes |
 | --- | --- |
@@ -40,6 +40,16 @@ prices. The highest spell level you can cast is still the highest slot level you
 If your table uses a different cost table, change it in Configure Settings ("Magicka cost per spell level"). To turn
 magicka casting off and go back to slots, untick "Cast spells with magicka".
 
+From 0.7 the module follows the Basic Rules 1.4 class tables more closely:
+
+- A character with one casting class (Bard, Crusader, Mage, Nightblade, Sorcerer, Spellsword) uses that class's own
+  magicka column. Multiclass casters still add up their slots.
+- Items and features can add magicka (`flags.delvebound-dnd5e.magickaBonus`, a formula such as Highborn's scale) or
+  change how much comes back on a long rest (`magickaRegen`, as the Atronach does).
+- Sorcerers are **stunted**: a long rest restores half the magicka spent, rounded up.
+- Spells of 6th level or higher can be cast once each per long rest ("Limit 6th-level and higher spells").
+- Optional: regain twice your casting modifier in magicka on a short rest ("Regain magicka on a short rest").
+
 ## Install
 
 In Foundry's setup screen: Add-on Modules → Install Module → paste this manifest URL:
@@ -64,15 +74,152 @@ const api = game.modules.get("delvebound-dnd5e").api;
 api.getMagicka(actor);        // { value, max, spent, maxLevel, ... }
 api.setMagicka(actor, 10);    // set remaining magicka
 api.restoreMagicka(actor);
+api.getStamina(actor);        // { value, max, spent, dc, ... }
+api.setStamina(actor, 4);     // set remaining Stamina
+api.restoreStamina(actor);
+api.staminaDC(actor);
 api.birthsignOf(actor);       // { key, item }
 ```
 
+## Compendiums (from Basic Rules 1.4)
+
+All under a **Delvebound** folder in the Compendium tab:
+
+- **Ancestries**: the ten ancestries with their subraces and traits.
+- **Birthsigns**: the thirteen signs, with their effects, uses and magicka changes.
+- **Backgrounds** and **Feats**: every background with its feature, and the racial feats.
+- **Classes** and **Class Features**: all twelve classes in the book with their archetypes, advancement (hit points,
+  proficiencies, scale values, features by level, spells granted) and the class options you pick from: Dragon Shouts,
+  Metamagic, Combat, War, Defensive and Draconic Tactics, Assassin's Poisons, Imbuements, Eldritch Invocations and
+  Debilitating Strikes.
+- **Equipment**: weapons in the seven Tamrielic categories, armor and shields, soul gems, food and drink, packs.
+- **Rules Reference**: a journal of the rules the sheet can't automate (magicka, schools, spellcrafting, Luck,
+  birthsigns, money, lifestyle), plus the class **spell lists**. dnd5e reads those lists, so spell choices on level up
+  only offer each class's own spells.
+
+Spells come from the dnd5e SRD compendium where the book uses an SRD spell. Spells that aren't in the SRD are named
+on the spell list pages so you can add them from your own books.
+
+## Fighters Guild Training Manual (v0.8)
+
+The optional Stamina system, switched on or off with the world setting "Stamina, Perks and Weapon Techniques".
+
+- **Stamina bar** under Magicka (or Hit Points), with the Stamina save DC beside it. The maximum comes from class
+  levels: 2 per level of barbarian, monk, ranger, rogue, thief and warrior, 1 per level of crusader, nightblade and
+  spellsword, plus 2 or 1 more when the first class is one of those. Items add more with
+  `flags.delvebound-dnd5e.staminaBonus` (the Stamina Initiate feat adds 3). A short or long rest restores it all.
+- **Spending.** Techniques and perks keep their cost per activity in `flags.delvebound-dnd5e.staminaCost`
+  (`{ <activity id>: { cost, step } }`). Using the activity spends it, refuses if there isn't enough, and the usage
+  dialog shows the cost. "Spend up to" perks use the dialog's scaling: each step adds `step` Stamina.
+- **Fighters Guild compendium**: the Stamina feature (Sprint, World as a Weapon, Power Attack), the 24 Weapon
+  Techniques and 103 Perks (Novice to Master, with rank and perk prerequisites that level-up honours).
+- **Classes** with Stamina get the Stamina feature (optional) and a Perks choice at the levels of their table.
+- **Equipment**: the updated weapons table, each weapon listing and linking its techniques
+  (`flags.delvebound-dnd5e.techniques`), the Tsojei, Scythe, Musket and Pistol, shields with Power Bash, and the four
+  Potions of Stamina (they restore Stamina when used).
+- **Feats**: Stamina Initiate. **Rules Reference**: a Fighters Guild journal (Stamina, techniques, perks by rank,
+  and the conditions neither book defines yet).
+
+## Mages Guild Arcanum (v0.9)
+
+- **Mages Guild Arcanum compendium**: all 128 spells (10 cantrips to one 9th-level spell) with their school, casting
+  time, range, area, components, duration, concentration and ritual tags. Each has a short summary of how it works and
+  activities for its attacks, saving throws, damage and healing, which scale with the spell's level (cantrips by
+  character level). Summoning spells carry their stat block in the description.
+- **Spell lists**: the Arcanum spells join the bard, crusader, mage, nightblade, sorcerer, spellsword and warden lists,
+  and two new lists are added: **Necromancer** (the sorcerer subclass, so necromancers get these on level up) and
+  **Priest** (no Priest class yet). Three 9th-level spells the lists name but the book doesn't describe (Translocate
+  Mass, Necromancer's Moon, Light's Paragon) are listed by name only.
+
+## Terrors of Tamriel, Volume 1 (v0.10)
+
+- **Terrors of Tamriel compendium** (Bestiary folder, GM only): all 25 stat blocks as ready-to-drop NPCs, from the
+  Mudcrab of Eternal Doom to Mannimarco and Pelinal Whitestrake. Attacks, saving throws, recharge powers, legendary
+  actions, legendary resistance, lair actions and Pelinal's mythic actions are clickable. Heroic actions (Lyris, Sai
+  Sahan, Varen, the Prophet, the dynastor) use the legendary action counter. Spellcasters carry their SRD spells,
+  moved to Tamrielic schools; innate spells count their daily uses. Stock dnd5e token art stands in for the book's.
+  Each biography notes the book's quirks (Lyris's hit point range, Hollowjack's +4 Talons, the wraith's missing DC).
+- **Equipment**: the Staff of Worms, the Soul Sword and the Bow of Shadows, with their bonuses, extra damage and
+  charges. **Arcanum**: the Veiled Strike cantrip.
+- **Delvebound Tables**: the Trove Scamp Treasures roll table (d100).
+
+## Terrors of Tamriel, Volume 2 (v0.11)
+
+- **Terrors of Tamriel compendium**: 20 more NPCs, mostly from Skyrim: the Adoring Fan, Fa-Nuit-Hen, Aela, Brynjolf,
+  J'zargo, Lord Harkon, a generic Vampire Lord, the Gargoyle, Serana, Lydia, Astrid, Cicero, Galmar, Ulfric, Legate
+  Rikke, General Tullius, Paarthurnax, Delphine, Miraak and Alduin. Dragon shouts are clickable recharge actions on
+  Ulfric, Paarthurnax, Miraak and Alduin. Lair actions, mythic traits and mythic actions are included.
+- **Equipment**: the Flame Monarch's Helm, Amulet of Articulation, Harkon's Sword, Firstblade, the mask Miraak,
+  Miraak's Robes and Miraak's Staff. **Arcanum**: Conjure Gargoyle (summons the Gargoyle) and Detect Life.
+- **Delvebound Tables**: J'zargo's Experimental Scrolls (a Scroll of... table and a Mishap table).
+
+## Terrors of Tamriel, Volume 3 (v0.12)
+
+- **Terrors of Tamriel compendium**: 21 more NPCs, mostly from Morrowind: the Mudcrab Merchant, Lucien Lachance,
+  Shadowmere, Gentleman Jim Stacey, Caius Cosades, Fargoth, Tzirzhalir, Queen Barenziah, M'aiq the Liar, Sotha Sil,
+  Vivec, Almalexia, Dagoth Ur, and the Sixth House: corprus stalker, swollen corprus, dreamer, ascended sleeper, ash
+  ghoul, ash slave, ash vampire (all seven Heartwrights' traits in one stat block) and ash zombie.
+- **Equipment**: the Poisoned Apple, Ghost Scroll of Past Sacraments, the Skeleton Key, the "A Missing Ring" potions and
+  scrolls, the Engraved Ring of Healing, the Unhallowed Grave treasures (Aegis Caller, Draugrkin's Grip, Grave
+  Guardian, Kjalnar's Nightmare), the Ash Statue, and Kagrenac's Tools (Wraithguard, Keening, Sunder) with the Heart
+  of Lorkhan.
+- **Delvebound Tables**: Caius's Covert Operations and the Heart of Lorkhan's Divine Mishaps.
+- **Rules journal**: "Terrors of Tamriel Vol 3" with the Mudcrab Merchant's wares, the "A Missing Ring" side quest
+  (with Arrille's stock and silt strider fares), corprus and blackheart blight, and Dagoth Ur's lair and weakening rule.
+  M'aiq's table of sayings isn't reproduced.
+
+## Tamrielic rules on the sheet
+
+- Weapon categories: Axe, Blunt, Hand-to-Hand, Long Blade, Marksman, Polearm and Short Blade.
+- Seven schools of magic (Alteration, Conjuration, Destruction, Illusion, Mysticism, Necromancy, Restoration). Spells
+  added to a character move to their Tamrielic school ("Use Tamrielic schools of magic").
+- Tamrielic languages (standard, exotic and beast tongues), Septims for gold, and Luck in place of Inspiration.
+
+## Anthropology Companion (v0.13)
+
+- **Delvebound Ancestries**: the book's heritages as race items, using its flexible +2/+1 attribute increase and
+  Tamrielic plus one language: Ayleid (Aedra-Worshiper, Daedra-Worshiper, Wild Elf), Chimer, Dwemer, Half-Giant (Land and
+  Sea), Imga, Kothringi, Lilmothiit, Maormer, the Nedic tribes (Duraki, Nede, Orma), Reachfolk, Snow Elf, and from
+  chapter 2 the Argonian Paatru and Sarpa and the Khajiit Dro-m'Athra and Mane. About 100 trait items, with uses,
+  activities and effects where they help (Tempest's save, Metal Skin's AC, Plane Shift's resistances, and so on).
+- **Cultures**: River Horse (Breton), Clockwork Apostle, Rim-Men (Imperial), Iron Orc, Ash'abah and Silverhoof Horsefolk
+  as feature items carrying their own proficiencies.
+- **Delvebound Feats**: the 15 heritage feats, from Celestial Sympathy to Wear Lore as Armor.
+- **Rules journal**: "Anthropology Companion" with the Heritage rules, how to mix an ancestry with another culture, and
+  notes on readings the book leaves open. Its flavour tables and name lists aren't reproduced.
+
+## Five more books (v0.14)
+
+- **Enemies of Elsweyr**: the **Necromancer class** (with its subclasses, Art Spells and its own spell list), the
+  monk's Way of the Desert Wind, Khajiit furstocks and other new ancestries, necromancy spells, magic items and
+  artifacts, dragon shouts as feats, and every stat block (dragons, Khajiit foes, undead, beasts, named NPCs). Its magicka
+  uses the mage's table.
+- **Legionnaire's Guide to Cyrodiil**: 36 subclasses for the existing classes, Legion tactics, new backgrounds, about
+  165 spells and 165 pieces of gear, and a rules journal (17 pages). Its class spell lists are merged into the journal.
+- **Shadows Over Skyrim**: about 105 stat blocks, 84 items and 22 roll tables. Two creatures share names with older
+  ones and are called "Dwarven Sphere (Skyrim)" and "Dwarven Spider (Skyrim)".
+- **Bestiary of Summerset** and **Monsters of Murkmire**: their stat blocks, plus Murkmire's Argonian (Naga) ancestry,
+  backgrounds and gear.
+- Each book has a short "Notes" journal page listing readings chosen where the text is unclear. Enemies of Elsweyr and
+  the Legionnaire's Guide both define twelve necromancy spells with the same rules; the Legionnaire's Guide versions
+  are kept and Elsweyr's links point to them.
+
 ## Not done yet
 
-- Skills: still the 5e list. UESTRPG's own skill list wasn't readable yet.
-- Weapon and armor categories (long blade, short blade, blunt, axe, marksman...), currency (septims), stamina
-  (Fighters Guild), birthsign mechanics, and compendiums for classes, ancestries and spells.
-- NPC sheets.
+- The Warden and Priest classes: the book says the Warden is coming in version 1.4.1. Their spell lists are already in
+  the journal; the Legionnaire's Guide's priest and warden subclasses wait for them.
+- Multiclassing a Necromancer: its magicka is not added to the multiclass total yet.
+- Spells that aren't in the dnd5e SRD (about 135, many from Xanathar's): only listed by name.
+- Delvebound styling for NPC sheets (NPCs use the stock dnd5e sheet).
+- Tamrielic conditions (bleeding, burning, dazed, staggered, weakened, rallied, camouflaged, frenzied, hysterical,
+  intoxicated, chilled, frozen): the Legionnaire's Guide defines them and its rules journal describes them, but the
+  sheet doesn't apply them as status effects yet. Choking is still undefined.
+- Summoned creatures (atronachs, Daedra, ghosts) as actors: for now their stat blocks are in the spell text.
+- Spells from other UESTRPG supplements that NPCs name (Miraak's Mora spells, the Morrowind spells the Tribunal and
+  Sixth House use): noted in their Spellcasting text. Flame skull, bone armor and the Legionnaire's Guide spells are
+  now in the Arcanum compendium, but older stat blocks still name them in text rather than carrying them.
+  The Anthropology Companion's stonefist, finger of the mountain, impaling shards and frozen gate are named only.
 
 Fonts: all from Google Fonts (via Fontsource), SIL Open Font License; licences in `fonts/`. UESTRPG is a fan project by its authors at
-uestrpg.com; this module is an unofficial fan conversion.
+uestrpg.com; this module is an unofficial fan conversion. Compendium text paraphrases the rules of the UESTRPG books it names;
+the books' art, prose and creative tables are not included.
