@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizar
 
 ## Settings (per user)
 
-- *Interface colours*: My character's house (default; reads the house item on your assigned character), Parchment, or any Hogwarts or Ilvermorny house.
+- *Interface colours*: My character's sheet colours (default; uses the theme picked on your assigned character's sheet, or its house colours), Parchment, or any Hogwarts or Ilvermorny house.
 - *Light or dark mode*: Follow Foundry, Light, or Dark. Light and Dark write Foundry's own Color Scheme setting.
 - *Wizarding fonts*: on by default.
 

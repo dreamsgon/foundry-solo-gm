@@ -92,6 +92,17 @@ Characters made with 0.1.0 keep working: an old house choice still colours the s
 
 **Re-themed tabs:** Studies (skills & traits), School Trunk (inventory), Talents (features), Spellbook, Enchantments (effects), Chronicle (biography).
 
+## Sheet themes
+
+Each player can give their own character's sheet its own look. Open the character sheet and click the **palette** button in the title bar (only owners of the character see it). Then pick:
+
+- **Colours:** your house's colours (the default), any Hogwarts or Ilvermorny house, one of ten other themes (Parchment and ink, Midnight, Rose, Forest, Ocean, Ember, Silver, Plum, Phoenix, Patronus), or **Custom colours** with your own main and trim colours.
+- **Light or dark:** follow each viewer's setting, always light parchment, or always dark leather.
+- **Page:** Parchment, Aged scroll, Clean page, or Pale vellum.
+- **Text font:** Old book (IM Fell) or Easy reading (Garamond).
+
+The sheet previews each change as you make it. **Save theme** keeps it, **Back to default** clears it, and **Cancel** puts it back. The theme is saved on the character, so the GM and other players see the same sheet, and items the character owns pick up its colours. A viewer's own *Sheet light or dark mode* setting still wins on their screen.
+
 ## Settings
 
 - *Hide retired 5e skills* (world, on)

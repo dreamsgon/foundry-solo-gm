@@ -1000,9 +1000,56 @@
 /*  Dark mode: follows Foundry's colour scheme (Settings > Core >      */
 /*  Color Scheme), or the per-sheet override in this module's settings */
 /* ================================================================== */
+/* ------------------------------------------------------------------ */
+/*  Per-character sheet themes: page and font (light mode)             */
+/* ------------------------------------------------------------------ */
+
+.dnd5e2.sheet.actor.character.wands-wizards[data-wnw-paper="aged"],
+.dnd5e2.sheet.wnw-themed[data-wnw-paper="aged"] {
+  --wnw-parchment: #e3c996;
+  --wnw-parchment-deep: #c4a066;
+  --wnw-paper-rgb: 246 232 200;
+  --wnw-shade-rgb: 90 55 15;
+  --wnw-card-top: #f1e0b8;
+  --wnw-card-bottom: #dcc08a;
+  --wnw-alt: #ecd9ae;
+}
+.dnd5e2.sheet.actor.character.wands-wizards[data-wnw-paper="clean"],
+.dnd5e2.sheet.wnw-themed[data-wnw-paper="clean"] {
+  --wnw-noise: none;
+  --wnw-parchment: #f7f1e3;
+  --wnw-parchment-deep: #ece2cb;
+  --wnw-paper-rgb: 255 253 247;
+  --wnw-shade-rgb: 60 50 35;
+  --wnw-card-top: #fffdf6;
+  --wnw-card-bottom: #f3ebd8;
+  --wnw-alt: #f9f4e8;
+}
+.dnd5e2.sheet.actor.character.wands-wizards[data-wnw-paper="vellum"],
+.dnd5e2.sheet.wnw-themed[data-wnw-paper="vellum"] {
+  --wnw-parchment: #f1ece2;
+  --wnw-parchment-deep: #ddd3c2;
+  --wnw-paper-rgb: 252 249 243;
+  --wnw-shade-rgb: 70 60 50;
+  --wnw-card-top: #faf7f0;
+  --wnw-card-bottom: #e8e0d1;
+  --wnw-alt: #f4efe6;
+}
+.dnd5e2.sheet.actor.character.wands-wizards[data-wnw-font="garamond"],
+.dnd5e2.sheet.wnw-themed[data-wnw-font="garamond"] {
+  --wnw-font-book: "WNW Garamond", "EB Garamond", Georgia, serif;
+}
+
+/* The theme picker */
+.wnw-theme-dialog .form-group.disabled { opacity: 0.45; }
+.wnw-theme-dialog input[type="color"] { flex: 0 0 64px; height: 28px; padding: 0 2px; }
+.wnw-theme-dialog .hint { flex-basis: 100%; }
+
 @scope (.theme-dark) to (.themed) {
   :where(:scope).dnd5e2.sheet.actor.character.wands-wizards,
   .dnd5e2.sheet.actor.character.wands-wizards,
+  :where(:scope).dnd5e2.sheet.actor.character.wands-wizards[data-wnw-paper],
+  .dnd5e2.sheet.actor.character.wands-wizards[data-wnw-paper],
   :where(:scope).dnd5e2.sheet.wnw-themed.wnw-themed.wnw-themed,
   .dnd5e2.sheet.wnw-themed.wnw-themed.wnw-themed {
     --wnw-ink: #eee0c4;

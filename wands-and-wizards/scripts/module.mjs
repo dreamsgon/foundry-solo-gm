@@ -64,6 +64,88 @@ export function getHouse(actor) {
 /* -------------------------------------------- */
 
 /**
+ * Luminance of a hex colour, 0 (black) to 255 (white).
+ * @param {string} hex
+ * @returns {number}
+ */
+function luminance(hex) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(hex ?? "");
+  if ( !m ) return 0;
+  const n = parseInt(m[1], 16);
+  return (0.2126 * ((n >> 16) & 255)) + (0.7152 * ((n >> 8) & 255)) + (0.0722 * (n & 255));
+}
+
+/**
+ * Full colours for a theme made from just two: header text that reads on the main colour, and an accent
+ * that reads on light parchment.
+ * @param {string} primary
+ * @param {string} secondary
+ * @returns {{colors: string[], ink: string, text: string}}
+ */
+function themeColours(primary, secondary) {
+  const ink = luminance(primary) > 150 ? "#1f1b14" : "#fff6dc";
+  const darker = luminance(primary) <= luminance(secondary) ? primary : secondary;
+  const text = luminance(darker) > 150 ? "#3b2a1a" : darker;
+  return { colors: [primary, secondary], ink, text };
+}
+
+/** The saved theme choices on an actor, with defaults filled in. */
+export function getThemeSettings(actor) {
+  const t = actor?.flags?.[MODULE_ID]?.theme ?? {};
+  return {
+    palette: t.palette ?? "", primary: t.primary ?? "#3b2a1a", secondary: t.secondary ?? "#c9a45c",
+    scheme: t.scheme ?? "", paper: t.paper ?? "parchment", font: t.font ?? "fell"
+  };
+}
+
+/**
+ * The look of a character's sheet: the house colours unless the player picked other colours, plus their
+ * light or dark mode, page, and font choices.
+ * @param {Actor} actor
+ * @param {object} [settings]  Unsaved choices to preview instead of the saved ones.
+ * @returns {object}
+ */
+export function getTheme(actor, settings) {
+  const house = getHouse(actor);
+  const t = settings ?? getThemeSettings(actor);
+  let colours = { colors: house.colors, ink: house.ink, text: house.text };
+  let key = house.key;
+  if ( t.palette === "custom" ) {
+    colours = themeColours(t.primary, t.secondary);
+    key = "";
+  } else if ( t.palette in D.HOUSES ) {
+    const h = D.HOUSES[t.palette];
+    colours = { colors: h.colors, ink: h.ink, text: h.text };
+    key = t.palette;
+  } else if ( t.palette in D.THEMES ) {
+    colours = themeColours(...D.THEMES[t.palette].colors);
+    key = "";
+  }
+  return { ...colours, key, glow: lighterColour(colours.colors[0], colours.colors[1]), house,
+    scheme: t.scheme, paper: t.paper, font: t.font };
+}
+
+/**
+ * Put a theme's colours and choices on a sheet element.
+ * @param {HTMLElement} el
+ * @param {object} theme  From getTheme.
+ */
+function applyTheme(el, theme) {
+  el.style.setProperty("--wnw-house-primary", theme.colors[0]);
+  el.style.setProperty("--wnw-house-secondary", theme.colors[1]);
+  el.style.setProperty("--wnw-house-ink", theme.ink);
+  el.style.setProperty("--wnw-house-text", theme.text);
+  el.style.setProperty("--wnw-house-glow", theme.glow);
+  for ( const cls of [...el.classList] ) if ( cls.startsWith("wnw-house-") ) el.classList.remove(cls);
+  if ( theme.key ) el.classList.add(`wnw-house-${theme.key}`);
+  el.dataset.wnwPaper = theme.paper || "parchment";
+  el.dataset.wnwFont = theme.font || "fell";
+  applySheetScheme(el, theme.scheme);
+}
+
+/* -------------------------------------------- */
+
+/**
  * The actor's wand item: the equipped one if there are several.
  * @param {Actor} actor
  * @returns {Item|null}
@@ -297,7 +379,8 @@ function defineSheet(Base) {
         wnwTrackerAdd: WandsWizardsCharacterSheet.#trackerAdd,
         wnwTrackerDelete: WandsWizardsCharacterSheet.#trackerDelete,
         wnwPetOpen: WandsWizardsCharacterSheet.#petOpen,
-        wnwPetUnlink: WandsWizardsCharacterSheet.#petUnlink
+        wnwPetUnlink: WandsWizardsCharacterSheet.#petUnlink,
+        wnwTheme: WandsWizardsCharacterSheet.#editTheme
       }
     };
 
@@ -791,20 +874,98 @@ function defineSheet(Base) {
     /** @inheritDoc */
     async _onRender(context, options) {
       await super._onRender(context, options);
-      const house = getHouse(this.actor);
-      const el = this.element;
-      el.style.setProperty("--wnw-house-primary", house.colors[0]);
-      el.style.setProperty("--wnw-house-secondary", house.colors[1]);
-      el.style.setProperty("--wnw-house-ink", house.ink);
-      el.style.setProperty("--wnw-house-text", house.text);
-      el.style.setProperty("--wnw-house-glow", lighterColour(house.colors[0], house.colors[1]));
-      for ( const cls of [...el.classList] ) if ( cls.startsWith("wnw-house-") ) el.classList.remove(cls);
-      if ( house.key ) el.classList.add(`wnw-house-${house.key}`);
       this.#moveFavorites();
       this.#applyBookFilter();
+      // House colours, or the theme the player picked for this character, and light or dark parchment.
+      applyTheme(this.element, getTheme(this.actor));
+    }
 
-      // Light or dark parchment: follows Foundry's colour scheme unless the player picked one for these sheets.
-      applySheetScheme(el);
+    /* -------------------------------------------- */
+
+    /** @inheritDoc */
+    _getHeaderControls() {
+      const controls = super._getHeaderControls();
+      if ( this.actor.isOwner ) {
+        controls.unshift({ icon: "fa-solid fa-palette", label: "WNW.Theme.Button", action: "wnwTheme" });
+      }
+      return controls;
+    }
+
+    /* -------------------------------------------- */
+
+    /**
+     * Open the theme picker for this character. Changes preview on the sheet as you make them, and are kept
+     * only when saved.
+     * @this {WandsWizardsCharacterSheet}
+     */
+    static async #editTheme(event, target) {
+      if ( !this.actor.isOwner ) return;
+      const actor = this.actor;
+      const t = getThemeSettings(actor);
+      const loc = k => game.i18n.localize(k);
+      const opt = (value, label, current) => `<option value="${value}"${value === current ? " selected" : ""}>${loc(label)}</option>`;
+      const houses = Object.entries(D.HOUSES).map(([k, h]) => opt(k, h.label, t.palette)).join("");
+      const themes = Object.entries(D.THEMES).map(([k, h]) => opt(k, h.label, t.palette)).join("");
+      const papers = Object.entries(D.PAPERS).map(([k, l]) => opt(k, l, t.paper)).join("");
+      const fonts = Object.entries(D.FONTS).map(([k, l]) => opt(k, l, t.font)).join("");
+      const schemes = [["", "WNW.Theme.SchemeFollow"], ["light", "WNW.Settings.Scheme.Light"], ["dark", "WNW.Settings.Scheme.Dark"]]
+        .map(([k, l]) => opt(k, l, t.scheme)).join("");
+      const content = `
+        <p class="hint">${loc("WNW.Theme.Hint")}</p>
+        <div class="form-group"><label>${loc("WNW.Theme.Colours")}</label>
+          <select name="palette">
+            ${opt("", "WNW.Theme.House", t.palette)}
+            <optgroup label="${loc("WNW.Theme.Houses")}">${houses}</optgroup>
+            <optgroup label="${loc("WNW.Theme.Others")}">${themes}</optgroup>
+            ${opt("custom", "WNW.Theme.Custom", t.palette)}
+          </select></div>
+        <div class="form-group wnw-theme-custom"><label>${loc("WNW.Theme.Primary")}</label>
+          <input type="color" name="primary" value="${t.primary}"></div>
+        <div class="form-group wnw-theme-custom"><label>${loc("WNW.Theme.Secondary")}</label>
+          <input type="color" name="secondary" value="${t.secondary}">
+          <p class="hint">${loc("WNW.Theme.CustomHint")}</p></div>
+        <div class="form-group"><label>${loc("WNW.Theme.Scheme")}</label><select name="scheme">${schemes}</select></div>
+        <div class="form-group"><label>${loc("WNW.Theme.PaperLabel")}</label><select name="paper">${papers}</select></div>
+        <div class="form-group"><label>${loc("WNW.Theme.FontLabel")}</label><select name="font">${fonts}</select></div>`;
+      const sheet = this;
+      const read = form => {
+        const o = new foundry.applications.ux.FormDataExtended(form).object;
+        return { palette: o.palette ?? "", primary: o.primary || t.primary, secondary: o.secondary || t.secondary,
+          scheme: o.scheme ?? "", paper: o.paper || "parchment", font: o.font || "fell" };
+      };
+      const result = await foundry.applications.api.DialogV2.wait({
+        window: { title: game.i18n.format("WNW.Theme.Title", { name: actor.name }), icon: "fa-solid fa-palette" },
+        classes: ["wnw-theme-dialog"],
+        position: { width: 420 },
+        content,
+        buttons: [
+          { action: "save", label: "WNW.Theme.Save", icon: "fa-solid fa-check", default: true, callback: (ev, button) => read(button.form) },
+          { action: "reset", label: "WNW.Theme.Reset", icon: "fa-solid fa-rotate-left", callback: () => "reset" },
+          { action: "cancel", label: "WNW.Theme.Cancel", icon: "fa-solid fa-xmark", callback: () => null }
+        ],
+        render: (ev, dialog) => {
+          const form = dialog.element.querySelector("form");
+          const update = () => {
+            const choice = read(form);
+            for ( const g of form.querySelectorAll(".wnw-theme-custom") ) g.classList.toggle("disabled", choice.palette !== "custom");
+            if ( sheet.element ) applyTheme(sheet.element, getTheme(actor, choice));
+          };
+          form.addEventListener("input", update);
+          form.addEventListener("change", update);
+          update();
+        },
+        rejectClose: false
+      });
+      if ( result === "reset" ) await actor.unsetFlag(MODULE_ID, "theme");
+      else if ( result && (typeof result === "object") ) {
+        await actor.setFlag(MODULE_ID, "theme", result);
+        ui.notifications.info("WNW.Theme.Saved", { localize: true });
+      }
+      // Re-apply what is saved (undoes an unsaved preview), and refresh this character's open item sheets.
+      if ( sheet.element ) applyTheme(sheet.element, getTheme(actor));
+      for ( const app of foundry.applications.instances.values() ) {
+        if ( app.document?.parent === actor ) app.render();
+      }
     }
 
     /* -------------------------------------------- */
@@ -1197,7 +1358,7 @@ Hooks.once("init", () => {
     makeDefault: true,
     label: "WNW.SheetLabel"
   });
-  game.modules.get(MODULE_ID).api = { sheet: Sheet, data: D, detectCastingStyle, sorceryMax, corruptionTier, getHouse, getWand };
+  game.modules.get(MODULE_ID).api = { sheet: Sheet, data: D, detectCastingStyle, sorceryMax, corruptionTier, getHouse, getWand, getTheme, getThemeSettings };
 });
 
 
@@ -1229,23 +1390,26 @@ Hooks.on("renderApplicationV2", (app, element) => {
   el.classList.toggle("wnw-themed", on);
   if ( !on ) return;
   const owner = app.document?.parent ?? app.document?.actor ?? (app.document?.documentName === "Actor" ? app.document : null);
-  const house = owner?.type === "character" ? getHouse(owner) : null;
-  for ( const [prop, value] of [["--wnw-house-primary", house?.colors[0]], ["--wnw-house-secondary", house?.colors[1]],
-    ["--wnw-house-ink", house?.ink], ["--wnw-house-text", house?.text],
-    ["--wnw-house-glow", house ? lighterColour(house.colors[0], house.colors[1]) : null]] ) {
-    if ( house?.key && value ) el.style.setProperty(prop, value);
+  const theme = owner?.type === "character" ? getTheme(owner) : null;
+  const coloured = theme && (theme.key || (theme.colors !== theme.house.colors));
+  for ( const [prop, value] of [["--wnw-house-primary", theme?.colors[0]], ["--wnw-house-secondary", theme?.colors[1]],
+    ["--wnw-house-ink", theme?.ink], ["--wnw-house-text", theme?.text], ["--wnw-house-glow", theme?.glow]] ) {
+    if ( coloured && value ) el.style.setProperty(prop, value);
     else el.style.removeProperty(prop);
   }
-  applySheetScheme(el);
+  el.dataset.wnwPaper = theme?.paper || "parchment";
+  el.dataset.wnwFont = theme?.font || "fell";
+  applySheetScheme(el, theme?.scheme);
 });
 
 /**
- * Put a sheet in light or dark mode when the player chose one in this module's settings.
- * With "Follow Foundry" the sheet keeps whatever Foundry's own colour scheme gives it.
+ * Put a sheet in light or dark mode. The viewer's own choice in this module's settings comes first, then the
+ * character's theme; with neither, the sheet keeps whatever Foundry's own colour scheme gives it.
  * @param {HTMLElement} el
+ * @param {string} [own]  The light or dark choice saved on the character's theme.
  */
-function applySheetScheme(el) {
-  const scheme = game.settings.get(MODULE_ID, "sheetColorScheme");
+function applySheetScheme(el, own="") {
+  const scheme = game.settings.get(MODULE_ID, "sheetColorScheme") || own || "";
   const mine = el.dataset.wnwScheme;
   if ( mine && (mine !== scheme) ) {
     // Undo our own earlier choice so Foundry's scheme shows through again.

@@ -135,8 +135,8 @@
       },
       "Scheme": {
         "Name": "Sheet light or dark mode",
-        "Hint": "Light parchment or dark leather for the Wands & Wizards sheets. Follow Foundry uses Foundry's own Color Scheme setting.",
-        "Follow": "Follow Foundry",
+        "Hint": "Light parchment or dark leather for the Wands & Wizards sheets on your screen. Follow lets each character's own sheet theme decide, then Foundry's Color Scheme setting.",
+        "Follow": "Follow the sheet theme",
         "Light": "Light (parchment)",
         "Dark": "Dark (leather)"
       },
@@ -234,6 +234,49 @@
       "GalleonAbbr": "G",
       "Ruby": "Rubies",
       "RubyAbbr": "Rb"
+    },
+    "Theme": {
+      "Button": "Sheet theme",
+      "Title": "Sheet theme: {name}",
+      "Hint": "Pick how this character's sheet looks. Everyone who opens the sheet sees the same theme. Your own light or dark setting in the module settings still wins on your screen.",
+      "Colours": "Colours",
+      "House": "My house's colours",
+      "Houses": "House colours",
+      "Others": "Other themes",
+      "Custom": "Custom colours",
+      "Primary": "Main colour",
+      "Secondary": "Trim colour",
+      "CustomHint": "Used when Colours is set to Custom colours.",
+      "Scheme": "Light or dark",
+      "SchemeFollow": "Follow each viewer's setting",
+      "Paper": {
+        "Parchment": "Parchment",
+        "Aged": "Aged scroll",
+        "Clean": "Clean page",
+        "Vellum": "Pale vellum"
+      },
+      "Font": {
+        "Fell": "Old book (IM Fell)",
+        "Garamond": "Easy reading (Garamond)"
+      },
+      "Save": "Save theme",
+      "Reset": "Back to default",
+      "Cancel": "Cancel",
+      "Saved": "Sheet theme saved.",
+      "Preset": {
+        "Parchment": "Parchment and ink",
+        "Midnight": "Midnight",
+        "Rose": "Rose",
+        "Forest": "Forest",
+        "Ocean": "Ocean",
+        "Ember": "Ember",
+        "Silver": "Silver",
+        "Plum": "Plum",
+        "Phoenix": "Phoenix",
+        "Patronus": "Patronus"
+      },
+      "PaperLabel": "Page",
+      "FontLabel": "Text font"
     }
   }
 }
