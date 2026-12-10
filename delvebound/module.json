@@ -2,7 +2,7 @@
   "id": "delvebound-dnd5e",
   "title": "Delvebound (UESTRPG) for dnd5e",
   "description": "Personal-use module that layers the Delvebound / UESTRPG rules onto the dnd5e system: Tamriel attribute names, magicka points instead of spell slots, birthsigns, ancestries, and a themed character sheet.",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "authors": [
     {
       "name": "Dreams"
@@ -358,5 +358,5 @@
   },
   "url": "https://github.com/dreamsgon/foundry-solo-gm",
   "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound/module.json",
-  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/delvebound-dnd5e-v0.14.0/delvebound-dnd5e.zip"
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/delvebound-dnd5e-v0.15.0/delvebound-dnd5e.zip"
 }

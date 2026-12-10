@@ -6,11 +6,13 @@ import { getStamina, registerStaminaHooks, restoreStamina, setStamina, staminaDC
 import { registerThemeHooks } from "./theme.mjs";
 import { loadArtPack } from "./art.mjs";
 import { registerSchoolHooks, tamrielicSchoolKey } from "./schools.mjs";
+import { registerConditions } from "./conditions.mjs";
 
 Hooks.once("init", () => {
   if ( game.system.id !== "dnd5e" ) return;
   console.log(`${MODULE_ID} | Initializing Delvebound`);
   configureDND5E();
+  registerConditions();
   registerSettings();
   registerSheets();
   registerMagickaHooks();
