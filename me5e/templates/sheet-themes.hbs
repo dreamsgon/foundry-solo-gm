@@ -1,0 +1,64 @@
+<div class="mcc">
+  <div class="mcc-body">
+    <p class="hint">{{localize "ME5E.SheetThemes.Hint"}}</p>
+    <fieldset>
+      <legend>{{localize "ME5E.SheetThemes.BuiltIn"}}</legend>
+      <div class="mst-grid">
+        {{#each builtins}}
+        <button type="button" class="mst-card {{#if active}}active{{/if}}" data-action="choose" data-key="{{key}}" aria-pressed="{{#if active}}true{{else}}false{{/if}}">
+          <span class="mcc-swatch" style="{{swatch}}"></span><span class="mst-name">{{label}}</span>
+        </button>
+        {{/each}}
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>{{localize "ME5E.SheetThemes.Yours"}}</legend>
+      <div class="mst-grid">
+        {{#each custom}}
+        <button type="button" class="mst-card {{#if active}}active{{/if}}" data-action="choose" data-key="{{key}}" aria-pressed="{{#if active}}true{{else}}false{{/if}}">
+          <span class="mcc-swatch" style="{{swatch}}"></span><span class="mst-name">{{label}}</span>
+        </button>
+        {{/each}}
+        {{#if canCreate}}
+        <button type="button" class="mst-card mst-new" data-action="create"><i class="fa-solid fa-plus"></i><span class="mst-name">{{localize "ME5E.SheetThemes.New"}}</span></button>
+        {{/if}}
+      </div>
+      {{#unless custom.length}}<p class="hint">{{localize "ME5E.SheetThemes.NoneYet"}}</p>{{/unless}}
+    </fieldset>
+    {{#if editing}}
+    <fieldset class="mst-editor">
+      <legend>{{localize "ME5E.SheetThemes.Edit"}}</legend>
+      <label class="mst-row"><span>{{localize "ME5E.SheetThemes.Name"}}</span><input type="text" name="name" value="{{editing.name}}" maxlength="40"></label>
+      <div class="mcc-colors">
+        {{#each editing.colors}}
+        <label class="mcc-color"><input type="color" name="{{key}}" value="{{value}}"><span>{{label}}</span></label>
+        {{/each}}
+      </div>
+      <p class="mst-sub">{{localize "ME5E.SheetThemes.StartFrom"}}</p>
+      <div class="mcc-presets">
+        {{#each editing.presets}}
+        <button type="button" data-action="preset" data-preset="{{key}}"><span class="mcc-swatch" style="{{swatch}}"></span>{{label}}</button>
+        {{/each}}
+      </div>
+      <div class="mst-edit-buttons">
+        <button type="button" data-action="duplicate"><i class="fa-solid fa-copy"></i> {{localize "ME5E.SheetThemes.Duplicate"}}</button>
+        <button type="button" data-action="remove"><i class="fa-solid fa-trash"></i> {{localize "ME5E.SheetThemes.Delete"}}</button>
+      </div>
+    </fieldset>
+    {{/if}}
+    <fieldset>
+      <legend>{{localize "ME5E.SheetThemes.Options"}}</legend>
+      <label class="mst-row"><span>{{localize "ME5E.SheetThemes.Font"}}</span>
+        <select name="font">
+          {{#each fonts}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+        </select>
+      </label>
+      <label class="mst-check"><input type="checkbox" name="showCharacterColors" {{#if showCharacterColors}}checked{{/if}}>
+        <span>{{localize "ME5E.SheetColors.Setting.Name"}}</span></label>
+      <p class="hint">{{localize "ME5E.SheetThemes.CharacterColorsHint"}}</p>
+    </fieldset>
+  </div>
+  <footer class="mcc-footer">
+    <button type="submit"><i class="fa-solid fa-floppy-disk"></i> {{localize "ME5E.SheetThemes.Save"}}</button>
+  </footer>
+</div>

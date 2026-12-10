@@ -1,4 +1,5 @@
 import { applySheetColors } from "../sheet-colors.mjs";
+import { sheetThemeClass } from "../sheet-themes.mjs";
 import { MODULE_ID } from "../constants.mjs";
 import {
   activateBarrier, endBarrier, getBarrier, getReputation, getShields, getTechPoints, restoreShields, startShieldRecharge,
@@ -390,7 +391,7 @@ function ME5eSheetMixin(Base, { firstTab, profile = false }) {
     /** Force the dark holo look regardless of the user's light/dark UI setting. */
     _onRender(context, options) {
       super._onRender(context, options);
-      const theme = game.settings.get(MODULE_ID, "sheetTheme");
+      const theme = sheetThemeClass();
       const el = this.element;
       el.classList.remove("theme-light", "me5e-theme-default", "me5e-theme-paragon", "me5e-theme-renegade");
       el.classList.add("themed", "theme-dark", `me5e-theme-${theme}`);
@@ -576,11 +577,12 @@ export function registerME5eSheets() {
 }
 
 export function registerSettings() {
+  // Kept for older worlds and as a per-device fallback: players now pick in "Sheet Themes" (sheet-themes.mjs).
   game.settings.register(MODULE_ID, "sheetTheme", {
     name: "ME5E.Settings.Theme.Name",
     hint: "ME5E.Settings.Theme.Hint",
     scope: "client",
-    config: true,
+    config: false,
     type: String,
     choices: {
       default: "ME5E.Settings.Theme.Default",
@@ -635,9 +637,10 @@ export function registerItemSheetTheme() {
     if ( !el ) return;
     el.classList.remove(...THEME_CLASSES);
     if ( !game.settings.get(MODULE_ID, "themeItemSheets") ) return;
-    const theme = game.settings.get(MODULE_ID, "sheetTheme");
+    const theme = sheetThemeClass();
     el.classList.remove("theme-light");
     el.classList.add("me5e-sheet", "me5e-item-sheet", "themed", "theme-dark", `me5e-theme-${theme}`);
+    applySheetColors(app);
   });
 }
 
@@ -657,9 +660,10 @@ export function registerActorSheetTheme() {
     if ( !el || !THEMED_ACTOR_TYPES.has(type) ) return;
     el.classList.remove(...THEME_CLASSES, "me5e-actor-themed");
     if ( !game.settings.get(MODULE_ID, "themeItemSheets") ) return;
-    const theme = game.settings.get(MODULE_ID, "sheetTheme");
+    const theme = sheetThemeClass();
     el.classList.remove("theme-light");
     el.classList.add("me5e-sheet", "me5e-actor-themed", "themed", "theme-dark", `me5e-theme-${theme}`);
+    applySheetColors(app);
 
     // Vehicle HP is a heading, not a meter: give the themed bar its fill.
     if ( type === "vehicle" ) {

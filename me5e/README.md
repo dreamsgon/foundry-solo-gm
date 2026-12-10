@@ -256,3 +256,16 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
 - **Dragging fixed:** dnd5e treated the tab row (moved inside the window by this module) as hanging off the right
   edge, so character and NPC sheets couldn't be dragged sideways. The sheets now use Foundry's own window clamping.
 - Under 900px wide, the character sheet's inactive tabs show icons instead of names.
+
+## v0.28
+
+- **Sheet themes for every player:** each player picks how the Mass Effect sheets look for them, from Sheet Theme in
+  any ME5e sheet's header menu or Configure Settings > Choose Sheet Theme. Pick Alliance, Paragon, Renegade or one of
+  the species palettes, or make themes of your own (name, four colors, live preview), and choose a font. The choice
+  is saved on the player, so it follows them to any device and nobody else's view changes. A character's own Sheet
+  Colors still show on top, unless the player turns that off in the same window.
+- **Carolingian UI fix:** with Carolingian UI's sheet theming on (especially its horizontal sheet tabs), the ability
+  row floated over the Shields panel, the tabs vanished and inventory headers turned orange. Carolingian UI adds its
+  styles outside Foundry's style layers, where they beat every module's; while its sheet theming is on, this module
+  now adds its own sheet styles beside them with stronger selectors, so ME5e sheets keep their layout and every
+  other sheet keeps Carolingian UI's look.
