@@ -31,7 +31,7 @@
       {
         "id": "delvebound-art",
         "type": "module",
-        "reason": "Optional personal pack of Elder Scrolls game art for the emblems, birthsigns, attributes and schools. It is not published in this repository."
+        "reason": "Optional personal pack of Elder Scrolls game art for the emblems, birthsigns, attributes and schools. Build it on your own computer with tools/fetch-game-art.mjs (see the README)."
       }
     ]
   },
