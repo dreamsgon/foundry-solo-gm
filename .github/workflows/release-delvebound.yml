@@ -22,7 +22,7 @@ jobs:
           version=$(jq -r .version delvebound/module.json)
           tag="delvebound-dnd5e-v$version"
           if gh release view "$tag" >/dev/null 2>&1; then echo "$tag already released"; exit 0; fi
-          (cd delvebound && zip -r ../delvebound-dnd5e.zip module.json README.md scripts styles templates lang fonts art ui packs)
+          (cd delvebound && zip -r ../delvebound-dnd5e.zip module.json README.md scripts styles templates lang fonts art ui packs tools/fetch-game-art.mjs)
           cp delvebound/module.json delvebound-dnd5e.json
           gh release create "$tag" delvebound-dnd5e.zip delvebound-dnd5e.json --target "$GITHUB_SHA" --latest=false \
             --title "Delvebound v$version" \

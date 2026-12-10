@@ -58,9 +58,23 @@ In Foundry's setup screen: Add-on Modules → Install Module → paste this mani
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound/module.json
 ```
 
-The personal game-art pack (`delvebound-art`) is not published here. The module never needs it: without it, the
-bundled icons are used. Stand-in icons: game-icons.net (Lorc, Delapouite and contributors), CC BY 3.0,
-https://game-icons.net.
+The module never needs game art: without it, the bundled icons are used. Stand-in icons: game-icons.net (Lorc,
+Delapouite and contributors), CC BY 3.0, https://game-icons.net.
+
+### Game art pack (optional, personal)
+
+The Elder Scrolls art for the emblems, birthsigns, attributes and spell schools belongs to Bethesda, so it is not
+published here. The module ships the tool that builds the pack on your own computer from the UESP wiki instead.
+With Node 18 or newer, in a terminal:
+
+```
+cd <FoundryData>/modules/delvebound-dnd5e
+node tools/fetch-game-art.mjs ../delvebound-art
+```
+
+`<FoundryData>` is Foundry's user data folder (on Windows, `%LOCALAPPDATA%\FoundryVTT\Data`). Restart Foundry, then
+enable "Delvebound game art (personal)" in the world's module list. Run it again any time to fetch images that
+failed; images already saved are kept. To swap one image, replace its file in `delvebound-art/art/` and keep the name.
 
 ## Releasing a new version
 
