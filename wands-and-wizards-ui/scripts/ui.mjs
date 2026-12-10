@@ -37,6 +37,9 @@ const LABELS = {
 function characterPalette() {
   const actor = game.user?.character;
   if ( !actor ) return null;
+  // The sheet module knows the character's own sheet theme (house colours, a preset, or custom colours).
+  const theme = game.modules.get(SHEET_MODULE)?.active ? game.modules.get(SHEET_MODULE).api?.getTheme?.(actor) : null;
+  if ( theme?.colors?.length >= 2 ) return { colors: theme.colors, ink: theme.ink, text: theme.text };
   for ( const item of actor.items ) {
     const f = item.flags?.[SHEET_MODULE];
     if ( (f?.kind === "house") && Array.isArray(f.colors) && f.colors.length >= 2 ) {
@@ -146,6 +149,9 @@ Hooks.once("ready", () => {
 
 // The "my character's house" palette changes when the character or its house does.
 Hooks.on("updateUser", (user, changes) => { if ( user.isSelf && ("character" in changes) ) applyPalette(); });
+Hooks.on("updateActor", (actor, changes) => {
+  if ( (actor === game.user?.character) && foundry.utils.hasProperty(changes, `flags.${SHEET_MODULE}`) ) applyPalette();
+});
 for ( const hook of ["createItem", "updateItem", "deleteItem"] ) {
   Hooks.on(hook, item => { if ( item.parent && (item.parent === game.user?.character) ) applyPalette(); });
 }
