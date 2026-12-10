@@ -48,7 +48,7 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/me5e-ui/module.
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound/module.json
 ```
 
-See [delvebound/README.md](delvebound/README.md) for what it does and how it is released. The optional Elder Scrolls art pack is not published here; the module ships `tools/fetch-game-art.mjs`, which builds it on your own computer (see that README's "Game art pack" section).
+See [delvebound/README.md](delvebound/README.md) for what it does and how it is released. The optional [Delvebound art](delvebound-art/) pack of original painted art installs with its own manifest URL, `https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound-art/module.json`. The games' own art is not published here; the module ships `tools/fetch-game-art.mjs`, which builds a personal pack on your own computer (see that README's "Game art pack" section).
 
 ## Delvebound UI for dnd5e
 

@@ -26,7 +26,7 @@ keeps every 5e feature (advancement, activities, effects, rolls) working.
 | Sheet | **Delvebound Character Sheet**, the default for characters. Seven themes in Configure Settings → "Sheet theme" (each player picks their own, and a character can have its own style: see Character styles): **Imperial** (parchment, leather and gold under a night sky), **Daedric** (black and ember), **Dwemer** (brass and verdigris), and four styled after the games' menus: **Daggerfall** (bevelled steel-blue panels, yellow text), **Morrowind** (black glass, thin bronze frames), **Oblivion** (parchment and brown ink) and **Skyrim** (smoke black, silver rules, tapered bars). Health is red, magicka blue, hit dice gold. |
 | Character styles | Each character can have its own look. Its owner (or the GM) picks **Sheet style** from the sheet window's menu (⋮) and chooses a theme, fonts, painted textures on or off, an accent colour, a trim colour and a header picture. Everyone who opens that sheet sees it, and the character's item and spell sheets match it. Anything left on its default follows each viewer's own settings. A viewer can untick Configure Settings → "Show characters in their own style" to see every sheet in their own theme. |
 | Item sheets | Item, spell and activity sheets wear the same theme and fonts (Configure Settings → "Theme item and spell sheets"). NPC sheets keep dnd5e's look. |
-| Art | Each theme's emblem hangs faintly in the header sky. Saving throws carry an attribute mark, Hit Points and Magicka a vitals mark, and spells a mark for their Tamrielic school (abjuration and transmutation → Alteration, conjuration and necromancy → Conjuration, evocation → Destruction, illusion and enchantment → Illusion, divination → Mysticism, any healing spell → Restoration). The bundled icons are from game-icons.net. A separate personal art pack (`delvebound-art`), which is not published here, can swap in other art; without it the bundled icons are used and birthsigns show their constellations. |
+| Art | Each theme's emblem hangs faintly in the header sky. Saving throws carry an attribute mark, Hit Points and Magicka a vitals mark, and spells a mark for their Tamrielic school (abjuration and transmutation → Alteration, conjuration and necromancy → Conjuration, evocation → Destruction, illusion and enchantment → Illusion, divination → Mysticism, any healing spell → Restoration). The bundled icons are from game-icons.net. The optional [Delvebound art](../delvebound-art/) pack (`delvebound-art`) swaps in original painted art; without it, or for any slot it doesn't fill yet, the bundled icons are used and birthsigns show their constellations. |
 | Textures | Each theme has three painted textures made with the OpenAI image API: a sky picture behind the sheet header, and page and panel textures that add grain, stains and veins to windows, the sidebar card and the sidebar. They start off: turn them on with Configure Settings → "Painted textures". |
 | Interface, dialogs and chat | The separate **Delvebound UI** module (the [`delvebound-ui`](../delvebound-ui/) folder) themes Foundry's whole interface, the cast, roll and rest dialogs and the chat cards. It follows this module's theme and fonts when both are on. |
 | Fonts | Each theme has its own Google Fonts, bundled in the module so they work offline: Imperial (Cinzel, EB Garamond), Daedric (Grenze Gotisch, Alegreya), Dwemer (Marcellus SC, Spectral), Daggerfall (Jacquard 24, Pixelify Sans, Alegreya), Morrowind (Almendra SC, Sorts Mill Goudy), Oblivion (IM Fell English, Marcellus SC), Skyrim (Jost, Barlow Condensed). Configure Settings → "Sheet fonts" lets you use one theme's fonts with another theme. |
@@ -62,11 +62,19 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound/modu
 The module never needs game art: without it, the bundled icons are used. Stand-in icons: game-icons.net (Lorc,
 Delapouite and contributors), CC BY 3.0, https://game-icons.net.
 
+### Art pack (optional)
+
+Install the [Delvebound art](../delvebound-art/) pack of original painted art with its own manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound-art/module.json
+```
+
 ### Game art pack (optional, personal)
 
-The Elder Scrolls art for the emblems, birthsigns, attributes and spell schools belongs to Bethesda, so it is not
-published here. The module ships the tool that builds the pack on your own computer from the UESP wiki instead.
-With Node 18 or newer, in a terminal:
+The games' own art belongs to Bethesda, so it is not published here. Instead, the module ships a tool that builds a
+personal pack from the UESP wiki on your own computer. It uses the same module id (`delvebound-art`), so it replaces
+the painted pack. With Node 18 or newer, in a terminal:
 
 ```
 cd <FoundryData>/modules/delvebound-dnd5e
