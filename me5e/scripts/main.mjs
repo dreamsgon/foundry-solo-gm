@@ -10,6 +10,8 @@ import { registerPowercastingHooks } from "./powercasting.mjs";
 import { comboOf, registerPrimerHooks, registerPrimerSettings } from "./primers.mjs";
 import { registerMissionComputer } from "./mission-computer.mjs";
 import { openSheetColors, registerSheetColors } from "./sheet-colors.mjs";
+import { registerCrlngnCompat } from "./compat-crlngn.mjs";
+import { openSheetThemes, registerSheetThemes } from "./sheet-themes.mjs";
 import * as resources from "./resources.mjs";
 
 const F = `flags.${MODULE_ID}`;
@@ -34,11 +36,13 @@ Hooks.once("init", () => {
   registerPrimerHooks();
   registerMissionComputer();
   registerSheetColors();
+  registerSheetThemes();
+  registerCrlngnCompat();
   registerRestAndCombatHooks();
   resources.registerShieldBar();
 
   // Small API for macros, e.g. game.modules.get("me5e-dnd5e").api.activateBarrier(actor)
-  game.modules.get(MODULE_ID).api = { ...resources, reloadWeapon, comboOf, openSheetColors };
+  game.modules.get(MODULE_ID).api = { ...resources, reloadWeapon, comboOf, openSheetColors, openSheetThemes };
 });
 
 Hooks.once("ready", () => {

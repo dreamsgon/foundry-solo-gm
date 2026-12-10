@@ -1,2 +1,25 @@
 /* Custom sheet colors: soften the transition when colors are previewed or changed. */
 .dnd5e2.me5e-sheet.me5e-custom-colors { transition: background-color .2s ease; }
+
+/* Sheet Themes: each player's picker */
+.me5e-sheet-themes .mst-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 6px; }
+.me5e-sheet-themes .mst-card {
+  display: flex; align-items: center; gap: 8px; height: 34px; padding: 0 10px; margin: 0;
+  font-size: 12px; text-align: start; justify-content: flex-start; overflow: hidden;
+}
+.me5e-sheet-themes .mst-card .mst-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me5e-sheet-themes .mst-card .mcc-swatch { flex: none; width: 30px; height: 14px; }
+.me5e-sheet-themes .mst-card.active {
+  border-color: var(--color-warm-2, #ff8a1f);
+  box-shadow: 0 0 0 1px var(--color-warm-2, #ff8a1f), 0 0 8px color-mix(in srgb, var(--color-warm-2, #ff8a1f) 45%, transparent);
+  font-weight: bold;
+}
+.me5e-sheet-themes .mst-new { border-style: dashed; justify-content: center; }
+.me5e-sheet-themes .mst-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.me5e-sheet-themes .mst-row > span { flex: 0 0 90px; }
+.me5e-sheet-themes .mst-row > :is(input, select) { flex: 1; }
+.me5e-sheet-themes .mst-check { display: flex; align-items: center; gap: 8px; }
+.me5e-sheet-themes .mst-sub { margin: 10px 0 6px; font-size: 12px; opacity: .8; }
+.me5e-sheet-themes .mst-edit-buttons { display: flex; gap: 6px; }
+.me5e-sheet-themes .mst-edit-buttons button { flex: 1; }
+.me5e-sheet-themes fieldset .hint { margin: 6px 0 0; }

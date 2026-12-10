@@ -1,0 +1,148 @@
+/* ==========================================================================
+   Carolingian UI compatibility (see scripts/compat-crlngn.mjs).
+   Carolingian UI's sheet theming restyles every dnd5e sheet from outside Foundry's cascade layers, so it beats
+   module styles. While it's on, the module adds a copy of its sheet styles (this file included) with stronger
+   selectors, so the ME5e look holds on ME5e sheets and every other sheet keeps Carolingian UI's.
+   These rules undo what Carolingian UI adds that the ME5e styles don't otherwise set.
+   ========================================================================== */
+
+/* ---------- Sheet theming ---------- */
+body.crlngn-ui.crlngn-sheets .dnd5e2.sheet.me5e-sheet {
+  /* Carolingian UI's tinted wash across the top of character sheets */
+  &.actor .window-content::after { display: none; }
+}
+
+/* ---------- Horizontal sheet tabs ----------
+   This option pushes the ability row 150-215px down, moves the tab strip into a scroll wrapper (taking away
+   its tabs-right class), pads the main column and re-skins the ability cards. */
+body.crlngn-ui.crlngn-sheets.crlngn-sheet-tabs .dnd5e2.sheet.actor.me5e-sheet:is(.character, .npc) {
+
+  /* The scroll wrapper and its arrow buttons step aside, so the tab strip is placed by the ME5e layout. */
+  .crlngn-tab-scroll-wrapper { display: contents !important; }
+  .crlngn-tab-scroll-btn { display: none !important; }
+
+  .sheet-body { order: 0; margin-block-start: 0; }
+  .sheet-body .main-content { padding: var(--me5e-chrome) var(--dnd5e-sheet-gutter) 8px; }
+  &.tab-details .tab-body { padding-block-start: 2px; }
+  /* The tab list scrolls as a whole (the tab body); the tab inside it shouldn't reserve a second scrollbar. */
+  .sheet-body .tab-body > .tab { overflow: visible; scrollbar-gutter: auto; }
+  .sheet-header > .left { padding-inline-end: 150px; }
+
+  /* ---------- Ability cards ---------- */
+  .ability-scores,
+  .ability-scores.fadeout {
+    block-size: var(--me5e-abil-h);
+    min-block-size: 0;
+    opacity: 1;
+    z-index: 2;
+    transition: inset 450ms ease;
+  }
+  .ability-scores .rows,
+  .ability-scores.optional-ability-0 .rows {
+    flex-direction: row;
+    align-items: normal;
+    justify-content: normal;
+    gap: 8px;
+    inline-size: auto;
+    padding: 10px 2px 0;
+    overflow: visible;
+  }
+  .ability-scores .ability-score,
+  .ability-scores .ability-score.flipped {
+    flex: 1 1 0;
+    min-inline-size: 0;
+    max-inline-size: none;
+    inline-size: auto;
+    block-size: 70px;
+    padding: 6px 2px 6px;
+    font-weight: normal;
+  }
+  .ability-scores .ability-score:not(.does-not-exist) .label,
+  .ability-scores .ability-score.flipped .label {
+    margin: 0;
+    font-size: 11px;
+  }
+  .ability-scores .ability-score:not(.does-not-exist) .mod,
+  .ability-scores .ability-score.flipped .mod { padding: 0; }
+  .ability-scores .ability-score:not(.does-not-exist) .score,
+  .ability-scores .ability-score.flipped .score {
+    order: 2;
+    margin: 0;
+    block-size: 16px;
+    font-size: 11px;
+    line-height: normal;
+    background: none !important;
+    color: var(--me5e-muted) !important;
+  }
+  .ability-scores .ability-score:not(.does-not-exist) .score > input,
+  .ability-scores .ability-score.flipped .score > input {
+    margin: 0;
+    block-size: 18px;
+    color: var(--me5e-secondary-bright);
+  }
+  /* The card shape: Carolingian UI swaps in dnd5e's own tab artwork here. */
+  .ability-scores .ability-score::before {
+    background: var(--me5e-shape-stroke, var(--me5e-primary)) !important;
+    border-radius: 0 !important;
+  }
+
+  /* ---------- Tab strip ---------- */
+  &.vertical-tabs nav.tabs {
+    position: absolute;
+    inset: calc(var(--me5e-chrome) + var(--me5e-header-h) + var(--me5e-abil-h)) var(--dnd5e-sheet-gutter) auto var(--me5e-col);
+    inline-size: auto;
+    block-size: var(--me5e-tabs-h);
+    margin: 0;
+    padding: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: row;
+    justify-content: normal;
+    align-items: stretch;
+    gap: 0;
+    font-size: inherit;
+    background: none;
+    border: none;
+    border-block-end: 1px solid var(--me5e-line);
+    overflow-x: auto;
+    transition: inset 450ms ease;
+  }
+  &.npc.vertical-tabs nav.tabs { padding: 0; }
+  &.vertical-tabs nav.tabs > a.item {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    block-size: auto;
+    padding: 0 6px;
+    border: none;
+    border-block-end: 2px solid transparent;
+    filter: none;
+    opacity: 1;
+    font-weight: bold;
+    line-height: normal;
+    color: var(--me5e-muted);
+  }
+  &.vertical-tabs nav.tabs > a.item:hover { color: var(--me5e-text); filter: none; }
+  &.vertical-tabs nav.tabs > a.item.active {
+    color: var(--me5e-text);
+    filter: none;
+    border-block-end-color: var(--me5e-secondary);
+  }
+  &.vertical-tabs nav.tabs > a.item::after {
+    content: attr(aria-label);
+    position: static;
+    display: inline;
+    inline-size: auto;
+    block-size: auto;
+    line-height: normal;
+  }
+}
+
+/* Narrow windows: icons only, as on the plain ME5e sheet. */
+@container me5e-sheet (max-width: 700px) {
+  body.crlngn-ui.crlngn-sheets.crlngn-sheet-tabs .dnd5e2.sheet.actor.me5e-sheet:is(.character, .npc).vertical-tabs nav.tabs > a.item:not(.active)::after { content: none; }
+}
+@container me5e-sheet (max-width: 900px) {
+  body.crlngn-ui.crlngn-sheets.crlngn-sheet-tabs .dnd5e2.sheet.actor.me5e-sheet.character.vertical-tabs nav.tabs > a.item:not(.active)::after { content: none; }
+}
