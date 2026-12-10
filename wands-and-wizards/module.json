@@ -2,7 +2,7 @@
   "id": "wands-and-wizards",
   "title": "Wands & Wizards",
   "description": "A custom character sheet and compendiums for the Wands & Wizards homebrew and its Witches & Snitches supplement: houses, wands, casting styles, and schools of magic as drag-in items, plus sorcery points, Dark magic corruption, and wizarding skills, built on the dnd5e character sheet.",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "authors": [
     {
       "name": "Dreams"
@@ -289,7 +289,7 @@
       ]
     }
   ],
-  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/wands-and-wizards-v0.8.0/wands-and-wizards.zip",
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/wands-and-wizards-v0.9.0/wands-and-wizards.zip",
   "url": "https://github.com/dreamsgon/foundry-solo-gm",
   "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizards/module.json"
 }

@@ -355,3 +355,38 @@ export const WAND_TRAITS = {
     awakened: "Your hit point maximum increases by an amount equal to your level when you gain this feat. Whenever you gain a level thereafter, your hit point maximum increases by an additional one hit point.",
     exalted: "Your hit point maximum increases by an amount equal to twice your level when you gain this feat. Whenever you gain a level thereafter, your hit point maximum increases by an additional 2 hit points." }
 };
+
+/* -------------------------------------------- */
+/*  Sheet themes                                */
+/* -------------------------------------------- */
+
+/**
+ * Colour themes a player can pick for their character's sheet, besides the houses.
+ * Header text, accent and glow colours are worked out from the two colours.
+ */
+export const THEMES = {
+  parchment: { label: "WNW.Theme.Preset.Parchment", colors: ["#3b2a1a", "#c9a45c"] },
+  midnight: { label: "WNW.Theme.Preset.Midnight", colors: ["#1b1f3b", "#b9a4ff"] },
+  rose: { label: "WNW.Theme.Preset.Rose", colors: ["#8e2c48", "#f2c6d0"] },
+  forest: { label: "WNW.Theme.Preset.Forest", colors: ["#2f4f2f", "#c8b46a"] },
+  ocean: { label: "WNW.Theme.Preset.Ocean", colors: ["#0b4f6c", "#7ad1e0"] },
+  ember: { label: "WNW.Theme.Preset.Ember", colors: ["#7a2a0c", "#f0a03c"] },
+  silver: { label: "WNW.Theme.Preset.Silver", colors: ["#4a4f57", "#d8dde3"] },
+  plum: { label: "WNW.Theme.Preset.Plum", colors: ["#4a1942", "#e0b0d5"] },
+  phoenix: { label: "WNW.Theme.Preset.Phoenix", colors: ["#9b1c1c", "#ffb627"] },
+  patronus: { label: "WNW.Theme.Preset.Patronus", colors: ["#2b4a6f", "#cfe8ff"] }
+};
+
+/** Page backgrounds for the sheet. */
+export const PAPERS = {
+  parchment: "WNW.Theme.Paper.Parchment",
+  aged: "WNW.Theme.Paper.Aged",
+  clean: "WNW.Theme.Paper.Clean",
+  vellum: "WNW.Theme.Paper.Vellum"
+};
+
+/** Body fonts for the sheet. */
+export const FONTS = {
+  fell: "WNW.Theme.Font.Fell",
+  garamond: "WNW.Theme.Font.Garamond"
+};
