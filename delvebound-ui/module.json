@@ -2,7 +2,7 @@
   "id": "delvebound-ui",
   "title": "Delvebound UI for dnd5e",
   "description": "Personal-use module: the Delvebound Elder Scrolls themes (Imperial, Daedric, Dwemer, Daggerfall, Morrowind, Oblivion, Skyrim) for Foundry's whole interface, dnd5e's cast, roll and rest dialogs, and chat cards. Works alone, and follows the Delvebound sheet module's theme when both are on.",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "authors": [
     {
       "name": "Dreams"
@@ -57,5 +57,5 @@
   ],
   "url": "https://github.com/dreamsgon/foundry-solo-gm",
   "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/delvebound-ui/module.json",
-  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/delvebound-ui-v0.3.3/delvebound-ui.zip"
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/delvebound-ui-v0.3.4/delvebound-ui.zip"
 }

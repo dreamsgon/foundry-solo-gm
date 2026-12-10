@@ -1,3 +1,4 @@
+import { SPELL_SCHOOLS } from "./spell-schools.mjs";
 /**
  * Art slots shared by the Delvebound sheet and UI modules.
  *
@@ -40,6 +41,7 @@ export const ART_SLOTS = {
   "school-destruction": { icon: "fireball", source: "OBR-icon-magic-Destruction.png" },
   "school-illusion": { icon: "invisible", source: "OBR-icon-magic-Illusion.png" },
   "school-mysticism": { icon: "crystal-ball", source: "OBR-icon-magic-Mysticism.png" },
+  "school-necromancy": { icon: "daemon-skull", source: "SKY-icon-magic-Necromancy.png" },
   "school-restoration": { icon: "healing", source: "OBR-icon-magic-Restoration.png" },
 
   // Birthsigns have no stand-in icon: without the pack the sheet draws the constellation.
@@ -48,21 +50,26 @@ export const ART_SLOTS = {
     { icon: null, source: `OBR-birthsign-${k[0].toUpperCase()}${k.slice(1)}.png` }]))
 };
 
-/** dnd5e spell schools, folded into the six Tamrielic schools. */
+/** dnd5e spell schools, folded into the Tamrielic schools, for spells chapter 11 doesn't list. */
 export const SCHOOL_MAP = {
-  abj: "alteration", trs: "alteration",
-  con: "conjuration", nec: "conjuration",
-  evo: "destruction",
+  abj: "alteration", trs: "alteration", alt: "alteration",
+  con: "conjuration",
+  nec: "necromancy",
+  evo: "destruction", des: "destruction",
   ill: "illusion", enc: "illusion",
-  div: "mysticism"
+  div: "mysticism", mys: "mysticism",
+  res: "restoration"
 };
 
-/** Spells that heal read as Restoration, whatever their 5e school. */
+/** The Tamrielic school of a spell: chapter 11's list by name first, then its school key, then healing reads as Restoration. */
 export function tamrielicSchool(item) {
-  const activities = item.system.activities;
-  const heals = activities?.some?.(a => a.type === "heal") ?? false;
+  const byName = SPELL_SCHOOLS[item.name?.toLowerCase().replace(/[’]/g, "'").trim()];
+  if ( byName ) return byName;
+  const key = item.system.school;
+  if ( ["alt", "des", "mys", "res"].includes(key) ) return SCHOOL_MAP[key];
+  const heals = item.system.activities?.some?.(a => a.type === "heal") ?? false;
   if ( heals ) return "restoration";
-  return SCHOOL_MAP[item.system.school] ?? null;
+  return SCHOOL_MAP[key] ?? null;
 }
 
 let pack = {};

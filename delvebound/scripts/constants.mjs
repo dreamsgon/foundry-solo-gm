@@ -95,3 +95,55 @@ export const BIRTHSIGNS = {
     lines: [[0, 1], [0, 2], [1, 3], [2, 4], [1, 2], [3, 4], [3, 5], [4, 6], [5, 6]]
   }
 };
+
+/**
+ * The seven weapon categories of chapter 5. Each is a dnd5e weapon type and a weapon proficiency (`prof`).
+ */
+export const WEAPON_CATEGORIES = {
+  blunt: { prof: "blu", ranged: false },
+  shortBlade: { prof: "sbl", ranged: false },
+  longBlade: { prof: "lbl", ranged: false },
+  axe: { prof: "axe", ranged: false },
+  polearm: { prof: "pol", ranged: false },
+  handToHand: { prof: "h2h", ranged: false },
+  marksman: { prof: "mrk", ranged: true }
+};
+
+/**
+ * Magicka points and highest spell level by class level, from the class tables. Index 0 is 1st level.
+ * A character with one of these as their only spellcasting class uses its table; anyone else adds up their slots
+ * at magicka cost, which is the book's multiclass table.
+ */
+export const MAGICKA_TABLES = {
+  bard: {
+    points: [4, 6, 14, 17, 27, 32, 38, 44, 57, 64, 73, 73, 83, 83, 94, 94, 107, 114, 123, 133],
+    level: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 9, 9]
+  },
+  mage: {
+    points: [4, 6, 14, 17, 27, 32, 38, 44, 57, 64, 73, 73, 83, 83, 94, 94, 107, 114, 123, 133],
+    level: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 9, 9]
+  },
+  necromancer: {
+    points: [4, 6, 14, 17, 27, 32, 38, 44, 57, 64, 73, 73, 83, 83, 94, 94, 107, 114, 123, 133],
+    level: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 9, 9]
+  },
+  sorcerer: {
+    points: [5, 8, 17, 21, 32, 40, 47, 55, 71, 80, 91, 91, 103, 103, 117, 117, 133, 142, 153, 166],
+    level: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 9, 9]
+  },
+  nightblade: {
+    points: [4, 6, 14, 17, 27, 32, 38, 44, 57, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64],
+    level: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+  },
+  crusader: {
+    points: [0, 4, 5, 6, 10, 14, 15, 17, 22, 27, 29, 32, 35, 38, 41, 44, 50, 57, 60, 64],
+    level: [0, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5]
+  },
+  spellsword: {
+    points: [0, 4, 5, 6, 10, 14, 15, 17, 22, 27, 29, 32, 35, 38, 41, 44, 50, 57, 60, 64],
+    level: [0, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5]
+  }
+};
+
+/** Classes that regain only half their spent magicka on a long rest, and none on a short rest (Stunted Magicka). */
+export const STUNTED_CLASSES = ["sorcerer"];

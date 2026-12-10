@@ -1,4 +1,4 @@
-import { DEFAULT_MAGICKA_COSTS, MODULE_ID, loc } from "./constants.mjs";
+import { DEFAULT_MAGICKA_COSTS, MAGICKA_TABLES, MODULE_ID, STUNTED_CLASSES, loc } from "./constants.mjs";
 
 /**
  * Magicka points in place of spell slots.
@@ -12,6 +12,15 @@ import { DEFAULT_MAGICKA_COSTS, MODULE_ID, loc } from "./constants.mjs";
  * - Casting a leveled spell spends magicka equal to the cost of the level it's cast at, and never uses a slot.
  * - The highest level you can cast is still the highest slot level you have.
  * - A long rest restores all magicka.
+ *
+ * On top of that, from the Basic Rules:
+ * - A character whose only spellcasting class has its own magicka table (the sorcerer's is bigger, the nightblade's
+ *   stops at 5th level) uses that table instead of the slots.
+ * - Items can add magicka with a formula in flags.delvebound-dnd5e.magickaBonus (the Apprentice and Atronach
+ *   birthsigns, the Altmer's Highborn trait), or slow its recovery with flags.delvebound-dnd5e.magickaRegen
+ *   (a fraction: the Atronach regains half). Sorcerers regain half on a long rest and none on a short one.
+ * - A spell of 6th level or higher can be cast once per level until a long rest.
+ * - Optional: a short rest restores twice the casting attribute modifier.
  */
 
 const F = `flags.${MODULE_ID}.magicka`;
@@ -47,13 +56,55 @@ export function magickaFromSlots(spells, costs=DEFAULT_MAGICKA_COSTS) {
   return { total, maxLevel };
 }
 
+/** The actor's spellcasting classes. */
+const casterClasses = actor => Object.values(actor?.classes ?? {})
+  .filter(c => (c.system.spellcasting?.progression ?? "none") !== "none" || MAGICKA_TABLES[c.identifier]);
+
+/** Magicka and highest spell level from a class table, when the actor's only caster class has one. */
+function fromClassTable(actor) {
+  const casters = casterClasses(actor);
+  if ( casters.length !== 1 ) return null;
+  const cls = casters[0];
+  const table = MAGICKA_TABLES[cls.identifier];
+  if ( !table ) return null;
+  const i = Math.clamp((cls.system.levels ?? 1) - 1, 0, 19);
+  return { total: table.points[i], maxLevel: table.level[i] };
+}
+
+/** Bonus magicka from owned items' magickaBonus formulas. */
+function itemBonus(actor) {
+  let bonus = 0;
+  const data = actor?.getRollData?.() ?? {};
+  for ( const item of actor?.items ?? [] ) {
+    const formula = item.flags?.[MODULE_ID]?.magickaBonus;
+    if ( !formula ) continue;
+    try {
+      const expr = Roll.replaceFormulaData(String(formula), { ...data, item: item.getRollData?.().item ?? {} }, { missing: 0 });
+      bonus += Number(Roll.safeEval(expr)) || 0;
+    } catch ( err ) { console.warn(`${MODULE_ID} | Bad magickaBonus on ${item.name}`, err); }
+  }
+  return bonus;
+}
+
+/** Fraction of spent magicka regained on a long rest. */
+export function regainFraction(actor) {
+  let fraction = 1;
+  if ( casterClasses(actor).some(c => STUNTED_CLASSES.includes(c.identifier)) ) fraction *= 0.5;
+  for ( const item of actor?.items ?? [] ) {
+    const f = Number(item.flags?.[MODULE_ID]?.magickaRegen);
+    if ( f > 0 && f < 1 ) fraction *= f;
+  }
+  return fraction;
+}
+
 /** Everything the sheet needs to show an actor's magicka. */
 export function getMagicka(actor) {
   const flags = actor?.flags?.[MODULE_ID]?.magicka ?? {};
   const costs = magickaCosts();
-  const { total, maxLevel } = magickaFromSlots(actor?.system?.spells, costs);
+  const slots = magickaFromSlots(actor?.system?.spells, costs);
+  const { total, maxLevel } = fromClassTable(actor) ?? slots;
   const override = Number(flags.override) || 0;
-  const bonus = Number(flags.bonus) || 0;
+  const bonus = (Number(flags.bonus) || 0) + itemBonus(actor);
   const max = Math.max(0, (override || total) + bonus);
   const spent = Math.clamp(Number(flags.spent) || 0, 0, max);
   return {
@@ -63,6 +114,9 @@ export function getMagicka(actor) {
   };
 }
 
+/** Levels of 6th or higher already cast since the last long rest. */
+const highUsed = actor => new Set(actor?.flags?.[MODULE_ID]?.magicka?.high ?? []);
+
 /** Set remaining magicka (stored as spent, so the max can change underneath it). */
 export function setMagicka(actor, value) {
   const { max } = getMagicka(actor);
@@ -70,7 +124,7 @@ export function setMagicka(actor, value) {
 }
 
 export function restoreMagicka(actor) {
-  return actor.update({ [`${F}.spent`]: 0 });
+  return actor.update({ [`${F}.spent`]: 0, [`${F}.high`]: [] });
 }
 
 /** Does this spell cast with magicka? Cantrips, rituals cast as rituals, and innate/at-will spells don't. */
@@ -109,12 +163,31 @@ export function registerMagickaHooks() {
       ui.notifications.warn(loc("Magicka.NotEnough", { item: item.name, cost, remaining: magicka.value }));
       return false;
     }
+    const limit = game.settings.get(MODULE_ID, "highLevelLimit");
+    const used = highUsed(actor);
+    if ( limit && (level >= 6) && used.has(level) ) {
+      ui.notifications.warn(loc("Magicka.HighUsed", { level: CONFIG.DND5E.spellLevels[level] }));
+      return false;
+    }
     foundry.utils.setProperty(updates.actor, `${F}.spent`, magicka.spent + cost);
+    if ( limit && (level >= 6) ) foundry.utils.setProperty(updates.actor, `${F}.high`, [...used, level]);
   });
 
   Hooks.on("dnd5e.preRestCompleted", (actor, result) => {
-    if ( result.type !== "long" ) return;
-    foundry.utils.setProperty(result.updateData, `${F}.spent`, 0);
+    const { spent } = getMagicka(actor);
+    if ( result.type === "long" ) {
+      const regained = Math.max(1, Math.ceil(spent * regainFraction(actor)));
+      foundry.utils.setProperty(result.updateData, `${F}.spent`, Math.max(0, spent - regained));
+      foundry.utils.setProperty(result.updateData, `${F}.high`, []);
+      return;
+    }
+    // Variant: regaining magicka on a short rest. Sorcerers can't.
+    if ( (result.type !== "short") || !spent || !game.settings.get(MODULE_ID, "shortRestMagicka") ) return;
+    const casters = casterClasses(actor);
+    if ( !casters.length || casters.some(c => STUNTED_CLASSES.includes(c.identifier)) ) return;
+    const mod = Math.max(...casters.map(c => actor.system.abilities?.[c.system.spellcasting?.ability]?.mod ?? 0));
+    const regained = Math.max(0, 2 * mod);
+    if ( regained ) foundry.utils.setProperty(result.updateData, `${F}.spent`, Math.max(0, spent - regained));
   });
 
   patchUsageDialog();
@@ -133,13 +206,13 @@ function patchUsageDialog() {
     const item = this.activity?.item;
     if ( !context.spellSlots?.options || context.linkedActivity || !usesMagicka(item) ) return context;
     const actor = item.actor;
-    const { value: remaining } = getMagicka(actor);
+    const { value: remaining, maxLevel } = getMagicka(actor);
     const spells = actor.system.spells ?? {};
     const consume = this.config.consume !== false;
     const options_ = [];
     for ( const opt of context.spellSlots.options ) {
       const level = opt.value === "pact" ? Number(spells.pact?.level) : Number(String(opt.value).replace("spell", ""));
-      if ( !level ) continue;
+      if ( !level || (maxLevel && (level > maxLevel)) ) continue;
       const cost = costForLevel(level);
       if ( options_.some(o => o.level === level) ) continue;
       options_.push({

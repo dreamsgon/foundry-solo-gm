@@ -261,8 +261,8 @@ body.delve-ui.delve-ui.delve-theme-skyrim {
   --delve-magicka-2: #4b86e6;
   --delve-health-1: #6a0f0f;
   --delve-health-2: #b8231e;
-  --delve-hd-1: #2e4a26;
-  --delve-hd-2: #6aa04e;
+  --delve-hd-1: #3a3a3a;
+  --delve-hd-2: #9c9c9c;
   --delve-paper:
     radial-gradient(ellipse at 50% -20%, rgb(255 255 255 / 7%), transparent 60%),
     linear-gradient(var(--delve-parchment), var(--delve-parchment-2));

@@ -2,7 +2,8 @@ import { BIRTHSIGNS, MODULE_ID, loc } from "./constants.mjs";
 import { costForLevel, getMagicka, magickaCosts, restoreMagicka, setMagicka } from "./magicka.mjs";
 import { THEMES, applyTheme, currentTheme } from "./theme.mjs";
 import { applyEmblem, artFor, artHTML, tamrielicSchool } from "./art.mjs";
-import { birthsignHTML, headerSublineHTML, magickaMeterHTML, sortFavorites, spellSectionCostHTML } from "./sheet-parts.mjs";
+import { birthsignHTML, headerSublineHTML, magickaMeterHTML, sortFavorites, spellSectionCostHTML, staminaMeterHTML } from "./sheet-parts.mjs";
+import { getStamina, restoreStamina, setStamina } from "./stamina.mjs";
 
 const F = `flags.${MODULE_ID}`;
 const FAVORITES_TEMPLATE = `modules/${MODULE_ID}/templates/favorites-tab.hbs`;
@@ -75,6 +76,7 @@ export function registerSheets() {
       this.#renderHeader(el);
       this.#renderBirthsign(el, editMode);
       this.#renderMagicka(el, editMode);
+      this.#renderStamina(el, editMode);
       this.#renderSpellCosts(el);
       this.#renderArt(el);
     }
@@ -88,7 +90,8 @@ export function registerSheets() {
       }
       const vitals = [
         [el.querySelector(".sidebar .meter.hit-points")?.closest(".meter-group"), "vital-hp"],
-        [el.querySelector(".sidebar .delve-magicka-group"), "vital-magicka"]
+        [el.querySelector(".sidebar .delve-magicka-group"), "vital-magicka"],
+        [el.querySelector(".sidebar .delve-stamina-group"), "vital-stamina"]
       ];
       for ( const [group, key] of vitals ) {
         const label = group?.querySelector(":scope > .label > span:first-child");
@@ -172,17 +175,36 @@ export function registerSheets() {
       hp.insertAdjacentHTML("afterend", magickaMeterHTML(magicka, {
         editable: editMode, owner: this.actor.isOwner, t, flag: `${F}.magicka`
       }));
-      const group = hp.nextElementSibling;
-      const input = group.querySelector(".delve-magicka-value");
+      this.#wirePool(hp.nextElementSibling, "Magicka", setMagicka, restoreMagicka);
+    }
+
+    /** The Stamina bar, after Magicka (or Hit Points), when the Fighters Guild rules are on. */
+    #renderStamina(el, editMode) {
+      el.querySelector(".delve-stamina-group")?.remove();
+      if ( !game.settings.get(MODULE_ID, "stamina") ) return;
+      const stamina = getStamina(this.actor);
+      if ( !stamina.show && !editMode ) return;
+      const anchor = el.querySelector(".sidebar .delve-magicka-group")
+        ?? el.querySelector(".sidebar .meter.hit-points")?.closest(".meter-group");
+      if ( !anchor ) return;
+      anchor.insertAdjacentHTML("afterend", staminaMeterHTML(stamina, {
+        editable: editMode, owner: this.actor.isOwner, t, flag: `${F}.stamina`
+      }));
+      this.#wirePool(anchor.nextElementSibling, "Stamina", setStamina, restoreStamina);
+    }
+
+    /** Current-value input and restore button of a Magicka or Stamina bar. */
+    #wirePool(group, kind, set, restore) {
+      const input = group?.querySelector(".delve-pool-value");
       input?.addEventListener("change", event => {
         event.stopPropagation();
-        setMagicka(this.actor, event.currentTarget.value);
+        set(this.actor, event.currentTarget.value);
       });
       input?.addEventListener("focus", event => event.currentTarget.select());
-      group.querySelector('[data-delve-action="restoreMagicka"]')?.addEventListener("click", event => {
+      group?.querySelector(`[data-delve-action="restore${kind}"]`)?.addEventListener("click", event => {
         event.preventDefault();
         event.stopPropagation();
-        restoreMagicka(this.actor);
+        restore(this.actor);
       });
     }
   }
@@ -258,5 +280,42 @@ export function registerSettings() {
     config: true,
     type: String,
     default: "2, 3, 5, 6, 7, 9, 10, 11, 13"
+  });
+
+  game.settings.register(MODULE_ID, "highLevelLimit", {
+    name: "DELVE.Settings.HighLevelLimit.Name",
+    hint: "DELVE.Settings.HighLevelLimit.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true
+  });
+
+  game.settings.register(MODULE_ID, "shortRestMagicka", {
+    name: "DELVE.Settings.ShortRestMagicka.Name",
+    hint: "DELVE.Settings.ShortRestMagicka.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: false
+  });
+
+  game.settings.register(MODULE_ID, "stamina", {
+    name: "DELVE.Settings.Stamina.Name",
+    hint: "DELVE.Settings.Stamina.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true,
+    onChange: rerenderSheets
+  });
+
+  game.settings.register(MODULE_ID, "tamrielicSchools", {
+    name: "DELVE.Settings.TamrielicSchools.Name",
+    hint: "DELVE.Settings.TamrielicSchools.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true
   });
 }

@@ -20,50 +20,65 @@ export function constellationSVG(sign, { cls = "delve-constellation" } = {}) {
 }
 
 /**
- * The Magicka meter, styled like dnd5e's hit point meter.
- * @param {object} m          From getMagicka().
+ * A Magicka or Stamina meter, styled like dnd5e's hit point meter.
+ * @param {"magicka"|"stamina"} kind
+ * @param {object} m          From getMagicka() or getStamina(): value, max, pct, bonus, override, and fromSlots/base.
  * @param {object} opts
  * @param {boolean} opts.editable   Edit mode: shows the bonus/override inputs.
  * @param {boolean} opts.owner      Can change the current value.
  * @param {function} opts.t         Localizer for DELVE.* keys.
  * @param {string} opts.flag        Flag path prefix.
+ * @param {string} [opts.sub]       Small text after the label (highest spell level, save DC).
+ * @param {string} [opts.subHint]
  */
-export function magickaMeterHTML(m, { editable, owner, t, flag }) {
+export function poolMeterHTML(kind, m, { editable, owner, t, flag, sub = "", subHint = "" }) {
+  const K = kind === "stamina" ? "Stamina" : "Magicka";
   const maxField = editable
-    ? `<input type="number" class="delve-magicka-override" name="${flag}.override" value="${m.override || ""}"
-         placeholder="${m.fromSlots}" min="0" step="1" data-tooltip="${esc(t("Magicka.OverrideHint"))}">`
+    ? `<input type="number" class="delve-${kind}-override" name="${flag}.override" value="${m.override || ""}"
+         placeholder="${m.fromSlots ?? m.base ?? 0}" min="0" step="1" data-tooltip="${esc(t(`${K}.OverrideHint`))}">`
     : "";
   const bonusField = editable
-    ? `<label class="delve-magicka-bonus" data-tooltip="${esc(t("Magicka.BonusHint"))}">
+    ? `<label class="delve-${kind}-bonus" data-tooltip="${esc(t(`${K}.BonusHint`))}">
          <span>${esc(t("Magicka.Bonus"))}</span>
-         <input type="number" name="${flag}.bonus" value="${m.bonus || 0}" step="1">
+         <input type="number" name="${flag}.bonus" value="${m.manualBonus ?? m.bonus ?? 0}" step="1">
        </label>` : "";
-  const maxLevel = m.maxLevel
-    ? `<span class="delve-sub" data-tooltip="${esc(t("Magicka.MaxLevelHint"))}">${esc(t("Magicka.MaxLevel"))} ${m.maxLevel}</span>` : "";
+  const subHTML = sub ? `<span class="delve-sub" data-tooltip="${esc(subHint)}">${esc(sub)}</span>` : "";
   return `
-  <div class="meter-group delve-magicka-group">
+  <div class="meter-group delve-pool-group delve-${kind}-group">
     <div class="label roboto-condensed-upper">
-      <span>${esc(t("Magicka.Label"))} ${maxLevel}</span>
+      <span>${esc(t(`${K}.Label`))} ${subHTML}</span>
       <span class="delve-buttons">
-        ${owner ? `<button type="button" class="unbutton delve-action" data-delve-action="restoreMagicka"
-            data-tooltip="${esc(t("Magicka.Restore"))}" aria-label="${esc(t("Magicka.Restore"))}">
+        ${owner ? `<button type="button" class="unbutton delve-action" data-delve-action="restore${K}"
+            data-tooltip="${esc(t(`${K}.Restore`))}" aria-label="${esc(t(`${K}.Restore`))}">
             <i class="fa-solid fa-rotate-left" inert></i></button>` : ""}
       </span>
     </div>
-    <div class="meter sectioned magicka meter-lg">
-      <div class="progress magicka" role="meter" aria-valuemin="0" aria-valuenow="${m.value}" aria-valuemax="${m.max}"
+    <div class="meter sectioned delve-pool ${kind} meter-lg">
+      <div class="progress ${kind}" role="meter" aria-valuemin="0" aria-valuenow="${m.value}" aria-valuemax="${m.max}"
            style="--bar-percentage: ${m.pct}%">
         <div class="label">
-          <input type="number" class="delve-magicka-value uninput" value="${m.value}" min="0" max="${m.max}" step="1"
-                 aria-label="${esc(t("Magicka.Label"))}" ${owner ? "" : "disabled"}>
+          <input type="number" class="delve-pool-value delve-${kind}-value uninput" value="${m.value}" min="0" max="${m.max}" step="1"
+                 aria-label="${esc(t(`${K}.Label`))}" ${owner ? "" : "disabled"}>
           <span class="separator">&sol;</span>
           <span class="max">${m.max}</span>
         </div>
       </div>
     </div>
-    ${editable ? `<div class="delve-magicka-config">${bonusField}<label class="delve-magicka-max"
-       data-tooltip="${esc(t("Magicka.OverrideHint"))}"><span>${esc(t("Magicka.Override"))}</span>${maxField}</label></div>` : ""}
+    ${editable ? `<div class="delve-pool-config delve-${kind}-config">${bonusField}<label class="delve-${kind}-max"
+       data-tooltip="${esc(t(`${K}.OverrideHint`))}"><span>${esc(t("Magicka.Override"))}</span>${maxField}</label></div>` : ""}
   </div>`;
+}
+
+/** The Magicka meter. */
+export function magickaMeterHTML(m, { editable, owner, t, flag }) {
+  return poolMeterHTML("magicka", m, { editable, owner, t, flag,
+    sub: m.maxLevel ? `${t("Magicka.MaxLevel")} ${m.maxLevel}` : "", subHint: t("Magicka.MaxLevelHint") });
+}
+
+/** The Stamina meter, with the Stamina save DC beside its label. */
+export function staminaMeterHTML(m, { editable, owner, t, flag }) {
+  return poolMeterHTML("stamina", m, { editable, owner, t, flag,
+    sub: m.dc ? `${t("Stamina.DC")} ${m.dc}` : "", subHint: t("Stamina.DCHint") });
 }
 
 /**
