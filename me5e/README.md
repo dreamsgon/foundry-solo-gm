@@ -269,3 +269,5 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   styles outside Foundry's style layers, where they beat every module's; while its sheet theming is on, this module
   now adds its own sheet styles beside them with stronger selectors, so ME5e sheets keep their layout and every
   other sheet keeps Carolingian UI's look.
+- **0.28.1:** the Carolingian UI fix now actually loads in Foundry. 0.28.0 asked Foundry for the wrong file paths, so
+  its stronger copy of the sheet styles came up empty and Carolingian UI still won.

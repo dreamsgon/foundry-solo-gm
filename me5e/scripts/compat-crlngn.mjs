@@ -79,18 +79,23 @@ function boostRules(rules) {
  * @returns {Promise<CSSStyleSheet|null>}
  */
 async function build() {
-  const base = new URL(foundry.utils.getRoute(`modules/${MODULE_ID}/styles/`), window.location.href).href;
+  // getRoute drops a trailing slash, so build each file's URL in full.
+  const url = f => new URL(foundry.utils.getRoute(`modules/${MODULE_ID}/styles/${f}`), window.location.href).href;
   const texts = await Promise.all(SHEET_STYLES.map(async f => {
     try {
-      const response = await fetch(`${base}${f}`);
-      return response.ok ? response.text() : "";
+      const response = await fetch(url(f));
+      if ( response.ok ) return response.text();
+      console.warn(`${MODULE_ID} | Couldn't load ${f} for the Carolingian UI sheet fixes (${response.status})`);
     } catch(err) {
-      return "";
+      console.warn(`${MODULE_ID} | Couldn't load ${f} for the Carolingian UI sheet fixes`, err);
     }
+    return "";
   }));
-  const sheet = new CSSStyleSheet({ baseURL: base });
+  // Relative url()s in the files resolve against the styles folder.
+  const sheet = new CSSStyleSheet({ baseURL: url(SHEET_STYLES[0]) });
   sheet.replaceSync(texts.join("\n"));
   boostRules(sheet.cssRules);
+  if ( !sheet.cssRules.length ) throw new Error("no sheet styles loaded");
   return sheet;
 }
 
