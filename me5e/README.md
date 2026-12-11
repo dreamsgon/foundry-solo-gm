@@ -273,6 +273,10 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   clicked" runs any Mission Computer action or opens a document (journal, scene, actor, item, macro, roll table,
   playlist, sound or compendium). Clickable things light up under the pointer. GMs move and edit them with the Tiles or
   Drawings tools, where clicks don't trigger them.
+- **0.29.2:** hovering a card or button deepens its own color and turns its border orange, instead of filling it
+  orange; a card's frame, art and text light up together. Card art now sits inside its card: Foundry 14 places tiles
+  by their centre, so 0.29.0 and 0.29.1 drew every tile half a tile up and to the left. Existing Mission Computer
+  scenes are rebuilt once, the next time the GM loads the world.
 - **0.29.1:** the scenes now get their background art. In 0.29.0 Foundry 14 dropped it (it keeps a scene's
   background on the scene's level), so the scenes were blank. Scenes built by 0.29.0 get their art back the next time
   the GM loads the world; a background you set yourself is left alone.
