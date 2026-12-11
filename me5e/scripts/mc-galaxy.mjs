@@ -86,7 +86,7 @@ const clone = value => (globalThis.foundry?.utils?.deepClone ?? (v => JSON.parse
 const t = key => game.i18n.localize(key);
 const f = (key, data) => game.i18n.format(key, data);
 
-function readData() {
+export function readData() {
   let data;
   try { data = game.settings.get(MODULE_ID, "galaxyMap"); } catch(err) { data = null; }
   data = clone(data ?? DEFAULT_GALAXY);
@@ -178,7 +178,7 @@ export function sanitizeGalaxy(raw) {
   };
 }
 
-async function saveData(data) {
+export async function saveData(data) {
   try { await game.settings.set(MODULE_ID, "galaxyMap", data); }
   catch(err) { console.error(`${MODULE_ID} | galaxy map save failed`, err); ui.notifications?.error(String(err?.message ?? err)); }
 }

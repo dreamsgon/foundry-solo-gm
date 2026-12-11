@@ -45,7 +45,7 @@ export function squadMembers(cfg = getMcConfig()) {
   return members;
 }
 
-function classLine(actor) {
+export function classLine(actor) {
   const classes = actor.itemTypes?.class ?? [];
   return classes.map(c => {
     const sub = c.subclass?.name;
@@ -53,7 +53,7 @@ function classLine(actor) {
   }).join(" / ");
 }
 
-function speciesName(actor) {
+export function speciesName(actor) {
   return actor.itemTypes?.race?.[0]?.name ?? actor.system?.details?.race?.name ?? "";
 }
 

@@ -9,6 +9,7 @@ import { registerModHooks } from "./mods.mjs";
 import { registerPowercastingHooks } from "./powercasting.mjs";
 import { comboOf, registerPrimerHooks, registerPrimerSettings } from "./primers.mjs";
 import { registerMissionComputer } from "./mission-computer.mjs";
+import { registerMissionComputerScenes } from "./mc-scenes.mjs";
 import { openSheetColors, registerSheetColors } from "./sheet-colors.mjs";
 import { registerCrlngnCompat } from "./compat-crlngn.mjs";
 import { openSheetThemes, registerSheetThemes } from "./sheet-themes.mjs";
@@ -35,6 +36,7 @@ Hooks.once("init", () => {
   registerModHooks();
   registerPrimerHooks();
   registerMissionComputer();
+  registerMissionComputerScenes();
   registerSheetColors();
   registerSheetThemes();
   registerCrlngnCompat();

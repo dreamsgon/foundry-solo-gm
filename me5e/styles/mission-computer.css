@@ -210,3 +210,11 @@ body:is(.hide-ui, .me5e-photo-mode) #interface { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   .me5e-mc *, .me5e-mc .mc-root { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Mission Computer scenes (mc-scenes.mjs) ---------- */
+/* Clickable tiles and drawings show a pointer, like buttons. */
+body.me5e-mc-hover #board { cursor: pointer !important; }
+.me5e-mcs-dialog .me5e-mcs-node { max-width: 420px; }
+.me5e-mcs-dialog .mcs-kind { text-transform: uppercase; letter-spacing: .12em; font-size: var(--font-size-12); opacity: .8; }
+.me5e-mcs-dialog .mcs-here { margin-inline-start: 6px; padding: 1px 6px; border-radius: 3px; background: #ff9a3c; color: #1c0d02; letter-spacing: .06em; }
+.me5e-mcs-dialog .mcs-linked { font-size: var(--font-size-13); }

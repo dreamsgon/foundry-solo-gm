@@ -46,18 +46,18 @@ const ICONS = {
  * Button outlines on the 1600x900 stage, for the left column top to bottom (the right column mirrors them).
  * Each is [polygon points, inner padding for the label]. The hub circle covers the inner ends of the middle rows.
  */
-const SHAPES = [
+export const SHAPES = [
   [[[505, 300], [797, 300], [797, 348], [470, 348]], 24],
   [[[362, 358], [797, 358], [797, 408], [350, 408], [350, 370]], 120],
   [[[342, 418], [800, 418], [800, 482], [342, 482], [330, 470], [330, 430]], 150],
   [[[350, 492], [797, 492], [797, 542], [362, 542], [350, 530]], 120],
   [[[470, 552], [797, 552], [797, 600], [505, 600]], 24]
 ];
-const LOWER_SHAPES = [
+export const LOWER_SHAPES = [
   [[620, 650], [980, 650], [960, 684], [640, 684]],
   [[640, 694], [960, 694], [980, 728], [620, 728]]
 ];
-const BACK_SHAPE = [[1262, 810], [1334, 810], [1318, 846], [1246, 846]];
+export const BACK_SHAPE = [[1262, 810], [1334, 810], [1318, 846], [1246, 846]];
 
 function geometry(points, pad = 0, side = "left") {
   const pts = side === "right" ? points.map(([x, y]) => [1600 - x, y]) : points;
@@ -72,9 +72,9 @@ function geometry(points, pad = 0, side = "left") {
   };
 }
 
-const LEFT = ["codex", "journal", "squad", "map", "equipment"];
-const RIGHT = ["resume", "rules", "ship", "options", "logout"];
-const LOWER = ["mod", "photo"];
+export const LEFT = ["codex", "journal", "squad", "map", "equipment"];
+export const RIGHT = ["resume", "rules", "ship", "options", "logout"];
+export const LOWER = ["mod", "photo"];
 
 const label = key => game.i18n.localize(`ME5E.MissionComputer.${key}`);
 const closeSidebarLessSafe = fn => { try { return fn(); } catch(err) { console.warn(`${MODULE_ID} | Mission Computer`, err); } };
@@ -170,6 +170,127 @@ function keybindingLabel() {
   } catch(err) { return "Shift+M"; }
 }
 
+/** The tips the menu rotates through. */
+export function tipsFor(cfg = getMcConfig()) {
+  const builtin = Array.from({ length: TIP_COUNT }, (_, i) => label(`Tips.${i + 1}`));
+  const custom = String(cfg.tips ?? "").split(/\r?\n/).map(t => t.trim()).filter(Boolean);
+  if ( cfg.tipsMode === "custom" && custom.length ) return custom;
+  if ( cfg.tipsMode === "builtin" ) return builtin;
+  return [...custom, ...builtin];
+}
+
+/** The greeting under the menu's title, for this user. */
+export function greetingFor(cfg = getMcConfig()) {
+  const actor = userCharacter();
+  const fill = (text, name) => String(text).replaceAll("{name}", name);
+  if ( game.user?.isGM ) return cfg.greetingGM || label("GreetingGM");
+  if ( actor ) return cfg.greeting ? fill(cfg.greeting, actor.name) : game.i18n.format("ME5E.MissionComputer.Greeting", { name: actor.name });
+  return label("GreetingGuest");
+}
+
+/** Actions a Mission Computer button, tile or drawing can run. */
+const PAGES = ["character", "ship", "galaxy"];
+
+/**
+ * Show a part of the Mission Computer: its scene if it has one, else the overlay.
+ * @param {string} page            "menu" or a page.
+ * @param {MissionComputer} [app]  The overlay that asked, if any.
+ */
+export function goToPage(page, app = null) {
+  const scene = sceneFor(page);
+  if ( scene && scene !== canvas?.scene ) {
+    closeSidebarLessSafe(() => scene.view());
+    return;
+  }
+  // Already on that part's own scene: the scene is the Mission Computer, so just put the overlay away.
+  if ( scene && isCanvasScene(scene) ) return app?.close();
+  if ( app ) return app.showPage(page);
+  return openMissionComputer(page);
+}
+
+/** Leave the Mission Computer: back to the active play scene, or just close the overlay. */
+export function resume(app = null) {
+  if ( app && !app.embedded ) return app.close();
+  if ( !isLandingScene(canvas?.scene) ) return;
+  const target = playScene();
+  if ( target ) return closeSidebarLessSafe(() => target.view());
+  ui.notifications?.info(label("NoPlayScene"));
+}
+
+/**
+ * Run a Mission Computer action, from a menu button or a clickable tile or drawing.
+ * Over a play scene the overlay closes first. On a Mission Computer scene it stays up (it is the scene), and
+ * windows open on top of it.
+ * @param {string} action
+ * @param {object} [options]
+ * @param {string} [options.uuid]          The document for "document".
+ * @param {MissionComputer} [options.app]  The overlay that asked, if any.
+ */
+export function runMcAction(action, { uuid = "", app = null } = {}) {
+  const then = fn => {
+    if ( app && !app.embedded ) app.close();
+    closeSidebarLessSafe(fn);
+  };
+  if ( PAGES.includes(action) || (action === "menu") ) return goToPage(action, app);
+  switch ( action ) {
+    case "resume": return resume(app);
+    case "codex": return then(() => openPack(PACKS.codex));
+    case "journal": return then(() => showSidebarTab("journal", game.journal?.directory));
+    case "rules": return then(() => openPack(PACKS.rules));
+    case "starshipOps": return then(() => openPack(PACKS.ship));
+    case "equipment": return then(() => openEquipment());
+    case "scenes": return then(() => openMap());
+    case "options": return then(() => openSettings(false));
+    case "modSettings": return then(() => openSettings(true));
+    case "photo": return then(() => togglePhotoMode(true));
+    case "logout": return logout();
+    case "document": return openDocument(uuid, app);
+  }
+}
+
+async function openDocument(uuid, app) {
+  if ( !uuid ) return ui.notifications?.warn(label("NoDocument"));
+  const closeFirst = () => { if ( app && !app.embedded ) app.close(); };
+  const pack = game.packs?.get(uuid.replace(/^Compendium\./, ""));
+  if ( pack ) { closeFirst(); return pack.render({ force: true }); }
+  let doc = null;
+  try { doc = await fromUuid(uuid); } catch(err) { doc = null; }
+  if ( !doc ) return ui.notifications?.warn(label("NoDocument"));
+  switch ( doc.documentName ) {
+    case "Macro": closeFirst(); return doc.execute();
+    // Another scene replaces this one, so there is nothing to close first.
+    case "Scene": closeFirst(); return doc.view();
+    case "JournalEntryPage": return doc.parent?.sheet?.render(true, { pageId: doc.id });
+    case "RollTable": return doc.draw();
+    case "Playlist": return doc.playing ? doc.stopAll() : doc.playAll();
+    case "PlaylistSound": return doc.playing ? doc.parent?.stopSound(doc) : doc.parent?.playSound(doc);
+    default: return doc.sheet?.render(true);
+  }
+}
+
+function openEquipment() {
+  const actor = userCharacter();
+  if ( actor && actor.type === "character" && openSheet(actor, "inventory") ) return;
+  openPack(PACKS.weapons);
+}
+
+function openMap() {
+  if ( game.user.isGM ) return showSidebarTab("scenes", game.scenes?.directory);
+  panToOwnToken();
+}
+
+async function logout() {
+  let ok = false;
+  try {
+    ok = await DialogV2.confirm({
+      window: { title: label("LogOut") },
+      content: `<p>${label("LogOutConfirm")}</p>`,
+      rejectClose: false
+    });
+  } catch(err) { ok = false; }
+  if ( ok ) game.logOut?.();
+}
+
 /* -------------------------------------------- */
 /*  Application                                 */
 /* -------------------------------------------- */
@@ -222,15 +343,6 @@ export class MissionComputer extends HandlebarsApplicationMixin(ApplicationV2) {
   #resizeHandler = () => this.#fit();
   #focusOnRender = true;
 
-  /**
-   * Run an action. Over a play scene the overlay closes first. On a Mission Computer scene it stays up, since it is
-   * the scene: windows open on top of it, as a tile's click action would, instead of leaving an empty canvas.
-   */
-  #then(fn) {
-    if ( !this.embedded ) this.close();
-    closeSidebarLessSafe(fn);
-  }
-
   /** Show a page, or the menu. */
   showPage(page) {
     this.page = page in PAGE_TEMPLATES ? page : "menu";
@@ -240,7 +352,7 @@ export class MissionComputer extends HandlebarsApplicationMixin(ApplicationV2) {
 
   #back() {
     if ( this.page !== "menu" ) return this.goTo("menu");
-    if ( this.embedded ) return this.#resume();
+    if ( this.embedded ) return resume(this);
     this.close();
   }
 
@@ -249,105 +361,21 @@ export class MissionComputer extends HandlebarsApplicationMixin(ApplicationV2) {
    * (it opens there); otherwise show it right here.
    */
   goTo(page) {
-    const scene = sceneFor(page);
-    if ( scene && scene !== canvas?.scene ) {
-      closeSidebarLessSafe(() => scene.view());
-      return;
-    }
-    return this.showPage(page);
-  }
-
-  /** Leave the Mission Computer: back to the active play scene, or just close the overlay. */
-  #resume() {
-    if ( !this.embedded ) return this.close();
-    const target = playScene();
-    if ( target ) return closeSidebarLessSafe(() => target.view());
-    ui.notifications?.info(label("NoPlayScene"));
+    return goToPage(page, this);
   }
 
   /** A menu button was pressed: do whatever the GM set that position to do. */
   #press(slot) {
     const button = getMcConfig().buttons[slot];
     if ( !button ) return;
-    switch ( button.action ) {
-      case "resume": return this.#resume();
-      case "character": return this.goTo("character");
-      case "ship": return this.goTo("ship");
-      case "galaxy": return this.goTo("galaxy");
-      case "codex": return this.#then(() => openPack(PACKS.codex));
-      case "journal": return this.#then(() => showSidebarTab("journal", game.journal?.directory));
-      case "rules": return this.#then(() => openPack(PACKS.rules));
-      case "starshipOps": return this.#then(() => openPack(PACKS.ship));
-      case "equipment": return this.#then(() => this.#equipment());
-      case "scenes": return this.#then(() => this.#map());
-      case "options": return this.#then(() => openSettings(false));
-      case "modSettings": return this.#then(() => openSettings(true));
-      case "photo": return this.#then(() => togglePhotoMode(true));
-      case "logout": return this.#logout();
-      case "document": return this.#openDocument(button.uuid);
-    }
-  }
-
-  async #openDocument(uuid) {
-    if ( !uuid ) return ui.notifications?.warn(label("NoDocument"));
-    const pack = game.packs?.get(uuid.replace(/^Compendium\./, ""));
-    if ( pack ) return this.#then(() => pack.render({ force: true }));
-    let doc = null;
-    try { doc = await fromUuid(uuid); } catch(err) { doc = null; }
-    if ( !doc ) return ui.notifications?.warn(label("NoDocument"));
-    switch ( doc.documentName ) {
-      case "Macro": return this.#then(() => doc.execute());
-      // Another scene replaces this one, so there is nothing to close first.
-      case "Scene": if ( !this.embedded ) this.close(); return doc.view();
-      case "JournalEntryPage": return doc.parent?.sheet?.render(true, { pageId: doc.id });
-      case "RollTable": return doc.draw();
-      case "Playlist": return doc.playing ? doc.stopAll() : doc.playAll();
-      case "PlaylistSound": return doc.playing ? doc.parent?.stopSound(doc) : doc.parent?.playSound(doc);
-      default: return doc.sheet?.render(true);
-    }
-  }
-
-  #equipment() {
-    const actor = userCharacter();
-    if ( actor && actor.type === "character" && openSheet(actor, "inventory") ) return;
-    openPack(PACKS.weapons);
-  }
-
-  #map() {
-    if ( game.user.isGM ) return showSidebarTab("scenes", game.scenes?.directory);
-    panToOwnToken();
-  }
-
-  async #logout() {
-    let ok = false;
-    try {
-      ok = await DialogV2.confirm({
-        window: { title: label("LogOut") },
-        content: `<p>${label("LogOutConfirm")}</p>`,
-        rejectClose: false
-      });
-    } catch(err) { ok = false; }
-    if ( ok ) game.logOut?.();
+    return runMcAction(button.action, { uuid: button.uuid, app: this });
   }
 
   /* ---------- rendering ---------- */
 
-  #buildTips(cfg) {
-    const builtin = Array.from({ length: TIP_COUNT }, (_, i) => label(`Tips.${i + 1}`));
-    const custom = String(cfg.tips ?? "").split(/\r?\n/).map(t => t.trim()).filter(Boolean);
-    if ( cfg.tipsMode === "custom" && custom.length ) return custom;
-    if ( cfg.tipsMode === "builtin" ) return builtin;
-    return [...custom, ...builtin];
-  }
-
   async _prepareContext(options) {
     const cfg = getMcConfig();
-    const actor = userCharacter();
-    const fill = (text, name) => String(text).replaceAll("{name}", name);
-    let subtitle;
-    if ( game.user?.isGM ) subtitle = cfg.greetingGM || label("GreetingGM");
-    else if ( actor ) subtitle = cfg.greeting ? fill(cfg.greeting, actor.name) : game.i18n.format("ME5E.MissionComputer.Greeting", { name: actor.name });
-    else subtitle = label("GreetingGuest");
+    const subtitle = greetingFor(cfg);
 
     const make = (ids, side) => ids.map((id, index) => {
       const shape = side === "lower" ? geometry(LOWER_SHAPES[index], 0, "lower") : geometry(SHAPES[index][0], SHAPES[index][1], side);
@@ -356,7 +384,7 @@ export class MissionComputer extends HandlebarsApplicationMixin(ApplicationV2) {
       return { id, side, index, label: text, hidden: button.action === "hidden", ...shape };
     }).filter(b => !b.hidden);
 
-    this.#tips = this.#buildTips(cfg);
+    this.#tips = tipsFor(cfg);
     if ( this.#tipIndex >= this.#tips.length || options.isFirstRender ) this.#tipIndex = Math.floor(Math.random() * this.#tips.length);
 
     const context = {
@@ -571,16 +599,23 @@ export function isLandingScene(scene) {
   return !!sceneMode(scene);
 }
 
+/** Is this a Mission Computer scene built as a real scene (its art, buttons and text are on the canvas)? */
+export function isCanvasScene(scene) {
+  return !!sceneMode(scene) && !!scene.getFlag?.(MODULE_ID, "mcCanvas");
+}
+
 const canView = scene => game.user.isGM || scene.active || scene.testUserPermission?.(game.user, "LIMITED");
 
 /** The scene that shows a part of the Mission Computer, if the world has one this user can open. */
 export function sceneFor(page) {
   const scenes = game.scenes?.filter(s => sceneMode(s) === page && canView(s)) ?? [];
-  return scenes.find(s => s.active) ?? scenes.sort((a, b) => (a.navOrder ?? 0) - (b.navOrder ?? 0) || a.sort - b.sort)[0] ?? null;
+  // Real Mission Computer scenes come before older ones that draw the menu over an empty canvas.
+  return scenes.sort((a, b) => (isCanvasScene(b) - isCanvasScene(a)) || (b.active - a.active)
+    || ((a.navOrder ?? 0) - (b.navOrder ?? 0)) || (a.sort - b.sort))[0] ?? null;
 }
 
 /** Where "Resume" goes: the active scene if it's a play scene, else the first play scene in the navigation bar. */
-function playScene() {
+export function playScene() {
   const active = game.scenes?.active;
   if ( active && !isLandingScene(active) && active !== canvas?.scene ) return active;
   return game.scenes?.find(s => s.navigation && !isLandingScene(s) && canView(s) && s !== canvas?.scene) ?? null;
@@ -626,6 +661,15 @@ export function registerMissionComputer() {
     default: false
   });
 
+  game.settings.register(MODULE_ID, "landOnMissionComputer", {
+    name: "ME5E.Settings.LandOnMissionComputer.Name",
+    hint: "ME5E.Settings.LandOnMissionComputer.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true
+  });
+
   game.keybindings.register(MODULE_ID, "open", {
     name: "ME5E.MissionComputer.Keybinding",
     hint: "ME5E.MissionComputer.KeybindingHint",
@@ -637,14 +681,18 @@ export function registerMissionComputer() {
 
   Hooks.once("ready", () => {
     const module = game.modules.get(MODULE_ID);
-    if ( module ) module.api = Object.assign(module.api ?? {}, { openMissionComputer, goToMissionComputer, isLandingScene, sceneMode, sceneFor });
-    if ( game.settings.get(MODULE_ID, "showMissionComputer") && !isLandingScene(canvas?.scene) ) goToMissionComputer();
+    if ( module ) module.api = Object.assign(module.api ?? {}, { openMissionComputer, goToMissionComputer, isLandingScene, sceneMode, sceneFor, runMcAction });
+    if ( isLandingScene(canvas?.scene) ) return;
+    // Everyone starts on the Mission Computer's own scene, like a game's main menu. Resume takes them on to play.
+    const landing = game.settings.get(MODULE_ID, "landOnMissionComputer") ? sceneFor("menu") : null;
+    if ( landing ) return landing.view();
+    if ( game.settings.get(MODULE_ID, "showMissionComputer") ) goToMissionComputer();
   });
 
   // Mission Computer scenes show their part of it whenever they are viewed, beneath the normal interface.
   Hooks.on("canvasReady", cnv => {
     const mode = sceneMode(cnv?.scene);
-    if ( mode ) openMissionComputer(mode, { embedded: true });
+    if ( mode && !isCanvasScene(cnv.scene) ) openMissionComputer(mode, { embedded: true });
     else if ( instance?.rendered && instance.embedded ) instance.close();
   });
 
