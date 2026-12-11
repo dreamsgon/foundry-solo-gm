@@ -273,6 +273,9 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   clicked" runs any Mission Computer action or opens a document (journal, scene, actor, item, macro, roll table,
   playlist, sound or compendium). Clickable things light up under the pointer. GMs move and edit them with the Tiles or
   Drawings tools, where clicks don't trigger them.
+- **0.29.1:** the scenes now get their background art. In 0.29.0 Foundry 14 dropped it (it keeps a scene's
+  background on the scene's level), so the scenes were blank. Scenes built by 0.29.0 get their art back the next time
+  the GM loads the world; a background you set yourself is left alone.
 - Drawing text can show live values: `{title}`, `{greeting}`, `{world}` and `{tip}` (rotating tips), plus `{name}`,
   `{hp}`, `{hpMax}`, `{shields}`, `{shieldsMax}`, `{ac}`, `{level}`, `{class}` and `{species}` for the actor the drawing
   is linked to.
