@@ -170,7 +170,8 @@ export class MissionComputerConfig extends HandlebarsApplicationMixin(Applicatio
       preset: MissionComputerConfig.#onPreset,
       browse: MissionComputerConfig.#onBrowse,
       reset: MissionComputerConfig.#onReset,
-      preview: MissionComputerConfig.#onPreview
+      preview: MissionComputerConfig.#onPreview,
+      buildScenes: MissionComputerConfig.#onBuildScenes
     }
   };
 
@@ -332,5 +333,14 @@ export class MissionComputerConfig extends HandlebarsApplicationMixin(Applicatio
   static async #onPreview() {
     await game.settings.set(MODULE_ID, "mcConfig", this.#read(this.element));
     game.modules.get(MODULE_ID)?.api?.openMissionComputer?.();
+  }
+
+  /** Save, then build or refresh the Mission Computer scenes and go to the menu scene. */
+  static async #onBuildScenes() {
+    await game.settings.set(MODULE_ID, "mcConfig", this.#read(this.element));
+    const scenes = await game.modules.get(MODULE_ID)?.api?.buildMissionComputerScenes?.();
+    if ( !scenes?.length ) return;
+    ui.notifications?.info(game.i18n.localize("ME5E.MCScene.Built"));
+    scenes[0].view();
   }
 }

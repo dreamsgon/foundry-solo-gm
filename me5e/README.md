@@ -257,6 +257,26 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   edge, so character and NPC sheets couldn't be dragged sideways. The sheets now use Foundry's own window clamping.
 - Under 900px wide, the character sheet's inactive tabs show icons instead of names.
 
+## v0.29: the Mission Computer as real scenes
+
+- The Mission Computer, Squad, Ship and Galaxy Map are now real scenes in a "Mission Computer" folder. The menu art is
+  the scene's background, and every button is a drawing on the canvas, so nothing is drawn over an empty scene. The
+  GM's first load builds them; **Build Scenes** in the Mission Computer settings builds or refreshes them, and changes
+  to the buttons, labels and colors redraw them on their own.
+- Everyone starts on the Mission Computer scene when they load the world (world setting "Start on the Mission
+  Computer"). Resume takes them to the play scene.
+- **Squad** and **Ship** show a card for each squad member or ship: portrait, name, class and live HP, shields and AC.
+  Click a card to open the sheet. The GM gets hidden Customize and Refresh buttons there.
+- **Galaxy Map** draws the GM's galaxy map on the scene. Click a location to read about it, open its journal, or (GM)
+  travel to its scene or mark where the party is. The GM's map edits show up on the scene.
+- **Click actions on any tile or drawing**, like Monk's Active Tiles: in a tile's or drawing's configuration, "When
+  clicked" runs any Mission Computer action or opens a document (journal, scene, actor, item, macro, roll table,
+  playlist, sound or compendium). Clickable things light up under the pointer. GMs move and edit them with the Tiles or
+  Drawings tools, where clicks don't trigger them.
+- Drawing text can show live values: `{title}`, `{greeting}`, `{world}` and `{tip}` (rotating tips), plus `{name}`,
+  `{hp}`, `{hpMax}`, `{shields}`, `{shieldsMax}`, `{ac}`, `{level}`, `{class}` and `{species}` for the actor the drawing
+  is linked to.
+
 ## v0.28
 
 - **Sheet themes for every player:** each player picks how the Mass Effect sheets look for them, from Sheet Theme in
