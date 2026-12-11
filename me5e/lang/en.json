@@ -384,7 +384,7 @@
   "ME5E.MC.Config.BackdropNone": "None (animated glow)",
   "ME5E.MC.Config.Browse": "Browse",
   "ME5E.MC.Config.BackdropDim": "Darken image",
-  "ME5E.MC.Config.ButtonsHint": "Each row is a position on the menu. Leave a label empty to use the action's name. For \"Open a Document\", paste a UUID or drop a journal, scene, macro, actor, item, roll table or compendium onto the row.",
+  "ME5E.MC.Config.ButtonsHint": "Each row is a position on the menu. Leave a label empty to use the action's name. For \"Open a Document\", paste a UUID or drop a journal, scene, macro, actor, item, roll table, playlist, sound or compendium onto the row. A playlist or sound starts playing (or stops, if it's playing). On a Mission Computer scene, the menu stays up and windows open on top of it.",
   "ME5E.MC.Config.PositionHeader": "Position",
   "ME5E.MC.Config.Label": "Label",
   "ME5E.MC.Config.Action": "Action",
