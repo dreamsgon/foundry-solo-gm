@@ -222,9 +222,12 @@ export class MissionComputer extends HandlebarsApplicationMixin(ApplicationV2) {
   #resizeHandler = () => this.#fit();
   #focusOnRender = true;
 
-  /** Close the overlay, then run an action. */
+  /**
+   * Run an action. Over a play scene the overlay closes first. On a Mission Computer scene it stays up, since it is
+   * the scene: windows open on top of it, as a tile's click action would, instead of leaving an empty canvas.
+   */
   #then(fn) {
-    this.close();
+    if ( !this.embedded ) this.close();
     closeSidebarLessSafe(fn);
   }
 
@@ -288,18 +291,18 @@ export class MissionComputer extends HandlebarsApplicationMixin(ApplicationV2) {
   async #openDocument(uuid) {
     if ( !uuid ) return ui.notifications?.warn(label("NoDocument"));
     const pack = game.packs?.get(uuid.replace(/^Compendium\./, ""));
-    if ( pack ) {
-      this.close();
-      return pack.render({ force: true });
-    }
+    if ( pack ) return this.#then(() => pack.render({ force: true }));
     let doc = null;
     try { doc = await fromUuid(uuid); } catch(err) { doc = null; }
     if ( !doc ) return ui.notifications?.warn(label("NoDocument"));
     switch ( doc.documentName ) {
-      case "Macro": this.close(); return doc.execute();
-      case "Scene": this.close(); return doc.view();
+      case "Macro": return this.#then(() => doc.execute());
+      // Another scene replaces this one, so there is nothing to close first.
+      case "Scene": if ( !this.embedded ) this.close(); return doc.view();
       case "JournalEntryPage": return doc.parent?.sheet?.render(true, { pageId: doc.id });
       case "RollTable": return doc.draw();
+      case "Playlist": return doc.playing ? doc.stopAll() : doc.playAll();
+      case "PlaylistSound": return doc.playing ? doc.parent?.stopSound(doc) : doc.parent?.playSound(doc);
       default: return doc.sheet?.render(true);
     }
   }

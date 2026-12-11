@@ -275,3 +275,6 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   horizontal tabs, the vehicle sheet's tab row stays on top of its content column instead of stretching across the
   window. The vehicle Effects tab has its name (dnd5e 6.1.2 leaves the label untranslated), and mounted weapon damage
   reads "35 (1d6 × 10)" instead of "35 ((1d6) * 10 + 0)".
+- **0.28.3:** on a Mission Computer scene, the menu stays up when you press a button, and whatever it opens (a
+  compendium, the journal tab, settings, a linked document) appears on top of it, like a tile's click action. Before,
+  the menu closed and left the empty scene behind it. A button linked to a playlist or sound now plays or stops it.

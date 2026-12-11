@@ -499,7 +499,8 @@ async function viewScene(app, uuid) {
   try {
     const scene = fromUuidSync(uuid);
     if ( !scene ) return ui.notifications?.warn(t("ME5E.Galaxy.SceneMissing"));
-    await app.close();
+    // On a Mission Computer scene the new scene replaces this one; closing first would flash an empty canvas.
+    if ( !app.embedded ) await app.close();
     await scene.view();
   } catch(err) { console.warn(`${MODULE_ID} | view scene`, err); }
 }
