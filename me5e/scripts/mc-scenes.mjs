@@ -82,7 +82,8 @@ function hits(obj, p) {
   const doc = obj.document;
   if ( doc.documentName === "Tile" ) {
     const w = Math.abs(doc.width), h = Math.abs(doc.height);
-    const q = toLocal(doc, w, h, p);
+    // Foundry 14 places a tile by its centre.
+    const q = toLocal({ x: doc.x - (w / 2), y: doc.y - (h / 2), rotation: doc.rotation }, w, h, p);
     return (q.x >= 0) && (q.y >= 0) && (q.x <= w) && (q.y <= h);
   }
   const shape = doc.shape;
@@ -116,27 +117,40 @@ function triggerAt(p) {
 /* ---------- hover ---------- */
 
 let hovered = null;
+let hoverGroup = [];
+
+/** Everything that shares a click action lights up together: a card's frame, art and text. */
+function groupOf(obj) {
+  if ( !obj ) return [];
+  const key = JSON.stringify(triggerOf(obj.document));
+  const all = [...(canvas.drawings?.placeables ?? []), ...(canvas.tiles?.placeables ?? [])];
+  return all.filter(o => (o === obj) || (o.document.parent === obj.document.parent && JSON.stringify(triggerOf(o.document)) === key));
+}
+
+function lightUp(o, on) {
+  if ( !o || o.destroyed ) return;
+  o._me5eHover = on;
+  if ( o.document.documentName === "Drawing" ) return o.renderFlags.set({ refreshShape: true, refreshText: true });
+  if ( !o.mesh ) return;
+  o.mesh.filters = (o.mesh.filters ?? []).filter(x => x !== o._me5eHoverFilter);
+  if ( on ) {
+    // Richer, not washed out: more saturation and a little more light.
+    const f = new PIXI.ColorMatrixFilter();
+    f.saturate(0.45, false);
+    f.brightness(1.12, true);
+    o.mesh.filters = [...o.mesh.filters, f];
+    o._me5eHoverFilter = f;
+  }
+  if ( !o.mesh.filters.length ) o.mesh.filters = null;
+}
 
 function setHover(obj) {
   if ( obj === hovered ) return;
-  const prev = hovered;
   hovered = obj;
-  for ( const [o, on] of [[prev, false], [obj, true]] ) {
-    if ( !o || o.destroyed ) continue;
-    o._me5eHover = on;
-    if ( o.document.documentName === "Drawing" ) o.renderFlags.set({ refreshShape: true, refreshText: true });
-    else if ( o.mesh ) {
-      if ( on ) {
-        const f = new PIXI.ColorMatrixFilter();
-        f.brightness(1.35, false);
-        o.mesh.filters = [...(o.mesh.filters ?? []), f];
-        o._me5eHoverFilter = f;
-      } else {
-        o.mesh.filters = (o.mesh.filters ?? []).filter(x => x !== o._me5eHoverFilter);
-        if ( !o.mesh.filters.length ) o.mesh.filters = null;
-      }
-    }
-  }
+  const next = groupOf(obj);
+  for ( const o of hoverGroup ) if ( !next.includes(o) ) lightUp(o, false);
+  for ( const o of next ) lightUp(o, true);
+  hoverGroup = next;
   document.body.classList.toggle("me5e-mc-hover", !!obj);
 }
 
@@ -239,6 +253,12 @@ function startTips() {
   }, TIP_INTERVAL);
 }
 
+/** A deeper, more saturated shade of a color, for hovered panels. */
+function richer(color) {
+  const [h, sat, l] = foundry.utils.Color.from(color).hsl;
+  return foundry.utils.Color.fromHSL([h, Math.min(1, (sat * 1.35) + 0.1), l * 0.72]);
+}
+
 /** Text and hover styling for Mission Computer drawings. */
 function patchDrawings() {
   const Drawing = CONFIG.Drawing?.objectClass;
@@ -246,11 +266,21 @@ function patchDrawings() {
   Drawing.prototype._me5ePatched = true;
   const fillStyle = Drawing.prototype._getFillStyle;
   const textStyle = Drawing.prototype._getTextStyle;
+  const lineStyle = Drawing.prototype._getLineStyle;
   Drawing.prototype._getFillStyle = function() {
     const style = fillStyle.call(this);
     if ( this._me5eHover && triggerOf(this.document) && this.document.fillType ) {
+      // Hovering deepens the panel's own color instead of replacing it.
+      style.color = richer(this.document.fillColor);
+      style.alpha = Math.min(0.8, this.document.fillAlpha + 0.3);
+    }
+    return style;
+  };
+  Drawing.prototype._getLineStyle = function() {
+    const style = lineStyle.call(this);
+    if ( this._me5eHover && triggerOf(this.document) && this.document.strokeWidth ) {
       style.color = foundry.utils.Color.from(getMcConfig().colors.hover);
-      style.alpha = 0.95;
+      style.alpha = 1;
     }
     return style;
   };
@@ -268,9 +298,9 @@ function patchDrawings() {
       if ( look.weight ) style.fontWeight = look.weight;
       if ( look.wrap === false ) style.wordWrap = false;
     }
-    if ( this._me5eHover && triggerOf(this.document) && this.document.fillType ) {
-      style.fill = getMcConfig().colors.hoverText;
-      style.dropShadow = false;
+    if ( this._me5eHover && triggerOf(this.document) ) {
+      style.dropShadowAlpha = 0.9;
+      style.dropShadowColor = getMcConfig().colors.panel;
     }
     return style;
   };
@@ -400,6 +430,11 @@ function theme() {
   };
 }
 
+/** Tile data for a box given by its top-left corner: Foundry 14 places tiles by their centre. */
+function tileBox(x, y, width, height) {
+  return { x: x + (width / 2), y: y + (height / 2), width, height };
+}
+
 /** A panel-styled button. */
 function button(shape, text, trigger, t, { size = 21, sort = 10, hidden = false } = {}) {
   return foundry.utils.mergeObject(shape, {
@@ -496,8 +531,9 @@ function cardsPlan(actors, t, { title, sub, vitals, empty, imageOf = a => a.img 
     const img = imageOf(actor);
     const size = cardW - 40;
     if ( img ) tiles.push({
-      texture: { src: img, fit: "cover" }, x: (x + 20) * S, y: (y + 20) * S, width: size * S, height: Math.min(size, 300) * S,
-      sort: 2, locked: true, flags: { [MODULE_ID]: { mcBuilt: true, mcTrigger: open } }
+      texture: { src: img, fit: "contain" }, ...tileBox((x + 20) * S, (y + 20) * S, size * S, Math.min(size, 300) * S),
+      // Above the card frame, so the frame's fill doesn't haze the art.
+      elevation: 1, sort: 2, locked: true, flags: { [MODULE_ID]: { mcBuilt: true, mcTrigger: open } }
     });
     const ty = y + 40 + Math.min(size, 300);
     drawings.push(text(x + 10, ty, cardW - 20, 40, "{name}", t, { size: 22, font: "display", actor: actor.uuid, live: true, trigger: open }));
@@ -554,7 +590,7 @@ function galaxyPlan(t) {
   const tiles = [];
   const hot = t.colors.hover;
   if ( data.background ) tiles.push({
-    texture: { src: data.background, fit: "cover" }, x: MAP.x * S, y: MAP.y * S, width: MAP.w * S, height: MAP.h * S,
+    texture: { src: data.background, fit: "cover" }, ...tileBox(MAP.x * S, MAP.y * S, MAP.w * S, MAP.h * S),
     sort: 0, locked: true, flags: { [MODULE_ID]: { mcBuilt: true } }
   });
   for ( const r of ctx.regions ) {
@@ -585,7 +621,7 @@ function galaxyPlan(t) {
       hidden: nd.hidden, sort: 4, locked: true, flags: { [MODULE_ID]: { mcBuilt: true, mcTrigger: trigger } }
     }));
     if ( nd.img ) tiles.push({
-      texture: { src: nd.img }, x: (nd.x - nd.imgR) * S, y: (nd.y - nd.imgR) * S, width: nd.imgD * S, height: nd.imgD * S,
+      texture: { src: nd.img }, ...tileBox((nd.x - nd.imgR) * S, (nd.y - nd.imgR) * S, nd.imgD * S, nd.imgD * S),
       hidden: nd.hidden, sort: 5, locked: true, flags: { [MODULE_ID]: { mcBuilt: true, mcTrigger: trigger } }
     });
     const dot = nd.img ? nd.imgR : Math.min(nd.isCluster ? 5 : r, 9);
@@ -736,6 +772,7 @@ const rebuildAll = foundry.utils.debounce(() => buildMissionComputerScenes({
 
 export function registerMissionComputerScenes() {
   game.settings.register(MODULE_ID, "mcScenesBuilt", { scope: "world", config: false, type: Boolean, default: false });
+  game.settings.register(MODULE_ID, "mcTilesCentred", { scope: "world", config: false, type: Boolean, default: false });
 
   Hooks.once("setup", patchDrawings);
   Hooks.on("renderTileConfig", injectTriggerField);
@@ -785,6 +822,14 @@ export function registerMissionComputerScenes() {
     for ( const scene of game.scenes.filter(s => isCanvasScene(s)) ) {
       try { await ensureBackground(scene, sceneMode(scene)); }
       catch(err) { console.warn(`${MODULE_ID} | Mission Computer scene art`, err); }
+    }
+    // Scenes built before 0.29.2 placed their tiles by the corner, half a tile off on Foundry 14: rebuild them once.
+    if ( !game.settings.get(MODULE_ID, "mcTilesCentred") ) {
+      try {
+        const pages = PAGES.filter(p => game.scenes.some(s => isCanvasScene(s) && (sceneMode(s) === p)));
+        if ( pages.length ) await buildMissionComputerScenes({ pages });
+        await game.settings.set(MODULE_ID, "mcTilesCentred", true);
+      } catch(err) { console.warn(`${MODULE_ID} | Mission Computer tile placement`, err); }
     }
     // First run: the GM gets the Mission Computer scenes built for them, once.
     if ( game.settings.get(MODULE_ID, "mcScenesBuilt") ) return;
