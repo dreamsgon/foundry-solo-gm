@@ -626,6 +626,20 @@ async function sceneFolder() {
  * @param {string[]} [options.pages]  Which scenes: "menu", "character", "ship", "galaxy".
  * @returns {Promise<Scene[]>}
  */
+const LEVEL_ID = "defaultLevel0000";
+const BG_COLOR = "#020812";
+
+/** Give a Mission Computer scene its art, unless the GM has set a background of their own. */
+async function ensureBackground(scene, page) {
+  const level = scene.firstLevel ?? scene.levels?.contents?.[0];
+  if ( !level ) {
+    return scene.createEmbeddedDocuments("Level", [{ _id: LEVEL_ID, name: scene.name,
+      background: { src: ART(page), color: BG_COLOR } }], { keepId: true });
+  }
+  if ( level.background?.src ) return;
+  return level.update({ "background.src": ART(page), "background.color": BG_COLOR });
+}
+
 let buildQueue = Promise.resolve();
 
 export function buildMissionComputerScenes(options = {}) {
@@ -648,13 +662,16 @@ async function buildScenes({ pages = PAGES } = {}) {
       scene = await Scene.create({
         name: NAMES[page](), navName: NAMES[page](), navigation: true, navOrder: -100 + PAGES.indexOf(page),
         folder: folder?.id, width: W, height: H, padding: 0,
-        background: { src: ART(page) }, backgroundColor: "#020812",
+        // Foundry 14 keeps the background on the scene's level; the old top-level "background" key is ignored.
+        levels: [{ _id: LEVEL_ID, name: NAMES[page](), background: { src: ART(page), color: BG_COLOR } }],
+        initialLevel: LEVEL_ID,
         grid: { type: CONST.GRID_TYPES.GRIDLESS }, tokenVision: false,
         environment: { darknessLevel: 0 },
         ownership: { default: OWN() },
         flags: { [MODULE_ID]: { missionComputer: page, mcCanvas: true } }
       });
     }
+    await ensureBackground(scene, page);
     const plan = PLANS[page](t);
     const oldDrawings = scene.drawings.filter(d => flagOf(d, "mcBuilt")).map(d => d.id);
     const oldTiles = scene.tiles.filter(d => flagOf(d, "mcBuilt")).map(d => d.id);
@@ -763,8 +780,14 @@ export function registerMissionComputerScenes() {
   Hooks.once("ready", async () => {
     const module = game.modules.get(MODULE_ID);
     if ( module ) module.api = Object.assign(module.api ?? {}, { buildMissionComputerScenes });
+    if ( game.user !== game.users.activeGM ) return;
+    // Scenes built by 0.29.0 came out without their art: put it back.
+    for ( const scene of game.scenes.filter(s => isCanvasScene(s)) ) {
+      try { await ensureBackground(scene, sceneMode(scene)); }
+      catch(err) { console.warn(`${MODULE_ID} | Mission Computer scene art`, err); }
+    }
     // First run: the GM gets the Mission Computer scenes built for them, once.
-    if ( (game.user !== game.users.activeGM) || game.settings.get(MODULE_ID, "mcScenesBuilt") ) return;
+    if ( game.settings.get(MODULE_ID, "mcScenesBuilt") ) return;
     if ( game.scenes.some(s => isCanvasScene(s)) ) return game.settings.set(MODULE_ID, "mcScenesBuilt", true);
     try {
       const [menu] = await buildMissionComputerScenes();
