@@ -679,6 +679,7 @@ export function registerActorSheetTheme() {
 /**
  * dnd5e's vehicle sheet always summarizes a mounted weapon with "[[/attack extended]]", which prints raw text for
  * weapons that only force a saving throw (missiles, spore pods). Show the save instead for those.
+ * Starship-scale damage ("(1d6) * 10") also reads better as "1d6 × 10", without the "+ 0" a vehicle's ability adds.
  */
 export function patchVehicleWeaponSummary() {
   const Sheet = globalThis.dnd5e?.applications?.actor?.VehicleActorSheet;
@@ -688,11 +689,37 @@ export function patchVehicleWeaponSummary() {
     await original.call(this, item, ctx);
     if ( (item.type !== "weapon") || !ctx.enriched ) return;
     const activities = Array.from(item.system.activities?.values() ?? []);
-    if ( activities.some(a => a.type === "attack") ) return;
-    if ( !activities.some(a => a.type === "save") ) { delete ctx.enriched.attack; return; }
-    const TextEditor = foundry.applications.ux.TextEditor.implementation;
-    ctx.enriched.attack = await TextEditor.enrichHTML("[[/save extended]]", {
-      secrets: item.isOwner, relativeTo: item, rollData: item.getRollData()
-    });
+    if ( !activities.some(a => a.type === "attack") ) {
+      if ( !activities.some(a => a.type === "save") ) delete ctx.enriched.attack;
+      else {
+        const TextEditor = foundry.applications.ux.TextEditor.implementation;
+        ctx.enriched.attack = await TextEditor.enrichHTML("[[/save extended]]", {
+          secrets: item.isOwner, relativeTo: item, rollData: item.getRollData()
+        });
+      }
+    }
+    for ( const key of ["attack", "damage"] ) {
+      if ( typeof ctx.enriched[key] === "string" ) ctx.enriched[key] = tidyDamageText(ctx.enriched[key]);
+    }
   };
+}
+
+/**
+ * Tidy the formula shown in a damage roll link, leaving the roll itself alone: "35 ((1d6) * 10 + 0)" becomes
+ * "35 (1d6 × 10)".
+ * @param {string} html
+ * @returns {string}
+ */
+export function tidyDamageText(html) {
+  const tpl = document.createElement("template");
+  tpl.innerHTML = html;
+  for ( const link of tpl.content.querySelectorAll('[data-type="damage"]') ) {
+    const walker = document.createTreeWalker(link, NodeFilter.SHOW_TEXT);
+    for ( let node = walker.nextNode(); node; node = walker.nextNode() ) {
+      node.textContent = node.textContent
+        .replace(/\s*[+-]\s*0(?![\d.])/g, "")
+        .replace(/\((\d*d\d+)\)\s*\*\s*(\d+)/g, "$1 × $2");
+    }
+  }
+  return tpl.innerHTML;
 }

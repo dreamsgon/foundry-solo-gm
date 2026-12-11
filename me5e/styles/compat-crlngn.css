@@ -146,3 +146,30 @@ body.crlngn-ui.crlngn-sheets.crlngn-sheet-tabs .dnd5e2.sheet.actor.me5e-sheet:is
 @container me5e-sheet (max-width: 900px) {
   body.crlngn-ui.crlngn-sheets.crlngn-sheet-tabs .dnd5e2.sheet.actor.me5e-sheet.character.vertical-tabs nav.tabs > a.item:not(.active)::after { content: none; }
 }
+
+/* ---------- Horizontal sheet tabs: vehicle sheet ----------
+   The vehicle's tab strip already sits on top of its content column. Carolingian UI wraps it, takes away its
+   tabs-right class and stretches it across the whole window, over the portrait and crew stations. */
+body.crlngn-ui.crlngn-sheets.crlngn-sheet-tabs .dnd5e2.sheet.actor.vehicle.me5e-sheet {
+  .crlngn-tab-scroll-wrapper { display: contents !important; }
+  .crlngn-tab-scroll-btn { display: none !important; }
+  .window-content > .crlngn-tab-scroll-wrapper > nav.tabs {
+    margin: 0;
+    inline-size: auto;
+    font-size: inherit;
+    justify-content: normal;
+    overflow: auto hidden;
+  }
+  &.vertical-tabs nav.tabs > a.item {
+    display: flex;
+    block-size: auto;
+    line-height: normal;
+    filter: none;
+    opacity: 1;
+  }
+  &.vertical-tabs nav.tabs > a.item::after {
+    position: static;
+    display: inline;
+    line-height: normal;
+  }
+}
