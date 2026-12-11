@@ -271,3 +271,7 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   other sheet keeps Carolingian UI's look.
 - **0.28.1:** the Carolingian UI fix now actually loads in Foundry. 0.28.0 asked Foundry for the wrong file paths, so
   its stronger copy of the sheet styles came up empty and Carolingian UI still won.
+- **0.28.2:** an NPC with no speed shows a dash in its Speed pill instead of the text "&mdash;". With Carolingian UI's
+  horizontal tabs, the vehicle sheet's tab row stays on top of its content column instead of stretching across the
+  window. The vehicle Effects tab has its name (dnd5e 6.1.2 leaves the label untranslated), and mounted weapon damage
+  reads "35 (1d6 × 10)" instead of "35 ((1d6) * 10 + 0)".

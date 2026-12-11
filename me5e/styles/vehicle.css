@@ -33,14 +33,14 @@
 }
 .dnd5e2.me5e-sheet.vehicle .sheet-sidebar { grid-column: 1; grid-row: 1 / -1; min-block-size: 0; }
 .dnd5e2.me5e-sheet.vehicle .sheet-stations { grid-column: 2; grid-row: 1 / -1; min-block-size: 0; }
-.dnd5e2.me5e-sheet.vehicle nav.tabs.tabs-right { grid-column: 2; grid-row: 1; }
+.dnd5e2.me5e-sheet.vehicle nav.tabs { grid-column: 2; grid-row: 1; }
 .dnd5e2.me5e-sheet.vehicle .tab-body { grid-column: 2; grid-row: 2; min-block-size: 0; }
-.dnd5e2.me5e-sheet.vehicle.has-stations nav.tabs.tabs-right,
+.dnd5e2.me5e-sheet.vehicle.has-stations nav.tabs,
 .dnd5e2.me5e-sheet.vehicle.has-stations .tab-body { grid-column: 3; }
 .dnd5e2.me5e-sheet.vehicle .sidebar-collapser { color: var(--me5e-primary-bright); }
 
 /* ---------- Tabs: text tabs, as on the character sheet ---------- */
-.dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs.tabs-right {
+.dnd5e2.me5e-sheet.vehicle.vertical-tabs nav.tabs {
   position: relative;
   inset: auto;
   inline-size: auto;
