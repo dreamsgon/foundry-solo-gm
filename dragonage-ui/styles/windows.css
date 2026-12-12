@@ -51,6 +51,19 @@ body.daui.daui-windows .application nav.tabs > :is([data-tab], .item) {
   text-transform: var(--daui-case);
   letter-spacing: var(--daui-track);
 }
+/* Tab labels stay on one line: the uppercase, widely tracked styles shrink to fit, and anything still too long ends in "…". */
+body.daui.daui-windows .application nav.tabs > :is([data-tab], .item) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+/* Long labels get more room than short ones. */
+body.daui.daui-windows .application.dragonage.sheet .sheet-tabs .item { flex: 1 1 auto; padding-inline: 6px; }
+body.daui.daui-windows:is(.daui-da2, .daui-veilguard) .application nav.tabs > :is([data-tab], .item) { letter-spacing: .04em; }
+body.daui.daui-windows.daui-da2 .application.dragonage.sheet .sheet-tabs .item { font-size: 13px; }
+body.daui.daui-windows.daui-veilguard .application.dragonage.sheet .sheet-tabs .item { font-size: 15px; }
+body.daui.daui-windows.daui-inquisition .application.dragonage.sheet .sheet-tabs .item { font-size: 15px; }
 body.daui.daui-windows .application nav.tabs > :is([data-tab], .item).active {
   color: var(--da-accent-text);
   border-color: var(--da-trim);
