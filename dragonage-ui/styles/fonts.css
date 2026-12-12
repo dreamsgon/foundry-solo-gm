@@ -1,0 +1,38 @@
+/* Google Fonts, bundled locally so they work offline. All SIL Open Font License (fonts/*-OFL.txt). */
+
+@font-face { font-family: "DAUI Fell SC"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/im-fell-english-sc-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Garamond"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/eb-garamond-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Garamond"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("../fonts/eb-garamond-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Garamond"; font-weight: 600; font-style: normal; font-display: swap;
+  src: url("../fonts/eb-garamond-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Cinzel"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/cinzel-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Cinzel"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("../fonts/cinzel-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Alegreya"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/alegreya-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Alegreya"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("../fonts/alegreya-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Alegreya"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("../fonts/alegreya-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Marcellus SC"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/marcellus-sc-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Spectral"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/spectral-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Spectral"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("../fonts/spectral-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Spectral"; font-weight: 600; font-style: normal; font-display: swap;
+  src: url("../fonts/spectral-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Barlow Condensed"; font-weight: 500; font-style: normal; font-display: swap;
+  src: url("../fonts/barlow-condensed-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Barlow Condensed"; font-weight: 600; font-style: normal; font-display: swap;
+  src: url("../fonts/barlow-condensed-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Jost"; font-weight: 300; font-style: normal; font-display: swap;
+  src: url("../fonts/jost-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Jost"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/jost-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DAUI Jost"; font-weight: 600; font-style: normal; font-display: swap;
+  src: url("../fonts/jost-latin-600-normal.woff2") format("woff2"); }

@@ -1,0 +1,27 @@
+/* ==========================================================================
+   Dragon Age UI: chat messages and the Dragon Age system's chat cards, while <body> has .daui-chat.
+   ========================================================================== */
+body.daui.daui-chat .chat-message {
+  font-family: var(--daui-body);
+  border-radius: var(--daui-radius);
+}
+body.daui.daui-chat .chat-message .message-header .message-sender {
+  font-family: var(--daui-display);
+  text-transform: var(--daui-case);
+  letter-spacing: var(--daui-track);
+}
+body.daui.daui-chat .chat-message .dragonage.chat-card h3,
+body.daui.daui-chat .chat-message .dice-roll .dice-total {
+  font-family: var(--daui-display);
+  letter-spacing: var(--daui-track);
+}
+body.daui.daui-chat .chat-message .dragonage.chat-card h3 { text-transform: var(--daui-case); }
+body.daui.daui-chat .chat-message .dice-roll .dice-total { border-radius: var(--daui-radius); }
+body.daui.daui-chat .chat-message .dragonage.chat-card .card-buttons button { border-radius: var(--daui-radius); font-family: var(--daui-display); letter-spacing: var(--daui-track); }
+
+body.daui.daui-chat.daui-origins .chat-message { border-left-width: 4px; border-left-color: var(--da-accent); }
+body.daui.daui-chat.daui-da2 .chat-message { border-radius: 0; border-left: 5px solid var(--da-accent); }
+body.daui.daui-chat.daui-da2 .chat-message .dragonage.chat-card .card-header { border-bottom-width: 3px; }
+body.daui.daui-chat.daui-inquisition .chat-message { border-left: 3px double var(--da-trim); }
+body.daui.daui-chat.daui-veilguard .chat-message { border-left: none; box-shadow: inset 3px 0 0 var(--da-accent), 0 2px 8px #0005; border-radius: 10px; }
+body.daui.daui-chat.daui-veilguard .chat-message .dragonage.chat-card .card-buttons button { border-radius: 999px; }

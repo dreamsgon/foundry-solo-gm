@@ -1,0 +1,107 @@
+/* ==========================================================================
+   Dragon Age UI: Foundry's interface (sidebar, chat log and input, players, scene navigation, hotbar, scene
+   controls, menus, tooltips, notifications and the pause emblem) while <body> has .daui-interface.
+   The system's own interface skin (its styles/interface.css, on body.da-ui, which this module turns on)
+   maps Foundry's colour variables to the --da-* tokens; this adds each game's fonts, shapes and emblem.
+   ========================================================================== */
+body.daui.daui-interface :is(#sidebar, #chat, .sidebar-popout) { font-family: var(--daui-body); }
+body.daui.daui-interface.daui-textures #sidebar-content .sidebar-tab { position: relative; isolation: isolate; }
+body.daui.daui-interface.daui-textures #sidebar-content .sidebar-tab::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--daui-texture);
+}
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) :is(.directory-list .entry-name, .directory-list .document-name) { font-family: var(--daui-body); font-weight: 600; font-size: 1.05em; }
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-list .folder > .folder-header,
+body.daui.daui-interface :is(#players .player-name, #scene-navigation .scene, #menu .menu-item h2, #settings h4.divider, .sidebar-tab h2, .sidebar-tab h3) {
+  font-family: var(--daui-display);
+  text-transform: var(--daui-case);
+  letter-spacing: var(--daui-track);
+}
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .action-buttons button {
+  font-family: var(--daui-display);
+  text-transform: var(--daui-case);
+  letter-spacing: var(--daui-track);
+  background: var(--daui-btn-bg);
+  color: var(--daui-btn-ink);
+  border: 1px solid var(--da-trim);
+  border-radius: var(--daui-radius);
+}
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .action-buttons button:hover { filter: brightness(1.15); }
+body.daui.daui-interface .ui-control { border-radius: var(--daui-radius); }
+body.daui.daui-interface .ui-control:is([aria-pressed="true"], .active) { box-shadow: 0 0 8px color-mix(in srgb, var(--da-trim) 55%, transparent); }
+body.daui.daui-interface #hotbar #action-bar .slot { border-radius: var(--daui-radius); border: 1px solid color-mix(in srgb, var(--da-trim) 70%, transparent); }
+body.daui.daui-interface #hotbar #action-bar .slot .key { font-family: var(--daui-display); }
+body.daui.daui-interface :is(#players-active, #players-inactive) { border-radius: var(--daui-radius); border: 1px solid color-mix(in srgb, var(--da-trim) 60%, transparent); }
+
+/* Menus, tooltips, notifications */
+body.daui.daui-interface #context-menu {
+  --background-color: var(--da-header);
+  --text-color: color-mix(in srgb, var(--da-trim) 35%, white);
+  --hover-text-color: #fff;
+  --hover-entry-background: color-mix(in srgb, var(--da-accent) 55%, var(--da-header));
+  --border-color: var(--da-trim);
+  font-family: var(--daui-body);
+  border-radius: var(--daui-radius);
+}
+body.daui.daui-interface :is(#tooltip, .locked-tooltip) {
+  background: var(--da-header);
+  color: color-mix(in srgb, var(--da-trim) 30%, white);
+  border: 1px solid var(--da-trim);
+  border-radius: var(--daui-radius);
+  font-family: var(--daui-body);
+}
+body.daui.daui-interface #notifications .notification {
+  background: var(--da-header);
+  color: color-mix(in srgb, var(--da-trim) 30%, white);
+  border: 1px solid color-mix(in srgb, var(--da-trim) 60%, transparent);
+  border-left: 4px solid var(--da-accent);
+  border-radius: var(--daui-radius);
+  font-family: var(--daui-body);
+}
+body.daui.daui-interface #menu #main-menu-items .menu-item { border-radius: var(--daui-radius); }
+
+/* Chat input */
+body.daui.daui-interface #chat-message { font-family: var(--daui-body); border-radius: var(--daui-radius); }
+
+/* The emblem: in place of Foundry's spinning pause icon, and faint at the foot of the sidebar. */
+body.daui.daui-interface #pause > .daui-pause-emblem {
+  width: 128px;
+  height: 128px;
+  margin: 0 auto;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--da-trim) 45%, white), var(--da-accent));
+  -webkit-mask: var(--daui-emblem) center / contain no-repeat;
+  mask: var(--daui-emblem) center / contain no-repeat;
+  filter: drop-shadow(0 0 10px #000);
+  animation: daui-pulse 4s ease-in-out infinite;
+}
+@keyframes daui-pulse { 50% { opacity: .75; transform: scale(.96); } }
+body.daui.daui-interface #pause :is(figcaption, .pause-caption) {
+  font-family: var(--daui-display);
+  text-transform: var(--daui-case);
+  letter-spacing: calc(var(--daui-track) + .06em);
+}
+body.daui.daui-interface.daui-emblem #sidebar-content::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 12px 0;
+  height: 72px;
+  pointer-events: none;
+  background: var(--da-trim);
+  opacity: .12;
+  -webkit-mask: var(--daui-emblem) center / contain no-repeat;
+  mask: var(--daui-emblem) center / contain no-repeat;
+}
+body.daui.daui-interface.daui-emblem #sidebar-content { position: relative; }
+
+/* ---------- Per game ---------- */
+body.daui.daui-interface.daui-da2 :is(.ui-control, #hotbar #action-bar .slot, #players-active, #players-inactive, #context-menu, #tooltip, #notifications .notification) { border-radius: 0; }
+body.daui.daui-interface.daui-da2 .ui-control:is([aria-pressed="true"], .active) { box-shadow: inset 0 -3px 0 var(--da-accent); }
+body.daui.daui-interface.daui-da2 :is(#sidebar, .sidebar-popout) .directory-header .action-buttons button { clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); border-color: var(--da-accent); }
+body.daui.daui-interface.daui-inquisition :is(#players-active, #players-inactive, #context-menu, #notifications .notification) { outline: 1px solid color-mix(in srgb, var(--da-trim) 40%, transparent); outline-offset: -4px; }
+body.daui.daui-interface.daui-veilguard .ui-control { border-radius: 10px; }
+body.daui.daui-interface.daui-veilguard :is(#sidebar, .sidebar-popout) .directory-header .action-buttons button { border-radius: 999px; border-color: transparent; }
+body.daui.daui-interface.daui-veilguard .ui-control:is([aria-pressed="true"], .active) { box-shadow: 0 0 10px color-mix(in srgb, var(--da-accent) 70%, transparent); }
