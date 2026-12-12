@@ -170,7 +170,6 @@ export class MissionComputerConfig extends HandlebarsApplicationMixin(Applicatio
       preset: MissionComputerConfig.#onPreset,
       browse: MissionComputerConfig.#onBrowse,
       reset: MissionComputerConfig.#onReset,
-      preview: MissionComputerConfig.#onPreview,
       buildScenes: MissionComputerConfig.#onBuildScenes
     }
   };
@@ -327,12 +326,6 @@ export class MissionComputerConfig extends HandlebarsApplicationMixin(Applicatio
     if ( !ok ) return;
     await game.settings.set(MODULE_ID, "mcConfig", {});
     this.render();
-  }
-
-  /** Save without closing, then show the Mission Computer. */
-  static async #onPreview() {
-    await game.settings.set(MODULE_ID, "mcConfig", this.#read(this.element));
-    game.modules.get(MODULE_ID)?.api?.openMissionComputer?.();
   }
 
   /** Save, then build or refresh the Mission Computer scenes and go to the menu scene. */

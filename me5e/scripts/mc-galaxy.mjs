@@ -514,6 +514,142 @@ async function dropData(event) {
   try { return JSON.parse(event.dataTransfer.getData("text/plain")); } catch(err) { return null; }
 }
 
+/* ---------- app-free GM commands ---------- */
+
+const BLANK_NODE = () => ({ name: "", kind: "system", color: "", description: "", scene: "", journal: "", hidden: false, size: "medium", label: "auto", img: "" });
+const clampPos = (x, y) => ({
+  x: Math.round(Math.min(MAP.x + MAP.w - PAD, Math.max(MAP.x + PAD, x))),
+  y: Math.round(Math.min(MAP.y + MAP.h - PAD, Math.max(MAP.y + PAD, y)))
+});
+const mutateData = async fn => { const data = readData(); const r = await fn(data); await saveData(data); return r; };
+
+/** Look up a galaxy node by id. */
+export function nodeById(id) { return readData().nodes.find(o => o.id === id) ?? null; }
+
+/** Run one GM command (edit, delete, current, hidden, background, clear-background, settings, export, import, clear, reset). */
+export async function galaxyCommand(act, id = null) {
+  if ( !game.user?.isGM ) return;
+  switch ( act ) {
+    case "edit": {
+      const nd = nodeById(id);
+      if ( !nd ) return;
+      const out = await nodeDialog(nd, t("ME5E.Galaxy.EditNode"));
+      if ( out ) await mutateData(data => { const o = data.nodes.find(o => o.id === id); if ( o ) Object.assign(o, out); });
+      return;
+    }
+    case "delete": {
+      const nd = nodeById(id);
+      if ( !nd ) return;
+      if ( !(await confirm(t("ME5E.Galaxy.DeleteTitle"), f("ME5E.Galaxy.DeleteConfirm", { name: esc(nd.name) }))) ) return;
+      await mutateData(data => {
+        data.nodes = data.nodes.filter(o => o.id !== id);
+        data.links = data.links.filter(([a, b]) => a !== id && b !== id);
+        if ( data.current === id ) data.current = null;
+      });
+      return;
+    }
+    case "current": return void await mutateData(data => { data.current = id; });
+    case "hidden": return void await mutateData(data => { const nd = data.nodes.find(o => o.id === id); if ( nd ) nd.hidden = !nd.hidden; });
+    case "background": return pickFile(readData().background, path => mutateData(data => { data.background = path; }));
+    case "clear-background": return void await mutateData(data => { data.background = ""; });
+    case "settings": {
+      const style = await styleDialog(readData().style);
+      if ( style ) await mutateData(d => { d.style = style; });
+      return;
+    }
+    case "export": return exportMap(readData());
+    case "import": {
+      const map = await importMap();
+      if ( map === null ) return;
+      if ( map === false ) return void ui.notifications?.error(t("ME5E.Galaxy.ImportInvalid"));
+      if ( !(await confirm(t("ME5E.Galaxy.ImportTitle"), f("ME5E.Galaxy.ImportConfirm", { count: map.nodes.length }))) ) return;
+      await saveData(map);
+      return;
+    }
+    case "clear": {
+      if ( !(await confirm(t("ME5E.Galaxy.ClearTitle"), esc(t("ME5E.Galaxy.ClearConfirm")))) ) return;
+      const data = readData();
+      await saveData({ nodes: [], links: [], current: null, background: data.background, style: data.style });
+      return;
+    }
+    case "reset": {
+      if ( !(await confirm(t("ME5E.Galaxy.ResetTitle"), esc(t("ME5E.Galaxy.ResetConfirm")))) ) return;
+      await saveData(clone(DEFAULT_GALAXY));
+    }
+  }
+}
+
+/** Pick which locations a node has lanes to. */
+export async function linkDialog(id) {
+  if ( !game.user?.isGM ) return;
+  const data = readData();
+  const node = data.nodes.find(o => o.id === id);
+  if ( !node || node.kind === "region" ) return;
+  const linked = other => data.links.some(([a, b]) => (a === id && b === other) || (a === other && b === id));
+  const others = data.nodes.filter(o => o.id !== id && o.kind !== "region")
+    .sort((a, b) => String(a.name).localeCompare(String(b.name)));
+  const boxes = others.map(o => `<label class="checkbox"><input type="checkbox" name="${esc(o.id)}" ${linked(o.id) ? "checked" : ""}> ${esc(o.name)}</label>`).join("");
+  const content = `<p class="hint">${esc(t("ME5E.Galaxy.LinkHint"))}</p><div class="me5e-gx-form" style="display:grid;gap:4px;max-height:50vh;overflow:auto">${boxes}</div>`;
+  let out = null;
+  try {
+    out = await DialogV2().input({
+      window: { title: f("ME5E.Galaxy.LinkDialog", { name: node.name }) }, content, rejectClose: false,
+      ok: { label: t("ME5E.Galaxy.Save"), icon: "fa-solid fa-check" }
+    });
+  } catch(err) { console.warn(`${MODULE_ID} | galaxy link dialog`, err); }
+  if ( !out ) return;
+  await mutateData(d => {
+    d.links = d.links.filter(([a, b]) => a !== id && b !== id);
+    for ( const o of others ) if ( out[o.id] ) d.links.push([id, o.id]);
+  });
+}
+
+/** Add a node at a stage position; resolves to the new id or null. */
+export async function addNodeAt(pos) {
+  if ( !game.user?.isGM ) return null;
+  const { x, y } = clampPos(Number(pos?.x) || 0, Number(pos?.y) || 0);
+  const out = await nodeDialog(BLANK_NODE(), t("ME5E.Galaxy.NewNode"));
+  if ( !out ) return null;
+  const id = foundry.utils.randomID();
+  let added = false;
+  await mutateData(data => { if ( data.nodes.length < MAX_NODES ) { data.nodes.push({ id, ...out, x, y }); added = true; } });
+  return added ? id : null;
+}
+
+/** Nudge a node by stage units. */
+export async function moveNode(id, dx, dy) {
+  if ( !game.user?.isGM || (!dx && !dy) ) return;
+  const nd = nodeById(id);
+  if ( !nd ) return;
+  const { x, y } = clampPos(nd.x + (dx || 0), nd.y + (dy || 0));
+  await mutateData(data => { const o = data.nodes.find(o => o.id === id); if ( o ) { o.x = x; o.y = y; } });
+}
+
+/** GM dialog with the map-wide tools. */
+export async function mapToolsDialog() {
+  if ( !game.user?.isGM ) return;
+  const data = readData();
+  const btn = (action, label, extra = {}) => ({ action, label, callback: () => action, ...extra });
+  const buttons = [
+    btn("settings", t("ME5E.Galaxy.MapStyle")),
+    btn("background", t("ME5E.Galaxy.Background"))
+  ];
+  if ( data.background ) buttons.push(btn("clear-background", t("ME5E.Galaxy.ClearBackground")));
+  buttons.push(
+    btn("export", t("ME5E.Galaxy.Export")),
+    btn("import", t("ME5E.Galaxy.Import")),
+    btn("clear", t("ME5E.Galaxy.Clear")),
+    btn("reset", t("ME5E.Galaxy.Reset")),
+    btn("close", t("ME5E.Galaxy.CloseTools"), { default: true })
+  );
+  let act = null;
+  try {
+    act = await DialogV2().wait({ window: { title: t("ME5E.Galaxy.MapTools") }, content: "", buttons, rejectClose: false });
+  } catch(err) { console.warn(`${MODULE_ID} | galaxy tools dialog`, err); }
+  if ( !act || act === "close" ) return;
+  await galaxyCommand(act);
+}
+
 export function activateGalaxy(app, root) {
   if ( !root ) return;
   const state = (app.galaxy ??= { selected: null, edit: false, linkFrom: null });
@@ -618,12 +754,8 @@ export function activateGalaxy(app, root) {
       if ( event.target.closest(".gx-node, .gx-region") ) return;
       if ( state.linkFrom ) { state.linkFrom = null; return app.render(); }
       const pos = toStage(event);
-      const blank = { name: "", kind: "system", color: "", description: "", scene: "", journal: "", hidden: false, size: "medium", label: "auto", img: "" };
-      const out = await nodeDialog(blank, t("ME5E.Galaxy.NewNode"));
-      if ( !out ) return;
-      const id = foundry.utils.randomID();
-      state.selected = id;
-      await mutate(data => { if ( data.nodes.length < MAX_NODES ) data.nodes.push({ id, ...out, x: pos.x, y: pos.y }); });
+      const id = await addNodeAt(pos);
+      if ( id ) state.selected = id;
     }, { signal });
   } else if ( svg ) {
     svg.addEventListener("click", () => { if ( state.selected ) select(null); }, { signal });
@@ -645,58 +777,11 @@ export function activateGalaxy(app, root) {
     }
     if ( !isGM ) return;
     switch ( act ) {
-      case "edit": {
-        const nd = readData().nodes.find(o => o.id === id);
-        if ( !nd ) return;
-        const out = await nodeDialog(nd, t("ME5E.Galaxy.EditNode"));
-        if ( out ) await mutate(data => { const o = data.nodes.find(o => o.id === id); if ( o ) Object.assign(o, out); });
-        return;
-      }
-      case "delete": {
-        const nd = readData().nodes.find(o => o.id === id);
-        if ( !nd ) return;
-        if ( !(await confirm(t("ME5E.Galaxy.DeleteTitle"), f("ME5E.Galaxy.DeleteConfirm", { name: esc(nd.name) }))) ) return;
-        state.selected = null;
-        await mutate(data => {
-          data.nodes = data.nodes.filter(o => o.id !== id);
-          data.links = data.links.filter(([a, b]) => a !== id && b !== id);
-          if ( data.current === id ) data.current = null;
-        });
-        return;
-      }
-      case "current": return void mutate(data => { data.current = id; });
-      case "hidden": return void mutate(data => { const nd = data.nodes.find(o => o.id === id); if ( nd ) nd.hidden = !nd.hidden; });
       case "link": if ( readData().nodes.find(o => o.id === id)?.kind === "region" ) return; state.linkFrom = id; return app.render();
-      case "background": return pickFile(readData().background, path => mutate(data => { data.background = path; }));
-      case "clear-background": return void mutate(data => { data.background = ""; });
-      case "settings": {
-        const data = readData();
-        const style = await styleDialog(data.style);
-        if ( style ) await mutate(d => { d.style = style; });
-        return;
-      }
-      case "export": return exportMap(readData());
-      case "import": {
-        const map = await importMap();
-        if ( map === null ) return;
-        if ( map === false ) return void ui.notifications?.error(t("ME5E.Galaxy.ImportInvalid"));
-        if ( !(await confirm(t("ME5E.Galaxy.ImportTitle"), f("ME5E.Galaxy.ImportConfirm", { count: map.nodes.length }))) ) return;
+      case "delete": case "import": case "clear": case "reset":
         state.selected = null; state.linkFrom = null;
-        await saveData(map);
-        return;
-      }
-      case "clear": {
-        if ( !(await confirm(t("ME5E.Galaxy.ClearTitle"), esc(t("ME5E.Galaxy.ClearConfirm")))) ) return;
-        state.selected = null; state.linkFrom = null;
-        const data = readData();
-        await saveData({ nodes: [], links: [], current: null, background: data.background, style: data.style });
-        return;
-      }
-      case "reset": {
-        if ( !(await confirm(t("ME5E.Galaxy.ResetTitle"), esc(t("ME5E.Galaxy.ResetConfirm")))) ) return;
-        state.selected = null; state.linkFrom = null;
-        await saveData(clone(DEFAULT_GALAXY));
-      }
+        return galaxyCommand(act, id);
+      default: return galaxyCommand(act, id);
     }
   }, { signal });
 }
