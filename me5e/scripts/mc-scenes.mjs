@@ -7,10 +7,12 @@ import { MODULE_ID } from "./constants.mjs";
 import { ACTIONS, getMcConfig } from "./mc-config.mjs";
 import {
   LEFT, LOWER, LOWER_SHAPES, RIGHT, SHAPES,
-  greetingFor, isCanvasScene, runMcAction, sceneMode, tipsFor
+  greetingFor, isCanvasScene, isLandingScene, runMcAction, sceneFor, sceneMode, tipsFor
 } from "./mission-computer.mjs";
 import { classLine, fleet, squadMembers, speciesName } from "./mc-pages.mjs";
-import { MAP, buildGalaxyContext, readData, saveData } from "./mc-galaxy.mjs";
+import {
+  MAP, addNodeAt, buildGalaxyContext, galaxyCommand, linkDialog, mapToolsDialog, moveNode, readData, saveData
+} from "./mc-galaxy.mjs";
 import { getShields } from "./resources.mjs";
 
 /** Scene size: the Mission Computer's 1600x900 stage, doubled. */
@@ -48,9 +50,11 @@ async function fireTrigger(doc) {
   if ( !t ) return;
   if ( t.action === "galaxyNode" ) return showGalaxyNode(t.node);
   if ( t.action === "rebuild" ) return game.user.isGM && buildMissionComputerScenes({ pages: [sceneMode(doc.parent)] });
-  if ( t.action === "galaxyEdit" ) {
-    const api = game.modules.get(MODULE_ID)?.api;
-    return game.user.isGM && api?.openMissionComputer?.("galaxy");
+  if ( t.action === "galaxyEdit" ) return game.user.isGM && mapToolsDialog();
+  if ( t.action === "galaxyAdd" ) {
+    if ( !game.user.isGM ) return;
+    placingNode = true;
+    return ui.notifications?.info(L("ME5E.MCScene.Galaxy.PlaceHint"));
   }
   if ( t.action === "customize" ) {
     const { MissionComputerConfig } = await import("./mc-config.mjs");
@@ -82,8 +86,7 @@ function hits(obj, p) {
   const doc = obj.document;
   if ( doc.documentName === "Tile" ) {
     const w = Math.abs(doc.width), h = Math.abs(doc.height);
-    // Foundry 14 places a tile by its centre.
-    const q = toLocal({ x: doc.x - (w / 2), y: doc.y - (h / 2), rotation: doc.rotation }, w, h, p);
+    const q = toLocal(doc, w, h, p);
     return (q.x >= 0) && (q.y >= 0) && (q.x <= w) && (q.y <= h);
   }
   const shape = doc.shape;
@@ -117,46 +120,36 @@ function triggerAt(p) {
 /* ---------- hover ---------- */
 
 let hovered = null;
-let hoverGroup = [];
-
-/** Everything that shares a click action lights up together: a card's frame, art and text. */
-function groupOf(obj) {
-  if ( !obj ) return [];
-  const key = JSON.stringify(triggerOf(obj.document));
-  const all = [...(canvas.drawings?.placeables ?? []), ...(canvas.tiles?.placeables ?? [])];
-  return all.filter(o => (o === obj) || (o.document.parent === obj.document.parent && JSON.stringify(triggerOf(o.document)) === key));
-}
-
-function lightUp(o, on) {
-  if ( !o || o.destroyed ) return;
-  o._me5eHover = on;
-  if ( o.document.documentName === "Drawing" ) return o.renderFlags.set({ refreshShape: true, refreshText: true });
-  if ( !o.mesh ) return;
-  o.mesh.filters = (o.mesh.filters ?? []).filter(x => x !== o._me5eHoverFilter);
-  if ( on ) {
-    // Richer, not washed out: more saturation and a little more light.
-    const f = new PIXI.ColorMatrixFilter();
-    f.saturate(0.45, false);
-    f.brightness(1.12, true);
-    o.mesh.filters = [...o.mesh.filters, f];
-    o._me5eHoverFilter = f;
-  }
-  if ( !o.mesh.filters.length ) o.mesh.filters = null;
-}
 
 function setHover(obj) {
   if ( obj === hovered ) return;
+  const prev = hovered;
   hovered = obj;
-  const next = groupOf(obj);
-  for ( const o of hoverGroup ) if ( !next.includes(o) ) lightUp(o, false);
-  for ( const o of next ) lightUp(o, true);
-  hoverGroup = next;
+  for ( const [o, on] of [[prev, false], [obj, true]] ) {
+    if ( !o || o.destroyed ) continue;
+    o._me5eHover = on;
+    if ( o.document.documentName === "Drawing" ) o.renderFlags.set({ refreshShape: true, refreshText: true });
+    else if ( o.mesh ) {
+      if ( on ) {
+        const f = new PIXI.ColorMatrixFilter();
+        f.brightness(1.35, false);
+        o.mesh.filters = [...(o.mesh.filters ?? []), f];
+        o._me5eHoverFilter = f;
+      } else {
+        o.mesh.filters = (o.mesh.filters ?? []).filter(x => x !== o._me5eHoverFilter);
+        if ( !o.mesh.filters.length ) o.mesh.filters = null;
+      }
+    }
+  }
   document.body.classList.toggle("me5e-mc-hover", !!obj);
 }
 
 /** GMs editing tiles or drawings get Foundry's own handling. */
 const editing = () => game.user.isGM && ["DrawingsLayer", "TilesLayer"].includes(canvas.activeLayer?.constructor?.name)
   || ["drawings", "tiles"].includes(canvas.activeLayer?.options?.name);
+
+/** The GM pressed "Add Location": the next click on the Galaxy Map places it. */
+let placingNode = false;
 
 function bindCanvas() {
   const view = canvas.app?.view;
@@ -182,6 +175,12 @@ function bindCanvas() {
     down = null;
     if ( !start || (event.button !== 0) || editing() ) return;
     if ( (Math.hypot(event.clientX - start.x, event.clientY - start.y) > 6) || ((event.timeStamp - start.t) > 800) ) return;
+    if ( placingNode ) {
+      placingNode = false;
+      if ( sceneMode(canvas.scene) !== "galaxy" ) return;
+      const p = pointAt(event);
+      return addNodeAt({ x: p.x / S, y: p.y / S });
+    }
     const target = triggerAt(pointAt(event));
     if ( !target ) return;
     setHover(null);
@@ -253,12 +252,6 @@ function startTips() {
   }, TIP_INTERVAL);
 }
 
-/** A deeper, more saturated shade of a color, for hovered panels. */
-function richer(color) {
-  const [h, sat, l] = foundry.utils.Color.from(color).hsl;
-  return foundry.utils.Color.fromHSL([h, Math.min(1, (sat * 1.35) + 0.1), l * 0.72]);
-}
-
 /** Text and hover styling for Mission Computer drawings. */
 function patchDrawings() {
   const Drawing = CONFIG.Drawing?.objectClass;
@@ -266,21 +259,11 @@ function patchDrawings() {
   Drawing.prototype._me5ePatched = true;
   const fillStyle = Drawing.prototype._getFillStyle;
   const textStyle = Drawing.prototype._getTextStyle;
-  const lineStyle = Drawing.prototype._getLineStyle;
   Drawing.prototype._getFillStyle = function() {
     const style = fillStyle.call(this);
     if ( this._me5eHover && triggerOf(this.document) && this.document.fillType ) {
-      // Hovering deepens the panel's own color instead of replacing it.
-      style.color = richer(this.document.fillColor);
-      style.alpha = Math.min(0.8, this.document.fillAlpha + 0.3);
-    }
-    return style;
-  };
-  Drawing.prototype._getLineStyle = function() {
-    const style = lineStyle.call(this);
-    if ( this._me5eHover && triggerOf(this.document) && this.document.strokeWidth ) {
       style.color = foundry.utils.Color.from(getMcConfig().colors.hover);
-      style.alpha = 1;
+      style.alpha = 0.95;
     }
     return style;
   };
@@ -298,9 +281,9 @@ function patchDrawings() {
       if ( look.weight ) style.fontWeight = look.weight;
       if ( look.wrap === false ) style.wordWrap = false;
     }
-    if ( this._me5eHover && triggerOf(this.document) ) {
-      style.dropShadowAlpha = 0.9;
-      style.dropShadowColor = getMcConfig().colors.panel;
+    if ( this._me5eHover && triggerOf(this.document) && this.document.fillType ) {
+      style.fill = getMcConfig().colors.hoverText;
+      style.dropShadow = false;
     }
     return style;
   };
@@ -350,6 +333,12 @@ async function showGalaxyNode(id) {
   if ( journal ) buttons.push({ action: "journal", label: L("ME5E.MCScene.Galaxy.OpenJournal"), icon: "fa-solid fa-book-open" });
   if ( scene && game.user.isGM ) buttons.push({ action: "travel", label: L("ME5E.MCScene.Galaxy.Travel"), icon: "fa-solid fa-route" });
   if ( game.user.isGM && (data.current !== id) ) buttons.push({ action: "here", label: L("ME5E.MCScene.Galaxy.PartyHere"), icon: "fa-solid fa-location-dot" });
+  if ( game.user.isGM ) {
+    buttons.push({ action: "edit", label: L("ME5E.Galaxy.Edit"), icon: "fa-solid fa-pen" });
+    if ( node.kind !== "region" ) buttons.push({ action: "lanes", label: L("ME5E.MCScene.Galaxy.Lanes"), icon: "fa-solid fa-diagram-project" });
+    buttons.push({ action: "hidden", label: L(node.hidden ? "ME5E.MCScene.Galaxy.Reveal" : "ME5E.MCScene.Galaxy.Hide"), icon: node.hidden ? "fa-solid fa-eye" : "fa-solid fa-eye-slash" });
+    buttons.push({ action: "delete", label: L("ME5E.MCScene.Galaxy.Delete"), icon: "fa-solid fa-trash" });
+  }
   buttons.push({ action: "close", label: L("ME5E.MCScene.Close"), icon: "fa-solid fa-xmark", default: true });
   const choice = await foundry.applications.api.DialogV2.wait({
     window: { title: node.name || "?", icon: "fa-solid fa-globe" },
@@ -364,6 +353,8 @@ async function showGalaxyNode(id) {
     data.current = id;
     await saveData(data);
   }
+  else if ( choice === "lanes" ) await linkDialog(id);
+  else if ( ["edit", "hidden", "delete"].includes(choice) ) await galaxyCommand(choice, id);
 }
 
 /* -------------------------------------------- */
@@ -428,11 +419,6 @@ function theme() {
     display: fonts.has(cfg.fonts.display) ? cfg.fonts.display : "Orbitron",
     body: fonts.has(cfg.fonts.body) ? cfg.fonts.body : "Archivo"
   };
-}
-
-/** Tile data for a box given by its top-left corner: Foundry 14 places tiles by their centre. */
-function tileBox(x, y, width, height) {
-  return { x: x + (width / 2), y: y + (height / 2), width, height };
 }
 
 /** A panel-styled button. */
@@ -531,9 +517,8 @@ function cardsPlan(actors, t, { title, sub, vitals, empty, imageOf = a => a.img 
     const img = imageOf(actor);
     const size = cardW - 40;
     if ( img ) tiles.push({
-      texture: { src: img, fit: "contain" }, ...tileBox((x + 20) * S, (y + 20) * S, size * S, Math.min(size, 300) * S),
-      // Above the card frame, so the frame's fill doesn't haze the art.
-      elevation: 1, sort: 2, locked: true, flags: { [MODULE_ID]: { mcBuilt: true, mcTrigger: open } }
+      texture: { src: img, fit: "cover" }, x: (x + 20) * S, y: (y + 20) * S, width: size * S, height: Math.min(size, 300) * S,
+      sort: 2, locked: true, flags: { [MODULE_ID]: { mcBuilt: true, mcTrigger: open } }
     });
     const ty = y + 40 + Math.min(size, 300);
     drawings.push(text(x + 10, ty, cardW - 20, 40, "{name}", t, { size: 22, font: "display", actor: actor.uuid, live: true, trigger: open }));
@@ -590,7 +575,7 @@ function galaxyPlan(t) {
   const tiles = [];
   const hot = t.colors.hover;
   if ( data.background ) tiles.push({
-    texture: { src: data.background, fit: "cover" }, ...tileBox(MAP.x * S, MAP.y * S, MAP.w * S, MAP.h * S),
+    texture: { src: data.background, fit: "cover" }, x: MAP.x * S, y: MAP.y * S, width: MAP.w * S, height: MAP.h * S,
     sort: 0, locked: true, flags: { [MODULE_ID]: { mcBuilt: true } }
   });
   for ( const r of ctx.regions ) {
@@ -621,7 +606,7 @@ function galaxyPlan(t) {
       hidden: nd.hidden, sort: 4, locked: true, flags: { [MODULE_ID]: { mcBuilt: true, mcTrigger: trigger } }
     }));
     if ( nd.img ) tiles.push({
-      texture: { src: nd.img }, ...tileBox((nd.x - nd.imgR) * S, (nd.y - nd.imgR) * S, nd.imgD * S, nd.imgD * S),
+      texture: { src: nd.img }, x: (nd.x - nd.imgR) * S, y: (nd.y - nd.imgR) * S, width: nd.imgD * S, height: nd.imgD * S,
       hidden: nd.hidden, sort: 5, locked: true, flags: { [MODULE_ID]: { mcBuilt: true, mcTrigger: trigger } }
     });
     const dot = nd.img ? nd.imgR : Math.min(nd.isCluster ? 5 : r, 9);
@@ -643,6 +628,9 @@ function galaxyPlan(t) {
   }
   drawings.push(text(1150, 160, 400, 260, L("ME5E.MCScene.Galaxy.Hint"), t, { size: 16 }));
   drawings.push(gmButton(1380, 40, 180, L("ME5E.MCScene.Galaxy.Edit"), { action: "galaxyEdit" }, t));
+  drawings.push(gmButton(1180, 40, 180, L("ME5E.MCScene.Galaxy.Add"), { action: "galaxyAdd" }, t));
+  // GMs can drag a location's marker with the Drawings tool to move it.
+  for ( const d of drawings ) if ( d.flags?.[MODULE_ID]?.mcTrigger?.action === "galaxyNode" ) d.locked = false;
   return { drawings, tiles };
 }
 
@@ -659,7 +647,9 @@ async function sceneFolder() {
  * Build (or rebuild) the Mission Computer scenes. A rebuild replaces only what was built, so tiles and
  * drawings the GM added stay put.
  * @param {object} [options]
- * @param {string[]} [options.pages]  Which scenes: "menu", "character", "ship", "galaxy".
+ * @param {string[]} [options.pages]   Which parts: "menu", "character", "ship", "galaxy". Each part's scenes are
+ *                                      redrawn, and a part with no scene gets one.
+ * @param {Scene[]} [options.scenes]   Only redraw these scenes.
  * @returns {Promise<Scene[]>}
  */
 const LEVEL_ID = "defaultLevel0000";
@@ -685,17 +675,18 @@ export function buildMissionComputerScenes(options = {}) {
   return run;
 }
 
-async function buildScenes({ pages = PAGES } = {}) {
+async function buildScenes({ pages = PAGES, scenes: only = null } = {}) {
   if ( !game.user.isGM ) return [];
   pages = pages.filter(p => PAGES.includes(p));
   const t = theme();
   const built = [];
   let folder = null;
-  for ( const [i, page] of pages.entries() ) {
-    let scene = game.scenes.find(s => isCanvasScene(s) && (sceneMode(s) === page));
-    if ( !scene ) {
+  if ( only ) pages = [...new Set(only.map(s => sceneMode(s)))].filter(p => pages.includes(p));
+  for ( const page of pages ) {
+    const scenes = only ? only.filter(s => sceneMode(s) === page) : game.scenes.filter(s => isCanvasScene(s) && (sceneMode(s) === page));
+    if ( !scenes.length && !only ) {
       folder ??= await sceneFolder();
-      scene = await Scene.create({
+      const scene = await Scene.create({
         name: NAMES[page](), navName: NAMES[page](), navigation: true, navOrder: -100 + PAGES.indexOf(page),
         folder: folder?.id, width: W, height: H, padding: 0,
         // Foundry 14 keeps the background on the scene's level; the old top-level "background" key is ignored.
@@ -705,19 +696,30 @@ async function buildScenes({ pages = PAGES } = {}) {
         environment: { darknessLevel: 0 },
         ownership: { default: OWN() },
         flags: { [MODULE_ID]: { missionComputer: page, mcCanvas: true } }
-      });
+      }, { me5eBuild: true });
+      if ( scene ) scenes.push(scene);
     }
-    await ensureBackground(scene, page);
-    const plan = PLANS[page](t);
-    const oldDrawings = scene.drawings.filter(d => flagOf(d, "mcBuilt")).map(d => d.id);
-    const oldTiles = scene.tiles.filter(d => flagOf(d, "mcBuilt")).map(d => d.id);
-    if ( oldDrawings.length ) await scene.deleteEmbeddedDocuments("Drawing", oldDrawings);
-    if ( oldTiles.length ) await scene.deleteEmbeddedDocuments("Tile", oldTiles);
-    if ( plan.tiles.length ) await scene.createEmbeddedDocuments("Tile", plan.tiles);
-    if ( plan.drawings.length ) await scene.createEmbeddedDocuments("Drawing", plan.drawings);
-    built.push(scene);
+    for ( const scene of scenes ) built.push(await buildOne(scene, page, t));
   }
   return built;
+}
+
+/** Draw one scene's part of the Mission Computer, replacing what was drawn before. */
+async function buildOne(scene, page, t) {
+  await ensureBackground(scene, page);
+  const plan = PLANS[page](t);
+  await clearBuilt(scene);
+  if ( plan.tiles.length ) await scene.createEmbeddedDocuments("Tile", plan.tiles);
+  if ( plan.drawings.length ) await scene.createEmbeddedDocuments("Drawing", plan.drawings);
+  return scene;
+}
+
+/** Remove the tiles and drawings a build made, leaving the GM's own. */
+async function clearBuilt(scene) {
+  const oldDrawings = scene.drawings.filter(d => flagOf(d, "mcBuilt")).map(d => d.id);
+  const oldTiles = scene.tiles.filter(d => flagOf(d, "mcBuilt")).map(d => d.id);
+  if ( oldDrawings.length ) await scene.deleteEmbeddedDocuments("Drawing", oldDrawings);
+  if ( oldTiles.length ) await scene.deleteEmbeddedDocuments("Tile", oldTiles);
 }
 
 /* -------------------------------------------- */
@@ -765,6 +767,47 @@ function injectTriggerField(app, html) {
 /*  Registration                                */
 /* -------------------------------------------- */
 
+/* ---------- older Mission Computer scenes ---------- */
+
+/** Does this scene have the Mission Computer drawn on it yet? */
+const isDrawn = scene => scene.drawings.some(d => flagOf(d, "mcBuilt"));
+
+/**
+ * Bring a Mission Computer scene that isn't drawn on the canvas (one from before 0.29, or imported from the
+ * ME5e Scenes compendium) up to date: it becomes that part's scene, sized and drawn like the built ones. If the
+ * part already has a scene, it's a duplicate instead: it leaves the navigation bar and stops being part of the
+ * Mission Computer, and nothing is deleted.
+ * @returns {Promise<"drawn"|"retired"|null>}
+ */
+async function adoptScene(scene) {
+  const page = sceneMode(scene);
+  if ( !page ) return null;
+  if ( !isCanvasScene(scene) ) {
+    const taken = game.scenes.some(s => (s !== scene) && isCanvasScene(s) && (sceneMode(s) === page));
+    if ( taken ) {
+      await scene.update({ navigation: false, [`flags.${MODULE_ID}.missionComputer`]: "", [`flags.${MODULE_ID}.mcRetired`]: page });
+      return "retired";
+    }
+    await scene.update({ width: W, height: H, padding: 0, "grid.type": CONST.GRID_TYPES.GRIDLESS, [`flags.${MODULE_ID}.mcCanvas`]: true });
+  }
+  if ( isDrawn(scene) ) {
+    await ensureBackground(scene, page);
+    return null;
+  }
+  await buildMissionComputerScenes({ scenes: [scene] });
+  return "drawn";
+}
+
+/** Bring every Mission Computer scene in the world up to date, and say which old ones were set aside. */
+async function adoptAll() {
+  const retired = [];
+  for ( const scene of game.scenes.filter(s => sceneMode(s)) ) {
+    try { if ( (await adoptScene(scene)) === "retired" ) retired.push(scene.name); }
+    catch(err) { console.warn(`${MODULE_ID} | Mission Computer scene ${scene.name}`, err); }
+  }
+  if ( retired.length ) ui.notifications?.info(game.i18n.format("ME5E.MCScene.Retired", { names: retired.join(", ") }), { permanent: true });
+}
+
 const rebuildGalaxy = foundry.utils.debounce(() => buildMissionComputerScenes({ pages: ["galaxy"] }), 400);
 const rebuildAll = foundry.utils.debounce(() => buildMissionComputerScenes({
   pages: PAGES.filter(p => game.scenes.some(s => isCanvasScene(s) && (sceneMode(s) === p)))
@@ -772,9 +815,51 @@ const rebuildAll = foundry.utils.debounce(() => buildMissionComputerScenes({
 
 export function registerMissionComputerScenes() {
   game.settings.register(MODULE_ID, "mcScenesBuilt", { scope: "world", config: false, type: Boolean, default: false });
-  game.settings.register(MODULE_ID, "mcTilesCentred", { scope: "world", config: false, type: Boolean, default: false });
 
   Hooks.once("setup", patchDrawings);
+
+  // Choosing a part in a scene's configuration makes that scene the part: it is sized and drawn to match.
+  Hooks.on("preUpdateScene", (scene, changes, options) => {
+    const key = `flags.${MODULE_ID}.missionComputer`;
+    if ( !foundry.utils.hasProperty(changes, key) ) return;
+    const to = PAGES.includes(foundry.utils.getProperty(changes, key)) ? foundry.utils.getProperty(changes, key) : null;
+    const from = sceneMode(scene);
+    if ( to === from ) return;
+    options.me5eMode = { from, to };
+    if ( !to ) return foundry.utils.setProperty(changes, `flags.${MODULE_ID}.mcCanvas`, false);
+    Object.assign(changes, { width: W, height: H, padding: 0 });
+    foundry.utils.setProperty(changes, `flags.${MODULE_ID}.mcCanvas`, true);
+  });
+  Hooks.on("updateScene", async (scene, changes, options, userId) => {
+    const change = options.me5eMode;
+    if ( !change || (userId !== game.user.id) || !game.user.isGM ) return;
+    try {
+      if ( change.to ) await buildMissionComputerScenes({ scenes: [scene] });
+      else await clearBuilt(scene);
+    } catch(err) { console.warn(`${MODULE_ID} | Mission Computer scene`, err); }
+  });
+  // On the Galaxy Map, a GM dragging a location's marker with the Drawings tool moves the location.
+  Hooks.on("preUpdateDrawing", (doc, changes, options) => {
+    if ( (flagOf(doc, "mcTrigger")?.action !== "galaxyNode") || !(("x" in changes) || ("y" in changes)) ) return;
+    (options.me5eFrom ??= {})[doc.id] = { x: doc.x, y: doc.y };
+  });
+  Hooks.on("updateDrawing", (doc, changes, options, userId) => {
+    const from = options.me5eFrom?.[doc.id];
+    if ( !from || (userId !== game.user.id) || !game.user.isGM ) return;
+    const node = flagOf(doc, "mcTrigger").node;
+    // Several pieces of one location dragged together move it once.
+    const moved = (options.me5eMoved ??= new Set());
+    if ( moved.has(node) ) return;
+    moved.add(node);
+    moveNode(node, (doc.x - from.x) / S, (doc.y - from.y) / S);
+  });
+  // A Mission Computer scene imported from the compendium or a world export gets drawn (or set aside as a duplicate).
+  Hooks.on("createScene", async (scene, options, userId) => {
+    if ( options.me5eBuild || (userId !== game.user.id) || !game.user.isGM || !sceneMode(scene) ) return;
+    try {
+      if ( (await adoptScene(scene)) === "retired" ) ui.notifications?.info(game.i18n.format("ME5E.MCScene.Retired", { names: scene.name }));
+    } catch(err) { console.warn(`${MODULE_ID} | Mission Computer scene`, err); }
+  });
   Hooks.on("renderTileConfig", injectTriggerField);
   Hooks.on("renderDrawingConfig", injectTriggerField);
 
@@ -818,32 +903,25 @@ export function registerMissionComputerScenes() {
     const module = game.modules.get(MODULE_ID);
     if ( module ) module.api = Object.assign(module.api ?? {}, { buildMissionComputerScenes });
     if ( game.user !== game.users.activeGM ) return;
-    // Scenes built by 0.29.0 came out without their art: put it back.
-    for ( const scene of game.scenes.filter(s => isCanvasScene(s)) ) {
-      try { await ensureBackground(scene, sceneMode(scene)); }
-      catch(err) { console.warn(`${MODULE_ID} | Mission Computer scene art`, err); }
-    }
-    // Scenes built before 0.29.2 placed their tiles by the corner, half a tile off on Foundry 14: rebuild them once.
-    if ( !game.settings.get(MODULE_ID, "mcTilesCentred") ) {
-      try {
-        const pages = PAGES.filter(p => game.scenes.some(s => isCanvasScene(s) && (sceneMode(s) === p)));
-        if ( pages.length ) await buildMissionComputerScenes({ pages });
-        await game.settings.set(MODULE_ID, "mcTilesCentred", true);
-      } catch(err) { console.warn(`${MODULE_ID} | Mission Computer tile placement`, err); }
-    }
+    // Older Mission Computer scenes become real ones; scenes built by 0.29.0 get the art they were missing.
+    await adoptAll();
     // First run: the GM gets the Mission Computer scenes built for them, once.
-    if ( game.settings.get(MODULE_ID, "mcScenesBuilt") ) return;
-    if ( game.scenes.some(s => isCanvasScene(s)) ) return game.settings.set(MODULE_ID, "mcScenesBuilt", true);
-    try {
-      const [menu] = await buildMissionComputerScenes();
-      await game.settings.set(MODULE_ID, "mcScenesBuilt", true);
-      ui.notifications?.info(L("ME5E.MCScene.Built"));
-      if ( menu && game.settings.get(MODULE_ID, "landOnMissionComputer") && (canvas.scene !== menu) ) menu.view();
-    } catch(err) {
-      console.error(`${MODULE_ID} | building Mission Computer scenes`, err);
+    if ( !game.settings.get(MODULE_ID, "mcScenesBuilt") ) {
+      try {
+        if ( !game.scenes.some(s => isCanvasScene(s)) ) {
+          await buildMissionComputerScenes();
+          ui.notifications?.info(L("ME5E.MCScene.Built"));
+        }
+        await game.settings.set(MODULE_ID, "mcScenesBuilt", true);
+      } catch(err) {
+        console.error(`${MODULE_ID} | building Mission Computer scenes`, err);
+      }
     }
+    // Then land on the Mission Computer, like everyone else.
+    if ( !game.settings.get(MODULE_ID, "landOnMissionComputer") || isLandingScene(canvas?.scene) ) return;
+    sceneFor("menu")?.view();
   });
 }
 
 /** Internals, for tests. */
-export const _testing = { hits, inPolygon, liveText, clearHub, triggerOf };
+export const _testing = { hits, inPolygon, liveText, clearHub, triggerOf, fireTrigger, showGalaxyNode };

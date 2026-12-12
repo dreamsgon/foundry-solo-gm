@@ -257,6 +257,24 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   edge, so character and NPC sheets couldn't be dragged sideways. The sheets now use Foundry's own window clamping.
 - Under 900px wide, the character sheet's inactive tabs show icons instead of names.
 
+## v0.30: the Mission Computer is scenes only
+
+- The Mission Computer no longer opens over the screen. The menu, Squad, Ship and Galaxy Map are each a scene of their
+  own, and every way in goes to them: menu buttons, clickable tiles and drawings, Shift+M and the Esc menu entry (on a
+  Mission Computer scene they go back to the play scene), and the module API. If a part has no scene yet, the GM gets
+  it built on the spot; a player is told the GM hasn't set it up. "Also show the Mission Computer on login" and
+  "Save and Preview" are gone: "Start on the Mission Computer" and **Build Scenes** cover them.
+- **Older Mission Computer scenes are converted.** Scenes from before 0.29 (and ones imported from the ME5e Scenes
+  compendium) are resized and get their buttons drawn when the GM loads the world or imports them. If that part
+  already has a scene, the older one is a duplicate: it leaves the navigation bar and stops being part of the Mission
+  Computer, and the GM is told which ones. Nothing is deleted.
+- **Any scene can be one of the parts.** "Mission Computer scene" in a scene's configuration now makes that scene the
+  menu, Squad, Ship or Galaxy Map: it is resized and drawn to match, and keeps a background you set. Choosing none
+  takes the drawn buttons off again.
+- **The Galaxy Map is edited on its scene.** The GM clicks a location for Edit, Lanes, Hide or Show, and Delete;
+  presses **Add Location** and then clicks the map to place one; drags a location's marker with the Drawings tool to
+  move it; and opens **Map Tools** for the map's style, background, import, export, clear and reset.
+
 ## v0.29: the Mission Computer as real scenes
 
 - The Mission Computer, Squad, Ship and Galaxy Map are now real scenes in a "Mission Computer" folder. The menu art is
@@ -273,10 +291,6 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   clicked" runs any Mission Computer action or opens a document (journal, scene, actor, item, macro, roll table,
   playlist, sound or compendium). Clickable things light up under the pointer. GMs move and edit them with the Tiles or
   Drawings tools, where clicks don't trigger them.
-- **0.29.2:** hovering a card or button deepens its own color and turns its border orange, instead of filling it
-  orange; a card's frame, art and text light up together. Card art now sits inside its card: Foundry 14 places tiles
-  by their centre, so 0.29.0 and 0.29.1 drew every tile half a tile up and to the left. Existing Mission Computer
-  scenes are rebuilt once, the next time the GM loads the world.
 - **0.29.1:** the scenes now get their background art. In 0.29.0 Foundry 14 dropped it (it keeps a scene's
   background on the scene's level), so the scenes were blank. Scenes built by 0.29.0 get their art back the next time
   the GM loads the world; a background you set yourself is left alone.
