@@ -1,0 +1,21 @@
+{
+  "DAUI": {
+    "Settings": {
+      "game": { "name": "Game style", "hint": "Which Dragon Age game the interface is styled after, on this computer." },
+      "mode": { "name": "Light or dark", "hint": "Light or dark version of the style. \"Follow Foundry\" uses Foundry's own colour scheme. This also sets the system's Color mode." },
+      "colours": { "name": "Use the game's colours", "hint": "Colour the Dragon Age sheets, windows and chat cards in the game's palette. Untick to keep the colours from the system's theme customizer." },
+      "textures": { "name": "Textures", "hint": "A faint texture on windows, the sidebar and chat: grain, stone lines, lattice or glow, by game." },
+      "emblem": { "name": "Emblem in the sidebar", "hint": "The game style's emblem sits faintly at the foot of the sidebar. It always replaces the pause icon." },
+      "windows": { "name": "Style windows", "hint": "Window frames, title bands, headings, tabs and buttons in the game's style." },
+      "interface": { "name": "Style the interface", "hint": "Sidebar, chat log, players list, scene navigation, hotbar, scene controls, menus, tooltips, notifications and the pause emblem." },
+      "chat": { "name": "Style chat messages", "hint": "Chat messages, Dragon Age chat cards and dice totals." }
+    },
+    "Game": {
+      "origins": "Origins: blood and old iron",
+      "da2": "Dragon Age II: black stone and crimson",
+      "inquisition": "Inquisition: gold and the Fade's green",
+      "veilguard": "The Veilguard: violet dusk and teal light"
+    },
+    "Mode": { "foundry": "Follow Foundry", "light": "Light", "dark": "Dark" }
+  }
+}

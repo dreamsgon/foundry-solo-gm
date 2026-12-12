@@ -1,0 +1,29 @@
+name: Release Dragon Age UI
+# Publishes the Dragon Age UI module when dragonage-ui/module.json's version changes on main (or when run by hand).
+# Its releases are tagged dragonage-ui-v<version> and are never marked "latest", so the PF2e module's
+# manifest URL (releases/latest/download/module.json) keeps pointing at the PF2e release. This
+# module's manifest URL is dragonage-ui/module.json on main, served from raw.githubusercontent.com.
+on:
+  push:
+    branches: [main]
+    paths: [dragonage-ui/module.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the release if this version has none yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version dragonage-ui/module.json)
+          tag="dragonage-ui-v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then echo "$tag already released"; exit 0; fi
+          (cd dragonage-ui && zip -r ../dragonage-ui.zip module.json README.md scripts styles lang fonts)
+          cp dragonage-ui/module.json dragonage-ui.json
+          gh release create "$tag" dragonage-ui.zip dragonage-ui.json --target "$GITHUB_SHA" --latest=false \
+            --title "Dragon Age UI v$version" \
+            --notes "Dragon Age UI module. Install in Foundry with the manifest URL https://raw.githubusercontent.com/${{ github.repository }}/main/dragonage-ui/module.json"

@@ -1,0 +1,114 @@
+/* ==========================================================================
+   Dragon Age UI: windows. Frames, title bands, headings, buttons, tabs and form controls for every window
+   (Foundry's own and the Dragon Age system's) while <body> has .daui-windows. Colours come from the
+   system's --da-* tokens (set per game in palette.css); fonts and shapes from the --daui-* tokens.
+   ========================================================================== */
+body.daui.daui-windows .application:has(> .window-header) {
+  border: 1px solid var(--daui-frame);
+  border-radius: var(--daui-radius);
+  box-shadow: 0 0 0 1px #000a, 0 10px 30px #000b;
+  font-family: var(--daui-body);
+}
+body.daui.daui-windows .application:has(> .window-header) > .window-content { font-family: var(--daui-body); }
+/* The texture sits over the window's own background, so it never replaces it. */
+body.daui.daui-windows.daui-textures .application:has(> .window-header) { isolation: isolate; }
+body.daui.daui-windows.daui-textures .application:has(> .window-header)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--daui-texture);
+}
+body.daui.daui-windows .application > .window-header {
+  background: var(--daui-head-bg);
+  border-bottom: 2px solid var(--da-trim);
+  color: var(--daui-head-ink);
+  --color-text-primary: var(--daui-head-ink);
+  --button-text-color: var(--daui-head-ink);
+}
+body.daui.daui-windows .application > .window-header .window-title {
+  font-family: var(--daui-display);
+  font-weight: var(--daui-weight);
+  text-transform: var(--daui-case);
+  letter-spacing: var(--daui-track);
+  font-size: 1.15em;
+  color: var(--daui-head-ink);
+  text-shadow: 0 1px 2px #000a;
+}
+body.daui.daui-windows .application > .window-header :is(.window-icon, button.header-control) { color: var(--daui-head-ink); }
+
+/* Headings, legends and tabs in the game's display face */
+body.daui.daui-windows .application .window-content :is(h1, h2, h3, h4, legend) {
+  font-family: var(--daui-display);
+  font-weight: var(--daui-weight);
+  text-transform: var(--daui-case);
+  letter-spacing: var(--daui-track);
+}
+body.daui.daui-windows .application .window-content :is(h1, h2, h3) { color: var(--da-title); }
+body.daui.daui-windows .application nav.tabs > :is([data-tab], .item) {
+  font-family: var(--daui-display);
+  text-transform: var(--daui-case);
+  letter-spacing: var(--daui-track);
+}
+body.daui.daui-windows .application nav.tabs > :is([data-tab], .item).active {
+  color: var(--da-accent-text);
+  border-color: var(--da-trim);
+  text-shadow: none;
+}
+
+/* Buttons: the main ones in the game's style; small icon buttons stay Foundry's */
+body.daui.daui-windows .application :is(.form-footer button, .dialog-buttons button, button.dialog-button, footer.form-footer button, .card-buttons button, button.bright) {
+  font-family: var(--daui-display);
+  font-weight: var(--daui-weight);
+  text-transform: var(--daui-case);
+  letter-spacing: var(--daui-track);
+  background: var(--daui-btn-bg);
+  color: var(--daui-btn-ink);
+  border: 1px solid var(--da-trim);
+  border-radius: var(--daui-radius);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 15%, transparent), 0 1px 3px #0006;
+}
+body.daui.daui-windows .application :is(.form-footer button, .dialog-buttons button, button.dialog-button, footer.form-footer button, .card-buttons button, button.bright):is(:hover, :focus-visible) {
+  filter: brightness(1.15);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--da-trim) 60%, transparent);
+}
+body.daui.daui-windows .application :is(input[type="text"], input[type="number"], input[type="search"], select, textarea) { border-radius: var(--daui-radius); }
+body.daui.daui-windows .application fieldset { border-radius: var(--daui-radius); }
+
+/* ---------- Origins: soft iron edges and a blood-red rule under the band ---------- */
+body.daui.daui-windows.daui-origins .application > .window-header { border-bottom: 2px solid var(--da-accent); box-shadow: inset 0 -3px 0 color-mix(in srgb, var(--da-trim) 50%, transparent); }
+body.daui.daui-windows.daui-origins .application .window-content :is(h2, h3) { border-bottom: 1px solid var(--da-line); }
+
+/* ---------- Dragon Age II: square stone, cut corners and a red slash ---------- */
+body.daui.daui-windows.daui-da2 .application:has(> .window-header) { clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px)); border-color: var(--da-accent); }
+body.daui.daui-windows.daui-da2 .application:is(.minimized) { clip-path: none; }
+body.daui.daui-windows.daui-da2 .application > .window-header { border-bottom: 3px solid var(--da-accent); }
+body.daui.daui-windows.daui-da2 .application :is(.form-footer button, .dialog-buttons button, button.dialog-button, footer.form-footer button, .card-buttons button, button.bright) {
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  border-color: var(--da-accent);
+}
+body.daui.daui-windows.daui-da2 .application .window-content :is(h2, h3) {
+  border-bottom: 2px solid var(--da-accent);
+  border-image: linear-gradient(90deg, var(--da-accent), transparent) 1;
+}
+
+/* ---------- Inquisition: thin double gold rules ---------- */
+body.daui.daui-windows.daui-inquisition .application:has(> .window-header) { outline: 1px solid color-mix(in srgb, var(--da-trim) 55%, transparent); outline-offset: -5px; }
+body.daui.daui-windows.daui-inquisition .application > .window-header { border-bottom: 3px double var(--da-trim); }
+body.daui.daui-windows.daui-inquisition .application .window-content :is(h2, h3) {
+  border-bottom: 3px double color-mix(in srgb, var(--da-trim) 70%, transparent);
+}
+body.daui.daui-windows.daui-inquisition .application .window-content :is(h2, h3)::before { content: "◆ "; font-size: .6em; vertical-align: middle; color: var(--da-accent); }
+
+/* ---------- The Veilguard: rounded glass, glowing edges, pill buttons ---------- */
+body.daui.daui-windows.daui-veilguard .application:has(> .window-header) {
+  border-color: color-mix(in srgb, var(--da-trim) 60%, transparent);
+  box-shadow: 0 0 0 1px #0008, 0 0 18px color-mix(in srgb, var(--da-accent) 35%, transparent), 0 12px 32px #000a;
+}
+body.daui.daui-windows.daui-veilguard .application > .window-header { border-bottom: 1px solid color-mix(in srgb, var(--da-trim) 70%, transparent); }
+body.daui.daui-windows.daui-veilguard .application :is(.form-footer button, .dialog-buttons button, button.dialog-button, footer.form-footer button, .card-buttons button, button.bright) {
+  border-radius: 999px;
+  border-color: transparent;
+}
+body.daui.daui-windows.daui-veilguard .application nav.tabs > :is([data-tab], .item).active { box-shadow: inset 0 -2px 0 var(--da-trim); }
