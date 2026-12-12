@@ -21,7 +21,7 @@ body.daui.daui-interface :is(#players .player-name, #scene-navigation .scene, #m
   text-transform: var(--daui-case);
   letter-spacing: var(--daui-track);
 }
-body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .action-buttons button {
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .action-buttons:not(.dragonage-directory-actions) button {
   font-family: var(--daui-display);
   text-transform: var(--daui-case);
   letter-spacing: var(--daui-track);
@@ -30,7 +30,7 @@ body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .actio
   border: 1px solid var(--da-trim);
   border-radius: var(--daui-radius);
 }
-body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .action-buttons button:hover { filter: brightness(1.15); }
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .action-buttons:not(.dragonage-directory-actions) button:hover { filter: brightness(1.15); }
 body.daui.daui-interface .ui-control { border-radius: var(--daui-radius); }
 body.daui.daui-interface .ui-control:is([aria-pressed="true"], .active) { box-shadow: 0 0 8px color-mix(in srgb, var(--da-trim) 55%, transparent); }
 body.daui.daui-interface #hotbar #action-bar .slot { border-radius: var(--daui-radius); border: 1px solid color-mix(in srgb, var(--da-trim) 70%, transparent); }
@@ -100,8 +100,76 @@ body.daui.daui-interface.daui-emblem #sidebar-content { position: relative; }
 /* ---------- Per game ---------- */
 body.daui.daui-interface.daui-da2 :is(.ui-control, #hotbar #action-bar .slot, #players-active, #players-inactive, #context-menu, #tooltip, #notifications .notification) { border-radius: 0; }
 body.daui.daui-interface.daui-da2 .ui-control:is([aria-pressed="true"], .active) { box-shadow: inset 0 -3px 0 var(--da-accent); }
-body.daui.daui-interface.daui-da2 :is(#sidebar, .sidebar-popout) .directory-header .action-buttons button { clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); border-color: var(--da-accent); }
+body.daui.daui-interface.daui-da2 :is(#sidebar, .sidebar-popout) .directory-header .action-buttons:not(.dragonage-directory-actions) button { clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); border-color: var(--da-accent); }
 body.daui.daui-interface.daui-inquisition :is(#players-active, #players-inactive, #context-menu, #notifications .notification) { outline: 1px solid color-mix(in srgb, var(--da-trim) 40%, transparent); outline-offset: -4px; }
 body.daui.daui-interface.daui-veilguard .ui-control { border-radius: 10px; }
-body.daui.daui-interface.daui-veilguard :is(#sidebar, .sidebar-popout) .directory-header .action-buttons button { border-radius: 999px; border-color: transparent; }
+body.daui.daui-interface.daui-veilguard :is(#sidebar, .sidebar-popout) .directory-header .action-buttons:not(.dragonage-directory-actions) button { border-radius: 999px; border-color: transparent; }
 body.daui.daui-interface.daui-veilguard .ui-control:is([aria-pressed="true"], .active) { box-shadow: 0 0 10px color-mix(in srgb, var(--da-accent) 70%, transparent); }
+
+/* ---------- The Dragon Age tool buttons at the top of the Actors tab ---------- */
+/* A tidy two-column panel: "Create character" across the top, the GM's tools below, each one line high. */
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  margin-top: 6px;
+  padding: 6px;
+  background: color-mix(in srgb, var(--da-header) 30%, transparent);
+  border: 1px solid color-mix(in srgb, var(--da-trim) 40%, transparent);
+  border-radius: var(--daui-radius);
+}
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  min-width: 0;
+  height: 28px;
+  margin: 0;
+  padding: 0 8px;
+  clip-path: none;
+  border-radius: var(--daui-radius);
+  border: 1px solid color-mix(in srgb, var(--da-trim) 45%, transparent);
+  background: color-mix(in srgb, var(--da-surface) 70%, transparent);
+  color: var(--da-ink);
+  font-family: var(--daui-display);
+  font-size: 11.5px;
+  font-weight: var(--daui-weight);
+  text-transform: var(--daui-case);
+  letter-spacing: min(var(--daui-track), .02em);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: none;
+  filter: none;
+}
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button i {
+  flex: 0 0 14px;
+  margin: 0;
+  text-align: center;
+  color: var(--da-accent-text);
+}
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, var(--da-accent) 30%, var(--da-surface));
+  border-color: var(--da-trim);
+  color: var(--da-ink);
+  filter: none;
+}
+/* The first button (Create character, or the GM Screen for a GM-only bar) is the main one, across the top. */
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button:first-child {
+  grid-column: 1 / -1;
+  justify-content: center;
+  height: 30px;
+  font-size: 13px;
+  background: var(--daui-btn-bg);
+  color: var(--daui-btn-ink);
+  border-color: var(--da-trim);
+}
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button:first-child i { color: inherit; }
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button:first-child:is(:hover, :focus-visible) { background: var(--daui-btn-bg); filter: brightness(1.15); }
+/* An odd one out at the end spans the row. */
+body.daui.daui-interface :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button:last-child:nth-child(even) { grid-column: 1 / -1; justify-content: center; }
+body.daui.daui-interface.daui-da2 :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button { border-left: 3px solid var(--da-accent); font-family: var(--daui-body); font-weight: 700; font-size: 11px; letter-spacing: 0; padding-inline: 6px; }
+body.daui.daui-interface.daui-da2 :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button:first-child { border-left-width: 1px; font-family: var(--daui-display); }
+body.daui.daui-interface.daui-veilguard :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button { border-radius: 6px; }
+body.daui.daui-interface.daui-veilguard :is(#sidebar, .sidebar-popout) .directory-header .dragonage-directory-actions > button:first-child { border-radius: 999px; border-color: transparent; }
