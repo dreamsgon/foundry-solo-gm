@@ -84,6 +84,16 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizar
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dragonage-ui/module.json
 ```
 
+## Dragon Age version
+
+**Solo GM Helpers: Dragon Age** (module id `solo-gm-dragonage`) is the same set of helpers for the Dragon Age RPG (`dragonage` AGE system), in the [`dragonage-gm`](dragonage-gm/) folder. It installs side by side with the others. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dragonage-gm/module.json
+```
+
+See [dragonage-gm/README.md](dragonage-gm/README.md) for what it does and how it is released.
+
 ## Foundry GM MCP server
 
 **Foundry GM MCP server** (in the [`foundry-mcp`](foundry-mcp/) folder) is not a Foundry module but an MCP server: it lets an AI GM such as Claude read new play-by-post posts, reply in chat or journals, upload maps as scenes, move tokens and roll dice in a Foundry world, through a headless GM client, with nobody's browser open. See [foundry-mcp/README.md](foundry-mcp/README.md) for setup.
