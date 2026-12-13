@@ -209,6 +209,9 @@ function resources(names) {
     const s = a.system, parts = [];
     if (s.health) parts.push(`Health ${s.health.value}/${s.health.max}${barrierOf(a) ? ` +${barrierOf(a)} barrier` : ""}`);
     if (s.mana?.max) parts.push(`Mana ${s.mana.value}/${s.mana.max}`);
+    // The Fortune for Dragon Age module's pool, when it is active.
+    const fortune = game.modules?.get("dragonage-fortune")?.active ? globalThis.DragonAgeFortune?.get?.(a) : null;
+    if (fortune?.max) parts.push(`Fortune ${fortune.value}/${fortune.max}`);
     if (s.fatigue?.on && s.fatigue.total) parts.push(`Fatigue ${s.fatigue.total}${s.fatigue.penalty ? ` (-${s.fatigue.penalty} to tests)` : ""}`);
     const enc = a.getFlag(SYSTEM, "encounter");
     if (enc?.breather) parts.push("breather taken");

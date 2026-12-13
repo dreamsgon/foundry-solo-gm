@@ -94,6 +94,14 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dragonage-gm/mo
 
 See [dragonage-gm/README.md](dragonage-gm/README.md) for what it does and how it is released.
 
+## Fortune for Dragon Age
+
+**Fortune for Dragon Age** (module id `dragonage-fortune`) adds a heroic Fortune pool beside Health for the `dragonage` system: on the sheet, spent from test and damage cards, every spend logged in chat. It is in the [`dragonage-fortune`](dragonage-fortune/) folder. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dragonage-fortune/module.json
+```
+
 ## Foundry GM MCP server
 
 **Foundry GM MCP server** (in the [`foundry-mcp`](foundry-mcp/) folder) is not a Foundry module but an MCP server: it lets an AI GM such as Claude read new play-by-post posts, reply in chat or journals, upload maps as scenes, move tokens and roll dice in a Foundry world, through a headless GM client, with nobody's browser open. See [foundry-mcp/README.md](foundry-mcp/README.md) for setup.

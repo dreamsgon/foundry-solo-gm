@@ -73,7 +73,7 @@ World settings: apply the player's weapon damage to the creatures they hit (off 
 
 ## Status
 
-Version 0.1.0 is a first port. It was checked against the `dragonage` 0.30.0 source, linted, its grid, area, test-parsing, stunt-choice and money logic is unit-tested (`node test/geometry.test.mjs`), and a whole creature turn (move, attack with stunts, Lightning Attack, end of turn) runs against a stand-in for Foundry and the system (`node test/turn.test.mjs`). It has not yet been run in a live world. Expect some first-session fixes.
+Version 0.1.x is a first port. `resources` includes each PC's Fortune when [Fortune for Dragon Age](../dragonage-fortune/README.md) is active. It was checked against the `dragonage` 0.30.0 source, linted, its grid, area, test-parsing, stunt-choice and money logic is unit-tested (`node test/geometry.test.mjs`), and a whole creature turn (move, attack with stunts, Lightning Attack, end of turn) runs against a stand-in for Foundry and the system (`node test/turn.test.mjs`). It has not yet been run in a live world. Expect some first-session fixes.
 
 ## Developing
 

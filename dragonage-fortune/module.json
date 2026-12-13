@@ -1,0 +1,17 @@
+{
+  "id": "dragonage-fortune",
+  "title": "Fortune for Dragon Age",
+  "description": "A heroic Fortune pool beside Health for the Dragon Age RPG (dragonage system): shown on the sheet, spent from test and damage cards, every spend logged in chat. Its size and what it buys are world settings.",
+  "version": "0.1.0",
+  "license": "LICENSE.md",
+  "authors": [{ "name": "Dungeon Turn" }],
+  "url": "https://github.com/dreamsgon/foundry-solo-gm",
+  "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dragonage-fortune/module.json",
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/dragonage-fortune-v0.1.0/dragonage-fortune.zip",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "relationships": {
+    "systems": [{ "id": "dragonage", "type": "system", "compatibility": { "minimum": "0.30.0", "verified": "0.30.0" } }]
+  },
+  "esmodules": ["scripts/dragonage-fortune.js"],
+  "styles": ["styles/fortune.css"]
+}

@@ -1,0 +1,5 @@
+.da-fortune-box { display: flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.5rem; margin-bottom: 0.4rem; border: 1px solid var(--color-border-light-tertiary, #999); border-radius: 4px; font-weight: bold; }
+.da-fortune-box button { flex: 0 0 auto; width: auto; min-width: 1.6rem; height: 1.6rem; line-height: 1; padding: 0 0.35rem; }
+.da-fortune-box .da-fortune-value { font-size: 1.15em; }
+.da-fortune-buttons { margin-top: 0.3rem; }
+.da-fortune-dialog .da-fortune-opt { display: block; margin: 0.2rem 0; }

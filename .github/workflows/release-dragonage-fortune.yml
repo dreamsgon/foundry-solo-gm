@@ -1,0 +1,31 @@
+name: Release Fortune for Dragon Age
+# Publishes the Fortune module when dragonage-fortune/module.json's version changes on main (or when run by hand).
+# Its releases are tagged dragonage-fortune-v<version> and are never marked "latest", so the PF2e module's
+# manifest URL (releases/latest/download/module.json) keeps pointing at the PF2e release. The zip keeps one
+# fixed name, dragonage-fortune.zip, in every release. The manifest URL is dragonage-fortune/module.json on main,
+# served from raw.githubusercontent.com.
+on:
+  push:
+    branches: [main]
+    paths: [dragonage-fortune/module.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the release if this version has none yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version dragonage-fortune/module.json)
+          tag="dragonage-fortune-v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then echo "$tag already released"; exit 0; fi
+          cp LICENSE.md dragonage-fortune/
+          (cd dragonage-fortune && zip -r ../dragonage-fortune.zip module.json LICENSE.md README.md scripts styles)
+          cp dragonage-fortune/module.json dragonage-fortune.json
+          gh release create "$tag" dragonage-fortune.zip dragonage-fortune.json --target "$GITHUB_SHA" --latest=false \
+            --title "Fortune for Dragon Age v$version" \
+            --notes "Fortune pool for the dragonage system. Install in Foundry with the manifest URL https://raw.githubusercontent.com/${{ github.repository }}/main/dragonage-fortune/module.json"
