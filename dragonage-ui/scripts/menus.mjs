@@ -103,8 +103,9 @@ export function render(scene = canvas?.scene) {
 const picked = { scene: null, group: null, index: null };
 function restore(el, scene) {
   if (picked.scene !== scene?.id || picked.group == null) return;
-  el.querySelector(`.daui-cast-tab[data-group="${CSS.escape(picked.group)}"]`)?.click();
-  if (picked.index != null) el.querySelector(`.daui-cast-stage[data-group="${CSS.escape(picked.group)}"] .daui-cast-member[data-index="${picked.index}"] .daui-cast-pick`)?.click();
+  const { group, index } = picked;
+  el.querySelector(`.daui-cast-tab[data-group="${CSS.escape(group)}"]`)?.click();
+  if (index != null) el.querySelector(`.daui-cast-stage[data-group="${CSS.escape(group)}"] .daui-cast-member[data-index="${index}"] .daui-cast-pick`)?.click();
 }
 
 function bgButton() {
