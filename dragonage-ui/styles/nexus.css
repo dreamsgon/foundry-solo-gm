@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Augur's Nexus (augur-nexus) in the Dragon Age game styles.
+   Nexus draws everything from its own --nexus-* tokens. With "Colour Augur's Nexus" on, <body> carries
+   .daui-nexus and these rules set those tokens from the chosen game: the dark palette for Nexus's
+   surfaces (both its Midnight and Parchment themes are dark windows), the light palette for the
+   Parchment theme's paper strip, and the game's fonts for headings and text.
+   The accent replaces Nexus's "Interface Accent" setting while this is on.
+   ========================================================================== */
+
+/* ---------- Per-game source tokens ---------- */
+html body.daui.daui-nexus.daui-origins {
+  --daui-nx-bg: #131010; --daui-nx-surface: #1e1917; --daui-nx-header: #0c0707; --daui-nx-line: #3d3029;
+  --daui-nx-ink: #e9dcc5; --daui-nx-ink-soft: #a6937a;
+  --daui-nx-key: #a98a4c; --daui-nx-blood: #a8231c;
+  --daui-nx-paper: #e8dcc2; --daui-nx-paper-line: #b49c74; --daui-nx-paper-ink: #231912;
+}
+html body.daui.daui-nexus.daui-da2 {
+  --daui-nx-bg: #0e0d0d; --daui-nx-surface: #191717; --daui-nx-header: #050404; --daui-nx-line: #3a3434;
+  --daui-nx-ink: #eee8e2; --daui-nx-ink-soft: #a09790;
+  --daui-nx-key: #cc1f2a; --daui-nx-blood: #cc1f2a;
+  --daui-nx-paper: #e5e1dc; --daui-nx-paper-line: #b3aca6; --daui-nx-paper-ink: #191515;
+}
+html body.daui.daui-nexus.daui-inquisition {
+  --daui-nx-bg: #111617; --daui-nx-surface: #1a2123; --daui-nx-header: #0a1312; --daui-nx-line: #2f3b3b;
+  --daui-nx-ink: #e6e4da; --daui-nx-ink-soft: #9aa49e;
+  --daui-nx-key: #c9a44c; --daui-nx-blood: #3aa985;
+  --daui-nx-paper: #eee8da; --daui-nx-paper-line: #c4b896; --daui-nx-paper-ink: #1d2123;
+}
+html body.daui.daui-nexus.daui-veilguard {
+  --daui-nx-bg: #13111f; --daui-nx-surface: #1d1a2e; --daui-nx-header: #0d0a18; --daui-nx-line: #352f4c;
+  --daui-nx-ink: #ece8f6; --daui-nx-ink-soft: #a49cba;
+  --daui-nx-key: #9a6cf0; --daui-nx-blood: #4cc6c1;
+  --daui-nx-paper: #f0ece6; --daui-nx-paper-line: #cbc3d6; --daui-nx-paper-ink: #1f1b2b;
+}
+
+/* ---------- Midnight theme and the base of every Nexus window ---------- */
+html body.daui.daui-nexus { --nexus-user-accent: var(--daui-nx-key); }
+html body.daui.daui-nexus :is(.augur-nexus, .augur-nexus-tool, .augur-fantasy, .augur-nexus-themed, .nexus-floating-menu) {
+  --nexus-user-accent: var(--daui-nx-key);
+  --nexus-surface-base: var(--daui-nx-header);
+  --nexus-surface-panel: color-mix(in srgb, var(--daui-nx-bg) 92%, transparent);
+  --nexus-surface-raised: color-mix(in srgb, var(--daui-nx-surface) 92%, transparent);
+  --nexus-surface-interactive: color-mix(in srgb, var(--daui-nx-key) 10%, color-mix(in srgb, var(--daui-nx-surface) 90%, transparent));
+  --nexus-surface-hover: color-mix(in srgb, var(--daui-nx-key) 20%, var(--daui-nx-surface));
+  --nexus-text-primary: var(--daui-nx-ink);
+  --nexus-text-secondary: color-mix(in srgb, var(--daui-nx-ink) 75%, var(--daui-nx-ink-soft));
+  --nexus-text-muted: var(--daui-nx-ink-soft);
+  --nexus-accent-surface: color-mix(in srgb, var(--daui-nx-key) 16%, var(--daui-nx-header));
+  --nexus-accent-surface-strong: color-mix(in srgb, var(--daui-nx-key) 28%, var(--daui-nx-header));
+  --nexus-importance-accent: var(--daui-nx-blood);
+  --nexus-heading-font: var(--daui-display);
+  --nexus-body-font: var(--daui-body);
+}
+
+/* ---------- Parchment theme: dark surround, paper strip ---------- */
+html body.daui.daui-nexus :is([data-nexus-browser-theme="parchment"], [data-nexus-surround-theme="parchment"]) {
+  --nexus-surround-base: var(--daui-nx-surface);
+  --nexus-surround-low: var(--daui-nx-bg);
+  --nexus-surround-text: var(--daui-nx-ink);
+  --nexus-surround-muted: var(--daui-nx-ink-soft);
+  --nexus-surround-brass: var(--daui-nx-key);
+  --nexus-surround-rule: color-mix(in srgb, var(--daui-nx-ink) 8%, transparent);
+  --nexus-surround-selection: color-mix(in srgb, var(--daui-nx-key) 20%, transparent);
+  --nexus-surround-hover: color-mix(in srgb, var(--daui-nx-ink) 4%, transparent);
+  --nexus-surround-tabs: color-mix(in srgb, var(--daui-nx-line) 45%, var(--daui-nx-surface));
+  --nexus-surround-tab-hover: color-mix(in srgb, var(--daui-nx-key) 22%, var(--daui-nx-surface));
+  --nexus-surround-nav: var(--daui-nx-paper);
+  --nexus-surround-nav-line: var(--daui-nx-paper-line);
+  --nexus-surround-nav-ink: color-mix(in srgb, var(--daui-nx-paper-ink) 75%, var(--daui-nx-paper-line));
+}

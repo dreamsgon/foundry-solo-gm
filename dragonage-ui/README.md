@@ -31,6 +31,7 @@ Find these in Configure Settings → Dragon Age UI. They are per computer.
 - **Textures:** a faint texture by game: grain, stone lines, a gold lattice or a soft glow.
 - **Emblem in the sidebar.**
 - **Style windows**, **Style the interface** and **Style chat messages** switch each part on or off.
+- **Colour Augur's Nexus:** if the Augur's Nexus module is on, its windows, site browser and wheel menu take the game's colours and fonts (`styles/nexus.css`). Both Nexus themes stay dark, as Nexus draws them; Parchment keeps its paper strip in the game's light paper. The game's accent replaces Nexus's own Interface Accent while this is ticked.
 
 From a macro: `game.modules.get("dragonage-ui").api.setLook("inquisition", "dark")`.
 
