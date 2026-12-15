@@ -102,6 +102,20 @@ See [dragonage-gm/README.md](dragonage-gm/README.md) for what it does and how it
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dragonage-fortune/module.json
 ```
 
+## Hogwarts Journeys for Foundry VTT
+
+Explore Hogwarts, its grounds and Hogsmeade across 60 scenes with 164 two-way routes, including 12 GM-controlled passages.
+
+[Download the full pack and offline GM atlas](https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.0.0/Hogwarts-Journeys.zip) · [Setup guide (PDF)](https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.0.0/Setup.Guide.pdf)
+
+To install just the module, paste this manifest URL into Foundry’s **Install Module** window.
+
+```
+https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.0.0/module.json
+```
+
+Enable **Hogwarts Journeys** in a test world, then open **Scenes → Hogwarts Journeys → Three-scene test** to try the trip to Honeydukes. The maps include grids and travel regions. Walls and dynamic lighting are omitted. For private table use. Artwork credits are in the guide.
+
 ## Foundry GM MCP server
 
 **Foundry GM MCP server** (in the [`foundry-mcp`](foundry-mcp/) folder) is not a Foundry module but an MCP server: it lets an AI GM such as Claude read new play-by-post posts, reply in chat or journals, upload maps as scenes, move tokens and roll dice in a Foundry world, through a headless GM client, with nobody's browser open. See [foundry-mcp/README.md](foundry-mcp/README.md) for setup.
