@@ -114,6 +114,7 @@ function landingHTML(menu) {
     </li>`;
   }).join("");
   return `<div class="daui-menu-backdrop"></div>
+    <div class="daui-landing-mark">${emblemSVG(menu.emblem ?? "human")}</div>
     <div class="daui-landing">
       <header class="daui-landing-head">
         <div class="daui-landing-emblem">${emblemSVG(menu.emblem ?? "human")}</div>
