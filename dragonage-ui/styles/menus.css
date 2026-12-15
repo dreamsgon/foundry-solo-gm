@@ -33,6 +33,12 @@ body.daui-menu-open #hud { display: none; }
     repeating-linear-gradient(90deg, rgba(0, 0, 0, .25) 0 1px, transparent 1px 128px),
     linear-gradient(180deg, var(--m-stone), var(--m-bg) 70%);
 }
+#daui-menu .daui-menu-backdrop.has-image {
+  background:
+    linear-gradient(90deg, rgba(8, 5, 4, .85), rgba(8, 5, 4, .35) 55%, rgba(8, 5, 4, .6)),
+    var(--m-image) center / cover no-repeat,
+    var(--m-bg);
+}
 #daui-menu .daui-menu-backdrop::after {
   content: "";
   position: absolute;
@@ -268,3 +274,38 @@ body.daui-menu-open #hud { display: none; }
   letter-spacing: .05em;
 }
 #daui-menu .daui-cast-actions button:not(:disabled):hover { filter: brightness(1.25); }
+
+/* ---------------------------------------------------------------- Editing pictures */
+#daui-menu .daui-cast-member { position: relative; }
+#daui-menu .daui-art-edit {
+  position: absolute;
+  top: 12%;
+  right: 8%;
+  z-index: 2;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  background: rgba(0, 0, 0, .65);
+  border: 1px solid color-mix(in srgb, var(--m-bronze) 70%, transparent);
+  border-radius: 50%;
+  color: var(--m-bronze);
+  opacity: 0;
+  transition: opacity .2s;
+}
+#daui-menu .daui-cast-member:is(:hover, .is-selected) .daui-art-edit,
+#daui-menu .daui-art-edit:focus-visible { opacity: 1; }
+#daui-menu .daui-art-edit:hover { color: #fff; border-color: var(--m-blood); }
+#daui-menu .daui-bg-edit {
+  position: absolute;
+  right: calc(var(--sidebar-width, 300px) + 1.5rem);
+  bottom: 5.2rem;
+  width: auto;
+  padding: .25rem .7rem;
+  background: rgba(0, 0, 0, .6);
+  border: 1px solid color-mix(in srgb, var(--m-bronze) 50%, transparent);
+  border-radius: 2px;
+  font-size: .9rem;
+  color: var(--m-soft);
+  opacity: .6;
+}
+#daui-menu .daui-bg-edit:hover { opacity: 1; color: var(--m-ink); }

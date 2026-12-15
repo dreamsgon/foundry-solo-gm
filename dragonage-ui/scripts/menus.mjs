@@ -86,11 +86,37 @@ export function render(scene = canvas?.scene) {
   const el = document.createElement("section");
   el.id = OVERLAY_ID;
   el.className = `daui-menu daui-menu-${menu.kind}`;
-  el.innerHTML = menu.kind === "cast" ? castHTML(menu, scene) : landingHTML(menu, scene);
+  el.innerHTML = (menu.kind === "cast" ? castHTML(menu, scene) : landingHTML(menu, scene)) + bgButton();
+  if (menu.background) {
+    const bd = el.querySelector(".daui-menu-backdrop");
+    bd.classList.add("has-image");
+    bd.style.setProperty("--m-image", `url("${encodeURI(menu.background)}")`);
+  }
   document.body.append(el);
   document.body.classList.add("daui-menu-open");
   wire(el, menu, scene);
+  restore(el, scene);
   return el;
+}
+
+/* What was picked on a cast page, so a redraw (a new picture, a renamed sheet) keeps it. */
+const picked = { scene: null, group: null, index: null };
+function restore(el, scene) {
+  if (picked.scene !== scene?.id || picked.group == null) return;
+  el.querySelector(`.daui-cast-tab[data-group="${CSS.escape(picked.group)}"]`)?.click();
+  if (picked.index != null) el.querySelector(`.daui-cast-stage[data-group="${CSS.escape(picked.group)}"] .daui-cast-member[data-index="${picked.index}"] .daui-cast-pick`)?.click();
+}
+
+function bgButton() {
+  if (!game.user?.isGM) return "";
+  return `<button type="button" class="daui-bg-edit" data-tooltip="${esc(loc("EditBackground", "Change background"))}">&#x1F5BC; ${esc(loc("Background", "Background"))}</button>`;
+}
+
+/** Open Foundry's file picker for an image and hand the chosen path to `done`. */
+function pickImage(current, done) {
+  const FP = foundry.applications?.apps?.FilePicker?.implementation ?? globalThis.FilePicker;
+  if (!FP) return;
+  new FP({ type: "image", current: current || "", callback: path => done(path) }).render(true);
 }
 
 function backButton(menu) {
@@ -134,11 +160,28 @@ function memberLine(m) {
   return [m.origin, m.race, m.cls].filter(Boolean).join(" · ");
 }
 
+/** The full-body image of a cast member: the actor's own (set by its owner) wins over the one in the menu. */
+export function artOf(m) {
+  const actor = findDoc(game.actors, m?.actor);
+  return actor?.getFlag?.(MODULE_ID, "fullBody") || m?.img || "";
+}
+
+/** May this user change a member's picture? The GM always; a player if they own the member's actor. */
+function canEditArt(m) {
+  if (game.user?.isGM) return true;
+  const actor = findDoc(game.actors, m?.actor);
+  return !!actor?.isOwner;
+}
+
 function figureHTML(m, idx) {
-  const art = m.img
-    ? `<img src="${esc(m.img)}" alt="" loading="lazy">`
+  const img = artOf(m);
+  const art = img
+    ? `<img src="${esc(img)}" alt="" loading="lazy">`
     : figureSVG(m.figure ?? m.emblem ?? "human");
-  return `<li class="daui-cast-member${m.img ? "" : " is-placeholder"}" data-index="${idx}">
+  const edit = canEditArt(m)
+    ? `<button type="button" class="daui-art-edit" data-art="${idx}" data-tooltip="${esc(loc("EditArt", "Change picture"))}" aria-label="${esc(loc("EditArt", "Change picture"))}">&#x270E;</button>`
+    : "";
+  return `<li class="daui-cast-member${img ? "" : " is-placeholder"}" data-index="${idx}">${edit}
     <button type="button" class="daui-cast-pick" aria-label="${esc(m.name)}">
       <span class="daui-cast-figure">${art}</span>
       <span class="daui-cast-plate"><span class="daui-cast-name">${esc(m.name)}</span>
@@ -177,7 +220,7 @@ function detailHTML(m) {
         <h2>${esc(m.name)}</h2>
         <p class="daui-cast-line">${esc(memberLine(m))}</p>
         ${m.blurb ? `<p class="daui-cast-blurb">${esc(m.blurb)}</p>` : ""}
-        ${m.img ? "" : `<p class="daui-cast-note">${esc(loc("NoArt", "Full-body portrait to come."))}</p>`}
+        ${artOf(m) ? "" : `<p class="daui-cast-note">${esc(loc("NoArt", "Full-body portrait to come."))}</p>`}
       </div>
       <div class="daui-cast-actions">
         ${btn("daui-cast-sheet", loc("Sheet", "Character sheet"), `data-actor="${esc(actor?.id ?? "")}"`, can(actor, "LIMITED"))}
@@ -193,12 +236,30 @@ async function goTo(id) {
   try { await sc.view(); } catch (err) { ui.notifications?.warn(loc("NoView", "You can't open that scene yet.")); }
 }
 
-function wire(el, menu) {
+function wire(el, menu, scene) {
   el.addEventListener("click", async ev => {
     const t = ev.target.closest("button");
     if (!t || t.disabled) return;
     if (t.dataset.activate) { ev.stopPropagation(); return findScene(t.dataset.activate)?.activate(); }
+    if (t.classList.contains("daui-bg-edit")) {
+      return pickImage(menu.background, path => scene.setFlag(MODULE_ID, "menu.background", path));
+    }
+    if (t.dataset.art !== undefined) {
+      const stage = t.closest(".daui-cast-stage");
+      const gi = (menu.groups ?? []).findIndex(g => g.key === stage?.dataset.group);
+      const m = menu.groups?.[gi]?.members?.[Number(t.dataset.art)];
+      if (!m) return;
+      return pickImage(artOf(m), async path => {
+        const actor = findDoc(game.actors, m.actor);
+        if (actor?.isOwner) return actor.setFlag(MODULE_ID, "fullBody", path);
+        if (!game.user.isGM) return;
+        const groups = foundry.utils.deepClone(menu.groups);
+        groups[gi].members[Number(t.dataset.art)].img = path;
+        return scene.setFlag(MODULE_ID, "menu.groups", groups);
+      });
+    }
     if (t.classList.contains("daui-cast-tab")) {
+      Object.assign(picked, { scene: scene?.id, group: t.dataset.group, index: null });
       el.querySelectorAll(".daui-cast-tab, .daui-cast-stage").forEach(n => n.classList.toggle("is-active", n.dataset.group === t.dataset.group));
       el.querySelector(".daui-cast-detail").innerHTML = `<p class="daui-cast-hint">${esc(loc("Pick", "Choose a hero to see their story."))}</p>`;
       el.querySelectorAll(".daui-cast-member").forEach(n => n.classList.remove("is-selected"));
@@ -211,6 +272,7 @@ function wire(el, menu) {
       const group = (menu.groups ?? []).find(g => g.key === stage?.dataset.group);
       const m = group?.members?.[Number(li.dataset.index)];
       if (!m) return;
+      Object.assign(picked, { scene: scene?.id, group: group.key, index: Number(li.dataset.index) });
       el.querySelectorAll(".daui-cast-member").forEach(n => n.classList.toggle("is-selected", n === li));
       el.querySelectorAll(".daui-cast-row").forEach(r => r.classList.remove("has-selection"));
       stage.querySelector(".daui-cast-row")?.classList.add("has-selection");
@@ -241,8 +303,8 @@ export function registerMenus() {
   });
   // Sheets and journals named in a cast may change name or permission: redraw if they do.
   for (const h of ["updateActor", "updateJournalEntry", "createActor", "createJournalEntry"]) {
-    Hooks.on(h, () => { if (menuOf(canvas?.scene)?.kind === "cast" && !document.querySelector(`#${OVERLAY_ID} .is-selected`)) render(); });
+    Hooks.on(h, () => { if (menuOf(canvas?.scene)?.kind === "cast") render(); });
   }
 }
 
-export const menus = { render, close, setMenu, menuOf, figureSVG, emblemSVG };
+export const menus = { render, close, setMenu, menuOf, artOf, figureSVG, emblemSVG };

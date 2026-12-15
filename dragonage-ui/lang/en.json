@@ -19,7 +19,8 @@
     "Mode": { "foundry": "Follow Foundry", "light": "Light", "dark": "Dark" },
     "Menu": {
       "Back": "Back", "Activate": "Bring everyone here", "Empty": "No one here yet.", "Pick": "Choose a hero to see their story.",
-      "Sheet": "Character sheet", "Journal": "Journal", "Origin": "Origin story", "NoView": "You can't open that scene yet.", "NoArt": "Full-body portrait to come."
+      "Sheet": "Character sheet", "Journal": "Journal", "Origin": "Origin story", "NoView": "You can't open that scene yet.", "NoArt": "Full-body portrait to come.",
+      "EditArt": "Change picture", "EditBackground": "Change background", "Background": "Background"
     }
   }
 }
