@@ -4,6 +4,8 @@
  * system's own interface skin, and adds each game's fonts, window shapes, textures and emblem.
  * Everything hangs off classes on <body>, so popouts and new windows follow with no re-render.
  */
+import { registerMenus, menus } from "./menus.mjs";
+
 const MODULE_ID = "dragonage-ui";
 const SYSTEM_ID = "dragonage";
 export const GAMES = ["origins", "da2", "inquisition", "veilguard"];
@@ -83,7 +85,8 @@ Hooks.once("init", () => {
   Hooks.on("clientSettingChanged", key => { if (key === `${SYSTEM_ID}.styleInterface`) applyLook(); });
 
   const mod = game.modules.get(MODULE_ID);
-  if (mod) mod.api = { GAMES, setLook, applyLook };
+  if (mod) mod.api = { GAMES, setLook, applyLook, menus };
+  registerMenus();
 });
 
 Hooks.once("ready", async () => {
