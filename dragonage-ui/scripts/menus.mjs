@@ -46,25 +46,29 @@ export function emblemSVG(kind) {
 
 /** A standing silhouette: dwarves shorter and broader, mages with a staff. */
 export function figureSVG(kind = "human") {
-  const dwarf = kind === "dwarf";
-  const elf = kind === "elf";
-  const head = dwarf ? 'cx="50" cy="44" r="13"' : `cx="50" cy="30" r="${elf ? 10 : 11}"`;
-  const beard = dwarf ? '<path d="M38 48 Q50 74 62 48 Z"/>' : "";
-  const ears = elf ? '<path d="M39 28 L30 20 L40 33 Z M61 28 L70 20 L60 33 Z"/>' : "";
-  const torso = dwarf
-    ? '<path d="M24 62 Q50 52 76 62 L80 128 L20 128 Z"/>'
-    : '<path d="M32 46 Q50 38 68 46 L72 120 L28 120 Z"/>';
-  const legs = dwarf
-    ? '<path d="M26 126 h20 v66 h-22 z M54 126 h20 l2 66 h-22 z"/>'
-    : '<path d="M30 118 h18 l-2 78 h-16 z M52 118 h18 l0 78 h-16 z"/>';
-  const arms = dwarf
-    ? '<path d="M20 64 l-10 54 l10 2 l12 -48 z M80 64 l10 54 l-10 2 l-12 -48 z"/>'
-    : '<path d="M31 48 l-11 58 l9 2 l10 -52 z M69 48 l11 58 l-9 2 l-10 -52 z"/>';
-  const staff = kind === "mage" ? '<path d="M84 18 h4 v178 h-4 z"/><circle cx="86" cy="16" r="7"/>' : "";
+  // Same scale for everyone (feet at y 198), so dwarves stand a head shorter and broader than humans and elves.
+  const dwarf = kind === "dwarf", elf = kind === "elf";
+  const top = dwarf ? 70 : elf ? 14 : 20;             // crown of the head
+  const H = 198 - top;                                // standing height
+  const y = f => (top + f * H).toFixed(1);            // a point down the body, as a fraction of height
+  const half = dwarf ? 25 : elf ? 15 : 17;            // half the shoulder width
+  const hr = dwarf ? 11 : elf ? 9.5 : 10.5;           // head radius
+  const cx = 50;
+  const head = `<circle cx="${cx}" cy="${(top + hr).toFixed(1)}" r="${hr}"/>`;
+  const neck = top + hr * 2;
+  const beard = dwarf ? `<path d="M${cx - 10} ${neck - 6} Q${cx} ${neck + 26} ${cx + 10} ${neck - 6} Z"/>` : "";
+  const ears = elf ? `<path d="M${cx - 9} ${top + 9} L${cx - 19} ${top + 1} L${cx - 8} ${top + 14} Z M${cx + 9} ${top + 9} L${cx + 19} ${top + 1} L${cx + 8} ${top + 14} Z"/>` : "";
+  const waist = y(dwarf ? .62 : .55), hip = y(dwarf ? .66 : .58);
+  const torso = `<path d="M${cx - half} ${neck + 3} Q${cx} ${neck - 3} ${cx + half} ${neck + 3} L${cx + half * .8} ${waist} L${cx + half * .9} ${hip} L${cx - half * .9} ${hip} L${cx - half * .8} ${waist} Z"/>`;
+  const legW = dwarf ? 10 : 7.5;
+  const legs = `<path d="M${cx - legW * 1.6} ${hip} h${legW * 1.3} l-1 ${(198 - hip).toFixed(1)} h-${legW * 1.4} z M${cx + legW * .3} ${hip} h${legW * 1.3} l1.5 ${(198 - hip).toFixed(1)} h-${legW * 1.4} z"/>`;
+  const handY = y(dwarf ? .64 : .56);
+  const arms = `<path d="M${cx - half} ${neck + 4} l-7 ${(handY - neck).toFixed(1)} l6 2 l8 -${(handY - neck - 12).toFixed(1)} z M${cx + half} ${neck + 4} l7 ${(handY - neck).toFixed(1)} l-6 2 l-8 -${(handY - neck - 12).toFixed(1)} z"/>`;
+  const staff = kind === "mage" ? `<path d="M${cx + half + 8} ${top - 4} h3 v${(202 - top).toFixed(1)} h-3 z"/><circle cx="${cx + half + 9.5}" cy="${top - 7}" r="5"/>` : "";
   return `<svg class="daui-figure-svg" viewBox="0 0 100 200" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-    <defs><linearGradient id="daui-fig-${kind}" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="currentColor" stop-opacity=".75"/><stop offset="1" stop-color="currentColor" stop-opacity=".25"/></linearGradient></defs>
-    <g fill="url(#daui-fig-${kind})"><circle ${head}/>${beard}${ears}${torso}${arms}${legs}${staff}</g></svg>`;
+    <defs><linearGradient id="daui-fig-${kind}" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="currentColor" stop-opacity=".95"/><stop offset=".55" stop-color="currentColor" stop-opacity=".55"/><stop offset="1" stop-color="currentColor" stop-opacity=".2"/></linearGradient></defs>
+    <g fill="url(#daui-fig-${kind})" stroke="currentColor" stroke-opacity=".35" stroke-width=".6">${head}${beard}${ears}${arms}${torso}${legs}${staff}</g></svg>`;
 }
 
 /* ---------------------------------------------------------------- Rendering */
@@ -173,6 +177,7 @@ function detailHTML(m) {
         <h2>${esc(m.name)}</h2>
         <p class="daui-cast-line">${esc(memberLine(m))}</p>
         ${m.blurb ? `<p class="daui-cast-blurb">${esc(m.blurb)}</p>` : ""}
+        ${m.img ? "" : `<p class="daui-cast-note">${esc(loc("NoArt", "Full-body portrait to come."))}</p>`}
       </div>
       <div class="daui-cast-actions">
         ${btn("daui-cast-sheet", loc("Sheet", "Character sheet"), `data-actor="${esc(actor?.id ?? "")}"`, can(actor, "LIMITED"))}
