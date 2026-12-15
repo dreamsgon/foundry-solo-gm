@@ -8,7 +8,8 @@
       "emblem": { "name": "Emblem in the sidebar", "hint": "The game style's emblem sits faintly at the foot of the sidebar. It always replaces the pause icon." },
       "windows": { "name": "Style windows", "hint": "Window frames, title bands, headings, tabs and buttons in the game's style." },
       "interface": { "name": "Style the interface", "hint": "Sidebar, chat log, players list, scene navigation, hotbar, scene controls, menus, tooltips, notifications and the pause emblem." },
-      "chat": { "name": "Style chat messages", "hint": "Chat messages, Dragon Age chat cards and dice totals." }
+      "chat": { "name": "Style chat messages", "hint": "Chat messages, Dragon Age chat cards and dice totals." },
+      "nexus": { "name": "Colour Augur's Nexus", "hint": "If Augur's Nexus is on, its windows, browser and wheel menu take the game's colours and fonts in place of its own navy. Its Interface Accent becomes the game's accent while this is ticked." }
     },
     "Game": {
       "origins": "Origins: blood and old iron",

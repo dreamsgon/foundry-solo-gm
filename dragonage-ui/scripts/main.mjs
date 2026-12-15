@@ -20,12 +20,13 @@ export function applyLook() {
   const body = document.body;
   if (!body) return;
   const gameKey = GAMES.includes(get("game")) ? get("game") : "origins";
-  body.classList.remove(...GAME_CLASSES, ...PARTS.map(p => `daui-${p}`), "daui-colours", "daui-textures", "daui-emblem");
+  body.classList.remove(...GAME_CLASSES, ...PARTS.map(p => `daui-${p}`), "daui-colours", "daui-textures", "daui-emblem", "daui-nexus");
   body.classList.add("daui", `daui-${gameKey}`);
   for (const p of PARTS) if (get(p) !== false) body.classList.add(`daui-${p}`);
   if (get("colours") !== false) body.classList.add("daui-colours");
   if (get("textures") !== false) body.classList.add("daui-textures");
   if (get("emblem") !== false) body.classList.add("daui-emblem");
+  if (get("nexus") !== false) body.classList.add("daui-nexus");
   // The system's own interface skin maps Foundry's colours to its tokens: keep it on while ours is.
   // Off, it goes back to whatever the system's own "Dragon Age interface" setting says.
   let systemSkin = false;
@@ -75,6 +76,7 @@ Hooks.once("init", () => {
   reg("windows", { type: Boolean, default: true, onChange: applyLook });
   reg("interface", { type: Boolean, default: true, onChange: applyLook });
   reg("chat", { type: Boolean, default: true, onChange: applyLook });
+  reg("nexus", { type: Boolean, default: true, onChange: applyLook });
   applyLook();
 
   Hooks.on("renderApplicationV2", (app, element) => {
