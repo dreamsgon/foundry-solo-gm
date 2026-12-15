@@ -106,15 +106,19 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dragonage-fortu
 
 Explore Hogwarts, its grounds and Hogsmeade across 60 scenes with 164 two-way routes, including 12 GM-controlled passages.
 
-[Download the full pack and offline GM atlas](https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.0.0/Hogwarts-Journeys.zip) · [Setup guide (PDF)](https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.0.0/Setup.Guide.pdf)
+[Download the full pack and offline GM atlas](https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.1.0/Hogwarts-Journeys.zip) · [Setup guide (PDF)](https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.1.0/Setup.Guide.pdf)
 
 To install just the module, paste this manifest URL into Foundry’s **Install Module** window.
 
 ```
-https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.0.0/module.json
+https://github.com/dreamsgon/foundry-solo-gm/releases/download/hogwarts-journeys-v1.1.0/module.json
 ```
 
-Enable **Hogwarts Journeys** in a test world, then open **Scenes → Hogwarts Journeys → Three-scene test** to try the trip to Honeydukes. The maps include grids and travel regions. Walls and dynamic lighting are omitted. For private table use. Artwork credits are in the guide.
+Enable the module and browse **Compendium Packs → Hogwarts Journeys**. Nine Scene packs let you drag individual maps into your world. Nothing imports automatically.
+
+For linked travel, click **Hogwarts Journeys** in the sidebar or run **Open installer** from the Installer pack. Choose **Three-scene test**, a larger area, or **Link existing world scenes only** for manual imports. Routes connect when both maps are present.
+
+**Upgrading from 1.0?** Back up your world, reinstall using the manifest above and keep your existing scenes. Use the link-only option to reconnect them. The maps include grids and travel regions. Walls and dynamic lighting are omitted. For private table use. Artwork credits are in the guide.
 
 ## Foundry GM MCP server
 
