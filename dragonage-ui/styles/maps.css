@@ -1,0 +1,34 @@
+/* ==========================================================================
+   Dragon Age UI: world map bar (scripts/maps.mjs). A small bar at the top of a world map scene:
+   a Back button for everyone, and the GM's switch for the place names.
+   ========================================================================== */
+#daui-mapbar {
+  position: fixed;
+  top: .6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 40;
+  display: flex;
+  gap: .4rem;
+  font-family: var(--daui-display, "DAUI Fell SC", "IM Fell English SC", serif);
+}
+#daui-mapbar button {
+  width: auto;
+  height: auto;
+  min-height: 0;
+  padding: .3rem .9rem;
+  line-height: 1.2;
+  background: rgba(10, 7, 6, .82);
+  border: 1px solid color-mix(in srgb, var(--da-trim, #a98a4c) 70%, transparent);
+  border-radius: 2px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .6);
+  color: #ecdfc6;
+  font-family: inherit;
+  font-size: 1.05rem;
+  letter-spacing: .05em;
+  cursor: pointer;
+}
+#daui-mapbar button:hover { border-color: var(--da-accent, #a8231c); background: color-mix(in srgb, var(--da-accent, #a8231c) 40%, #000); }
+#daui-mapbar .daui-map-labels::before { content: "\25C9"; margin-right: .45rem; color: #6d5d48; }
+#daui-mapbar .daui-map-labels.is-on::before { color: var(--da-trim, #a98a4c); }
+#daui-mapbar button:disabled { opacity: .5; cursor: default; }
