@@ -229,7 +229,8 @@ body.daui-menu-open #hud { display: none; }
   object-position: bottom;
   filter: drop-shadow(0 10px 12px #000);
 }
-#daui-menu .daui-cast-figure .daui-figure-svg { height: calc(100% * var(--fig-scale, 1)); width: 100%; filter: drop-shadow(0 8px 10px #000) drop-shadow(0 0 1px rgba(255, 210, 150, .35)); }
+/* Silhouettes stand a little shorter than the stage, about as tall as a full-body picture. */
+#daui-menu .daui-cast-figure .daui-figure-svg { height: calc(80% * var(--fig-scale, 1)); width: auto; aspect-ratio: 1 / 2; max-width: none; flex: none; filter: drop-shadow(0 8px 10px #000) drop-shadow(0 0 1px rgba(255, 210, 150, .35)); }
 #daui-menu .daui-cast-plate {
   display: flex;
   flex-direction: column;
@@ -242,6 +243,7 @@ body.daui-menu-open #hud { display: none; }
 }
 #daui-menu .daui-cast-name { font-family: var(--m-display); font-size: 1.15rem; letter-spacing: .04em; white-space: nowrap; }
 #daui-menu .daui-cast-origin { font-size: .9rem; font-style: italic; color: var(--m-soft); white-space: nowrap; }
+#daui-menu .daui-cast-pick:focus { outline: none; }
 #daui-menu .daui-cast-pick:is(:hover, :focus-visible) { outline: none; filter: brightness(1) saturate(1); transform: translateY(-4px); }
 #daui-menu .is-selected .daui-cast-pick { filter: brightness(1.1) saturate(1.05); }
 #daui-menu .is-selected .daui-cast-figure { color: #d8c09a; }
