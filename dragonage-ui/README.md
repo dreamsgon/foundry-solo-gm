@@ -67,6 +67,19 @@ await api.setMenu("Character Cast", { kind: "cast", title: "Character Cast", hom
 
 Scenes, actors and journals can be named by id, uuid or name. `emblem` and `figure` take `dwarf`, `human`, `elf` or `mage`. Players need permission to view the linked scenes (Observer is enough) and at least Limited on a sheet or journal for its button to work.
 
+## World maps
+
+A scene can be a world map with two versions of its art, one with place names and one without. A bar at the top of the map gives everyone a **Back** button to a home scene, and gives the GM a **Names shown / Names hidden** switch, which changes the map for everyone. The module ships no map art: use your own images.
+
+```js
+const api = game.modules.get("dragonage-ui").api.maps;
+await api.setMap("Ferelden Map", { labeled: "worlds/my-world/maps/ferelden-labeled.webp",
+  unlabeled: "worlds/my-world/maps/ferelden-unlabeled.webp", home: "Landing" });
+await api.toggleLabels("Ferelden Map");        // or toggleLabels(scene, false) to hide the names
+```
+
+Size the scene to the image and set it gridless for a clean overview.
+
 ## Install
 
 In Foundry's setup screen, go to Add-on Modules → Install Module and paste this manifest URL:

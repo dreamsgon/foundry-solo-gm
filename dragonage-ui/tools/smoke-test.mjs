@@ -34,6 +34,6 @@ await game.settings.set("dragonage-ui", "nexus", false);
 check("the Nexus colours can be switched off", !cls.has("daui-nexus") && cls.has("daui-colours"));
 const nx = (await import("fs")).readFileSync(`${ROOT}/styles/nexus.css`, "utf8");
 check("Nexus tokens for every game", M.GAMES.every(g => nx.includes(`daui-nexus.daui-${g} {`)));
-check("no remote URLs in the styles", !/https?:\/\/(?!www\.w3\.org)/.test(["fonts", "palette", "windows", "interface", "chat", "nexus"].map(f => (globalThis.fsx ??= require_fs()).readFileSync(`${ROOT}/styles/${f}.css`, "utf8")).join("")));
+check("no remote URLs in the styles", !/https?:\/\/(?!www\.w3\.org)/.test(["fonts", "palette", "windows", "interface", "chat", "nexus", "menus", "maps"].map(f => (globalThis.fsx ??= require_fs()).readFileSync(`${ROOT}/styles/${f}.css`, "utf8")).join("")));
 function require_fs() { return { readFileSync: (p, e) => (globalThis.__fs).readFileSync(p, e) }; }
 console.log("FAILS", fails);

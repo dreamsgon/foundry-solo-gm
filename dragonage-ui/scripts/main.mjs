@@ -5,6 +5,7 @@
  * Everything hangs off classes on <body>, so popouts and new windows follow with no re-render.
  */
 import { registerMenus, menus } from "./menus.mjs";
+import { registerMaps, maps } from "./maps.mjs";
 
 const MODULE_ID = "dragonage-ui";
 const SYSTEM_ID = "dragonage";
@@ -87,8 +88,9 @@ Hooks.once("init", () => {
   Hooks.on("clientSettingChanged", key => { if (key === `${SYSTEM_ID}.styleInterface`) applyLook(); });
 
   const mod = game.modules.get(MODULE_ID);
-  if (mod) mod.api = { GAMES, setLook, applyLook, menus };
+  if (mod) mod.api = { GAMES, setLook, applyLook, menus, maps };
   registerMenus();
+  registerMaps();
 });
 
 Hooks.once("ready", async () => {
