@@ -97,7 +97,11 @@ export function render(scene = canvas?.scene) {
   if (menu.background) {
     const bd = el.querySelector(".daui-menu-backdrop");
     bd.classList.add("has-image");
-    bd.style.setProperty("--m-image", `url("${encodeURI(menu.background)}")`);
+    // A url() in a custom property resolves against the stylesheet that uses it (this module's styles
+    // folder), so a path relative to Foundry's data root must be made absolute first.
+    const src = /^([a-z]+:|\/)/i.test(menu.background) ? menu.background
+      : (foundry.utils?.getRoute?.(menu.background) ?? `/${menu.background}`);
+    bd.style.setProperty("--m-image", `url("${encodeURI(src)}")`);
   }
   document.body.append(el);
   document.body.classList.add("daui-menu-open");
