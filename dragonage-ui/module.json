@@ -2,7 +2,7 @@
   "id": "dragonage-ui",
   "title": "Dragon Age UI",
   "description": "Personal-use module: Foundry's whole interface, windows and chat in the style of each Dragon Age game (Origins, Dragon Age II, Inquisition, The Veilguard), each in light and dark, plus menu scenes: a landing page and a character cast in the style of the party selection screen. For the Dragon Age RPG system (dragonage). Unofficial fan work, not affiliated with BioWare, EA or Green Ronin.",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "authors": [{ "name": "Dreams" }],
   "compatibility": { "minimum": "14", "verified": "14" },
   "relationships": {
@@ -13,5 +13,5 @@
   "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
   "url": "https://github.com/dreamsgon/foundry-solo-gm",
   "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/dragonage-ui/module.json",
-  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/dragonage-ui-v0.2.2/dragonage-ui.zip"
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/dragonage-ui-v0.2.3/dragonage-ui.zip"
 }
