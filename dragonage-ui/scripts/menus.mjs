@@ -2,8 +2,11 @@
  * Dragon Age UI: menu scenes.
  * A scene whose flags hold `dragonage-ui.menu` shows a full-screen page over the canvas instead of a map:
  *   - kind "landing": a title and a column of links to other scenes (the game's main menu, in spirit).
+ *     `align: "right"` puts the column on the right, to leave the left of a background picture clear.
  *   - kind "cast": heroes standing in a row, as on the party selection screen; pick one to see their origin,
  *     with buttons for their character sheet, their journal and their origin's first scene.
+ * Both take `background` (an image path; the GM's Background button sets it) and a cast takes `figureScale`
+ * (0.3 to 1.2, how tall the heroes stand in their row).
  * Everything a menu needs lives in the scene's flag, so the GM can change it from a macro or the API
  * (game.modules.get("dragonage-ui").api.menus). Art is optional: missing full-body images get a drawn silhouette.
  */
@@ -86,6 +89,10 @@ export function render(scene = canvas?.scene) {
   const el = document.createElement("section");
   el.id = OVERLAY_ID;
   el.className = `daui-menu daui-menu-${menu.kind}`;
+  if (menu.kind === "landing" && menu.align === "right") el.classList.add("is-right");
+  if (menu.background) el.classList.add("has-background");
+  // How much of the hero's column a figure may fill (default 1 = the whole height of the stage).
+  if (Number(menu.figureScale) > 0) el.style.setProperty("--fig-scale", String(Math.min(1.2, Number(menu.figureScale))));
   el.innerHTML = (menu.kind === "cast" ? castHTML(menu, scene) : landingHTML(menu, scene)) + bgButton();
   if (menu.background) {
     const bd = el.querySelector(".daui-menu-backdrop");

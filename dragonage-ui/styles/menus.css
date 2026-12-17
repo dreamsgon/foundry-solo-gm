@@ -35,10 +35,17 @@ body.daui-menu-open #hud { display: none; }
 }
 #daui-menu .daui-menu-backdrop.has-image {
   background:
-    linear-gradient(90deg, rgba(8, 5, 4, .85), rgba(8, 5, 4, .35) 55%, rgba(8, 5, 4, .6)),
+    var(--m-shade, linear-gradient(90deg, rgba(8, 5, 4, .85), rgba(8, 5, 4, .35) 55%, rgba(8, 5, 4, .6))),
     var(--m-image) center / cover no-repeat,
     var(--m-bg);
 }
+/* A landing over a picture: dark only behind the menu column, the rest of the art left clear. */
+#daui-menu.daui-menu-landing { --m-shade: linear-gradient(90deg, rgba(8, 5, 4, .82), rgba(8, 5, 4, .3) 42%, rgba(8, 5, 4, 0) 70%); }
+#daui-menu.daui-menu-landing.is-right { --m-shade: linear-gradient(270deg, rgba(8, 5, 4, .82) var(--sidebar-width, 300px), rgba(8, 5, 4, .3) 55%, rgba(8, 5, 4, 0) 78%); }
+/* A cast over a picture: light at the top, darker at the feet so the name plates read. */
+#daui-menu.daui-menu-cast { --m-shade: linear-gradient(180deg, rgba(8, 5, 4, .35), rgba(8, 5, 4, .05) 35%, rgba(8, 5, 4, .25) 70%, rgba(8, 5, 4, .85)); }
+#daui-menu.has-background .daui-menu-backdrop::after { box-shadow: inset 0 0 180px 30px rgba(0, 0, 0, .85); }
+#daui-menu.has-background .daui-landing-mark { display: none; }
 #daui-menu .daui-menu-backdrop::after {
   content: "";
   position: absolute;
@@ -60,6 +67,8 @@ body.daui-menu-open #hud { display: none; }
   padding: 0 0 0 clamp(2rem, 9vw, 9rem);
   max-width: 46rem;
 }
+#daui-menu.is-right .daui-landing { margin-left: auto; padding: 0 calc(var(--sidebar-width, 300px) + clamp(2rem, 5vw, 5rem)) 0 0; max-width: calc(var(--sidebar-width, 300px) + 40rem); }
+#daui-menu.is-right .daui-landing-mark { right: auto; left: 6vw; }
 #daui-menu .daui-landing-head { display: grid; grid-template-columns: 4.5rem 1fr; column-gap: 1.2rem; align-items: center; }
 #daui-menu .daui-landing-emblem { grid-row: span 2; width: 4.5rem; height: 4.5rem; color: var(--m-blood); filter: drop-shadow(0 0 12px rgba(168, 35, 28, .6)); }
 #daui-menu .daui-landing-head h1 {
@@ -177,7 +186,7 @@ body.daui-menu-open #hud { display: none; }
 #daui-menu .daui-cast-row {
   list-style: none;
   margin: 0;
-  padding: 0 3vw 3vh;
+  padding: 2vh 3vw 3vh;
   height: 100%;
   display: grid;
   grid-template-columns: repeat(var(--count), minmax(0, 1fr));
@@ -189,7 +198,7 @@ body.daui-menu-open #hud { display: none; }
 #daui-menu .daui-cast-pick {
   width: 100%;
   height: 100%;
-  max-width: 15rem;
+  max-width: 24rem;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -211,8 +220,16 @@ body.daui-menu-open #hud { display: none; }
   justify-content: center;
   color: #8a7458;
 }
-#daui-menu .daui-cast-figure img { max-width: 100%; max-height: 100%; object-fit: contain; object-position: bottom; filter: drop-shadow(0 10px 12px #000); }
-#daui-menu .daui-cast-figure .daui-figure-svg { height: 100%; max-height: 32rem; width: 100%; filter: drop-shadow(0 8px 10px #000) drop-shadow(0 0 1px rgba(255, 210, 150, .35)); }
+/* Fill the stage height (pictures are scaled up as well as down), wider than the column if the art is broad. */
+#daui-menu .daui-cast-figure img {
+  height: calc(100% * var(--fig-scale, 1));
+  width: auto;
+  max-width: 150%;
+  object-fit: contain;
+  object-position: bottom;
+  filter: drop-shadow(0 10px 12px #000);
+}
+#daui-menu .daui-cast-figure .daui-figure-svg { height: calc(100% * var(--fig-scale, 1)); width: 100%; filter: drop-shadow(0 8px 10px #000) drop-shadow(0 0 1px rgba(255, 210, 150, .35)); }
 #daui-menu .daui-cast-plate {
   display: flex;
   flex-direction: column;
