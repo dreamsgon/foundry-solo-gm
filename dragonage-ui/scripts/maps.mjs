@@ -2,8 +2,9 @@
  * Dragon Age UI: world map scenes.
  * A scene whose flags hold `dragonage-ui.map` is a world map (Thedas, Ferelden...) with two versions of its art,
  * one with place names and one without. A small bar at the top of the map lets the GM switch the labels for
- * everyone, and lets anyone go back to a home scene (such as a landing page).
- *   map: { labeled: "<image>", unlabeled: "<image>", labels: true, home: "<scene id or name>" }
+ * everyone, lets anyone go back to a home scene (such as a landing page), and jumps to other maps.
+ *   map: { labeled: "<image>", unlabeled: "<image>", labels: true, home: "<scene id or name>",
+ *          links: [{ label: "Ferelden", scene: "<scene id or name>" }] }
  * The module ships no map art: point the flag at your own images.
  */
 const MODULE_ID = "dragonage-ui";
@@ -58,13 +59,17 @@ export function render(scene = canvas?.scene) {
   if (!m) return null;
   const home = findScene(m.home);
   const both = m.labeled && m.unlabeled;
-  if (!home && !(both && game.user?.isGM)) return null;
+  const links = (Array.isArray(m.links) ? m.links : [])
+    .map(l => ({ label: l?.label, scene: findScene(l?.scene) }))
+    .filter(l => l.scene && l.scene.id !== scene.id);
+  if (!home && !links.length && !(both && game.user?.isGM)) return null;
   const on = m.labels ?? true;
   const bar = document.createElement("nav");
   bar.id = BAR_ID;
   bar.className = "daui-mapbar";
   bar.innerHTML = [
     home ? `<button type="button" class="daui-map-home" data-scene="${esc(home.id)}">&lsaquo; ${esc(loc("Back", "Back"))}</button>` : "",
+    ...links.map(l => `<button type="button" class="daui-map-link" data-scene="${esc(l.scene.id)}">${esc(l.label || l.scene.navName || l.scene.name)} &rsaquo;</button>`),
     both && game.user?.isGM ? `<button type="button" class="daui-map-labels${on ? " is-on" : ""}" aria-pressed="${on}"
       data-tooltip="${esc(loc("LabelsHint", "Show or hide place names for everyone"))}">${esc(on ? loc("LabelsOn", "Names shown") : loc("LabelsOff", "Names hidden"))}</button>` : ""
   ].join("");

@@ -69,12 +69,13 @@ Scenes, actors and journals can be named by id, uuid or name. `emblem` and `figu
 
 ## World maps
 
-A scene can be a world map with two versions of its art, one with place names and one without. A bar at the top of the map gives everyone a **Back** button to a home scene, and gives the GM a **Names shown / Names hidden** switch, which changes the map for everyone. The module ships no map art: use your own images.
+A scene can be a world map with two versions of its art, one with place names and one without. A bar at the top of the map gives everyone a **Back** button to a home scene and buttons to jump to other maps, and gives the GM a **Names shown / Names hidden** switch, which changes the map for everyone. The module ships no map art: use your own images.
 
 ```js
 const api = game.modules.get("dragonage-ui").api.maps;
 await api.setMap("Ferelden Map", { labeled: "worlds/my-world/maps/ferelden-labeled.webp",
-  unlabeled: "worlds/my-world/maps/ferelden-unlabeled.webp", home: "Landing" });
+  unlabeled: "worlds/my-world/maps/ferelden-unlabeled.webp", home: "Landing",
+  links: [{ label: "Thedas", scene: "Thedas Map" }] });
 await api.toggleLabels("Ferelden Map");        // or toggleLabels(scene, false) to hide the names
 ```
 
