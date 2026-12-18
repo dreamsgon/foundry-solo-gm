@@ -239,6 +239,23 @@ The optional Stamina system, switched on or off with the world setting "Stamina,
   speed (chilled), disadvantage on attribute checks (burning, chilled, dazed), chilled's -1 AC, frozen's
   incapacitation and intoxicated's poisoning are applied for you; the rest is in the text.
 
+## Easier gestalt characters and gestalt variants (v0.18)
+
+- **Multiclass or gestalt?** Adding a second class to a character asks which it is before the level-up window opens.
+- **Level Up Both:** "Gestalt" in the character sheet's menu (the three dots in the title bar) shows the gestalt
+  level, both classes, which class gives hit points and the rules in play, with **Level Up Both** (one level-up window
+  for both classes), **Catch Up** when a class is behind, and **Proficiencies Again**. Levelling one class the usual
+  way offers to level the other to match, so a second class added at 1st level can catch up in one go.
+- Species and other character-level features now come at the right gestalt level, once, instead of on every class
+  level.
+- Switching a multiclass character to gestalt offers to take away the proficiencies multiclassing gave.
+- **Variants** (world settings, all starting with "Gestalt:"): Spell slots and magicka at **1.5x** (the stronger caster plus half the
+  other's, rounded up or down); **one ASI per level**; and **delayed rests** (a week-long long rest, an overnight
+  short rest that recovers half your Hit Dice and level × Endurance modifier hit points, and a 1-hour **Breather** to
+  spend Hit Dice). The two prompts can be turned off.
+- The new **Gestalt Characters for dnd5e** module (module id `gestalt-dnd5e`) has the same rules for any dnd5e world.
+  With it on, it runs the gestalt rules and its settings are the ones used.
+
 ## Gestalt characters and a Markdown chat log (v0.17)
 
 - 0.17.1: the gestalt dialog names base weapons (such as a quarterstaff) properly.

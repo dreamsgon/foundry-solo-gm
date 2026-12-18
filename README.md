@@ -40,6 +40,14 @@ See [me5e/README.md](me5e/README.md) for what it does and how it is released.
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/me5e-ui/module.json
 ```
 
+## Gestalt Characters for dnd5e
+
+**Gestalt Characters for dnd5e** (module id `gestalt-dnd5e`) lets dnd5e characters play two classes at once, levelling together, after the Gestalt 5e homebrew: gestalt level, hit points from the larger hit die, spell slots from the stronger caster, the second class's proficiencies, Level Up Both, and variant rules. It is in the [`gestalt`](gestalt/) folder. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/gestalt/module.json
+```
+
 ## Delvebound (UESTRPG) for dnd5e
 
 **Delvebound (UESTRPG) for dnd5e** (module id `delvebound-dnd5e`) layers the UESTRPG / Delvebound rules onto dnd5e, with Tamriel attribute names, magicka instead of spell slots, birthsigns and a themed character sheet, in the [`delvebound`](delvebound/) folder. Its manifest URL:

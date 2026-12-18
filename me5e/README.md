@@ -257,6 +257,23 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   edge, so character and NPC sheets couldn't be dragged sideways. The sheets now use Foundry's own window clamping.
 - Under 900px wide, the character sheet's inactive tabs show icons instead of names.
 
+## v0.32: easier gestalt characters and gestalt variants
+
+- **Multiclass or gestalt?** Adding a second class to a character asks which it is before the level-up window opens.
+- **Level Up Both:** "Gestalt" in the character sheet's menu (the three dots in the title bar) shows the gestalt
+  level, both classes, which class gives hit points and the rules in play, with **Level Up Both** (one level-up window
+  for both classes), **Catch Up** when a class is behind, and **Proficiencies Again**. Levelling one class the usual
+  way offers to level the other to match, so a second class added at 1st level can catch up in one go.
+- Species and other character-level features now come at the right gestalt level, once, instead of on every class
+  level.
+- Switching a multiclass character to gestalt offers to take away the proficiencies multiclassing gave.
+- **Variants** (world settings, all starting with "Gestalt:"): Power slots and tech points at **1.5x** (the stronger caster plus half the
+  other's, rounded up or down); **one ASI per level**; and **delayed rests** (a week-long long rest, an overnight
+  short rest that recovers half your Hit Dice and level × Constitution modifier hit points, and a 1-hour **Breather** to
+  spend Hit Dice). The two prompts can be turned off.
+- The new **Gestalt Characters for dnd5e** module (module id `gestalt-dnd5e`) has the same rules for any dnd5e world.
+  With it on, it runs the gestalt rules and its settings are the ones used.
+
 ## v0.31: gestalt characters and a Markdown chat log
 
 - 0.31.1: the gestalt dialog names base weapons (such as a quarterstaff) properly.

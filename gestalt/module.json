@@ -1,0 +1,39 @@
+{
+  "id": "gestalt-dnd5e",
+  "title": "Gestalt Characters for dnd5e",
+  "description": "Play gestalt characters in dnd5e: two classes at once, levelling together, after the Gestalt 5e homebrew. Gestalt level, hit points from the larger hit die, spell slots from the stronger caster, the second class's proficiencies, Level Up Both, and the variants (both classes' hit points, 1.5x spell slots, one ASI per level, delayed rests).",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Dreams"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/dreamsgon/foundry-solo-gm",
+  "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/gestalt/module.json",
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/gestalt-dnd5e-v0.1.0/gestalt-dnd5e.zip"
+}
