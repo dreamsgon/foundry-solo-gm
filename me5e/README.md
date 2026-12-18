@@ -259,6 +259,8 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
 
 ## v0.31: gestalt characters and a Markdown chat log
 
+- 0.31.1: the gestalt dialog names base weapons (such as a quarterstaff) properly.
+
 - **Gestalt characters** (two classes at once, after the Gestalt 5e homebrew). Turn on "Gestalt character" under the
   sheet's Special Traits, then add the second class as you would for multiclassing and give both classes their levels
   together. While it's on:

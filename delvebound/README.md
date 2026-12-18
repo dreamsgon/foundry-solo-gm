@@ -241,6 +241,8 @@ The optional Stamina system, switched on or off with the world setting "Stamina,
 
 ## Gestalt characters and a Markdown chat log (v0.17)
 
+- 0.17.1: the gestalt dialog names base weapons (such as a quarterstaff) properly.
+
 - **Gestalt characters** (two classes at once, after the Gestalt 5e homebrew). Turn on "Gestalt character" under the
   sheet's Special Traits, then add the second class as you would for multiclassing and give both classes their levels
   together. While it's on:

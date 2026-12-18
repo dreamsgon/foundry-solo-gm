@@ -231,10 +231,15 @@ export async function setUpSecondClass(cls, { force = false } = {}) {
     .sort((a, b) => label(a, "skills").localeCompare(label(b, "skills")));
   const grants = [...offer.grants];
   const grantText = grants.map(k => {
+    // dnd5e's own label (it knows base weapons such as "weapon:sim:quarterstaff"), else the config's.
+    try {
+      const known = dnd5e.documents.Trait.keyLabel?.(k);
+      if ( known && (known !== k) ) return known;
+    } catch(err) { /* fall back */ }
     const [trait, ...rest] = k.split(":");
     const id = rest.pop();
     const cfg = { armor: "armorProficiencies", weapon: "weaponProficiencies", tool: "tools" }[trait];
-    const name = CONFIG.DND5E[cfg]?.[id]?.label ?? CONFIG.DND5E[cfg]?.[id] ?? CONFIG.DND5E.weaponIds?.[id] ?? id;
+    const name = CONFIG.DND5E[cfg]?.[id]?.label ?? CONFIG.DND5E[cfg]?.[id] ?? id;
     return typeof name === "string" ? game.i18n.localize(name) : id;
   });
   const radios = (name, list, cfgKey) => list.length
