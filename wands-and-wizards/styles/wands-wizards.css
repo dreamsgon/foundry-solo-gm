@@ -1102,3 +1102,16 @@
   :where(:scope).dnd5e2.sheet.wnw-themed select option,
   .dnd5e2.sheet.wnw-themed select option { background: #241c15; color: var(--wnw-ink); }
 }
+
+/* Gestalt: second school of magic */
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-gestalt-badge {
+  font-family: "Cinzel", serif; font-size: 10px; letter-spacing: .06em; text-transform: uppercase;
+  padding: 0 6px; border-radius: 999px; border: 1px solid var(--wnw-brass); color: var(--wnw-brass);
+  align-self: center; line-height: 16px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-gestalt-add { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 4px 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-gestalt-add .wnw-hint { margin: 0; }
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-gestalt-style {
+  margin: 8px 0 4px; padding: 6px 8px; border: 1px dashed color-mix(in srgb, var(--wnw-brass) 60%, transparent); border-radius: 6px;
+}
+.dnd5e2.sheet.actor.character.wands-wizards .wnw-gestalt-style .wnw-stats { margin-top: 4px; }
