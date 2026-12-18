@@ -24,6 +24,11 @@ Delvebound UI. "Theme the interface", "Theme dialogs" and "Theme chat cards" swi
 Each theme has an emblem: it replaces Foundry's spinning pause icon and sits faintly at the foot of the sidebar.
 Bundled stand-ins come from game-icons.net. The optional [Delvebound art](../delvebound-art/) pack swaps in original painted emblems.
 
+## Chat input toolbar (v0.3.5)
+
+The chat input's formatting toolbar keeps Foundry's own compact buttons (the sidebar button style no longer applies to
+it), so it fits the sidebar. If the sidebar is narrower still, the toolbar scrolls sideways instead of being cut off.
+
 ## Install
 
 In Foundry's setup screen: Add-on Modules → Install Module → paste this manifest URL:

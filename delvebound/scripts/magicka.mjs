@@ -1,4 +1,5 @@
 import { DEFAULT_MAGICKA_COSTS, MAGICKA_TABLES, MODULE_ID, STUNTED_CLASSES, loc } from "./constants.mjs";
+import { isGestalt } from "./gestalt.mjs";
 
 /**
  * Magicka points in place of spell slots.
@@ -63,6 +64,17 @@ const casterClasses = actor => Object.values(actor?.classes ?? {})
 /** Magicka and highest spell level from a class table, when the actor's only caster class has one. */
 function fromClassTable(actor) {
   const casters = casterClasses(actor);
+  // A gestalt character's magicka follows its stronger caster: the best of its class tables and its slots (which
+  // gestalt already takes from the stronger caster alone).
+  if ( (casters.length > 1) && isGestalt(actor) ) {
+    const options = casters.filter(c => MAGICKA_TABLES[c.identifier]).map(c => {
+      const t = MAGICKA_TABLES[c.identifier];
+      const i = Math.clamp((c.system.levels ?? 1) - 1, 0, 19);
+      return { total: t.points[i], maxLevel: t.level[i] };
+    });
+    if ( casters.some(c => !MAGICKA_TABLES[c.identifier]) ) options.push(magickaFromSlots(actor?.system?.spells, magickaCosts()));
+    return options.sort((a, b) => b.total - a.total)[0] ?? null;
+  }
   if ( casters.length !== 1 ) return null;
   const cls = casters[0];
   const table = MAGICKA_TABLES[cls.identifier];

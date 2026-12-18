@@ -23,6 +23,11 @@ Fonts: Orbitron and Archivo (bundled, SIL Open Font License; licences in `fonts/
 "Theme the interface", "Theme dialogs" and "Theme chat cards" switch each part off. ME5e's own sheets and the
 Mission Computer keep their own styles.
 
+## Chat input toolbar (v0.1.2)
+
+The chat input's formatting toolbar keeps Foundry's own compact buttons (the sidebar button style no longer applies to
+it), so it fits the sidebar. If the sidebar is narrower still, the toolbar scrolls sideways instead of being cut off.
+
 ## Install
 
 In Foundry's setup screen: Add-on Modules → Install Module → paste this manifest URL:
