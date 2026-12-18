@@ -211,7 +211,7 @@ body.me5ui #combat .combatant .token-name { font-family: var(--mui-label); font-
 body.me5ui #combat .combatant .initiative { font-family: var(--mui-display); color: var(--mui-primary-bright); }
 
 /* Settings tab and other sidebar buttons */
-body.me5ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control), a.button) {
+body.me5ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control, prose-mirror menu button), a.button) {
   font-family: var(--mui-display);
   font-size: calc(var(--font-size-12) * var(--mui-display-size));
   font-weight: 600;
@@ -223,10 +223,23 @@ body.me5ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inli
   clip-path: var(--mui-chamfer-sm);
   color: var(--mui-primary-bright);
 }
-body.me5ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control), a.button):hover {
+body.me5ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control, prose-mirror menu button), a.button):hover {
   background: linear-gradient(180deg, var(--mui-secondary-bright), var(--mui-secondary));
   color: #170a00;
   border-color: var(--mui-secondary-bright);
+}
+
+/* The chat input's editor toolbar keeps Foundry's compact buttons (the sidebar button style above made them too wide
+   to fit), in the holo colours. If the sidebar is very narrow, the toolbar scrolls sideways instead of cutting off. */
+body.me5ui prose-mirror menu.editor-menu { overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; scrollbar-color: var(--mui-primary) transparent; }
+body.me5ui prose-mirror menu.editor-menu > li { flex: 0 0 auto; }
+body.me5ui #chat-message menu.editor-menu { --menu-button-height: 24px; gap: 1px; }
+body.me5ui #chat-message menu.editor-menu .pm-dropdown { max-width: 70px; min-width: 0; }
+body.me5ui #chat-message menu.editor-menu .pm-dropdown > span { min-width: 0; flex: 1 1 auto; }
+body.me5ui prose-mirror menu.editor-menu button { color: var(--mui-primary-bright); }
+body.me5ui prose-mirror menu.editor-menu :is(button:hover, button.active, .pm-dropdown:focus-within) {
+  background: color-mix(in srgb, var(--mui-primary) 26%, transparent);
+  color: var(--mui-secondary-bright);
 }
 
 /* The settings tab's section headings: small enough to fit the sidebar, wrapping if they must. */

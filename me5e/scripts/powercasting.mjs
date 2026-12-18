@@ -1,5 +1,6 @@
 import { MODULE_ID } from "./constants.mjs";
 import { POWERCASTING } from "./powercasting-data.mjs";
+import { isGestalt } from "./gestalt.mjs";
 
 /**
  * ME5e powercasting on top of dnd5e spellcasting.
@@ -22,11 +23,14 @@ export function powercastingFor(cls) {
 export function techFromClasses(actor) {
   let max = 0;
   let limit = 0;
+  // A gestalt character's tech points follow its stronger tech class rather than adding up.
+  const gestalt = isGestalt(actor);
   for ( const cls of actor?.itemTypes?.class ?? [] ) {
     const data = powercastingFor(cls);
     if ( data?.kind !== "points" ) continue;
     const lvl = Math.clamp(cls.system.levels ?? 0, 1, 20);
-    max += data.points?.[lvl - 1] ?? 0;
+    const points = data.points?.[lvl - 1] ?? 0;
+    max = gestalt ? Math.max(max, points) : max + points;
     limit = Math.max(limit, data.limit?.[lvl - 1] ?? 0);
   }
   return { max, limit };
@@ -48,6 +52,9 @@ export function usesTechPoints(item) {
 }
 
 const slotTotals = new WeakMap();
+
+/** How much a set of slots is worth: slot levels added up. */
+const slotWeight = slots => Object.entries(slots).reduce((sum, [level, n]) => sum + (Number(level) * (n || 0)), 0);
 const pactTotals = new WeakMap();
 
 export function registerPowercastingHooks() {
@@ -56,8 +63,17 @@ export function registerPowercastingHooks() {
     const data = powercastingFor(cls);
     if ( !actor || (data?.kind !== "slots") ) return;
     const lvl = Math.clamp(cls.system.levels ?? 0, 1, 20);
-    const totals = slotTotals.get(actor) ?? {};
-    for ( const [level, column] of Object.entries(data.slots ?? {}) ) totals[level] = (totals[level] ?? 0) + (column[lvl - 1] ?? 0);
+    const own = {};
+    for ( const [level, column] of Object.entries(data.slots ?? {}) ) own[level] = column[lvl - 1] ?? 0;
+    const prev = slotTotals.get(actor);
+    let totals;
+    if ( !prev ) totals = own;
+    // A gestalt character's slots follow its stronger slot caster rather than adding up.
+    else if ( isGestalt(actor) ) totals = slotWeight(own) > slotWeight(prev) ? own : prev;
+    else {
+      totals = { ...prev };
+      for ( const [level, n] of Object.entries(own) ) totals[level] = (totals[level] ?? 0) + n;
+    }
     slotTotals.set(actor, totals);
     progression.spell = Math.max(progression.spell ?? 0, 1);
     return false;

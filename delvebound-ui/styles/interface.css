@@ -144,13 +144,22 @@ body.delve-ui #chat-message {
 body.delve-ui #chat-notifications #chat-message { --text-color: var(--delve-on-dark); --background-color: color-mix(in srgb, var(--delve-leather) 92%, transparent); background: var(--background-color); color: var(--text-color); }
 
 /* Settings tab and other sidebar buttons */
-body.delve-ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control), a.button) {
+body.delve-ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control, prose-mirror menu button), a.button) {
   font-family: var(--delve-display);
   background: linear-gradient(var(--delve-leather-3), var(--delve-leather-2));
   border: 1px solid var(--delve-gold-dark);
   color: var(--delve-on-dark);
 }
-body.delve-ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control), a.button):hover { border-color: var(--delve-gold); color: var(--delve-gold-bright); }
+body.delve-ui .sidebar-tab:not(.directory) :is(button:not(.ui-control, .icon, .inline-control, prose-mirror menu button), a.button):hover { border-color: var(--delve-gold); color: var(--delve-gold-bright); }
+
+/* The chat input's editor toolbar keeps Foundry's compact buttons (the sidebar button style above made them too wide
+   to fit), in the theme's gold. If the sidebar is very narrow, the toolbar scrolls sideways instead of cutting off. */
+body.delve-ui prose-mirror menu.editor-menu { overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; scrollbar-color: var(--delve-gold-dark) transparent; }
+body.delve-ui prose-mirror menu.editor-menu > li { flex: 0 0 auto; }
+body.delve-ui #chat-message menu.editor-menu { --menu-button-height: 24px; gap: 1px; }
+body.delve-ui #chat-message menu.editor-menu .pm-dropdown { max-width: 70px; min-width: 0; }
+body.delve-ui #chat-message menu.editor-menu .pm-dropdown > span { min-width: 0; flex: 1 1 auto; }
+body.delve-ui prose-mirror menu.editor-menu :is(button:hover, button.active, .pm-dropdown:focus-within) { color: var(--delve-gold-bright); }
 body.delve-ui .sidebar-tab:not(.directory) a.button {
   display: flex;
   align-items: center;

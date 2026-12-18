@@ -257,6 +257,25 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   edge, so character and NPC sheets couldn't be dragged sideways. The sheets now use Foundry's own window clamping.
 - Under 900px wide, the character sheet's inactive tabs show icons instead of names.
 
+## v0.31: gestalt characters and a Markdown chat log
+
+- **Gestalt characters** (two classes at once, after the Gestalt 5e homebrew). Turn on "Gestalt character" under the
+  sheet's Special Traits, then add the second class as you would for multiclassing and give both classes their levels
+  together. While it's on:
+  - Character level is the gestalt level (the higher class level), so proficiency bonus, XP and cantrip scaling count
+    one level per pair.
+  - Hit points come from the larger hit die alone, its 1st level at maximum, with the Constitution modifier once per
+    level, and the Hit Dice pool uses that die. The world setting **Gestalt hit points** switches to adding both
+    classes' hit dice.
+  - Power slots and tech points follow the stronger caster instead of adding up. Powers are still learned and
+    prepared from both classes.
+  - The second class skips its multiclass proficiencies. A short dialog gives its armor, weapon and tool
+    proficiencies, one of its saving throws and one skill from its list. The macro API can reopen it:
+    `game.modules.get("me5e-dnd5e").api.setUpGestaltClass(classItem, { force: true })`.
+- **Chat log export as Markdown.** The chat log's Export button (GM) now saves a `.md` file with each message's
+  speaker, time, whisper, flavor, text, tables and rolls. The client setting **Chat log export format** goes back to
+  Foundry's plain text.
+
 ## v0.30: the Mission Computer is scenes only
 
 - The Mission Computer no longer opens over the screen. The menu, Squad, Ship and Galaxy Map are each a scene of their

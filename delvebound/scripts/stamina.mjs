@@ -1,4 +1,5 @@
 import { MODULE_ID, loc } from "./constants.mjs";
+import { isGestalt } from "./gestalt.mjs";
 
 /**
  * Stamina, the optional system of the Fighters Guild Training Manual.
@@ -35,7 +36,12 @@ export function staminaDC(actor) {
 export function staminaFromClasses(actor) {
   const classes = Object.values(actor?.classes ?? {});
   let total = 0;
-  for ( const cls of classes ) total += (STAMINA_CLASSES[cls.identifier] ?? 0) * (cls.system.levels ?? 0);
+  // A gestalt character's Stamina follows its stronger Stamina class rather than adding up.
+  const gestalt = isGestalt(actor);
+  for ( const cls of classes ) {
+    const own = (STAMINA_CLASSES[cls.identifier] ?? 0) * (cls.system.levels ?? 0);
+    total = gestalt ? Math.max(total, own) : total + own;
+  }
   // Starting Stamina only when the first class taken has the Stamina feature.
   const originalId = actor?.system?.details?.originalClass;
   const original = actor?.items?.get(originalId) ?? (classes.length === 1 ? classes[0] : null);

@@ -239,6 +239,25 @@ The optional Stamina system, switched on or off with the world setting "Stamina,
   speed (chilled), disadvantage on attribute checks (burning, chilled, dazed), chilled's -1 AC, frozen's
   incapacitation and intoxicated's poisoning are applied for you; the rest is in the text.
 
+## Gestalt characters and a Markdown chat log (v0.17)
+
+- **Gestalt characters** (two classes at once, after the Gestalt 5e homebrew). Turn on "Gestalt character" under the
+  sheet's Special Traits, then add the second class as you would for multiclassing and give both classes their levels
+  together. While it's on:
+  - Character level is the gestalt level (the higher class level), so proficiency bonus, XP and cantrip scaling count
+    one level per pair.
+  - Hit points come from the larger hit die alone, its 1st level at maximum, with the Endurance modifier once per
+    level, and the Hit Dice pool uses that die. The world setting **Gestalt hit points** switches to adding both
+    classes' hit dice.
+  - Spell slots, magicka and Stamina follow the stronger class instead of adding up. Spells are still learned and
+    prepared from both classes.
+  - The second class skips its multiclass proficiencies. A short dialog gives its armor, weapon and tool
+    proficiencies, one of its saving throws and one skill from its list. The macro API can reopen it:
+    `game.modules.get("delvebound-dnd5e").api.setUpGestaltClass(classItem, { force: true })`.
+- **Chat log export as Markdown.** The chat log's Export button (GM) now saves a `.md` file with each message's
+  speaker, time, whisper, flavor, text, tables and rolls. The client setting **Chat log export format** goes back to
+  Foundry's plain text. With the ME5e module also on, whichever loads first adds it, once.
+
 ## Not done yet
 
 - The Warden and Priest classes: the book says the Warden is coming in version 1.4.1. Their spell lists are already in
