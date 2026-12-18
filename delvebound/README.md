@@ -51,6 +51,40 @@ From 0.7 the module follows the Basic Rules 1.4 class tables more closely:
 - Spells of 6th level or higher can be cast once each per long rest ("Limit 6th-level and higher spells").
 - Optional: regain twice your casting modifier in magicka on a short rest ("Regain magicka on a short rest").
 
+## Charactermancer (v0.19)
+
+A guided character builder inside Foundry. Open it with the **Charactermancer** button at the top of the Actors
+sidebar (anyone allowed to create actors), from the menu (⋮) of a blank character's sheet (so a GM can make an empty
+character for a player and the player builds it), or with `game.modules.get("delvebound-dnd5e").api.openCharactermancer(actor?)`.
+
+1. **Identity**: name, portrait and token, starting level (1 to 20), gender, age, height, weight, eyes, hair, skin,
+   faith and alignment.
+2. **Ancestry**, **Class**, **Background** and **Birthsign**: searchable lists from the Delvebound compendiums (and any
+   world items), with subraces grouped under their ancestry (Khajiit: Ohmes, Suthay, Cathay...). The right side shows
+   the pick's attribute increases, proficiencies and skill choices, traits, hit die, saves, archetype level, starting
+   wealth and its full text. Birthsigns show their constellation and season.
+3. **Abilities**: Standard Array, Point Buy (27 points), Roll 4d6 (drop the lowest, posted to chat) or Manual, with
+   the fixed bonuses from your ancestry and birthsign and the final scores and modifiers.
+4. **Equipment**: roll the class's starting Septims, add the background's, and spend them in a shop of the Equipment
+   compendium.
+5. **Story**: personality traits, ideals, bonds, flaws, appearance and backstory.
+6. **Review**, then **Create**. The character is made with your scores, and dnd5e's own advancement windows open for
+   the ancestry, background, birthsign and class in turn, so skills, attribute increases, the archetype, hit points,
+   features and birthsign spells are chosen exactly as when dropping them on a sheet. Close a window to skip that pick.
+7. **Spells**: your class's (and archetype's) spell list up to the highest level you can cast, with how many cantrips
+   and spells your class knows. Pick them and press Finish, and the sheet opens.
+
+**Level Up.** On a character that already has a class, the same sheet menu entry becomes **Level Up**. It shows the
+character (or gestalt) level and XP, a button to level each class, and **Level Up Both** and **Catch Up** for gestalt
+characters (using the gestalt rules' own one-window level-up). Below that, **Add a class** lets you multiclass from the
+class list; with gestalt rules on, you're asked whether it is a multiclass or a gestalt class, and a gestalt character
+adds it as gestalt. dnd5e's level-up window makes the choices, then the Charactermancer offers new spells from every
+class's list, leaving out the ones you already have.
+
+The builder wears your sheet theme and fonts. Its words can be translated with `DELVE.CM.<key>` language keys (see
+`CM_STRINGS` in `scripts/charactermancer.mjs`). The builder itself (`charactermancer.mjs` and
+`styles/charactermancer.css`) is shared with the ME5e module; keep the copies the same.
+
 ## Install
 
 In Foundry's setup screen: Add-on Modules → Install Module → paste this manifest URL:

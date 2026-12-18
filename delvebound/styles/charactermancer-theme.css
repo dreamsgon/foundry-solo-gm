@@ -1,0 +1,83 @@
+/* The Charactermancer in the Delvebound sheet theme: parchment and leather, or the dark themes' colours. */
+.charactermancer.delve-cm {
+  --cm-bg: var(--delve-parchment, #efe4c9);
+  --cm-bg-image: var(--delve-paper, none);
+  --cm-panel: color-mix(in srgb, var(--delve-parchment, #efe4c9) 80%, var(--delve-parchment-2, #e2d2ab));
+  --cm-panel-2: var(--delve-parchment-2, #e2d2ab);
+  --cm-line: var(--delve-parchment-line, #c8b58a);
+  --cm-text: var(--delve-ink, #2a2018);
+  --cm-muted: var(--delve-ink-muted, #6b5a44);
+  --cm-accent: var(--delve-gold-dark, #7d5f22);
+  --cm-accent-text: var(--delve-on-dark, #f3e6c4);
+  --cm-highlight: var(--delve-accent, #7c1f1c);
+  --cm-good: var(--delve-stamina-2, #5aa64e);
+  --cm-bad: var(--delve-health-2, #c8392c);
+  --cm-font: var(--delve-serif, "Georgia", serif);
+  --cm-font-head: var(--delve-display, "Times New Roman", serif);
+  --cm-radius: 3px;
+}
+
+.charactermancer.delve-cm.theme-dark {
+  --cm-accent: var(--delve-gold, #c9a24a);
+  --cm-accent-text: var(--delve-leather, #2e2219);
+  --cm-highlight: var(--delve-gold-bright, #ecd08a);
+}
+
+.charactermancer.delve-cm .window-header {
+  background: var(--delve-leather, #2e2219);
+  color: var(--delve-on-dark, #f3e6c4);
+  border-bottom: 2px solid var(--delve-gold, #c9a24a);
+  font-family: var(--delve-display, serif);
+}
+
+/* The step rail is a strip of night sky, like the sheet's header. */
+.charactermancer.delve-cm .cm-rail {
+  background: var(--delve-sky, var(--delve-leather, #2e2219));
+  border-bottom: 2px solid var(--delve-gold, #c9a24a);
+}
+
+.charactermancer.delve-cm .cm-rail-step { color: var(--delve-on-dark, #f3e6c4); }
+.charactermancer.delve-cm .cm-rail-num { border-color: var(--delve-gold, #c9a24a); }
+.charactermancer.delve-cm .cm-rail-step.active {
+  border-color: var(--delve-gold-bright, #ecd08a);
+  background: color-mix(in srgb, var(--delve-gold, #c9a24a) 25%, transparent);
+}
+.charactermancer.delve-cm .cm-rail-step.active .cm-rail-num {
+  background: var(--delve-gold, #c9a24a);
+  color: var(--delve-leather, #2e2219);
+}
+
+.charactermancer.delve-cm .cm-footer {
+  background: var(--delve-leather, #2e2219);
+  border-top: 2px solid var(--delve-gold, #c9a24a);
+  color: var(--delve-on-dark, #f3e6c4);
+}
+
+.charactermancer.delve-cm .cm-footer .cm-chip {
+  background: var(--delve-leather-2, #3e2e21);
+  border-color: var(--delve-gold-dark, #7d5f22);
+  color: var(--delve-on-dark, #f3e6c4);
+}
+
+.charactermancer.delve-cm .cm-footer button:not(.cm-primary) {
+  background: var(--delve-leather-2, #3e2e21);
+  color: var(--delve-on-dark, #f3e6c4);
+  border-color: var(--delve-gold-dark, #7d5f22);
+}
+
+.charactermancer.delve-cm .cm-footer button.cm-primary {
+  background: var(--delve-gold, #c9a24a);
+  border-color: var(--delve-gold-bright, #ecd08a);
+  color: var(--delve-leather, #2e2219);
+}
+
+.charactermancer.delve-cm .cm-detail-head h2,
+.charactermancer.delve-cm .cm-review-head h2 {
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+}
+
+.charactermancer.delve-cm .cm-facts {
+  border-left-color: var(--delve-gold, #c9a24a);
+  background: color-mix(in srgb, var(--delve-gold, #c9a24a) 10%, transparent);
+}

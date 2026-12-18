@@ -1,0 +1,62 @@
+/* The Charactermancer in the ME5e holo look. The palette matches theme.css; Sheet Themes and colors paint over it. */
+.charactermancer.me5e-cm {
+  --me5e-bg-0: #05090f;
+  --me5e-bg-1: #0a1320;
+  --me5e-bg-2: #0f1c2d;
+  --me5e-bg-3: #16283d;
+  --me5e-line: #1f3a57;
+  --me5e-text: #d6e6f5;
+  --me5e-muted: #7d95ad;
+  --me5e-primary: #2b9bff;
+  --me5e-primary-bright: #74c4ff;
+  --me5e-secondary: #ff8a1f;
+  --me5e-secondary-bright: #ffb066;
+  --me5e-danger: #ff4d3d;
+  --me5e-accent-green: #3fd18a;
+  --me5e-font: "Roboto Condensed", "Arial Narrow", sans-serif;
+
+  --cm-bg: var(--me5e-bg-1);
+  --cm-bg-image:
+    radial-gradient(ellipse at 15% 0%, color-mix(in srgb, var(--me5e-primary) 14%, transparent), transparent 55%),
+    repeating-linear-gradient(0deg, color-mix(in srgb, var(--me5e-primary) 5%, transparent) 0 1px, transparent 1px 4px);
+  --cm-panel: var(--me5e-bg-2);
+  --cm-panel-2: var(--me5e-bg-3);
+  --cm-line: var(--me5e-line);
+  --cm-text: var(--me5e-text);
+  --cm-muted: var(--me5e-muted);
+  --cm-accent: var(--me5e-primary);
+  --cm-accent-text: #04101c;
+  --cm-highlight: var(--me5e-secondary);
+  --cm-good: var(--me5e-accent-green);
+  --cm-bad: var(--me5e-danger);
+  --cm-font: var(--me5e-font);
+  --cm-font-head: "Orbitron", var(--me5e-font);
+  --cm-radius: 0;
+  color-scheme: dark;
+}
+
+.charactermancer.me5e-cm .window-header {
+  background: var(--me5e-bg-0);
+  color: var(--me5e-primary-bright);
+  border-bottom: 1px solid var(--me5e-primary);
+  font-family: "Orbitron", var(--me5e-font);
+}
+
+/* Cut corners on the main panels and buttons. */
+.charactermancer.me5e-cm .cm-detail,
+.charactermancer.me5e-cm .cm-eq-source,
+.charactermancer.me5e-cm .cm-ability,
+.charactermancer.me5e-cm .cm-nav button {
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+
+.charactermancer.me5e-cm .cm-rail-num,
+.charactermancer.me5e-cm .cm-roll {
+  border-radius: 0;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  width: 24px;
+}
+
+.charactermancer.me5e-cm .cm-roll { width: auto; min-width: 42px; }
+
+.charactermancer.me5e-cm .cm-chip-name { color: var(--me5e-secondary-bright); }

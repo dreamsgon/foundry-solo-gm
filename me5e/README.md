@@ -257,6 +257,41 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   edge, so character and NPC sheets couldn't be dragged sideways. The sheets now use Foundry's own window clamping.
 - Under 900px wide, the character sheet's inactive tabs show icons instead of names.
 
+## v0.35: Charactermancer
+
+A guided character builder inside Foundry. Open it with the **Charactermancer** button at the top of the Actors
+sidebar (anyone allowed to create actors), from the menu (three dots) of a blank character's sheet (so a GM can make
+an empty character for a player and the player builds it), or with `game.modules.get("me5e-dnd5e").api.openCharactermancer(actor?)`.
+
+1. **Identity**: name (the dice button rolls one from the species' name table), portrait and token, starting level
+   (1 to 20), gender, age, height, weight, eyes, hair and skin.
+2. **Species**, **Class** and **Background**: searchable lists from the official and homebrew compendiums (and any
+   world items), with variants grouped under their species and a "Show homebrew" switch. The right side shows the
+   pick's ability increases, proficiencies and skill choices, traits, hit die, saves, subclass level, starting
+   equipment and its full text.
+3. **Abilities**: Standard Array, Point Buy (27 points), Roll 4d6 (drop the lowest, posted to chat) or Manual, with
+   the fixed bonuses from your picks and the final scores and modifiers.
+4. **Equipment**: the class's and background's starting gear with every "(a) or (b)" choice, the background's
+   credits, and a shop to spend them on weapons, armor, gear and mods. dnd5e only describes starting equipment, so
+   this is the first time the ME5e starting gear is actually handed out.
+5. **Story**: personality traits, ideals, bonds, flaws, appearance and backstory.
+6. **Review**, then **Create**. The character is made with your scores, and dnd5e's own advancement windows open for
+   the species, background and class in turn, so skills, ability increases, the subclass, hit points and features
+   are chosen exactly as when dropping them on a sheet. Close a window to skip that pick.
+7. **Powers**: your class's (and subclass's) power list up to the highest level you can use, with how many cantrips
+   and powers your class knows. Pick them and press Finish, and the sheet opens.
+
+**Level Up.** On a character that already has a class, the same sheet menu entry becomes **Level Up**. It shows the
+character (or gestalt) level and XP, a button to level each class, and **Level Up Both** and **Catch Up** for gestalt
+characters (using the gestalt rules' own one-window level-up). Below that, **Add a class** lets you multiclass from the
+class list; with gestalt rules on, you're asked whether it is a multiclass or a gestalt class, and a gestalt character
+adds it as gestalt. dnd5e's level-up window makes the choices, then the Charactermancer offers new powers from every
+class's list, leaving out the ones you already have.
+
+The builder is themed with your Sheet Theme colors. Its words can be translated with `ME5E.CM.<key>` language keys
+(see `CM_STRINGS` in `scripts/charactermancer.mjs`). The builder itself (`charactermancer.mjs` and
+`styles/charactermancer.css`) is shared with the Delvebound module; keep the copies the same.
+
 ## v0.32: easier gestalt characters and gestalt variants
 
 - **Multiclass or gestalt?** Adding a second class to a character asks which it is before the level-up window opens.
