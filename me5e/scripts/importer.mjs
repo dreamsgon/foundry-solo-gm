@@ -21,6 +21,9 @@ const ABILITIES = ["str", "dex", "con", "int", "wis", "cha"];
 const ARMOR = { light: "lgt", medium: "med", heavy: "hvy", shield: "shl", shields: "shl" };
 const SPECIES_ITEM_PACKS = new Set(["species", "homebrew-species"]);
 
+/** Flag on every item an import created, so an update knows what to replace. */
+const IMPORT_FLAG = "n7Import";
+
 const camel = id => String(id ?? "").toLowerCase().replace(/[-_\s]+([a-z0-9])/g, (m, c) => c.toUpperCase());
 const slug = s => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, "");
 
@@ -194,6 +197,7 @@ export class HeadlessAdvancement {
     this.index = index;
     this.char = char;
     this.report = report;
+    this.kept = new Set(this.clone.items.keys());  // Items already on the actor (kept on an update)
     this.used = new Set();  // Item uuids already taken by a choice
     this.usedTraits = new Set();  // Trait keys already handed out by a choice
     this.speciesAsiSpent = false;
@@ -231,7 +235,7 @@ export class HeadlessAdvancement {
       classItem.updateSource({ "system.levels": classLevel });
       this.clone.reset();
       const race = this.clone.system.details.race instanceof Item ? this.clone.system.details.race : null;
-      const others = this.clone.items.contents.filter(i => !["class", "subclass", "race"].includes(i.type));
+      const others = this.clone.items.contents.filter(i => !["class", "subclass", "race"].includes(i.type) && !this.kept.has(i.id));
       const plan = [[race, characterLevel], [classItem, classLevel]];
       if ( classItem.subclass ) plan.push([classItem.subclass, classLevel]);
       for ( const item of others ) {
@@ -414,8 +418,9 @@ export class HeadlessAdvancement {
   /** Write the clone back to the real actor in one go, the way the advancement window finishes. */
   async commit() {
     const updates = this.clone.toObject();
-    const items = updates.items;
+    const items = updates.items.filter(i => !this.actor.items.has(i._id));
     delete updates.items;
+    for ( const item of items ) foundry.utils.setProperty(item, `flags.${MODULE_ID}.${IMPORT_FLAG}`, true);
     await this.actor.performBulkUpdate({ actor: updates, create: items },
       { isAdvancement: true, updateOptions: { diff: false, recursive: false } });
   }
@@ -435,6 +440,102 @@ export class HeadlessAdvancement {
  */
 export async function importN7Character(input, { folder, showReport = true } = {}) {
   const char = parseN7Character(input);
+  const actor = await Actor.implementation.create(baseActorData(char, folder), { renderSheet: false });
+  const report = await buildFromN7(actor, char);
+  if ( showReport ) await showImportReport(actor, report);
+  actor.sheet?.render(true);
+  return { actor, report };
+}
+
+/** Default choices for updating a sheet that already exists. */
+export const UPDATE_DEFAULTS = { keepOwnItems: true, keepArt: true, keepBiography: true, currentStats: true };
+
+/**
+ * Bring an existing character up to date with a newer n7.world export, the way the D&D Beyond
+ * importer refreshes a sheet: the imported species, background, classes, features, powers and
+ * equipment are replaced with what the file has now, and anything added by hand in Foundry stays.
+ * @param {Actor5e} actor
+ * @param {string|object} input
+ * @param {object} [options]                  See UPDATE_DEFAULTS.
+ * @param {boolean} [options.keepOwnItems]    Keep items that no import created.
+ * @param {boolean} [options.keepArt]         Keep the actor's and token's pictures.
+ * @param {boolean} [options.keepBiography]   Keep the biography as written in Foundry.
+ * @param {boolean} [options.currentStats]    Take HP, spent resources and credits from the file.
+ * @param {boolean} [options.showReport=true]
+ * @returns {Promise<{ actor: Actor5e, report: object }>}
+ */
+export async function updateFromN7(actor, input, options = {}) {
+  const opts = { ...UPDATE_DEFAULTS, showReport: true, ...options };
+  const char = parseN7Character(input);
+
+  // What goes: everything an import made, and on a sheet built by hand the parts an import rebuilds.
+  const wasImported = actor.items.some(i => i.getFlag(MODULE_ID, IMPORT_FLAG));
+  const replaced = actor.items.filter(i => {
+    if ( ["race", "background", "class", "subclass"].includes(i.type) ) return true;
+    if ( i.getFlag(MODULE_ID, IMPORT_FLAG) ) return true;
+    if ( !opts.keepOwnItems ) return true;
+    // A sheet that was never imported: its ME5e compendium items are what the file now describes.
+    const source = i._stats?.compendiumSource ?? i.flags?.dnd5e?.sourceId ?? "";
+    return !wasImported && (source.startsWith(`Compendium.${MODULE_ID}.`) || !!i.flags?.dnd5e?.advancementOrigin);
+  });
+  // Damage taken in Foundry, kept when the file's current status is not taken.
+  const hp = actor.system.attributes.hp;
+  const damage = Math.max(0, (hp.max ?? 0) - (hp.value ?? 0));
+  // Uses already spent on items that come back, for when the file's current status is not taken.
+  const spent = new Map();
+  for ( const i of replaced ) {
+    const source = i._stats?.compendiumSource ?? i.flags?.dnd5e?.sourceId;
+    if ( source && i.system.uses?.spent ) spent.set(source, i.system.uses.spent);
+  }
+  if ( replaced.length ) await actor.deleteEmbeddedDocuments("Item", replaced.map(i => i.id), { isAdvancement: true });
+  await actor.update(resetActorData(actor, char, opts), { isAdvancement: true });
+
+  const report = await buildFromN7(actor, char, { currentStats: opts.currentStats });
+  if ( !opts.currentStats ) await actor.update({
+    "system.attributes.hp.value": Math.max(0, (actor.system.attributes.hp.max ?? 0) - damage) });
+  if ( !opts.currentStats && spent.size ) {
+    const updates = actor.items.filter(i => spent.has(i._stats?.compendiumSource ?? i.flags?.dnd5e?.sourceId))
+      .map(i => ({ _id: i.id, "system.uses.spent": spent.get(i._stats?.compendiumSource ?? i.flags?.dnd5e?.sourceId) }));
+    if ( updates.length ) await actor.updateEmbeddedDocuments("Item", updates);
+  }
+  if ( opts.showReport ) await showImportReport(actor, report, { updated: true });
+  return { actor, report };
+}
+
+/**
+ * The actor update that clears what advancement is about to set again: ability scores back to the
+ * file's base values, proficiencies, hit points, and the description from the file.
+ */
+export function resetActorData(actor, char, { keepArt = true, keepBiography = true, currentStats = true } = {}) {
+  const base = baseActorData(char);
+  const update = { name: base.name, "system.details.originalClass": "", "system.attributes.hp.value": 0,
+    "system.details.xp.value": base.system.details.xp.value };
+  for ( const k of ABILITIES ) {
+    update[`system.abilities.${k}.value`] = base.system.abilities[k].value;
+    update[`system.abilities.${k}.proficient`] = 0;
+  }
+  for ( const k of Object.keys(actor.system._source.skills ?? {}) ) update[`system.skills.${k}.value`] = 0;
+  for ( const k of Object.keys(actor.system._source.tools ?? {}) ) update[`system.tools.${k}.value`] = 0;
+  for ( const t of ["weaponProf", "armorProf", "languages", "dr", "di", "dv", "ci"] ) {
+    if ( actor.system._source.traits?.[t] ) update[`system.traits.${t}.value`] = [];
+  }
+  for ( const [k, v] of Object.entries(base.system.details) ) {
+    if ( (k === "biography") || (k === "xp") ) continue;
+    update[`system.details.${k}`] = v;
+  }
+  if ( !keepBiography || !actor.system.details.biography?.value ) update["system.details.biography.value"] = base.system.details.biography.value;
+  if ( !keepArt && base.img ) Object.assign(update, { img: base.img, "prototypeToken.texture.src": base.img });
+  if ( currentStats ) update["system.currency.cr"] = base.system.currency.cr;
+  update[`flags.${MODULE_ID}.importedFrom`] = base.flags[MODULE_ID].importedFrom;
+  return update;
+}
+
+/**
+ * Build the species, background, classes, powers and equipment from the file onto an actor,
+ * and set the values that come after advancement.
+ * @returns {Promise<object>}  The report.
+ */
+async function buildFromN7(actor, char, { currentStats = true } = {}) {
   const report = { added: [], missing: [], open: [], notes: [] };
   const index = await buildIndex();
   const choices = readChoices(char);
@@ -443,7 +544,6 @@ export async function importN7Character(input, { folder, showReport = true } = {
   const settings = char.settings ?? {};
   for ( const s of settings.expertise ?? [] ) { const k = skillKey(s); if ( k ) choices.expertise.add(k); }
 
-  const actor = await Actor.implementation.create(baseActorData(char, folder), { renderSheet: false });
   try {
     const run = new HeadlessAdvancement(actor, { choices, index, char, report });
 
@@ -522,15 +622,12 @@ export async function importN7Character(input, { folder, showReport = true } = {
       }
       if ( item && mods.length ) await installModsQuietly(item, mods.filter(Boolean));
     }
-    await actor.update(currentStatsUpdate(actor, char));
+    if ( currentStats ) await actor.update(currentStatsUpdate(actor, char));
   } catch(err) {
     report.notes.push(err.message);
     console.error(`${MODULE_ID} | Import failed partway`, err);
   }
-
-  if ( showReport ) await showImportReport(actor, report);
-  actor.sheet?.render(true);
-  return { actor, report };
+  return report;
 }
 
 /** The actor's starting data: name, picture, base ability scores, details and credits. */
@@ -662,17 +759,17 @@ function escape(text) {
 /* -------------------------------------------- */
 
 /** Show what came across and what still needs a hand. */
-export async function showImportReport(actor, report) {
+export async function showImportReport(actor, report, { updated = false } = {}) {
   const list = items => items.length
     ? `<ul>${[...new Set(items)].map(i => `<li>${escape(i)}</li>`).join("")}</ul>` : "";
   const sections = [
-    `<p>${escape(loc("Import.Done", { name: actor.name }))}</p>`,
+    `<p>${escape(loc(updated ? "Import.Updated" : "Import.Done", { name: actor.name }))}</p>`,
     report.missing.length && `<h3>${loc("Import.Missing")}</h3><p class="hint">${loc("Import.MissingHint")}</p>${list(report.missing)}`,
     report.open.length && `<h3>${loc("Import.Open")}</h3><p class="hint">${loc("Import.OpenHint")}</p>${list(report.open)}`,
     report.notes.length && `<h3>${loc("Import.Problems")}</h3>${list(report.notes)}`
   ].filter(Boolean).join("");
   return foundry.applications.api.DialogV2.prompt({
-    window: { title: loc("Import.ReportTitle"), icon: "fa-solid fa-file-import" },
+    window: { title: loc(updated ? "Import.UpdateReportTitle" : "Import.ReportTitle"), icon: "fa-solid fa-file-import" },
     classes: ["me5e-import-report"],
     position: { width: 460 },
     content: `<div class="me5e-import-report-body">${sections}</div>`,
@@ -719,6 +816,54 @@ export async function openImportDialog({ folder } = {}) {
   }
 }
 
+/** Ask for a newer file and update this character from it. */
+export async function openUpdateDialog(actor) {
+  const box = (name, key) => `
+    <div class="form-group">
+      <label for="me5e-n7-${name}">${loc(`Import.Keep.${key}`)}</label>
+      <div class="form-fields"><input type="checkbox" id="me5e-n7-${name}" name="${name}" ${UPDATE_DEFAULTS[name] ? "checked" : ""}></div>
+    </div>`;
+  const content = `
+    <p>${loc("Import.UpdateIntro", { name: escape(actor.name) })}</p>
+    <div class="form-group stacked">
+      <label>${loc("Import.File")}</label>
+      <input type="file" name="file" accept=".json,application/json">
+    </div>
+    <div class="form-group stacked">
+      <label>${loc("Import.Paste")}</label>
+      <textarea name="text" rows="4" placeholder="{ &quot;name&quot;: ... }"></textarea>
+    </div>
+    <fieldset class="me5e-import-options"><legend>${loc("Import.Options")}</legend>
+      ${box("keepOwnItems", "OwnItems")}${box("currentStats", "CurrentStats")}${box("keepBiography", "Biography")}${box("keepArt", "Art")}
+    </fieldset>`;
+  const result = await foundry.applications.api.DialogV2.wait({
+    window: { title: loc("Import.UpdateTitle", { name: actor.name }), icon: "fa-solid fa-arrows-rotate" },
+    classes: ["me5e-import-dialog"],
+    position: { width: 480 },
+    content,
+    buttons: [{
+      action: "update", label: loc("Import.UpdateButton"), icon: "fa-solid fa-arrows-rotate", default: true,
+      callback: async (event, button) => {
+        const form = button.form;
+        const file = form.elements.file.files?.[0];
+        const text = file ? await file.text() : form.elements.text.value;
+        const options = {};
+        for ( const k of Object.keys(UPDATE_DEFAULTS) ) options[k] = !!form.elements[k]?.checked;
+        return { text, options };
+      }
+    }, { action: "cancel", label: loc("Import.Cancel"), icon: "fa-solid fa-xmark" }],
+    rejectClose: false
+  });
+  if ( !result?.text?.trim?.() ) return null;
+  try {
+    ui.notifications.info(loc("Import.Working"));
+    return await updateFromN7(actor, result.text, result.options);
+  } catch(err) {
+    ui.notifications.error(err.message);
+    return null;
+  }
+}
+
 /* -------------------------------------------- */
 /*  Hooks                                       */
 /* -------------------------------------------- */
@@ -741,5 +886,17 @@ export function registerImporter() {
     button.addEventListener("click", () => openImportDialog());
     row.append(button);
     actions.after(row);
+  });
+
+  // "Update from n7.world" in a character sheet's header menu.
+  Hooks.on("getHeaderControlsActorSheetV2", (app, controls) => {
+    const actor = app.document;
+    if ( (actor?.type !== "character") || !actor.isOwner || controls.some(c => c.action === "me5eN7Update") ) return;
+    try {
+      app.options.actions ??= {};
+      app.options.actions.me5eN7Update ??= function() { return openUpdateDialog(this.document); };
+    } catch(err) { /* onClick below still works */ }
+    controls.push({ icon: "fa-solid fa-arrows-rotate", label: "ME5E.Import.UpdateControl", action: "me5eN7Update",
+      onClick: () => openUpdateDialog(actor), visible: true });
   });
 }

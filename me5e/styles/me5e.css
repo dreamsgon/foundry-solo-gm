@@ -93,3 +93,5 @@
 .me5e-import-report-body h3 { margin: 10px 0 2px; font-size: var(--font-size-14, 14px); }
 .me5e-import-report-body .hint { margin: 0 0 4px; opacity: .75; font-size: var(--font-size-12, 12px); }
 .me5e-import-report-body ul { margin: 0; padding-inline-start: 18px; }
+.me5e-import-dialog .me5e-import-options { margin-top: 8px; }
+.me5e-import-dialog .me5e-import-options .form-group > label { flex: 4; text-transform: none; letter-spacing: normal; line-height: 1.3; }
