@@ -16,6 +16,7 @@ import { openSheetThemes, registerSheetThemes } from "./sheet-themes.mjs";
 import * as resources from "./resources.mjs";
 import { registerGestalt } from "./gestalt.mjs";
 import { registerChatExport } from "./chat-export.mjs";
+import { openME5eCharactermancer, registerME5eCharactermancer } from "./charactermancer-config.mjs";
 
 const F = `flags.${MODULE_ID}`;
 
@@ -46,7 +47,9 @@ Hooks.once("init", () => {
   resources.registerShieldBar();
 
   // Small API for macros, e.g. game.modules.get("me5e-dnd5e").api.activateBarrier(actor)
-  game.modules.get(MODULE_ID).api = { ...resources, reloadWeapon, comboOf, openSheetColors, openSheetThemes };
+  game.modules.get(MODULE_ID).api = { ...resources, reloadWeapon, comboOf, openSheetColors, openSheetThemes,
+    openCharactermancer: openME5eCharactermancer };
+  registerME5eCharactermancer();
   // After the powercasting hooks, so ME5e's own slot tables come first.
   registerGestalt({ moduleId: MODULE_ID, prefix: "ME5E" });
   registerChatExport({ moduleId: MODULE_ID, prefix: "ME5E" });
