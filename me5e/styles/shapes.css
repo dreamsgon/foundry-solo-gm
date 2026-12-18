@@ -19,6 +19,11 @@
   /* Card with two opposite cut corners. */
   --me5e-chamfer: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
   --me5e-chamfer-sm: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+  /* The two cut edges of --me5e-chamfer-sm as background lines, for a bordered box
+     that has to keep its own background (put it first in the background list). */
+  --me5e-cut-edges:
+    linear-gradient(to bottom left, transparent 50%, var(--me5e-line) 0 calc(50% + 1.4px), transparent 0) right top / 8px 8px no-repeat border-box,
+    linear-gradient(to top right, transparent 50%, var(--me5e-line) 0 calc(50% + 1.4px), transparent 0) left bottom / 8px 8px no-repeat border-box;
 }
 
 /* Shared two-layer construction */
@@ -169,4 +174,75 @@
   inset: 1px 1px 1px var(--me5e-frame-accent-w);
   z-index: -1;
   background: var(--me5e-frame-fill);
+}
+
+/* ==========================================================================
+   Small chamfered buttons and boxes. Clipping a bordered box drops the border
+   on the cut corners, and clips dnd5e's inner ring on .gold-button too. These
+   draw the outline as two clipped layers instead (::before is the outline,
+   ::after the fill), so every edge, the cut ones included, stays visible.
+   Set --me5e-cut-line / --me5e-cut-fill per element.
+   ========================================================================== */
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .gold-button,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity],
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] div.slot,
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] .renown .portrait .score {
+  --me5e-cut-line: color-mix(in srgb, var(--me5e-primary) 50%, var(--me5e-line));
+  --me5e-cut-fill: color-mix(in srgb, var(--me5e-primary) 6%, var(--me5e-bg-0));
+  isolation: isolate;
+  border: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  clip-path: none;
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .gold-button,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity],
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] div.slot { position: relative; }
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button:not(:disabled):is(:hover, :focus-visible),
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .gold-button:not(:disabled):is(:hover, :focus-visible),
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity]:is(:hover, :focus-visible) {
+  --me5e-cut-line: var(--me5e-primary);
+  --me5e-cut-fill: color-mix(in srgb, var(--me5e-primary) 35%, var(--me5e-bg-0));
+  background: none;
+  box-shadow: none;
+  filter: drop-shadow(0 0 4px color-mix(in srgb, var(--me5e-primary) 55%, transparent));
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button::before,
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button::after,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .gold-button::before,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .gold-button::after,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity]::before,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity]::after,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] div.slot::before,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] div.slot::after,
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] .renown .portrait .score::before,
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] .renown .portrait .score::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  clip-path: var(--me5e-chamfer-sm);
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button::before,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .gold-button::before,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity]::before,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] div.slot::before,
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] .renown .portrait .score::before {
+  z-index: -2;
+  background: var(--me5e-cut-line);
+}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button::after,
+.dnd5e2.me5e-sheet:is(.group, .encounter, .faction) .sheet-header .gold-button::after,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] .controls [data-action=rollQuantity]::after,
+.dnd5e2.me5e-sheet.encounter .tab[data-tab=members] div.slot::after,
+.dnd5e2.me5e-sheet.faction .tab[data-tab=members] .renown .portrait .score::after {
+  z-index: -1;
+  inset: 1px;
+  background: var(--me5e-cut-fill);
 }

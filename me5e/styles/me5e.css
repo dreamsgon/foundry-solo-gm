@@ -85,3 +85,11 @@
   inline-size: 100%;
   block-size: 100%;
 }
+
+/* n7.world character importer: directory button and dialogs */
+.me5e-n7-import-row { margin-top: 4px; }
+.me5e-import-dialog textarea { font-family: var(--font-monospace, monospace); font-size: var(--font-size-12, 12px); resize: vertical; }
+.me5e-import-report-body { max-block-size: 60vh; overflow-y: auto; }
+.me5e-import-report-body h3 { margin: 10px 0 2px; font-size: var(--font-size-14, 14px); }
+.me5e-import-report-body .hint { margin: 0 0 4px; opacity: .75; font-size: var(--font-size-12, 12px); }
+.me5e-import-report-body ul { margin: 0; padding-inline-start: 18px; }
