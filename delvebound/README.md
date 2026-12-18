@@ -74,6 +74,13 @@ character for a player and the player builds it), or with `game.modules.get("del
 7. **Spells**: your class's (and archetype's) spell list up to the highest level you can cast, with how many cantrips
    and spells your class knows. Pick them and press Finish, and the sheet opens.
 
+**Level Up.** On a character that already has a class, the same sheet menu entry becomes **Level Up**. It shows the
+character (or gestalt) level and XP, a button to level each class, and **Level Up Both** and **Catch Up** for gestalt
+characters (using the gestalt rules' own one-window level-up). Below that, **Add a class** lets you multiclass from the
+class list; with gestalt rules on, you're asked whether it is a multiclass or a gestalt class, and a gestalt character
+adds it as gestalt. dnd5e's level-up window makes the choices, then the Charactermancer offers new spells from every
+class's list, leaving out the ones you already have.
+
 The builder wears your sheet theme and fonts. Its words can be translated with `DELVE.CM.<key>` language keys (see
 `CM_STRINGS` in `scripts/charactermancer.mjs`). The builder itself (`charactermancer.mjs` and
 `styles/charactermancer.css`) is shared with the ME5e module; keep the copies the same.

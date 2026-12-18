@@ -143,6 +143,29 @@ export const CM_STRINGS = {
   ShowAllLevels: "Show every level",
   NoSpellList: "This class has no list to pick from.",
   LevelN: "Level {n}",
+  // Level up
+  LevelUp: "Level Up",
+  LevelUpTitle: "Level Up: {name}",
+  CharacterLevel: "Character level {n}",
+  GestaltLevel: "Gestalt level {n}",
+  Experience: "XP {xp} / {next}",
+  ExperienceReady: "Enough XP for level {n}",
+  LevelClass: "{name} {from} → {to}",
+  LevelClassHint: "Gain a level in this class.",
+  LevelBoth: "Level Up Both",
+  LevelBothHint: "Gestalt: every class gains a level together, in one window ({from} → {to}).",
+  CatchUp: "Catch Up",
+  CatchUpHint: "Bring the classes that are behind up to gestalt level {n}.",
+  AddClass: "Add a class",
+  AddClassHint: "Multiclass into a new class. With gestalt rules on, you are asked whether it is a multiclass or a gestalt class.",
+  AddClassGestalt: "This character is gestalt, so the new class is added as a gestalt class.",
+  AddClassButton: "Add {name}",
+  AtMax: "Already at the highest level.",
+  Waiting: "Finish the level-up window",
+  WaitingHint: "Make your choices in dnd5e's level-up window. When it is done, you can pick new {spells} here. If you closed it, go back.",
+  Continue: "Continue",
+  NewPowers: "New {spells}",
+  AlreadyKnown: "Spells you already have are not listed.",
   // Permissions
   NoPermission: "You don't have permission to create characters. Ask the GM to make a blank character for you and open the Charactermancer from its sheet.",
   AlreadyBuilt: "This character already has a class. The Charactermancer builds new characters."
@@ -185,18 +208,24 @@ export class Charactermancer extends ApplicationV2 {
    * @param {Actor} [options.actor]  A blank character to build into, instead of making a new one.
    */
   constructor(config, options = {}) {
-    const actor = options.actor ?? null;
+    const { actor = null, mode = "create", ...rest } = options;
+    const levelUp = mode === "levelup";
     super({
       id: `${config.moduleId}-charactermancer${actor ? `-${actor.id}` : ""}`,
       classes: ["charactermancer", ...(config.cssClasses ?? [])],
-      window: { title: config.strings?.Title ?? CM_STRINGS.Title, icon: config.icon ?? "fa-solid fa-user-plus", resizable: true },
-      position: { width: 1040, height: 760 },
-      ...options
+      window: {
+        title: levelUp ? (config.strings?.LevelUp ?? CM_STRINGS.LevelUp) : (config.strings?.Title ?? CM_STRINGS.Title),
+        icon: levelUp ? "fa-solid fa-angles-up" : (config.icon ?? "fa-solid fa-user-plus"), resizable: true
+      },
+      position: { width: levelUp ? 980 : 1040, height: levelUp ? 700 : 760 },
+      ...rest
     });
     this.cm = config;
     this.actor = actor;
+    this.mode = mode;
     this.stepIndex = 0;
-    this.phase = "plan"; // plan -> building -> powers -> done
+    // Create: plan -> building -> powers -> done. Level up: levelup -> waiting -> powers -> done.
+    this.phase = levelUp ? "levelup" : "plan";
     this.indexes = {};
     this.docs = new Map();
     this.state = this.#initialState();
@@ -220,7 +249,13 @@ export class Charactermancer extends ApplicationV2 {
       cmRandomName: Charactermancer.#onRandomName,
       cmCreate: Charactermancer.#onCreate,
       cmFinish: Charactermancer.#onFinish,
-      cmToggleSpell: Charactermancer.#onToggleSpell
+      cmToggleSpell: Charactermancer.#onToggleSpell,
+      cmLevelClass: Charactermancer.#onLevelClass,
+      cmLevelBoth: Charactermancer.#onLevelBoth,
+      cmCatchUp: Charactermancer.#onCatchUp,
+      cmAddClass: Charactermancer.#onAddClass,
+      cmContinue: Charactermancer.#onContinue,
+      cmBackToLevelUp: Charactermancer.#onBackToLevelUp
     }
   };
 
@@ -345,6 +380,7 @@ export class Charactermancer extends ApplicationV2 {
     for ( const uuid of Object.values(this.state.picks) ) await this.loadDoc(uuid);
     if ( this.phase === "plan" && step?.id === "equipment" ) await this.#prepareEquipment();
     if ( this.phase === "powers" ) await this.#preparePowers();
+    if ( this.phase === "levelup" ) await this.loadIndex(this.#classStep());
     return {};
   }
 
@@ -353,6 +389,8 @@ export class Charactermancer extends ApplicationV2 {
     html.className = "cm-root";
     if ( this.phase === "building" ) html.innerHTML = this.#buildingHTML();
     else if ( this.phase === "powers" ) html.innerHTML = await this.#powersHTML();
+    else if ( this.phase === "levelup" ) html.innerHTML = await this.#levelUpHTML();
+    else if ( this.phase === "waiting" ) html.innerHTML = this.#waitingHTML();
     else html.innerHTML = `${this.#railHTML()}<section class="cm-body cm-step-${this.step.id}">${await this.#stepHTML()}</section>${this.#footerHTML()}`;
     return html;
   }
@@ -1166,22 +1204,39 @@ export class Charactermancer extends ApplicationV2 {
   async #preparePowers() {
     if ( this.spellChoices ) return;
     const actor = this.actor;
-    const cls = actor?.items.find(i => i.type === "class");
+    const classes = actor?.items.filter(i => i.type === "class") ?? [];
+    // On a level up, the class that just levelled goes first.
+    if ( this.levelledClassId ) classes.sort((a, b) => (b.id === this.levelledClassId) - (a.id === this.levelledClassId));
+    const cls = classes[0];
     if ( !cls ) { this.spellChoices = []; return; }
     const registry = dnd5e.registry?.spellLists;
-    const identifiers = [["class", cls.identifier]];
-    const sub = actor.items.find(i => i.type === "subclass");
-    if ( sub ) identifiers.push(["subclass", sub.identifier]);
-    const uuids = new Set();
-    for ( const [type, id] of identifiers ) {
-      const list = registry?.forType?.(type, id);
-      for ( const e of list?.indexes ?? [] ) if ( e?.uuid ) uuids.add(e.uuid);
+    const identifiers = [];
+    for ( const c of classes ) {
+      identifiers.push(["class", c.identifier, c]);
+      for ( const sub of actor.items.filter(i => (i.type === "subclass") && (i.system?.classIdentifier === c.identifier)) ) {
+        identifiers.push(["subclass", sub.identifier, c]);
+      }
     }
+    const uuids = new Set();
+    const classOf = new Map();
+    for ( const [type, id, c] of identifiers ) {
+      const list = registry?.forType?.(type, id);
+      for ( const e of list?.indexes ?? [] ) {
+        if ( !e?.uuid ) continue;
+        uuids.add(e.uuid);
+        if ( !classOf.has(e.uuid) ) classOf.set(e.uuid, c);
+      }
+    }
+    // Spells the character already has are left out.
+    const owned = new Set(actor.items.filter(i => i.type === "spell").flatMap(i => [i.name.toLowerCase(),
+      i._stats?.compendiumSource, i.flags?.core?.sourceId].filter(_ => _)));
     // Index entries need the spell level.
     const packs = new Set([...uuids].map(u => foundry.utils.parseUuid(u)?.collection).filter(c => c?.getIndex));
     for ( const pack of packs ) await pack.getIndex({ fields: ["system.level", "system.school"] });
     const spells = [...uuids].map(u => fromUuidSync(u)).filter(e => e && (e.type === "spell"))
-      .map(e => ({ uuid: e.uuid, name: e.name, img: e.img, level: Number(e.system?.level) || 0, school: e.system?.school }));
+      .filter(e => !owned.has(e.uuid) && !owned.has(e.name.toLowerCase()))
+      .map(e => ({ uuid: e.uuid, name: e.name, img: e.img, level: Number(e.system?.level) || 0, school: e.system?.school,
+        cls: classOf.get(e.uuid) }));
     spells.sort((a, b) => (a.level - b.level) || a.name.localeCompare(b.name, game.i18n.lang));
 
     // Highest level the character can cast now, and guidance counts from the class's scale values.
@@ -1192,17 +1247,20 @@ export class Charactermancer extends ApplicationV2 {
       if ( m && (v.max > 0) ) max = Math.max(max, Number(m[1]));
       if ( (k === "pact") && v.max > 0 ) max = Math.max(max, v.level ?? 0);
     }
-    const scale = sys.scale?.[cls.identifier] ?? {};
     const guide = [];
-    for ( const [k, v] of Object.entries(scale) ) {
-      const value = Number(v?.value ?? v);
-      if ( !Number.isFinite(value) || !value ) continue;
-      if ( /cantrip/.test(k) ) guide.push(this.t("CantripCount", { n: value }));
-      else if ( /known/.test(k) ) guide.push(this.t("KnownCount", { n: value }));
-      else if ( /(limit|power-level|spell-level)$/.test(k) ) max = Math.max(max, value);
+    for ( const c of classes ) {
+      const parts = [];
+      for ( const [k, v] of Object.entries(sys.scale?.[c.identifier] ?? {}) ) {
+        const value = Number(v?.value ?? v);
+        if ( !Number.isFinite(value) || !value ) continue;
+        if ( /cantrip/.test(k) ) parts.push(this.t("CantripCount", { n: value }));
+        else if ( /known/.test(k) ) parts.push(this.t("KnownCount", { n: value }));
+        else if ( /(limit|power-level|spell-level)$/.test(k) ) max = Math.max(max, value);
+      }
+      const prepared = c.system.spellcasting?.preparation?.max;
+      if ( prepared ) parts.push(this.t("PreparedCount", { n: prepared }));
+      if ( parts.length ) guide.push(classes.length > 1 ? `${c.name}: ${parts.join(", ")}` : parts.join(", "));
     }
-    const prepared = cls.system.spellcasting?.preparation?.max;
-    if ( prepared ) guide.push(this.t("PreparedCount", { n: prepared }));
     this.cm.spellLimits?.(actor, { max, guide }, this);
     this.spellMax = max;
     this.spellGuide = guide;
@@ -1229,7 +1287,7 @@ export class Charactermancer extends ApplicationV2 {
     }
     return `<div class="cm-powers">
       <header><h2><i class="fa-solid fa-hand-sparkles"></i> ${esc(label)} &mdash; ${esc(this.actor.name)}</h2>
-        <p class="cm-hint">${esc(this.t("PowersHint", { spells: label.toLowerCase() }))}</p>
+        <p class="cm-hint">${esc(this.t("PowersHint", { spells: label.toLowerCase() }))}${this.mode === "levelup" ? ` ${esc(this.t("AlreadyKnown"))}` : ""}</p>
         ${this.spellGuide?.length ? `<p class="cm-guide">${esc(this.t("PowersGuide", { list: this.spellGuide.join(", ") }))}</p>` : ""}
         <div class="cm-list-tools"><input type="search" placeholder="${esc(this.t("Search"))}" data-cm-search="spells" value="${esc(this.filters.search.spells ?? "")}">
         <label class="cm-check"><input type="checkbox" data-cm-field="showAllSpellLevels" ${this.showAllSpellLevels ? "checked" : ""}> ${esc(this.t("ShowAllLevels"))}</label>
@@ -1240,6 +1298,181 @@ export class Charactermancer extends ApplicationV2 {
         <button type="button" data-action="cmFinish" data-skip="1">${esc(this.t("Skip"))}</button>
         <button type="button" class="cm-primary" data-action="cmFinish"><i class="fa-solid fa-check"></i> ${esc(this.t("Finish"))}</button></div></footer>
     </div>`;
+  }
+
+  /* -------------------------------------------- */
+  /*  Level up                                    */
+  /* -------------------------------------------- */
+
+  #classStep() {
+    return this.steps.find(s => s.id === "class");
+  }
+
+  /** The gestalt API (from the standalone Gestalt module or this module's copy), if gestalt rules are loaded. */
+  get gestalt() {
+    const apis = [game.modules.get("gestalt-dnd5e"), game.modules.get(this.cm.moduleId)]
+      .filter(m => m?.active).map(m => m.api);
+    return apis.find(a => typeof a?.levelUpTogether === "function") ?? null;
+  }
+
+  async #levelUpHTML() {
+    const actor = this.actor;
+    const classes = actor.items.filter(i => i.type === "class").sort((a, b) => (b.system.levels - a.system.levels) || (a.sort - b.sort));
+    const max = CONFIG.DND5E.maxLevel ?? 20;
+    const g = this.gestalt;
+    const gestalt = !!g?.isGestalt?.(actor);
+    const level = gestalt ? g.gestaltLevel(actor) : (actor.system.details.level ?? 0);
+    const xp = actor.system.details.xp ?? {};
+    const xpTable = CONFIG.DND5E.CHARACTER_EXP_LEVELS ?? [];
+    const next = xp.max ?? xpTable[level];
+    const ready = next && (xp.value >= next);
+    const subOf = c => actor.items.find(i => (i.type === "subclass") && (i.system?.classIdentifier === c.identifier));
+
+    const cards = [];
+    if ( gestalt ) {
+      const behind = classes.filter(c => c.system.levels < level);
+      cards.push(`<button type="button" class="cm-lu-card cm-lu-primary" data-action="cmLevelBoth" ${level >= max ? "disabled" : ""}>
+        <i class="fa-solid fa-people-arrows"></i><strong>${esc(this.t("LevelBoth"))}</strong>
+        <span>${esc(this.t("LevelBothHint", { from: level, to: level + 1 }))}</span>
+        <small>${classes.map(c => esc(`${c.name} ${c.system.levels}`)).join(" &middot; ")}</small></button>`);
+      if ( behind.length ) cards.push(`<button type="button" class="cm-lu-card" data-action="cmCatchUp">
+        <i class="fa-solid fa-forward"></i><strong>${esc(this.t("CatchUp"))}</strong>
+        <span>${esc(this.t("CatchUpHint", { n: level }))}</span><small>${behind.map(c => esc(`${c.name} ${c.system.levels}`)).join(", ")}</small></button>`);
+    }
+    for ( const c of classes ) {
+      const from = c.system.levels;
+      const atMax = gestalt ? from >= max : level >= max;
+      const sub = subOf(c);
+      cards.push(`<button type="button" class="cm-lu-card ${!gestalt && classes.length === 1 ? "cm-lu-primary" : ""}" data-action="cmLevelClass" data-class="${c.id}" ${atMax ? "disabled" : ""}>
+        <img src="${esc(c.img)}" alt=""><strong>${esc(this.t("LevelClass", { name: c.name, from, to: from + 1 }))}</strong>
+        <span>${esc(atMax ? this.t("AtMax") : this.t("LevelClassHint"))}</span>${sub ? `<small>${esc(sub.name)}</small>` : ""}</button>`);
+    }
+
+    // Add a class: the class list and detail, as in the builder.
+    const step = this.#classStep();
+    const picked = this.state.picks.class ? await this.loadDoc(this.state.picks.class) : null;
+    const addHTML = await this.#pickHTML(step);
+    return `<div class="cm-levelup">
+      <header class="cm-lu-head"><img src="${esc(actor.img)}" alt="">
+        <div><h2>${esc(actor.name)}</h2>
+          <p>${esc(gestalt ? this.t("GestaltLevel", { n: level }) : this.t("CharacterLevel", { n: level }))}
+          ${next ? ` &middot; ${esc(this.t("Experience", { xp: xp.value ?? 0, next }))}` : ""}
+          ${ready ? ` &middot; <span class="good"><i class="fa-solid fa-star"></i> ${esc(this.t("ExperienceReady", { n: level + 1 }))}</span>` : ""}</p></div></header>
+      <div class="cm-lu-cards">${cards.join("")}</div>
+      <section class="cm-lu-add">
+        <h3><i class="fa-solid fa-plus"></i> ${esc(this.t("AddClass"))}</h3>
+        <p class="cm-hint">${esc(gestalt ? this.t("AddClassGestalt") : this.t("AddClassHint"))}</p>
+        ${addHTML}
+        <div class="cm-lu-add-go"><button type="button" class="cm-primary" data-action="cmAddClass" ${picked && level < max ? "" : "disabled"}>
+          <i class="fa-solid fa-plus"></i> ${esc(this.t("AddClassButton", { name: picked?.name ?? this.t("StepClass") }))}</button></div>
+      </section>
+    </div>`;
+  }
+
+  #waitingHTML() {
+    const label = this.t("StepPowers").toLowerCase();
+    return `<div class="cm-building"><i class="fa-solid fa-angles-up"></i>
+      <h2>${esc(this.t("Waiting"))}</h2><p class="cm-hint">${esc(this.t("WaitingHint", { spells: label }))}</p>
+      <div class="cm-nav"><button type="button" data-action="cmBackToLevelUp"><i class="fa-solid fa-chevron-left"></i> ${esc(this.t("Back"))}</button>
+      <button type="button" class="cm-primary" data-action="cmContinue">${esc(this.t("Continue"))} <i class="fa-solid fa-chevron-right"></i></button></div></div>`;
+  }
+
+  /**
+   * Wait in the "finish the level-up window" view. When an advancement window for this character completes, move on
+   * to picking new spells (or finish if there are none).
+   * @param {string} [classId]  The class that gains the level, so its spells come first.
+   */
+  async #waitForAdvancement(classId) {
+    this.levelledClassId = classId ?? null;
+    this.phase = "waiting";
+    this.#unhookWaiting();
+    this.waitHook = Hooks.on("dnd5e.advancementManagerComplete", manager => {
+      if ( manager?.actor !== this.actor ) return;
+      // Gestalt may open a catch-up window right after; give the actor update a moment, then move on.
+      setTimeout(() => { if ( this.phase === "waiting" ) Charactermancer.#onContinue.call(this); }, 400);
+    });
+    return this.render({ force: true });
+  }
+
+  #unhookWaiting() {
+    if ( this.waitHook ) Hooks.off("dnd5e.advancementManagerComplete", this.waitHook);
+    this.waitHook = null;
+  }
+
+  static async #onLevelClass(event, target) {
+    const cls = this.actor.items.get(target.dataset.class);
+    if ( !cls ) return;
+    const Manager = dnd5e.applications.advancement?.AdvancementManager;
+    if ( !Manager || game.settings.get("dnd5e", "disableAdvancements") ) {
+      await cls.update({ "system.levels": cls.system.levels + 1 });
+      this.levelledClassId = cls.id;
+      return Charactermancer.#onContinue.call(this);
+    }
+    const manager = Manager.forLevelChange(this.actor, cls.id, 1);
+    if ( !manager.steps.length ) {
+      await cls.update({ "system.levels": cls.system.levels + 1 });
+      this.levelledClassId = cls.id;
+      return Charactermancer.#onContinue.call(this);
+    }
+    await this.#waitForAdvancement(cls.id);
+    manager.render({ force: true });
+  }
+
+  static async #onLevelBoth() {
+    const g = this.gestalt;
+    if ( !g ) return;
+    await this.#waitForAdvancement(null);
+    await g.levelUpTogether(this.actor);
+  }
+
+  static async #onCatchUp() {
+    const g = this.gestalt;
+    if ( !g ) return;
+    await this.#waitForAdvancement(null);
+    await g.catchUp(this.actor);
+  }
+
+  static async #onAddClass() {
+    const uuid = this.state.picks.class;
+    if ( !uuid ) return;
+    const data = await this.#itemData(uuid);
+    if ( !data ) return;
+    data.system.levels = 1;
+    await this.#waitForAdvancement(null);
+    const Manager = dnd5e.applications.advancement?.AdvancementManager;
+    if ( Manager && !game.settings.get("dnd5e", "disableAdvancements") ) {
+      const manager = Manager.forNewItem(this.actor, data);
+      if ( manager.steps.length ) {
+        // Gestalt rules may ask "multiclass or gestalt?" first and open their own window.
+        manager.render({ force: true });
+        return;
+      }
+    }
+    await this.actor.createEmbeddedDocuments("Item", [data]);
+    return Charactermancer.#onContinue.call(this);
+  }
+
+  /** On to new spells, or finish when there are none to pick. */
+  static async #onContinue() {
+    this.#unhookWaiting();
+    this.phase = "powers";
+    this.spellChoices = null;
+    this.state.spells = new Set();
+    await this.#preparePowers();
+    if ( !this.spellChoices?.length ) return this.#done();
+    return this.render({ force: true });
+  }
+
+  static #onBackToLevelUp() {
+    this.#unhookWaiting();
+    this.phase = "levelup";
+    delete this.state.picks.class;
+    return this.render({ force: true });
+  }
+
+  async _onClose(options) {
+    this.#unhookWaiting();
+    return super._onClose?.(options);
   }
 
   async #done() {
@@ -1442,13 +1675,13 @@ export class Charactermancer extends ApplicationV2 {
 
   static async #onFinish(event, target) {
     if ( !target.dataset.skip && this.state.spells.size ) {
-      const cls = this.spellClass;
-      const type = cls?.spellcasting?.type ?? cls?.system?.spellcasting?.type;
-      const method = (type && (type in (CONFIG.DND5E.spellcasting ?? {}))) ? type : "spell";
       const toCreate = [];
       for ( const uuid of this.state.spells ) {
         const data = await this.#itemData(uuid);
         if ( !data ) continue;
+        const cls = this.spellChoices?.find(s => s.uuid === uuid)?.cls ?? this.spellClass;
+        const type = cls?.spellcasting?.type ?? cls?.system?.spellcasting?.type;
+        const method = (type && (type in (CONFIG.DND5E.spellcasting ?? {}))) ? type : "spell";
         data.system ??= {};
         if ( cls?.identifier ) data.system.sourceClass = cls.identifier;
         data.system.method = method;
@@ -1472,10 +1705,8 @@ export class Charactermancer extends ApplicationV2 {
  * @param {Actor} [actor]  A blank character to build into.
  */
 export function openCharactermancer(config, actor = null) {
-  if ( actor && actor.items.some(i => i.type === "class") ) {
-    ui.notifications.warn(new Charactermancer(config).t("AlreadyBuilt"));
-    return null;
-  }
+  const mode = actor?.items.some(i => i.type === "class") ? "levelup" : "create";
+  if ( mode === "levelup" && !actor.isOwner ) return null;
   if ( !actor && !game.user.can("ACTOR_CREATE") ) {
     ui.notifications.warn(new Charactermancer(config).t("NoPermission"));
     return null;
@@ -1483,7 +1714,7 @@ export function openCharactermancer(config, actor = null) {
   const id = `${config.moduleId}-charactermancer${actor ? `-${actor.id}` : ""}`;
   const existing = foundry.applications.instances.get(id);
   if ( existing ) return existing.render({ force: true });
-  const app = new Charactermancer(config, { actor });
+  const app = new Charactermancer(config, { actor, mode });
   app.render({ force: true });
   return app;
 }
@@ -1518,14 +1749,18 @@ export function registerCharactermancer(config) {
   Hooks.on("getHeaderControlsActorSheetV2", (app, controls) => {
     const actor = app.document;
     if ( !enabled() || !actor?.isOwner || actor.type !== "character" ) return;
-    if ( actor.items.some(i => i.type === "class") ) return;
+    const built = actor.items.some(i => i.type === "class");
     const action = `${config.moduleId}-charactermancer`;
     if ( controls.some(c => c.action === action) ) return;
-    const open = () => openCharactermancer(config, actor);
+    const open = () => openCharactermancer(config, app.document);
     try {
       app.options.actions ??= {};
       app.options.actions[action] ??= open;
     } catch(err) { /* onClick still works */ }
-    controls.unshift({ icon: config.icon ?? "fa-solid fa-user-plus", label, action, onClick: open, visible: true });
+    controls.unshift({
+      icon: built ? "fa-solid fa-angles-up" : (config.icon ?? "fa-solid fa-user-plus"),
+      label: built ? (config.strings?.LevelUp ?? CM_STRINGS.LevelUp) : label,
+      action, onClick: open, visible: true
+    });
   });
 }

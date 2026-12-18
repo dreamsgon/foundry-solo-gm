@@ -257,7 +257,7 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
   edge, so character and NPC sheets couldn't be dragged sideways. The sheets now use Foundry's own window clamping.
 - Under 900px wide, the character sheet's inactive tabs show icons instead of names.
 
-## v0.34: Charactermancer
+## v0.35: Charactermancer
 
 A guided character builder inside Foundry. Open it with the **Charactermancer** button at the top of the Actors
 sidebar (anyone allowed to create actors), from the menu (three dots) of a blank character's sheet (so a GM can make
@@ -280,6 +280,13 @@ an empty character for a player and the player builds it), or with `game.modules
    are chosen exactly as when dropping them on a sheet. Close a window to skip that pick.
 7. **Powers**: your class's (and subclass's) power list up to the highest level you can use, with how many cantrips
    and powers your class knows. Pick them and press Finish, and the sheet opens.
+
+**Level Up.** On a character that already has a class, the same sheet menu entry becomes **Level Up**. It shows the
+character (or gestalt) level and XP, a button to level each class, and **Level Up Both** and **Catch Up** for gestalt
+characters (using the gestalt rules' own one-window level-up). Below that, **Add a class** lets you multiclass from the
+class list; with gestalt rules on, you're asked whether it is a multiclass or a gestalt class, and a gestalt character
+adds it as gestalt. dnd5e's level-up window makes the choices, then the Charactermancer offers new powers from every
+class's list, leaving out the ones you already have.
 
 The builder is themed with your Sheet Theme colors. Its words can be translated with `ME5E.CM.<key>` language keys
 (see `CM_STRINGS` in `scripts/charactermancer.mjs`). The builder itself (`charactermancer.mjs` and
@@ -419,6 +426,24 @@ built by hand:
 A report opens when the import finishes. It lists anything the compendiums don't have (homebrew
 made on the site, or a custom background) and any choice the file didn't answer. Unanswered
 choices show on the sheet as unfinished advancement, the same as an unfinished level-up.
+
+### Updating a character from n7.world (v0.34)
+
+Like the D&D Beyond importer, an imported character can be brought up to date when it changes
+on the site. Download it from n7.world again, then open the character sheet's header menu and
+pick **Update from n7.world**. Choose the new file (or paste it) and click **Update**. The
+species, background, classes, features, powers and equipment from the last import are replaced
+with what the file has now. Options in the dialog decide what to keep:
+
+- **Keep items I added in Foundry** (on by default). Anything an import didn't create stays.
+  On a sheet that was built by hand and never imported, items from this module's compendiums
+  count as imported and are replaced.
+- **Take hit points, spent resources and credits from the file** (on by default). Turn it off
+  to keep the damage taken and uses spent in Foundry.
+- **Keep the biography written in Foundry** (on by default).
+- **Keep the portrait and token art** (on by default).
+
+From a macro: `game.modules.get("me5e-dnd5e").api.updateFromN7(actor, jsonText, { currentStats: false })`.
 
 The rest buttons in the character sheet header (and the other small cut-corner buttons on the
 group, encounter, faction and vehicle sheets) now draw their outline on the cut corners too,
