@@ -10,6 +10,288 @@ const TEMPLATES = `modules/${MODULE_ID}/templates`;
 const kindOf = item => item?.flags?.[MODULE_ID]?.kind ?? null;
 const abilityLabel = k => CONFIG.DND5E.abilities[k]?.label ?? String(k ?? "").toUpperCase();
 
+/* -------------------------------------------- */
+/*  Gestalt characters                          */
+/* -------------------------------------------- */
+
+/*
+ * Gestalt play (the "Gestalt 5e" variant): a character advances in two casting styles at once, or takes two schools
+ * of magic on one style. Both are normal dnd5e items carrying `flags.wands-and-wizards.gestalt`:
+ * - A gestalt casting style (class) always has the same level as the first style. The character's level is the
+ *   first style's level, hit points follow the better hit die, hit dice come from the bigger die only, and spell
+ *   slots come from one progression (the better one), not the multiclass total. It gives one saving throw and one
+ *   skill from its own lists.
+ * - A gestalt school (subclass) is linked to a style like its first school and gains its features at the same levels.
+ */
+
+/**
+ * Is gestalt play allowed in this world?
+ * @returns {boolean}
+ */
+export const gestaltAllowed = () => {
+  try { return !!game.settings.get(MODULE_ID, "gestalt"); } catch(err) { return false; }
+};
+
+/**
+ * Is this item a character's second (gestalt) school of magic?
+ * @param {Item} item
+ * @returns {boolean}
+ */
+export const isGestaltSchool = item => (item?.type === "subclass") && !!item.flags?.[MODULE_ID]?.gestalt;
+
+/**
+ * Is this item a character's second (gestalt) casting style?
+ * @param {Item} item
+ * @returns {boolean}
+ */
+export const isGestaltClass = item => (item?.type === "class") && !!item.flags?.[MODULE_ID]?.gestalt;
+
+/**
+ * A class item's second (gestalt) school of magic, if it has one.
+ * @param {Item|null} classItem
+ * @returns {Item|null}
+ */
+export function gestaltSchoolOf(classItem) {
+  if ( !classItem?.isEmbedded ) return null;
+  const cid = classItem.identifier;
+  return classItem.parent.items.find(i => isGestaltSchool(i) && (i.system.classIdentifier === cid)) ?? null;
+}
+
+/**
+ * The actor's gestalt casting style, if it has one.
+ * @param {Actor} actor
+ * @returns {Item|null}
+ */
+export function gestaltClassOf(actor) {
+  return actor?.items?.find(i => isGestaltClass(i)) ?? null;
+}
+
+/**
+ * The first casting style a gestalt style is paired with: the actor's first class that isn't gestalt.
+ * @param {Item} gestaltClass
+ * @returns {Item|null}
+ */
+export function gestaltPartnerOf(gestaltClass) {
+  const actor = gestaltClass?.parent;
+  if ( !actor ) return null;
+  const classes = actor.items.filter(i => (i.type === "class") && !isGestaltClass(i));
+  return classes.find(c => c.id === actor.system.details?.originalClass) ?? classes[0] ?? null;
+}
+
+/**
+ * Item data for a casting style dropped as a gestalt style: the first style's level, the gestalt flag, and one
+ * saving throw and one skill picked from the style's own lists in place of its full 1st-level proficiencies.
+ * @param {object} itemData  Dropped class data. *Will be mutated.*
+ * @param {Item} partner     The first casting style.
+ * @returns {object}
+ */
+export function prepareGestaltClassData(itemData, partner) {
+  foundry.utils.setProperty(itemData, `flags.${MODULE_ID}.gestalt`, true);
+  itemData.system.levels = Math.max(1, partner.system.levels ?? 1);
+  const advancement = itemData.system.advancement ?? {};
+  const list = Array.isArray(advancement) ? advancement : Object.values(advancement);
+  const extra = [];
+  for ( const adv of list ) {
+    if ( (adv.type !== "Trait") || (adv.classRestriction !== "primary") ) continue;
+    const grants = adv.configuration?.grants ?? [];
+    const saves = grants.filter(g => g.startsWith("saves:"));
+    if ( saves.length ) extra.push({ title: game.i18n.localize("WNW.Gestalt.SaveTitle"), pool: saves });
+    const skillPool = (adv.configuration?.choices ?? []).flatMap(c => c.pool ?? []).filter(k => k.startsWith("skills:"));
+    if ( skillPool.length ) extra.push({ title: game.i18n.localize("WNW.Gestalt.SkillTitle"), pool: skillPool });
+  }
+  // Multiclass-only proficiencies don't apply to a gestalt style.
+  const keep = list.filter(a => a.classRestriction !== "secondary");
+  for ( const { title, pool } of extra ) {
+    keep.push({
+      _id: foundry.utils.randomID(), type: "Trait", level: 1, title, classRestriction: "",
+      configuration: { mode: "default", allowReplacements: false, grants: [], choices: [{ count: 1, pool }] },
+      value: {}, flags: { [MODULE_ID]: { gestaltTrait: true } }
+    });
+  }
+  itemData.system.advancement = Array.isArray(advancement) ? keep : Object.fromEntries(keep.map(a => [a._id, a]));
+  return itemData;
+}
+
+/**
+ * Teach dnd5e about gestalt characters.
+ */
+function patchGestalt() {
+  // A class's subclass is its first school, never the gestalt one.
+  const ItemClass = CONFIG.Item.documentClass;
+  Object.defineProperty(ItemClass.prototype, "subclass", {
+    configurable: true,
+    get() {
+      if ( !this.isEmbedded || (this.type !== "class") ) return null;
+      const cid = this.identifier;
+      return this._classLink ??= (this.parent.items.find(i => (i.type === "subclass")
+        && (i.system.classIdentifier === cid) && !isGestaltSchool(i)) ?? null);
+    }
+  });
+
+  // Character level, proficiency, experience, and hit dice count the gestalt style once, not twice.
+  const CharacterData = CONFIG.Actor.dataModels?.character;
+  const prepareBase = CharacterData?.prototype.prepareBaseData;
+  if ( prepareBase ) CharacterData.prototype.prepareBaseData = function(...args) {
+    const result = prepareBase.apply(this, args);
+    const gestalt = this.parent.items.filter(i => isGestaltClass(i));
+    if ( !gestalt.length ) return result;
+    for ( const cls of gestalt ) this.details.level -= cls.system.levels ?? 0;
+    this.details.level = Math.max(0, this.details.level);
+    this.attributes.prof = dnd5e.documents.Proficiency.calculateMod(this.details.level);
+    const { xp, level } = this.details;
+    xp.max = level >= CONFIG.DND5E.maxLevel ? Infinity : this.parent.getLevelExp(level || 1);
+    xp.min = level ? this.parent.getLevelExp(level - 1) : 0;
+    if ( Number.isFinite(xp.max) ) xp.pct = Math.clamp(Math.round((xp.value - xp.min) * 100 / (xp.max - xp.min)), 0, 100);
+    // Hit dice: only the bigger die of each gestalt pair.
+    const hd = this.attributes.hd;
+    if ( hd?.classes instanceof Set ) {
+      for ( const cls of gestalt ) {
+        const partner = gestaltPartnerOf(cls);
+        if ( !partner ) continue;
+        const size = c => parseInt(c.system.hd?.denomination?.slice(1)) || 0;
+        hd.classes.delete(size(cls) > size(partner) ? partner : cls);
+      }
+      hd.sizes.clear();
+      for ( const cls of hd.classes ) hd.sizes.add(parseInt(cls.system.hd.denomination.slice(1)));
+    }
+    return result;
+  };
+  else console.warn(`${MODULE_ID} | Character data model not found: gestalt levels won't be adjusted.`);
+
+  // Hit points: for each level, the better of the two styles' rolls (a gestalt style's 1st level counts its full die).
+  const HPAdvancement = CONFIG.DND5E.advancementTypes?.HitPoints?.documentClass;
+  const adjustedTotal = HPAdvancement?.prototype.getAdjustedTotal;
+  if ( adjustedTotal ) HPAdvancement.prototype.getAdjustedTotal = function(mod) {
+    const cls = this.item;
+    if ( !isGestaltClass(cls) ) return adjustedTotal.call(this, mod);
+    const partnerAdv = gestaltPartnerOf(cls)?.advancement.byType.HitPoints?.[0];
+    if ( !partnerAdv ) return adjustedTotal.call(this, mod);
+    const die = parseInt(cls.system.hd?.denomination?.slice(1)) || 0;
+    const levels = new Set([...Object.keys(this.value), ...Object.keys(partnerAdv.value)].map(Number));
+    let best = 0;
+    for ( const l of levels ) {
+      const a = (l in partnerAdv.value) ? Math.max(partnerAdv.valueForLevel(l) + mod, 1) : 0;
+      let own = (l in this.value) ? this.valueForLevel(l) : null;
+      if ( (l === 1) && (own !== null) ) own = die;
+      const b = own === null ? 0 : Math.max(own + mod, 1);
+      best += Math.max(a, b);
+    }
+    return best - adjustedTotal.call(partnerAdv, mod);
+  };
+
+  // Spell slots: one progression, the better of the pair, instead of adding the two styles together.
+  const Actor5e = CONFIG.Actor.documentClass;
+  const classProgression = Actor5e.computeClassProgression;
+  if ( classProgression ) Actor5e.computeClassProgression = function(progression, cls, config={}) {
+    const partner = isGestaltClass(cls) ? gestaltPartnerOf(cls) : null;
+    if ( !partner?.spellcasting?.type ) return classProgression.call(this, progression, cls, config);
+    const blank = () => Object.fromEntries(Object.keys(progression).map(k => [k, 0]));
+    const own = blank();
+    const theirs = blank();
+    classProgression.call(this, own, cls, { ...config, count: 1 });
+    classProgression.call(this, theirs, partner, { ...config, count: 1 });
+    for ( const k of Object.keys(own) ) {
+      if ( typeof own[k] !== "number" ) continue;
+      progression[k] = (progression[k] ?? 0) + Math.max(0, own[k] - (theirs[k] ?? 0));
+    }
+  };
+
+  // Level changes: the gestalt style and gestalt schools advance with the first style.
+  const Manager = dnd5e.applications.advancement?.AdvancementManager;
+  const original = Manager?.prototype.createLevelChangeSteps;
+  if ( !original ) {
+    console.warn(`${MODULE_ID} | dnd5e's AdvancementManager was not found: gestalt items won't advance on level up.`);
+    return;
+  }
+  Manager.prototype.createLevelChangeSteps = function(classItem, levelDelta) {
+    // Changing a gestalt style's level changes the first style's level instead, which brings both along.
+    if ( isGestaltClass(classItem) && (classItem.system.levels > 0) ) classItem = gestaltPartnerOf(classItem) ?? classItem;
+    const startLevel = classItem.system.levels;
+    const startChar = this.actor.system.details.level ?? 0;
+    const addingGestalt = isGestaltClass(classItem) && (startLevel === 0);
+    const firstNew = this.steps.length;
+    const result = original.call(this, classItem, levelDelta);
+    if ( !levelDelta ) return result;
+
+    // A gestalt style being added catches up to the first style's level without raising the character level.
+    if ( addingGestalt ) {
+      const own = new Set([classItem, classItem.subclass].filter(Boolean));
+      this.steps = this.steps.filter((s, i) => (i < firstNew) || !s.flow || own.has(s.flow.item ?? s.flow.advancement?.item));
+      for ( const s of this.steps.slice(firstNew) ) s.level = startChar;
+      return result;
+    }
+
+    // Items that advance alongside this class: its gestalt school, the gestalt style, and that style's schools.
+    const extras = [];
+    const school = gestaltSchoolOf(classItem);
+    if ( school ) extras.push({ item: school, cls: classItem });
+    const gClass = !isGestaltClass(classItem) ? this.clone.items.find(i => isGestaltClass(i)) : null;
+    const partnerOfG = gClass ? gestaltPartnerOf(gClass) : null;
+    const pairs = gClass && (partnerOfG?.id === classItem.id);
+    if ( pairs ) {
+      extras.push({ item: gClass, cls: gClass });
+      if ( gClass.subclass ) extras.push({ item: gClass.subclass, cls: gClass });
+      const gSchool = gestaltSchoolOf(gClass);
+      if ( gSchool ) extras.push({ item: gSchool, cls: gClass });
+    }
+    if ( !extras.length ) return result;
+
+    const flowsFor = (level, reverse) => extras.flatMap(({ item, cls }) => {
+      const flows = this.constructor.flowsForLevel(item, level);
+      return (reverse ? flows.reverse() : flows).map(flow => ({ flow, cls }));
+    });
+    const sameLevel = (s, classLevel, type) => s.flow && (s.type === type) && (s.class?.level === classLevel)
+      && (s.class?.item === classItem);
+    const closing = () => {
+      const del = this.steps.findIndex(s => s.type === "delete");
+      return del >= 0 ? del : Math.max(0, this.steps.length - 1);
+    };
+
+    if ( levelDelta > 0 ) {
+      for ( let offset = 1; offset <= levelDelta; offset++ ) {
+        const classLevel = startLevel + offset;
+        const flows = flowsFor(classLevel, false);
+        if ( !flows.length ) continue;
+        // After the last step at this level or below, so the levels stay in order.
+        let idx = -1;
+        this.steps.forEach((s, i) => {
+          if ( s.flow && (s.type === "forward") && s.class && (s.class.level <= classLevel) ) idx = i;
+        });
+        idx = idx >= 0 ? idx + 1 : closing();
+        this.steps.splice(idx, 0, ...flows.map(({ flow, cls }) => ({
+          flow, type: "forward", class: { item: cls, level: classLevel }, level: startChar + offset
+        })));
+      }
+    } else {
+      for ( let offset = 0; offset > levelDelta; offset-- ) {
+        const classLevel = startLevel + offset;
+        const flows = flowsFor(classLevel, true);
+        if ( !flows.length ) continue;
+        let idx = this.steps.findIndex(s => sameLevel(s, classLevel, "reverse"));
+        if ( idx < 0 ) idx = closing();
+        this.steps.splice(idx, 0, ...flows.map(({ flow, cls }) => ({
+          flow, type: "reverse", class: { item: cls, level: classLevel }, automatic: true, level: startChar + offset
+        })));
+      }
+    }
+
+    // Finish with the gestalt style at the same level, or remove it (and the gestalt schools) with the first style.
+    const endLevel = startLevel + levelDelta;
+    if ( endLevel <= 0 ) {
+      const del = this.steps.findIndex(s => (s.type === "delete") && (s.item === classItem));
+      const gone = [school, ...(pairs ? [gClass, gestaltSchoolOf(gClass)] : [])].filter(Boolean);
+      if ( del >= 0 ) this.steps.splice(del + 1, 0, ...gone.map(item => ({ type: "delete", item, automatic: true })));
+    } else if ( pairs ) {
+      this.steps.splice(Math.max(0, this.steps.length - 1), 0, {
+        type: "forward", automatic: true, class: { item: gClass, level: endLevel }, level: startChar + levelDelta
+      });
+    }
+    return result;
+  };
+}
+
+/* -------------------------------------------- */
+
 /** Compendiums that hold each kind of dropped option. */
 export const PACKS = {
   house: [["wnw-houses", "WNW.Pack.Houses"]],
@@ -164,8 +446,11 @@ export function getWand(actor) {
  * @param {Actor} actor
  * @returns {{ key: string|null, level: number, classItem: Item|null }}
  */
-export function detectCastingStyle(actor) {
-  const classes = Object.values(actor.classes ?? {});
+export function detectCastingStyle(actor, { gestalt=false }={}) {
+  // The first style comes before a gestalt one; asked for the gestalt style, only that one counts.
+  const classes = Object.values(actor.classes ?? {})
+    .filter(c => !gestalt || isGestaltClass(c))
+    .sort((a, b) => Number(isGestaltClass(a)) - Number(isGestaltClass(b)));
   const names = [...Object.keys(D.CASTING_STYLES), "vigor"];
   const match = cls => {
     const flag = cls.flags?.[MODULE_ID];
@@ -179,6 +464,7 @@ export function detectCastingStyle(actor) {
     const k = match(cls);
     if ( k ) { key = k; classItem = cls; break; }
   }
+  if ( gestalt ) return { key, level: classItem ? Math.clamp(classItem.system.levels ?? 1, 1, 20) : 0, classItem };
   // Characters made before casting styles were items may still have the old manual choice.
   if ( !key ) {
     const flag = actor.flags?.[MODULE_ID]?.castingStyle;
@@ -230,6 +516,12 @@ export function sorceryMax(actor) {
   let base = scaleValue(actor, classItem, "sorcery-points");
   if ( base === null ) base = bookStyle(key, classItem)?.sorceryPoints[level - 1] ?? 0;
   if ( !key && !classItem ) return 0;
+  // Gestalt: sorcery points come from whichever style gives more, not both.
+  const g = detectCastingStyle(actor, { gestalt: true });
+  if ( g.classItem ) {
+    const other = scaleValue(actor, g.classItem, "sorcery-points") ?? bookStyle(g.key, g.classItem)?.sorceryPoints[g.level - 1] ?? 0;
+    base = Math.max(base, other);
+  }
   return Math.max(0, base + bonus);
 }
 
@@ -496,7 +788,12 @@ function defineSheet(Base) {
       // Casting style
       const { key: styleKey, level, classItem } = detectCastingStyle(actor);
       const book = bookStyle(styleKey, classItem);
-      const spells = actor.itemTypes.spell ?? [];
+      const gStyle = detectCastingStyle(actor, { gestalt: true });
+      const gClass = gStyle.classItem;
+      // With a gestalt style, each style counts the spells learned through it.
+      const allSpells = actor.itemTypes.spell ?? [];
+      const ofGestalt = sp => !!gClass && (sp.system.sourceClass === gClass.identifier);
+      const spells = allSpells.filter(sp => !ofGestalt(sp));
       let style = null;
       if ( book || classItem ) {
         const saves = classItem ? savesFromItem(classItem) : [];
@@ -517,7 +814,8 @@ function defineSheet(Base) {
           abilityLabel: abilityLabel(ability),
           abilityAbbr: CONFIG.DND5E.abilities[ability]?.abbreviation?.toUpperCase?.() ?? String(ability ?? "").toUpperCase(),
           savesLabel: (saves.length ? saves : (book?.saves ?? [])).map(abilityLabel).join(" & "),
-          metamagicCount: scaled("metamagic") ?? book?.metamagic[level - 1] ?? 0,
+          metamagicCount: Math.max(scaled("metamagic") ?? book?.metamagic[level - 1] ?? 0,
+            gClass ? (scaleValue(actor, gClass, "metamagic") ?? bookStyle(gStyle.key, gClass)?.metamagic[gStyle.level - 1] ?? 0) : 0),
           showKnown: cantripsKnown !== null,
           cantripsKnown, spellsKnown,
           cantripsOnSheet: spells.filter(s => s.system.level === 0).length,
@@ -543,6 +841,60 @@ function defineSheet(Base) {
         key: schoolKey, label: subclass.name, itemId: subclass.id, img: subclass.img,
         blurb: schoolBook?.blurb ?? blurbOf(subclass)
       } : null;
+
+      // Gestalt: a second school of magic on the same casting style
+      const gestaltItem = gestaltSchoolOf(classItem);
+      const gestaltKey = gestaltItem?.flags?.[MODULE_ID]?.school ?? "";
+      const gestaltBook = (gestaltItem?.flags?.[MODULE_ID]?.book !== "ws") ? D.SCHOOLS[gestaltKey] : null;
+      const gestalt = {
+        allowed: gestaltAllowed(),
+        school: gestaltItem ? {
+          key: gestaltKey, label: gestaltItem.name, itemId: gestaltItem.id, img: gestaltItem.img,
+          blurb: gestaltBook?.blurb ?? blurbOf(gestaltItem)
+        } : null,
+        canAdd: gestaltAllowed() && canEdit && !!subclass && !gestaltItem,
+        canAddStyle: gestaltAllowed() && canEdit && !!classItem && !gClass,
+        packs: this._packButtons("style"),
+        style: null
+      };
+      gestalt.canAddAny = gestalt.canAdd || gestalt.canAddStyle;
+      if ( gClass ) {
+        const gBook = bookStyle(gStyle.key, gClass);
+        const ability = gClass.system.spellcasting?.ability || gBook?.ability;
+        const hd = gClass.system.hd?.denomination ?? gBook?.hitDie ?? "";
+        const cantripsKnown = scaleValue(actor, gClass, "cantrips-known") ?? gBook?.cantrips[gStyle.level - 1] ?? null;
+        const spellsKnown = scaleValue(actor, gClass, "spells-known") ?? gBook?.spells[gStyle.level - 1] ?? null;
+        const gSpells = allSpells.filter(ofGestalt);
+        const schoolInfo = item => {
+          if ( !item ) return null;
+          const k = item.flags?.[MODULE_ID]?.school ?? "";
+          const b = (item.flags?.[MODULE_ID]?.book !== "ws") ? D.SCHOOLS[k] : null;
+          return { label: item.name, itemId: item.id, blurb: b?.blurb ?? blurbOf(item) };
+        };
+        // The save and skill the gestalt style chose, read from its gestalt trait steps.
+        const chosen = [];
+        for ( const adv of gClass.advancement?.byType?.Trait ?? [] ) {
+          if ( !adv.flags?.[MODULE_ID]?.gestaltTrait ) continue;
+          for ( const key of adv.value?.chosen ?? [] ) {
+            const [kind, id] = key.split(":");
+            if ( kind === "saves" ) chosen.push(`${abilityLabel(id)} ${game.i18n.localize("WNW.Gestalt.Save")}`);
+            else if ( kind === "skills" ) chosen.push(game.i18n.localize(CONFIG.DND5E.skills[id]?.label ?? id));
+          }
+        }
+        gestalt.style = {
+          key: gStyle.key, label: gClass.name, itemId: gClass.id,
+          blurb: gBook?.blurb ?? blurbOf(gClass),
+          hitDie: String(hd).startsWith("d") ? hd : `d${hd}`,
+          abilityLabel: abilityLabel(ability),
+          abilityAbbr: CONFIG.DND5E.abilities[ability]?.abbreviation?.toUpperCase?.() ?? String(ability ?? "").toUpperCase(),
+          showKnown: cantripsKnown !== null, cantripsKnown, spellsKnown,
+          cantripsOnSheet: gSpells.filter(sp => sp.system.level === 0).length,
+          spellsOnSheet: gSpells.filter(sp => sp.system.level > 0).length,
+          school: schoolInfo(gClass.subclass),
+          school2: schoolInfo(gestaltSchoolOf(gClass)),
+          chosen: chosen.join(", ")
+        };
+      }
 
       // Sorcery points
       const spMax = sorceryMax(actor);
@@ -682,7 +1034,7 @@ function defineSheet(Base) {
 
       return {
         moduleId: MODULE_ID, flagPath: `flags.${MODULE_ID}`, canEdit,
-        house, style, school, sorcery, wand, corruption, pet, blood, casting, trackers,
+        house, style, school, gestalt, sorcery, wand, corruption, pet, blood, casting, trackers,
         stylePacks: this._packButtons("style"),
         extraPacks: this._packButtons("extras"),
         classLabel: classItem ? `${classItem.name} ${level}` : null
@@ -831,6 +1183,59 @@ function defineSheet(Base) {
         return;
       }
       return super._onDropActor(event, actor);
+    }
+
+    /* -------------------------------------------- */
+
+    /** @inheritDoc */
+    async _onDropSingleItem(event, itemData, options={}) {
+      // Gestalt: a second casting style can be studied alongside the first, at the same level.
+      if ( (itemData.type === "class") && gestaltAllowed() && this.isEditable ) {
+        const first = detectCastingStyle(this.actor).classItem;
+        const known = this.actor.itemTypes.class.some(c => c.identifier === itemData.system?.identifier);
+        if ( first && !known && !gestaltClassOf(this.actor) ) {
+          const format = { first: first.name, second: itemData.name };
+          const choice = await foundry.applications.api.DialogV2.wait({
+            window: { title: game.i18n.localize("WNW.Gestalt.DialogTitle"), icon: "fas fa-hand-sparkles" },
+            content: `<p>${game.i18n.format("WNW.Gestalt.DialogText", format)}</p>`,
+            buttons: [
+              { action: "gestalt", label: game.i18n.localize("WNW.Gestalt.AsGestalt"), icon: "fas fa-clone", default: true },
+              { action: "multiclass", label: game.i18n.localize("WNW.Gestalt.AsMulticlass"), icon: "fas fa-layer-group" }
+            ],
+            rejectClose: false
+          });
+          if ( !choice ) return;
+          if ( choice === "gestalt" ) {
+            prepareGestaltClassData(itemData, first);
+            // Skip the character sheet's level cap: the gestalt style doesn't raise the character's level.
+            return Object.getPrototypeOf(Base).prototype._onDropSingleItem.call(this, event, itemData, options);
+          }
+        }
+      }
+      // Gestalt: a school of magic dropped on a casting style that already has one becomes its second school.
+      if ( (itemData.type === "subclass") && gestaltAllowed() && this.isEditable ) {
+        const classes = this.actor.itemTypes.class;
+        const target = classes.find(c => c.identifier === itemData.system?.classIdentifier)
+          ?? detectCastingStyle(this.actor).classItem ?? ((classes.length === 1) ? classes[0] : null);
+        const primary = target?.subclass;
+        if ( target && primary ) {
+          const schoolKey = i => i?.flags?.[MODULE_ID]?.school || i?.identifier || i?.system?.identifier;
+          const format = { class: target.name, school: primary.name };
+          if ( gestaltSchoolOf(target) ) {
+            ui.notifications.warn(game.i18n.format("WNW.Gestalt.Full", format));
+            return;
+          }
+          if ( schoolKey(primary) === schoolKey(itemData) ) {
+            ui.notifications.warn(game.i18n.format("WNW.Gestalt.Same", format));
+            return;
+          }
+          foundry.utils.setProperty(itemData, `flags.${MODULE_ID}.gestalt`, true);
+          foundry.utils.setProperty(itemData, "system.classIdentifier", target.identifier);
+          // Skip the character sheet's one-subclass-per-class check; everything else runs as normal.
+          return Object.getPrototypeOf(Base).prototype._onDropSingleItem.call(this, event, itemData, options);
+        }
+      }
+      return super._onDropSingleItem(event, itemData, options);
     }
 
     /* -------------------------------------------- */
@@ -1315,6 +1720,16 @@ Hooks.once("init", () => {
       }
     }
   });
+  game.settings.register(MODULE_ID, "gestalt", {
+    name: "WNW.Settings.Gestalt.Name",
+    hint: "WNW.Settings.Gestalt.Hint",
+    scope: "world", config: true, type: Boolean, default: false,
+    onChange: () => {
+      for ( const app of foundry.applications.instances.values() ) {
+        if ( app.element?.classList.contains("wands-wizards") ) app.render();
+      }
+    }
+  });
   game.settings.register(MODULE_ID, "wizardCoinage", {
     name: "WNW.Settings.Coinage.Name",
     hint: "WNW.Settings.Coinage.Hint",
@@ -1352,13 +1767,16 @@ Hooks.once("init", () => {
   // History is taught as History of Magic.
   if ( CONFIG.DND5E.skills.his ) CONFIG.DND5E.skills.his.label = "WNW.Skill.HistoryOfMagic";
 
+  patchGestalt();
+
   const Sheet = defineSheet(dnd5e.applications.actor.CharacterActorSheet);
   foundry.documents.collections.Actors.registerSheet(MODULE_ID, Sheet, {
     types: ["character"],
     makeDefault: true,
     label: "WNW.SheetLabel"
   });
-  game.modules.get(MODULE_ID).api = { sheet: Sheet, data: D, detectCastingStyle, sorceryMax, corruptionTier, getHouse, getWand, getTheme, getThemeSettings };
+  game.modules.get(MODULE_ID).api = { sheet: Sheet, data: D, detectCastingStyle, sorceryMax, corruptionTier, getHouse, getWand, getTheme, getThemeSettings,
+    gestaltSchoolOf, isGestaltSchool, gestaltClassOf, isGestaltClass };
 });
 
 

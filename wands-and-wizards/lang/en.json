@@ -155,6 +155,10 @@
       "Coinage": {
         "Name": "Wizarding coins",
         "Hint": "Use Knuts, Sickles, Galleons, and Rubies in place of copper, silver, gold, and platinum (29 Knuts to a Sickle, 17 Sickles to a Galleon, 20 Galleons to a Ruby). Electrum stays as it is."
+      },
+      "Gestalt": {
+        "Name": "Gestalt characters",
+        "Hint": "Let characters advance in two casting styles at once, or take two schools of magic on one style. Drag a second casting style or school onto a character that already has one. The character's level, hit points, spell slots, and sorcery points count the pair once, using the better of the two. Needs the Wands & Wizards sheet."
       }
     },
     "Book": {
@@ -277,6 +281,25 @@
       },
       "PaperLabel": "Page",
       "FontLabel": "Text font"
+    },
+    "Gestalt": {
+      "Badge": "Gestalt",
+      "BadgeHint": "Second school of magic (gestalt). Its features come at the same casting style levels as the first school's.",
+      "AddHint": "Gestalt: drag a second school of magic onto the sheet.",
+      "AddStyleHint": "Gestalt: drag a second casting style onto the sheet to study both at once.",
+      "AddBothHint": "Gestalt: drag a second casting style or a second school of magic onto the sheet.",
+      "Full": "{class} already has two schools of magic. Remove one before adding another.",
+      "Same": "{class} already studies {school}. Pick a different school for the second one.",
+      "StyleTitle": "Gestalt style",
+      "StyleHint": "Studied alongside the first style at the same level. Hit points use the better hit die, spell slots and sorcery points use the better progression, and it adds one saving throw and one skill.",
+      "Gains": "Gained",
+      "Save": "save",
+      "SaveTitle": "Gestalt: Saving Throw",
+      "SkillTitle": "Gestalt: Skill",
+      "DialogTitle": "Add a second casting style",
+      "DialogText": "Study <b>{second}</b> as a gestalt style alongside <b>{first}</b>, at the same level, or take it as a normal multiclass, one level at a time?",
+      "AsGestalt": "Gestalt (both at once)",
+      "AsMulticlass": "Multiclass"
     }
   }
 }

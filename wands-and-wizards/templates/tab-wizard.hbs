@@ -154,7 +154,23 @@
             <span class="sep">✦</span>
             <span class="wnw-hint">{{ localize "WNW.School.None" }}</span>
             {{/if}}
+            {{#if gestalt.school}}
+            <span class="sep">✦</span>
+            <a class="wnw-item-link" data-action="wnwOpenItem" data-item-id="{{ gestalt.school.itemId }}"
+               data-tooltip="{{ gestalt.school.blurb }}">{{ gestalt.school.label }}</a>
+            <span class="wnw-gestalt-badge" data-tooltip="WNW.Gestalt.BadgeHint">{{ localize "WNW.Gestalt.Badge" }}</span>
+            {{/if}}
         </div>
+        {{#if gestalt.canAddAny}}
+        <div class="wnw-gestalt-add">
+            <span class="wnw-hint">{{#if gestalt.canAddStyle}}{{#if gestalt.canAdd}}{{ localize "WNW.Gestalt.AddBothHint" }}{{else}}{{ localize "WNW.Gestalt.AddStyleHint" }}{{/if}}{{else}}{{ localize "WNW.Gestalt.AddHint" }}{{/if}}</span>
+            {{#each gestalt.packs}}
+            <button type="button" class="wnw-chip-button small" data-action="wnwOpenPack" data-pack="{{ pack }}">
+                <i class="fas fa-book-atlas" inert></i> {{ label }}
+            </button>
+            {{/each}}
+        </div>
+        {{/if}}
         {{#if style.blurb}}<p class="wnw-blurb">{{ style.blurb }}</p>{{/if}}
 
         <div class="wnw-stats">
@@ -224,6 +240,38 @@
         </div>
         {{#if style.nextFeature}}
         <p class="wnw-hint">{{ localize "WNW.Style.Next" level=style.nextFeature.level feature=style.nextFeature.feature }}</p>
+        {{/if}}
+        {{#if gestalt.style}}
+        <div class="wnw-gestalt-style">
+            <div class="wnw-style-names">
+                <span class="wnw-gestalt-badge" data-tooltip="WNW.Gestalt.StyleHint">{{ localize "WNW.Gestalt.StyleTitle" }}</span>
+                <a class="wnw-item-link" data-action="wnwOpenItem" data-item-id="{{ gestalt.style.itemId }}" data-tooltip="{{ gestalt.style.blurb }}">{{ gestalt.style.label }}</a>
+                {{#if gestalt.style.school}}
+                <span class="sep">✦</span>
+                <a class="wnw-item-link" data-action="wnwOpenItem" data-item-id="{{ gestalt.style.school.itemId }}" data-tooltip="{{ gestalt.style.school.blurb }}">{{ gestalt.style.school.label }}</a>
+                {{else}}
+                <span class="sep">✦</span>
+                <span class="wnw-hint">{{ localize "WNW.School.None" }}</span>
+                {{/if}}
+                {{#if gestalt.style.school2}}
+                <span class="sep">✦</span>
+                <a class="wnw-item-link" data-action="wnwOpenItem" data-item-id="{{ gestalt.style.school2.itemId }}" data-tooltip="{{ gestalt.style.school2.blurb }}">{{ gestalt.style.school2.label }}</a>
+                {{/if}}
+            </div>
+            <div class="wnw-stats">
+                <div class="wnw-stat"><span class="v">{{ gestalt.style.hitDie }}</span><span class="l">{{ localize "WNW.Style.HitDie" }}</span></div>
+                <div class="wnw-stat" data-tooltip="{{ gestalt.style.abilityLabel }}"><span class="v">{{ gestalt.style.abilityAbbr }}</span><span class="l">{{ localize "WNW.Style.Ability" }}</span></div>
+                {{#if gestalt.style.showKnown}}
+                <div class="wnw-stat {{#if (gt gestalt.style.cantripsOnSheet gestalt.style.cantripsKnown)}}over{{/if}}" data-tooltip="WNW.Style.KnownHint">
+                    <span class="v">{{ gestalt.style.cantripsOnSheet }}/{{ gestalt.style.cantripsKnown }}</span><span class="l">{{ localize "WNW.Style.Cantrips" }}</span>
+                </div>
+                <div class="wnw-stat {{#if (gt gestalt.style.spellsOnSheet gestalt.style.spellsKnown)}}over{{/if}}" data-tooltip="WNW.Style.KnownHint">
+                    <span class="v">{{ gestalt.style.spellsOnSheet }}/{{ gestalt.style.spellsKnown }}</span><span class="l">{{ localize "WNW.Style.Spells" }}</span>
+                </div>
+                {{/if}}
+            </div>
+            {{#if gestalt.style.chosen}}<p class="wnw-saves"><strong>{{ localize "WNW.Gestalt.Gains" }}:</strong> {{ gestalt.style.chosen }}</p>{{/if}}
+        </div>
         {{/if}}
         {{else}}
         <div class="wnw-drop">
