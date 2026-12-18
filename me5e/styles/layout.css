@@ -112,21 +112,13 @@
   display: flex;
   gap: 4px;
 }
+/* Chamfered outline and fill come from the cut-corner rules in shapes.css */
 .dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button {
   inline-size: 26px;
   block-size: 26px;
-  border-radius: 0;
-  border: 1px solid var(--me5e-line);
-  background: rgb(0 0 0 / 35%);
   color: var(--me5e-primary-bright);
-  clip-path: var(--me5e-chamfer-sm);
-  box-shadow: none;
 }
-.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button:hover {
-  border-color: var(--me5e-primary);
-  color: #fff;
-  background: color-mix(in srgb, var(--me5e-primary) 35%, transparent);
-}
+.dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header-buttons .gold-button:hover { color: #fff; }
 
 /* XP: a thin orange bar across the header, "XP" on the left and the numbers on the right */
 .dnd5e2.me5e-sheet:is(.character, .npc) .sheet-header .xp-bar {

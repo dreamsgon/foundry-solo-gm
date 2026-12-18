@@ -186,3 +186,22 @@ export function registerModHooks() {
   });
 
 }
+
+/**
+ * Install mods straight from compendium items, without taking them from the inventory or posting
+ * to chat (used by the character importer).
+ * @param {Item5e} item     An embedded weapon or armor item.
+ * @param {Item5e[]} mods   Mod items (not consumed).
+ */
+export async function installModsQuietly(item, mods) {
+  const entries = [...installed(item)];
+  for ( const mod of mods ) {
+    if ( modProblem(item, mod) ) continue;
+    const data = modData(mod);
+    const source = mod.toObject();
+    delete source._id;
+    source.system.quantity = 1;
+    entries.push({ name: mod.name, img: mod.img, placement: data.placement, type: data.type, fx: data.fx ?? {}, source });
+  }
+  if ( entries.length > installed(item).length ) await writeMods(item, entries);
+}
