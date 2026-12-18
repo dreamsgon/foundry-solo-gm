@@ -16,7 +16,7 @@ import { openSheetThemes, registerSheetThemes } from "./sheet-themes.mjs";
 import * as resources from "./resources.mjs";
 import { registerGestalt } from "./gestalt.mjs";
 import { registerChatExport } from "./chat-export.mjs";
-import { importN7Character, openImportDialog, registerImporter } from "./importer.mjs";
+import { importN7Character, openImportDialog, openUpdateDialog, registerImporter, updateFromN7 } from "./importer.mjs";
 
 const F = `flags.${MODULE_ID}`;
 
@@ -49,7 +49,7 @@ Hooks.once("init", () => {
   // Small API for macros, e.g. game.modules.get("me5e-dnd5e").api.activateBarrier(actor)
   registerImporter();
   game.modules.get(MODULE_ID).api = { ...resources, reloadWeapon, comboOf, openSheetColors, openSheetThemes,
-    importN7Character, openImportDialog };
+    importN7Character, openImportDialog, updateFromN7, openUpdateDialog };
   // After the powercasting hooks, so ME5e's own slot tables come first.
   registerGestalt({ moduleId: MODULE_ID, prefix: "ME5E" });
   registerChatExport({ moduleId: MODULE_ID, prefix: "ME5E" });

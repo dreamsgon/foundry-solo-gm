@@ -392,6 +392,24 @@ A report opens when the import finishes. It lists anything the compendiums don't
 made on the site, or a custom background) and any choice the file didn't answer. Unanswered
 choices show on the sheet as unfinished advancement, the same as an unfinished level-up.
 
+### Updating a character from n7.world (v0.34)
+
+Like the D&D Beyond importer, an imported character can be brought up to date when it changes
+on the site. Download it from n7.world again, then open the character sheet's header menu and
+pick **Update from n7.world**. Choose the new file (or paste it) and click **Update**. The
+species, background, classes, features, powers and equipment from the last import are replaced
+with what the file has now. Options in the dialog decide what to keep:
+
+- **Keep items I added in Foundry** (on by default). Anything an import didn't create stays.
+  On a sheet that was built by hand and never imported, items from this module's compendiums
+  count as imported and are replaced.
+- **Take hit points, spent resources and credits from the file** (on by default). Turn it off
+  to keep the damage taken and uses spent in Foundry.
+- **Keep the biography written in Foundry** (on by default).
+- **Keep the portrait and token art** (on by default).
+
+From a macro: `game.modules.get("me5e-dnd5e").api.updateFromN7(actor, jsonText, { currentStats: false })`.
+
 The rest buttons in the character sheet header (and the other small cut-corner buttons on the
 group, encounter, faction and vehicle sheets) now draw their outline on the cut corners too,
 instead of clipping it.

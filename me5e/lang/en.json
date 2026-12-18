@@ -712,5 +712,16 @@
   "ME5E.Import.Report.Item": "Item: {id}",
   "ME5E.Import.Report.Mod": "Mod: {id}",
   "ME5E.Import.AtLevel": "{name}, level {level}",
-  "ME5E.Import.PowerChoice": "Powers"
+  "ME5E.Import.PowerChoice": "Powers",
+  "ME5E.Import.UpdateControl": "Update from n7.world",
+  "ME5E.Import.UpdateTitle": "Update {name} from n7.world",
+  "ME5E.Import.UpdateIntro": "Download {name} from n7.world again as JSON and pick the new file here, or paste its text. The species, background, classes, features, powers and equipment from the last import are replaced with what the file has now.",
+  "ME5E.Import.Options": "What to keep",
+  "ME5E.Import.Keep.OwnItems": "Keep items I added in Foundry",
+  "ME5E.Import.Keep.CurrentStats": "Take hit points, spent resources and credits from the file",
+  "ME5E.Import.Keep.Biography": "Keep the biography written in Foundry",
+  "ME5E.Import.Keep.Art": "Keep the portrait and token art",
+  "ME5E.Import.UpdateButton": "Update",
+  "ME5E.Import.UpdateReportTitle": "Character updated",
+  "ME5E.Import.Updated": "{name} is up to date with the file."
 }
