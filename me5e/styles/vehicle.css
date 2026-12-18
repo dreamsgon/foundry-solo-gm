@@ -332,6 +332,7 @@
   padding: 0 8px;
   border: 1px solid var(--me5e-line);
   background:
+    var(--me5e-cut-edges),
     repeating-linear-gradient(90deg, transparent 0 14px, rgb(0 0 0 / 40%) 14px 16px),
     linear-gradient(90deg, #6e1414, #d8382f 75%, #ff5a47) 0 0 / var(--me5e-hp-pct, 100%) 100% no-repeat,
     var(--me5e-bg-0);
@@ -432,7 +433,6 @@
   border: 1px solid var(--me5e-line);
   border-radius: 0;
   background-color: rgb(0 0 0 / 40%);
-  clip-path: var(--me5e-chamfer-sm);
 }
 .dnd5e2.me5e-sheet.vehicle .crew-area .crew img { border-radius: 0; }
 .dnd5e2.me5e-sheet.vehicle .crew-area .assigned .crew img, .dnd5e2.me5e-sheet.vehicle .crew-area.assigned .crew img { filter: grayscale(1); }

@@ -357,3 +357,41 @@ Powers are dnd5e spells with the new power types Biotic, Tech and Combat. Rebuil
 - **0.28.3:** on a Mission Computer scene, the menu stays up when you press a button, and whatever it opens (a
   compendium, the journal tab, settings, a linked document) appears on top of it, like a tile's click action. Before,
   the menu closed and left the empty scene behind it. A button linked to a playlist or sound now plays or stops it.
+
+## v0.33: import characters from n7.world
+
+The n7.world character builder can download a character as JSON. To bring one into Foundry,
+open the Actors tab and click **Import n7.world character** under the create buttons. Pick the
+file, or paste its text, and click **Import**. You can also run it from a macro:
+
+```js
+game.modules.get("me5e-dnd5e").api.openImportDialog();
+// or, with the file's text in hand:
+game.modules.get("me5e-dnd5e").api.importN7Character(jsonText);
+```
+
+Each id in the file is matched against an item's Identifier in this module's compendiums,
+homebrew compendiums included. The species, background and classes then go through dnd5e's
+own advancement, run without the advancement window, so the character ends up the same as one
+built by hand:
+
+- **Species.** A subspecies (for example a turian military doctrine) is picked on its parent
+  species. With the site's "Tasha's" option on, the file's own ability choices replace the
+  species' fixed increases.
+- **Classes.** Levels are added one at a time with the hit points the file rolled, the skill,
+  weapon and armor picks, the subclass, the ability score improvements or feats at each level,
+  fighting styles and other class options, and the powers the file lists.
+- **Equipment.** Weapons, armor and gear come from the item compendiums with their equipped
+  state, and any mods the file installed are installed again.
+- **Everything else.** Ability score bonuses and overrides from the site's Settings tab,
+  extra proficiencies and expertise, damage taken, temporary hit points, death saves,
+  exhaustion, inspiration, credits, Paragon and Renegade, spent tech points and power slots,
+  the character's description and notes.
+
+A report opens when the import finishes. It lists anything the compendiums don't have (homebrew
+made on the site, or a custom background) and any choice the file didn't answer. Unanswered
+choices show on the sheet as unfinished advancement, the same as an unfinished level-up.
+
+The rest buttons in the character sheet header (and the other small cut-corner buttons on the
+group, encounter, faction and vehicle sheets) now draw their outline on the cut corners too,
+instead of clipping it.
