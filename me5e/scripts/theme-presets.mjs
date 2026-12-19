@@ -20,6 +20,8 @@ export const SHEET_PRESETS = {
   quarian: { label: "ME5E.SheetColors.Preset.Quarian", colors: { primary: "#a36be0", secondary: "#ffb347", green: "#5fd6a0", background: "#171126" } },
   geth: { label: "ME5E.SheetColors.Preset.Geth", colors: { primary: "#3ab3a4", secondary: "#ff5d4a", green: "#7be0a5", background: "#0b1b1b" } },
   cerberus: { label: "ME5E.SheetColors.Preset.Cerberus", colors: { primary: "#aeb8c6", secondary: "#f2b234", green: "#6fd39a", background: "#15181d" } },
-  amalgamate: { label: "ME5E.SheetColors.Preset.Amalgamate", colors: { primary: "#3fd1b4", secondary: "#e06bff", green: "#a6e86b", background: "#0d1a1c" } }
+  amalgamate: { label: "ME5E.SheetColors.Preset.Amalgamate", colors: { primary: "#3fd1b4", secondary: "#e06bff", green: "#a6e86b", background: "#0d1a1c" } },
+  // Mass Effect 2: orange frames, lime highlights, dark rust panels.
+  omega: { label: "ME5E.SheetColors.Preset.Omega", colors: { primary: "#f47b20", secondary: "#4be53a", green: "#7be86b", background: "#1c0f07" } }
 };
 

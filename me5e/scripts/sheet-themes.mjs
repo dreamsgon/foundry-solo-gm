@@ -22,7 +22,7 @@ export const BUILTIN_THEMES = {
   alliance: { base: "default", label: "ME5E.SheetColors.Preset.Alliance", colors: null, swatch: THEME_DEFAULTS.default },
   paragon: { base: "paragon", label: "ME5E.SheetColors.Preset.Paragon", colors: null, swatch: THEME_DEFAULTS.paragon },
   renegade: { base: "renegade", label: "ME5E.SheetColors.Preset.Renegade", colors: null, swatch: THEME_DEFAULTS.renegade },
-  ...Object.fromEntries(["asari", "krogan", "turian", "salarian", "quarian", "geth", "cerberus", "amalgamate"].map(k => [k, {
+  ...Object.fromEntries(["asari", "krogan", "turian", "salarian", "quarian", "geth", "cerberus", "amalgamate", "omega"].map(k => [k, {
     base: "default", label: SHEET_PRESETS[k].label, colors: SHEET_PRESETS[k].colors, swatch: SHEET_PRESETS[k].colors
   }]))
 };

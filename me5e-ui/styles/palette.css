@@ -37,6 +37,8 @@ body.me5ui, .me5ui-themed {
 :is(body.me5ui, .me5ui-themed).me5ui-theme-geth { --mui-primary: #3ab3a4; --mui-secondary: #ff5d4a; --mui-green: #7be0a5; --mui-background: #0b1b1b; }
 :is(body.me5ui, .me5ui-themed).me5ui-theme-cerberus { --mui-primary: #aeb8c6; --mui-secondary: #f2b234; --mui-green: #6fd39a; --mui-background: #15181d; }
 :is(body.me5ui, .me5ui-themed).me5ui-theme-amalgamate { --mui-primary: #3fd1b4; --mui-secondary: #e06bff; --mui-green: #a6e86b; --mui-background: #0d1a1c; }
+/* Omega: the Mass Effect 2 look, orange frames with lime highlights on dark rust. */
+:is(body.me5ui, .me5ui-themed).me5ui-theme-omega { --mui-primary: #f47b20; --mui-secondary: #4be53a; --mui-green: #7be86b; --mui-background: #1c0f07; }
 
 /* ---------- Fonts ---------- */
 body.me5ui, .me5ui-themed {

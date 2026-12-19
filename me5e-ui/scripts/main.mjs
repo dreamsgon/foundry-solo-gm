@@ -8,7 +8,7 @@
 
 const MODULE_ID = "me5e-ui";
 const SHEETS_ID = "me5e-dnd5e";
-const THEMES = ["default", "paragon", "renegade", "asari", "krogan", "turian", "salarian", "quarian", "geth", "cerberus", "amalgamate"];
+const THEMES = ["default", "paragon", "renegade", "asari", "krogan", "turian", "salarian", "quarian", "geth", "cerberus", "amalgamate", "omega"];
 const FONTS = ["orbitron", "condensed", "mission"];
 const THEME_CLASSES = THEMES.map(t => `me5ui-theme-${t}`);
 const FONT_CLASSES = FONTS.map(f => `me5ui-font-${f}`);
@@ -20,7 +20,12 @@ const setting = key => { try { return game.settings.get(MODULE_ID, key); } catch
 function currentTheme() {
   let key = setting("theme") ?? "sheet";
   if ( key === "sheet" ) {
-    try { key = sheetsActive() ? game.settings.get(SHEETS_ID, "sheetTheme") : "default"; } catch(err) { key = "default"; }
+    // The player's own ME5e sheet theme (a built-in one; Alliance is "default" here), else the old device setting.
+    const own = sheetsActive() ? game.user?.getFlag?.(SHEETS_ID, "sheetTheme")?.active : null;
+    if ( own ) key = own === "alliance" ? "default" : own;
+    else {
+      try { key = sheetsActive() ? game.settings.get(SHEETS_ID, "sheetTheme") : "default"; } catch(err) { key = "default"; }
+    }
   }
   let fonts = setting("fonts") ?? "orbitron";
   if ( (fonts === "mission") && !sheetsActive() ) fonts = "orbitron";
@@ -180,6 +185,10 @@ Hooks.once("ready", () => {
     const keys = [`${SHEETS_ID}.sheetTheme`, `${SHEETS_ID}.mcConfig`, `${SHEETS_ID}.showSheetColors`];
     Hooks.on("clientSettingChanged", key => { if ( keys.includes(key) ) refresh(); });
     Hooks.on("updateSetting", s => { if ( keys.includes(s?.key) ) refresh(); });
+    // The player picked another sheet theme (stored on their User).
+    Hooks.on("updateUser", (user, changes) => {
+      if ( (user === game.user) && foundry.utils.hasProperty(changes, `flags.${SHEETS_ID}.sheetTheme`) ) refresh();
+    });
     // A character's Sheet Colors changed: repaint that speaker's chat cards.
     Hooks.on("updateActor", (actor, changes) => {
       if ( !foundry.utils.hasProperty(changes, `flags.${SHEETS_ID}`) && !("flags" in changes && `-=${SHEETS_ID}` in (changes.flags ?? {})) ) return;
