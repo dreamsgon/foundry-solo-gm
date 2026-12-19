@@ -48,6 +48,14 @@ https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/me5e-ui/module.
 https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/gestalt/module.json
 ```
 
+## Charactermancer for dnd5e
+
+**Charactermancer for dnd5e** (module id `charactermancer-dnd5e`) is the Mass Effect 5e and Delvebound step-by-step character builder and on-sheet Level Up, for plain D&D 5e: species, class, background, ability scores, starting gear and money and story from dnd5e's 2024 or 2014 compendiums (and any others), then dnd5e's own advancement windows and new spells. With Gestalt Characters on, Level Up adds gestalt classes and has Level Up Both. It is in the [`charactermancer`](charactermancer/) folder. Its manifest URL:
+
+```
+https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/charactermancer/module.json
+```
+
 ## Delvebound (UESTRPG) for dnd5e
 
 **Delvebound (UESTRPG) for dnd5e** (module id `delvebound-dnd5e`) layers the UESTRPG / Delvebound rules onto dnd5e, with Tamriel attribute names, magicka instead of spell slots, birthsigns and a themed character sheet, in the [`delvebound`](delvebound/) folder. Its manifest URL:
