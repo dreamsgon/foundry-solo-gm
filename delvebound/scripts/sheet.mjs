@@ -1,4 +1,5 @@
 import { BIRTHSIGNS, MODULE_ID, loc } from "./constants.mjs";
+import { addFeatureSectionButtons } from "./section-add.mjs";
 import { costForLevel, getMagicka, magickaCosts, restoreMagicka, setMagicka } from "./magicka.mjs";
 import { THEMES, applyTheme, currentTheme } from "./theme.mjs";
 import { applyEmblem, artFor, artHTML, tamrielicSchool } from "./art.mjs";
@@ -94,6 +95,7 @@ export function registerSheets() {
       this.#renderStamina(el, editMode);
       this.#renderSpellCosts(el);
       this.#renderArt(el);
+      addFeatureSectionButtons(this);
     }
 
     /** Theme emblem in the header, attribute and vitals art, and Tamrielic school marks on spells. */
