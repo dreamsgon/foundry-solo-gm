@@ -523,3 +523,17 @@
 
 /* Keep the title bar (the drag handle) above the sheet: dnd5e pulls the content up under it. */
 .dnd5e2.sheet.delve-sheet:not(.minimized) > .window-header { z-index: 1; }
+
+/* + button on each Features section header (section-add.mjs). */
+.dnd5e2.sheet.actor .items-header .section-add {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-inline: 4px 8px;
+  padding: 0;
+  font-size: 11px;
+  color: inherit;
+  opacity: 0.6;
+}
+.dnd5e2.sheet.actor .items-header .section-add:hover,
+.dnd5e2.sheet.actor .items-header .section-add:focus-visible { opacity: 1; }

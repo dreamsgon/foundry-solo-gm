@@ -52,3 +52,17 @@
 
 /* Ability score save labels: keep them inside their cards. */
 .dnd5e2.me5e-sheet .me5e-save { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+
+/* + button on each Features section header (section-add.mjs). */
+.dnd5e2.sheet.actor .items-header .section-add {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-inline: 4px 8px;
+  padding: 0;
+  font-size: 11px;
+  color: inherit;
+  opacity: 0.6;
+}
+.dnd5e2.sheet.actor .items-header .section-add:hover,
+.dnd5e2.sheet.actor .items-header .section-add:focus-visible { opacity: 1; }

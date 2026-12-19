@@ -1,4 +1,5 @@
 import { applySheetColors } from "../sheet-colors.mjs";
+import { addFeatureSectionButtons } from "../section-add.mjs";
 import { sheetThemeClass } from "../sheet-themes.mjs";
 import { MODULE_ID } from "../constants.mjs";
 import {
@@ -402,6 +403,7 @@ function ME5eSheetMixin(Base, { firstTab, profile = false }) {
         this._renderReputation(el);
         this._renderAbilitySaves(el);
       }
+      addFeatureSectionButtons(this);
 
       // Tech points are stored as "spent" but edited as "remaining".
       const techInput = el.querySelector(".me5e-combat input[data-me5e-tech]");
