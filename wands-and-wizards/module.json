@@ -289,7 +289,7 @@
       ]
     }
   ],
-  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/wands-and-wizards-v0.9.0/wands-and-wizards.zip",
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/wands-and-wizards-v0.10.0/wands-and-wizards.zip",
   "url": "https://github.com/dreamsgon/foundry-solo-gm",
   "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/wands-and-wizards/module.json"
 }

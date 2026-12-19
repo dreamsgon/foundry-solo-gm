@@ -21,6 +21,8 @@ jobs:
         run: |
           version=$(jq -r .version wands-and-wizards/module.json)
           tag="wands-and-wizards-v$version"
+          download=$(jq -r .download wands-and-wizards/module.json)
+          case "$download" in */download/$tag/*) ;; *) echo "::error::module.json download ($download) does not point at $tag. Foundry would install the old zip."; exit 1;; esac
           if gh release view "$tag" >/dev/null 2>&1; then echo "$tag already released"; exit 0; fi
           (cd wands-and-wizards && zip -r ../wands-and-wizards.zip module.json README.md scripts styles templates lang fonts packs -x 'packs/*/LOCK' -x 'packs/*/LOG*')
           cp wands-and-wizards/module.json wands-and-wizards.json
