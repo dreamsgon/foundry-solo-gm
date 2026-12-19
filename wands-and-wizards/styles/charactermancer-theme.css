@@ -1,0 +1,104 @@
+/* The Charactermancer in the Wands & Wizards look: parchment and the house colours, or leather in dark mode.
+   The house colours (--wnw-house-*) are set on the window from the character's sheet theme or the house being picked. */
+.charactermancer.wnw-cm {
+  --wnw-house-primary: #3b2a1a;
+  --wnw-house-secondary: #c9a45c;
+  --wnw-house-ink: #f5e9cf;
+  --wnw-house-text: #3b2a1a;
+  --wnw-cm-parchment: #efe0bd;
+  --wnw-cm-parchment-deep: #dcc597;
+  --wnw-cm-ink: #2b1d10;
+  --wnw-cm-ink-soft: #5a4630;
+  --wnw-cm-brass: #a8843f;
+
+  --cm-bg: var(--wnw-cm-parchment);
+  --cm-bg-image:
+    radial-gradient(ellipse at 20% 0%, rgb(255 250 236 / 70%), transparent 60%),
+    radial-gradient(ellipse at 85% 100%, rgb(70 45 15 / 18%), transparent 55%),
+    linear-gradient(180deg, var(--wnw-cm-parchment), var(--wnw-cm-parchment-deep));
+  --cm-panel: rgb(255 250 236 / 55%);
+  --cm-panel-2: rgb(255 250 236 / 80%);
+  --cm-line: color-mix(in srgb, var(--wnw-cm-brass) 55%, transparent);
+  --cm-text: var(--wnw-cm-ink);
+  --cm-muted: var(--wnw-cm-ink-soft);
+  --cm-accent: var(--wnw-house-primary);
+  --cm-accent-text: var(--wnw-house-ink);
+  --cm-highlight: color-mix(in srgb, var(--wnw-house-text) 80%, var(--wnw-cm-brass));
+  --cm-good: #3f7a3a;
+  --cm-bad: #9b2a1f;
+  --cm-font: "WNW Fell", "IM Fell English", "Palatino Linotype", Georgia, serif;
+  --cm-font-head: "WNW Cinzel Decorative", "Cinzel", "Palatino Linotype", serif;
+  --cm-radius: 3px;
+  color-scheme: light;
+}
+
+.charactermancer.wnw-cm[data-wnw-font="garamond"] {
+  --cm-font: "EB Garamond", Garamond, "Palatino Linotype", Georgia, serif;
+}
+
+.charactermancer.wnw-cm[data-wnw-paper="clean"] { --cm-bg-image: none; }
+.charactermancer.wnw-cm[data-wnw-paper="aged"] { --wnw-cm-parchment: #e6d0a1; --wnw-cm-parchment-deep: #cfae74; }
+.charactermancer.wnw-cm[data-wnw-paper="vellum"] { --wnw-cm-parchment: #f6f0e2; --wnw-cm-parchment-deep: #e8dcc2; }
+
+/* Dark mode: the window's own choice, or Foundry's when the window has none. */
+.charactermancer.wnw-cm.theme-dark,
+.theme-dark .charactermancer.wnw-cm:not(.theme-light) {
+  --wnw-cm-parchment: #2a2119;
+  --wnw-cm-parchment-deep: #17120d;
+  --wnw-cm-ink: #eee0c4;
+  --wnw-cm-ink-soft: #bfae8f;
+  --wnw-cm-brass: #b8944c;
+  --cm-bg-image:
+    radial-gradient(ellipse at 20% 0%, rgb(255 220 160 / 7%), transparent 60%),
+    linear-gradient(180deg, var(--wnw-cm-parchment), var(--wnw-cm-parchment-deep));
+  --cm-panel: rgb(48 38 28 / 70%);
+  --cm-panel-2: #342920;
+  --cm-accent: color-mix(in srgb, var(--wnw-house-glow, var(--wnw-house-secondary)) 85%, white);
+  --cm-accent-text: #1a130d;
+  --cm-highlight: var(--wnw-house-glow, var(--wnw-house-secondary));
+  --cm-good: #7cc46f;
+  --cm-bad: #e0654f;
+  color-scheme: dark;
+}
+
+/* The title bar and the step rail are the house's leather and trim, like the sheet's header. */
+.charactermancer.wnw-cm .window-header {
+  background: linear-gradient(160deg, var(--wnw-house-primary), color-mix(in srgb, var(--wnw-house-primary) 55%, black));
+  color: var(--wnw-house-ink);
+  border-bottom: 2px solid var(--wnw-house-secondary);
+  font-family: var(--cm-font-head);
+}
+
+.charactermancer.wnw-cm .cm-rail {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--wnw-house-primary) 88%, black), color-mix(in srgb, var(--wnw-house-primary) 60%, black));
+  border-bottom: 2px solid var(--wnw-house-secondary);
+}
+
+.charactermancer.wnw-cm .cm-rail-step {
+  color: var(--wnw-house-ink);
+  font-family: "WNW Fell SC", "IM Fell English SC", var(--cm-font);
+  font-size: 15px;
+}
+.charactermancer.wnw-cm .cm-rail-step.active {
+  color: var(--wnw-house-ink);
+  border-color: var(--wnw-house-secondary);
+  background: color-mix(in srgb, var(--wnw-house-secondary) 30%, transparent);
+  opacity: 1;
+}
+.charactermancer.wnw-cm .cm-rail-step.active .cm-rail-num {
+  background: var(--wnw-house-secondary);
+  border-color: var(--wnw-house-secondary);
+  color: var(--wnw-house-primary);
+}
+.charactermancer.wnw-cm .cm-rail-num { border-color: var(--wnw-house-secondary); }
+.charactermancer.wnw-cm .cm-rail-step.done .cm-rail-num {
+  background: var(--wnw-house-secondary);
+  color: var(--wnw-house-primary);
+}
+
+.charactermancer.wnw-cm .cm-chip-name { color: var(--cm-highlight); }
+
+.charactermancer.wnw-cm .cm-detail h2,
+.charactermancer.wnw-cm .cm-review h2 {
+  border-bottom: 1px solid var(--cm-line);
+}
