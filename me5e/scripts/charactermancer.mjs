@@ -1,8 +1,9 @@
 /*
  * Charactermancer: a guided, step-by-step character builder for dnd5e worlds.
  *
- * Shared by the ME5e and Delvebound modules: keep the copies in me5e/scripts and delvebound/scripts the same.
- * Everything that differs between the two (compendiums, words, extra steps, theme, currency) comes in through the
+ * Shared by the ME5e, Delvebound and Wands & Wizards modules: keep the copies in me5e/scripts, delvebound/scripts and
+ * wands-and-wizards/scripts the same.
+ * Everything that differs between them (compendiums, words, extra steps, theme, currency) comes in through the
  * config passed to registerCharactermancer() from each module's charactermancer-config.mjs.
  *
  * The builder only makes choices that dnd5e's own advancement windows don't: name and portrait, species, class,
@@ -132,6 +133,9 @@ export const CM_STRINGS = {
   Applying: "Applying {item}",
   SkippedAdvancement: "You closed the window for {item}, so it was not added.",
   Done: "{name} is ready.",
+  OnSheet: "On the sheet",
+  OnSheetHint: "This is already on the character, so it is kept as it is. Pick another to add that one too.",
+  KeptOnSheet: "{item} is already on the sheet",
   // Powers
   PowersHint: "Pick the {spells} your character knows or has prepared. Your class's list is shown, up to the highest level you can cast.",
   PowersGuide: "Guide: {list}",
@@ -231,6 +235,8 @@ export class Charactermancer extends ApplicationV2 {
     this.indexes = {};
     this.docs = new Map();
     this.cmState = this.#initialState();
+    this.onSheet = new Map();
+    if ( actor && !levelUp ) this.#adoptExisting();
     this.filters = { homebrew: config.showHomebrewDefault ?? true, search: {} };
   }
 
@@ -292,6 +298,31 @@ export class Charactermancer extends ApplicationV2 {
     };
   }
 
+  /**
+   * Building on a character that already has some of its picks (a house or species dropped on the sheet, scores typed
+   * in): those items count as picked and are kept, and the scores carry over as Manual.
+   */
+  #adoptExisting() {
+    const actor = this.actor;
+    for ( const step of this.steps.filter(st => st.kind === "pick") ) {
+      const item = actor.items.find(i => step.types.includes(i.type) && (!step.filter || step.filter(i)));
+      if ( !item ) continue;
+      this.cmState.picks[step.id] = item.uuid;
+      this.docs.set(item.uuid, item);
+      this.onSheet.set(step.id, item);
+    }
+    const abilities = actor.system?.abilities ?? {};
+    if ( ABILITY_KEYS.some(k => (abilities[k]?.value ?? 10) !== 10) ) {
+      this.cmState.abilities.method = "manual";
+      for ( const k of ABILITY_KEYS ) this.cmState.abilities.manual[k] = abilities[k]?.value ?? 10;
+    }
+  }
+
+  /** Is this pick an item the character already has? */
+  isOnSheet(uuid) {
+    return !!uuid && [...this.onSheet.values()].some(i => i.uuid === uuid);
+  }
+
   /** Text for a key: the module's override, then its lang file, then English. */
   t(key, data) {
     let text = this.cm.strings?.[key];
@@ -306,6 +337,9 @@ export class Charactermancer extends ApplicationV2 {
   /** The steps before Create, with the module's extra steps after background. */
   get steps() {
     const extra = (this.cm.extraSteps ?? []).map(s => ({ ...s, kind: "pick" }));
+    // An optional pick with nothing to pick from (no compendiums, no world items, nothing on the sheet) is left out.
+    const empty = st => !st.required && !(st.packs ?? []).length && !this.onSheet?.has(st.id)
+      && ((st.includeWorld === false) || !(game.items ?? []).some(i => st.types.includes(i.type)));
     return [
       { id: "identity", label: this.t("StepIdentity"), icon: "fa-solid fa-id-card" },
       { id: "species", label: this.t("StepSpecies"), icon: "fa-solid fa-dna", kind: "pick", ...this.cm.species, required: true },
@@ -316,7 +350,7 @@ export class Charactermancer extends ApplicationV2 {
       { id: "equipment", label: this.t("StepEquipment"), icon: "fa-solid fa-suitcase" },
       { id: "story", label: this.t("StepStory"), icon: "fa-solid fa-feather" },
       { id: "review", label: this.t("StepReview"), icon: "fa-solid fa-check-double" }
-    ];
+    ].filter(st => (st.kind !== "pick") || !empty(st));
   }
 
   get step() {
@@ -414,6 +448,7 @@ export class Charactermancer extends ApplicationV2 {
   _onRender(context, options) {
     super._onRender?.(context, options);
     const root = this.element;
+    this.cm.onRender?.(root, this);
     // Plain inputs write straight into state; only some of them need a re-render.
     root.querySelectorAll("[data-cm-field]").forEach(input => {
       input.addEventListener("change", ev => this.#onField(ev));
@@ -577,6 +612,12 @@ export class Charactermancer extends ApplicationV2 {
         list += group.map(g => row(g, true)).join("");
       }
     }
+    const kept = this.onSheet.get(step.id);
+    if ( kept ) {
+      list = `<li class="cm-item ${kept.uuid === chosen ? "selected" : ""}" data-action="cmPick" data-step="${step.id}" data-uuid="${esc(kept.uuid)}"
+        data-search="${esc(kept.name.toLowerCase())}" data-tooltip="${esc(this.t("OnSheetHint"))}"><img src="${esc(kept.img || "icons/svg/item-bag.svg")}" alt="">
+        <span class="cm-item-name">${esc(kept.name)}</span><span class="cm-tag">${esc(this.t("OnSheet"))}</span></li>${list}`;
+    }
     if ( !step.required ) {
       list = `<li class="cm-item cm-none ${!chosen ? "selected" : ""}" data-action="cmPick" data-step="${step.id}" data-uuid="" data-search="">
         <i class="fa-solid fa-ban"></i><span class="cm-item-name">${esc(step.noneLabel ?? this.t(step.id === "background" ? "NoBackground" : "None"))}</span></li>${list}`;
@@ -696,7 +737,7 @@ export class Charactermancer extends ApplicationV2 {
     const factRows = facts.map(([k, v, raw]) => `<dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd>`).join("");
     const extra = this.cm.detailExtra ? await this.cm.detailExtra(step.id, doc, this) : "";
     return `<header class="cm-detail-head"><img src="${esc(doc.img)}" alt=""><div><h2>${esc(doc.name)}</h2>
-      <small>${esc(doc.pack ? game.packs.get(doc.pack)?.metadata.label ?? "" : this.t("World"))}</small></div></header>
+      <small>${esc(this.isOnSheet(doc.uuid) ? this.t("OnSheet") : (doc.pack ? game.packs.get(doc.pack)?.metadata.label ?? "" : this.t("World")))}</small></div></header>
       ${factRows ? `<dl class="cm-facts">${factRows}</dl>` : ""}${extra}
       <div class="cm-description">${description}</div>`;
   }
@@ -711,7 +752,7 @@ export class Charactermancer extends ApplicationV2 {
     let points = 0;
     for ( const uuid of Object.values(this.cmState.picks) ) {
       const doc = this.docs.get(uuid);
-      if ( !doc || doc.type === "class" ) continue;
+      if ( !doc || doc.type === "class" || this.isOnSheet(uuid) ) continue;
       for ( const adv of advancementsOf(doc) ) {
         if ( adv.type !== "AbilityScoreImprovement" ) continue;
         if ( (adv.level ?? cfgOf(adv).level ?? 0) > 1 ) continue;
@@ -829,7 +870,12 @@ export class Charactermancer extends ApplicationV2 {
 
   /** The items whose starting equipment applies: the class and the background. */
   #equipmentSources() {
-    return ["class", "background"].map(id => ({ id, doc: this.picked(id) })).filter(s => s.doc);
+    const sources = ["class", "background"].map(id => ({ id, doc: this.picked(id) })).filter(s => s.doc);
+    // A module can give every new character a purse of its own (wealth formula only, no gear).
+    const purse = this.cm.startingPurse;
+    if ( purse?.wealth ) sources.push({ id: "purse", doc: { name: purse.name ?? this.t("Money"), img: purse.img ?? "icons/svg/coins.svg",
+      system: { wealth: String(purse.wealth), startingEquipment: [] } } });
+    return sources;
   }
 
   async #prepareEquipment() {
@@ -1151,6 +1197,10 @@ export class Charactermancer extends ApplicationV2 {
     for ( const id of order ) {
       const uuid = s.picks[id];
       if ( !uuid ) continue;
+      if ( this.isOnSheet(uuid) ) {
+        this.#log(`<i class="fa-solid fa-check"></i> ${esc(this.t("KeptOnSheet", { item: this.docs.get(uuid)?.name ?? "" }))}`);
+        continue;
+      }
       const itemData = await this.#itemData(uuid);
       if ( !itemData ) continue;
       if ( itemData.type === "class" ) itemData.system.levels = s.level;
@@ -1235,6 +1285,13 @@ export class Charactermancer extends ApplicationV2 {
         if ( !e?.uuid ) continue;
         uuids.add(e.uuid);
         if ( !classOf.has(e.uuid) ) classOf.set(e.uuid, c);
+      }
+    }
+    // A module whose spells aren't in dnd5e spell lists names them itself.
+    for ( const c of classes ) {
+      for ( const uuid of (await this.cm.spellUuids?.(actor, c, this)) ?? [] ) {
+        uuids.add(uuid);
+        if ( !classOf.has(uuid) ) classOf.set(uuid, c);
       }
     }
     // Spells the character already has are left out.
@@ -1655,7 +1712,7 @@ export class Charactermancer extends ApplicationV2 {
 
   static async #onRollWealth(event, target) {
     const id = target.dataset.source;
-    const doc = this.picked(id);
+    const doc = this.#equipmentSources().find(src => src.id === id)?.doc;
     if ( !doc?.system?.wealth ) return;
     const roll = await new Roll(String(doc.system.wealth)).evaluate();
     this.cmState.equipment.wealth[id] = roll.total;

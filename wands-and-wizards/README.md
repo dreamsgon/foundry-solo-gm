@@ -96,6 +96,35 @@ Characters made with 0.1.0 keep working: an old house choice still colours the s
 
 **Re-themed tabs:** Studies (skills & traits), School Trunk (inventory), Talents (features), Spellbook, Enchantments (effects), Chronicle (biography).
 
+## Charactermancer
+
+A step-by-step character builder. Open it with the **Charactermancer** button at the top of the Actors sidebar, from
+the header of any character sheet, or with `game.modules.get("wands-and-wizards").api.openCharactermancer(actor?)`.
+
+1. **Identity**: name, portrait and token, starting level (1 to 20), and looks.
+2. **House**, **Casting Style**, **Background** and **Wand**: searchable lists with each pick's full text. The window
+   takes on the colours of the house you pick. Backgrounds and the Witches & Snitches houses and styles only show
+   when the Witches & Snitches setting is on (a "Show W&S" switch hides them again).
+3. **Abilities**: Standard Array, Point Buy, Roll 4d6 or Manual, with your house's fixed bonuses.
+4. **Equipment**: a Gringotts vault of 4d4 × 10 Galleons and a Diagon Alley shop (wands, cloaks, tools, potions,
+   ingredients and the homebrew wares).
+5. **Story** and **Review**, then **Create**. dnd5e's own windows open for the house, background and casting style,
+   so skills, ability increases, your **school of magic**, hit points and features are chosen as usual. The wand is
+   equipped; set its wood, length and flexibility on the Wizard tab.
+6. **Spells**: every spell you may learn, up to the highest level you can cast, with your style's cantrips and spells
+   known as a guide. Spells kept for a school of magic only show if you study it; Witches & Snitches lists show with
+   the schools whose text names them.
+
+**On an existing sheet.** A blank or half-made character (say, a house already dropped on it) opens the builder with
+what it has: the house is kept as it is and marked "On the sheet", and its ability scores carry over as Manual.
+
+**Level Up.** A character with a casting style gets **Level Up** in the sheet header instead. It shows the level and
+XP, a button to level each style, and **Add a casting style** to multiclass (or add a gestalt style when gestalt
+rules are on). dnd5e's level-up window makes the choices, then you pick new spells.
+
+The builder (`scripts/charactermancer.mjs`, `styles/charactermancer.css`) is shared with the ME5e and Delvebound
+modules; keep the copies the same.
+
 ## Sheet themes
 
 Each player can give their own character's sheet its own look. Open the character sheet and click the **palette** button in the title bar (only owners of the character see it). Then pick:

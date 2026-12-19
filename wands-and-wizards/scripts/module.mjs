@@ -1,4 +1,5 @@
 import * as D from "./data.mjs";
+import { openWnwCharactermancer, registerWnwCharactermancer } from "./charactermancer-config.mjs";
 
 const { MODULE_ID } = D;
 const TEMPLATES = `modules/${MODULE_ID}/templates`;
@@ -412,7 +413,7 @@ export function getTheme(actor, settings) {
  * @param {HTMLElement} el
  * @param {object} theme  From getTheme.
  */
-function applyTheme(el, theme) {
+export function applyTheme(el, theme) {
   el.style.setProperty("--wnw-house-primary", theme.colors[0]);
   el.style.setProperty("--wnw-house-secondary", theme.colors[1]);
   el.style.setProperty("--wnw-house-ink", theme.ink);
@@ -1681,6 +1682,7 @@ function defineSheet(Base) {
 /* -------------------------------------------- */
 
 Hooks.once("init", () => {
+  registerWnwCharactermancer();
   game.settings.register(MODULE_ID, "hideDeprecatedSkills", {
     name: "WNW.Settings.HideSkills.Name",
     hint: "WNW.Settings.HideSkills.Hint",
@@ -1776,6 +1778,7 @@ Hooks.once("init", () => {
     label: "WNW.SheetLabel"
   });
   game.modules.get(MODULE_ID).api = { sheet: Sheet, data: D, detectCastingStyle, sorceryMax, corruptionTier, getHouse, getWand, getTheme, getThemeSettings,
+    applyTheme, openCharactermancer: openWnwCharactermancer,
     gestaltSchoolOf, isGestaltSchool, gestaltClassOf, isGestaltClass };
 });
 
