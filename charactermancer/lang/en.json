@@ -1,0 +1,9 @@
+{
+  "CHARMANCER.Settings.Rules.Name": "Rules",
+  "CHARMANCER.Settings.Rules.Hint": "Which of dnd5e's own compendiums the Charactermancer lists species, classes, backgrounds and gear from.",
+  "CHARMANCER.Settings.Rules.2024": "2024 rules (SRD 5.2)",
+  "CHARMANCER.Settings.Rules.2014": "2014 rules (SRD 5.1)",
+  "CHARMANCER.Settings.Rules.Both": "Both",
+  "CHARMANCER.Settings.OtherPacks.Name": "Include other compendiums",
+  "CHARMANCER.Settings.OtherPacks.Hint": "Also list species, classes, backgrounds and gear from every other Item compendium in this world (other modules' content and your own). They can be hidden in the window with \"Show other compendiums\"."
+}

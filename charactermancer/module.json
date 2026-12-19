@@ -1,0 +1,50 @@
+{
+  "id": "charactermancer-dnd5e",
+  "title": "Charactermancer for dnd5e",
+  "description": "A step-by-step character builder and on-sheet Level Up for dnd5e: species, class, background, ability scores, starting gear and money, story, then dnd5e's own advancement windows and new spells. Level Up levels any class or adds one, with Level Up Both and Catch Up for gestalt characters when the Gestalt Characters module is on.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Dreams"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "gestalt-dnd5e",
+        "type": "module",
+        "reason": "Gestalt characters: Level Up Both and Catch Up in the Level Up window."
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/charactermancer.css",
+    "styles/charactermancer-theme.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/dreamsgon/foundry-solo-gm",
+  "manifest": "https://raw.githubusercontent.com/dreamsgon/foundry-solo-gm/main/charactermancer/module.json",
+  "download": "https://github.com/dreamsgon/foundry-solo-gm/releases/download/charactermancer-dnd5e-v0.1.0/charactermancer-dnd5e.zip"
+}

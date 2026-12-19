@@ -1,0 +1,37 @@
+/* The Charactermancer in dnd5e's own look: parchment, ink and gold in the light theme, slate and gold in the dark. */
+.charactermancer.dnd5e-cm {
+  --cm-bg: #f3efe6;
+  --cm-panel: #fbf8f1;
+  --cm-panel-2: #ece5d6;
+  --cm-line: #cbbf9f;
+  --cm-text: #2b2620;
+  --cm-muted: #6e6455;
+  --cm-accent: #9f7a2e;
+  --cm-accent-text: #fff;
+  --cm-highlight: #9b2c1f;
+  --cm-good: #3c8a4a;
+  --cm-bad: #b53a2a;
+  --cm-font: var(--dnd5e-font-roboto, "Roboto", sans-serif);
+  --cm-font-head: var(--dnd5e-font-modesto, "Modesto Condensed", serif);
+  --cm-radius: 4px;
+  color-scheme: light;
+}
+
+.charactermancer.dnd5e-cm.theme-dark,
+body.theme-dark .charactermancer.dnd5e-cm:not(.theme-light) {
+  --cm-bg: #1d1f24;
+  --cm-panel: #25282e;
+  --cm-panel-2: #2e3239;
+  --cm-line: #474b52;
+  --cm-text: #ece8df;
+  --cm-muted: #a39d90;
+  --cm-accent: #c9a24a;
+  --cm-accent-text: #1d1f24;
+  --cm-highlight: #e07a5f;
+  --cm-good: #6cc07a;
+  --cm-bad: #e0604f;
+  color-scheme: dark;
+}
+
+.charactermancer.dnd5e-cm .cm-step-identity h2,
+.charactermancer.dnd5e-cm .cm-lu-head h2 { font-size: 28px; letter-spacing: 0.02em; }

@@ -837,6 +837,8 @@
   overflow-y: auto;
   padding: 12px 14px;
 }
+/* The window scrolls; its parts keep their own height instead of being squeezed to fit. */
+.charactermancer .cm-levelup > * { flex: none; }
 
 .charactermancer .cm-lu-head {
   display: flex;
@@ -871,7 +873,12 @@
   padding: 10px 12px;
   line-height: 1.3;
   background: var(--cm-panel);
+  /* Foundry gives buttons a fixed height; a card grows with its text. */
+  height: auto;
+  min-height: 64px;
+  white-space: normal;
 }
+.charactermancer .cm-lu-card > :is(strong, span, small) { grid-column: 2; display: block; min-width: 0; overflow-wrap: anywhere; }
 
 .charactermancer .cm-lu-card > i,
 .charactermancer .cm-lu-card > img {
