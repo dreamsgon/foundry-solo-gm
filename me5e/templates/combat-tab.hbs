@@ -161,7 +161,7 @@
                         {{#each heat.pips}}<span class="pip {{#if filled}}filled{{/if}}"></span>{{/each}}
                     </span>
                     <span class="label">{{ heat.value }}/{{ heat.max }}</span>
-                    {{else}}
+                    {{else unless melee}}
                     <span class="me5e-chip muted">{{ localize "ME5E.Heat.None" }}</span>
                     {{/if}}
                 </div>
@@ -169,7 +169,11 @@
                     {{#if canAttack}}
                     <button type="button" class="me5e-btn primary" data-action="me5eAttack"
                             {{#if heat.empty}}disabled{{/if}}>
+                        {{#if melee}}
+                        <i class="fa-solid fa-hand-fist" inert></i> {{ localize "ME5E.Sheet.Strike" }}
+                        {{else}}
                         <i class="fa-solid fa-crosshairs" inert></i> {{ localize "ME5E.Sheet.Fire" }}
+                        {{/if}}
                     </button>
                     {{/if}}
                     {{#each extra}}

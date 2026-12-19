@@ -312,6 +312,8 @@ function ME5eSheetMixin(Base, { firstTab, profile = false }) {
           heat: heat ? { ...heat, pips: pips(heat.value, heat.max), empty: heat.value <= 0 } : null,
           vented: item.system.properties?.has?.("vnt"),
           canAttack: !!attack,
+          // Blades, omni-blades and fists swing; guns fire.
+          melee: (attack?.attack?.type?.value ?? (/^(melee|natural|simpleM|martialM)$/.test(item.system.type?.value ?? "") ? "melee" : "")) === "melee",
           canMod: canTakeMods(item),
           extra
         };
