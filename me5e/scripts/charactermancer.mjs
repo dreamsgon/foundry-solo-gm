@@ -228,7 +228,7 @@ export class Charactermancer extends ApplicationV2 {
     this.phase = levelUp ? "levelup" : "plan";
     this.indexes = {};
     this.docs = new Map();
-    this.state = this.#initialState();
+    this.cmState = this.#initialState();
     this.filters = { homebrew: config.showHomebrewDefault ?? true, search: {} };
   }
 
@@ -323,7 +323,7 @@ export class Charactermancer extends ApplicationV2 {
 
   /** The picked document for a step, if it is loaded. */
   picked(stepId) {
-    const uuid = this.state.picks[stepId];
+    const uuid = this.cmState.picks[stepId];
     return uuid ? this.docs.get(uuid) ?? null : null;
   }
 
@@ -377,7 +377,7 @@ export class Charactermancer extends ApplicationV2 {
     const step = this.step;
     if ( (this.phase === "plan") && step?.kind === "pick" ) await this.loadIndex(step);
     // Keep every pick loaded, for the summary and the ability bonuses.
-    for ( const uuid of Object.values(this.state.picks) ) await this.loadDoc(uuid);
+    for ( const uuid of Object.values(this.cmState.picks) ) await this.loadDoc(uuid);
     if ( this.phase === "plan" && step?.id === "equipment" ) await this.#prepareEquipment();
     if ( this.phase === "powers" ) await this.#preparePowers();
     if ( this.phase === "levelup" ) await this.loadIndex(this.#classStep());
@@ -418,7 +418,7 @@ export class Charactermancer extends ApplicationV2 {
     });
     root.querySelectorAll("[data-cm-live]").forEach(input => {
       input.addEventListener("input", ev => {
-        foundry.utils.setProperty(this.state, ev.currentTarget.dataset.cmField, ev.currentTarget.value);
+        foundry.utils.setProperty(this.cmState, ev.currentTarget.dataset.cmField, ev.currentTarget.value);
         this.#refreshNav();
       });
     });
@@ -447,7 +447,7 @@ export class Charactermancer extends ApplicationV2 {
   }
 
   #footerHTML() {
-    const s = this.state;
+    const s = this.cmState;
     const chip = (id, icon) => {
       const doc = this.picked(id);
       return doc ? `<span class="cm-chip"><i class="${icon}"></i>${esc(doc.name)}</span>` : "";
@@ -488,7 +488,7 @@ export class Charactermancer extends ApplicationV2 {
   /* -------------------------------------------- */
 
   #stepValid(step) {
-    const s = this.state;
+    const s = this.cmState;
     switch ( step.id ) {
       case "identity": return !!s.name.trim();
       case "abilities": return this.#abilitiesValid();
@@ -499,7 +499,7 @@ export class Charactermancer extends ApplicationV2 {
   }
 
   #stepDone(step) {
-    if ( step.kind === "pick" ) return !!this.state.picks[step.id];
+    if ( step.kind === "pick" ) return !!this.cmState.picks[step.id];
     if ( step.id === "review" ) return false;
     return this.#stepValid(step) && this.steps.indexOf(step) < this.stepIndex;
   }
@@ -518,7 +518,7 @@ export class Charactermancer extends ApplicationV2 {
   /* -------------------------------------------- */
 
   #identityHTML() {
-    const s = this.state;
+    const s = this.cmState;
     const img = s.img || "icons/svg/mystery-man.svg";
     const field = (key, label, value, extra = "") => `<label class="cm-field"><span>${esc(label)}</span>
       <input type="text" data-cm-field="${key}" value="${esc(value)}" ${extra}></label>`;
@@ -552,8 +552,8 @@ export class Charactermancer extends ApplicationV2 {
   /* -------------------------------------------- */
 
   async #pickHTML(step) {
-    const entries = (this.indexes[step.id] ?? []).filter(e => this.filters.homebrew || !e.homebrew || (this.state.picks[step.id] === e.uuid));
-    const chosen = this.state.picks[step.id];
+    const entries = (this.indexes[step.id] ?? []).filter(e => this.filters.homebrew || !e.homebrew || (this.cmState.picks[step.id] === e.uuid));
+    const chosen = this.cmState.picks[step.id];
     const anyHomebrew = (this.indexes[step.id] ?? []).some(e => e.homebrew);
 
     // Group variants ("Khajiit (Ohmes)") under their base name.
@@ -647,11 +647,11 @@ export class Charactermancer extends ApplicationV2 {
         if ( list.length ) facts.push([adv.title || (kind ? this.t(kind) : this.t("Grants")), list.join("; ")]);
       }
       if ( adv.type === "Subclass" ) facts.push([this.t("Features"), this.t("SubclassAt", { n: adv.level ?? cfgOf(adv).level ?? 3 })]);
-      if ( adv.type === "ItemGrant" && lvl <= Math.max(1, this.state.level) ) {
+      if ( adv.type === "ItemGrant" && lvl <= Math.max(1, this.cmState.level) ) {
         const names = (cfgOf(adv).items ?? []).map(i => fromUuidSync(i.uuid ?? i)?.name).filter(_ => _);
         if ( names.length ) facts.push([adv.title || this.t(doc.type === "class" ? "Features" : "Traits"), names.join(", ")]);
       }
-      if ( adv.type === "ItemChoice" && lvl <= Math.max(1, this.state.level) && adv.title ) {
+      if ( adv.type === "ItemChoice" && lvl <= Math.max(1, this.cmState.level) && adv.title ) {
         facts.push([adv.title, this.t("SkillChoice", { n: Object.values(cfgOf(adv).choices ?? {})[0]?.count ?? 1,
           list: (cfgOf(adv).pool ?? []).map(p => fromUuidSync(p.uuid ?? p)?.name).filter(_ => _).join(", ") || "..." })]);
       }
@@ -707,7 +707,7 @@ export class Charactermancer extends ApplicationV2 {
   #fixedBonuses() {
     const out = Object.fromEntries(ABILITY_KEYS.map(k => [k, 0]));
     let points = 0;
-    for ( const uuid of Object.values(this.state.picks) ) {
+    for ( const uuid of Object.values(this.cmState.picks) ) {
       const doc = this.docs.get(uuid);
       if ( !doc || doc.type === "class" ) continue;
       for ( const adv of advancementsOf(doc) ) {
@@ -722,7 +722,7 @@ export class Charactermancer extends ApplicationV2 {
 
   /** The base scores (before bonuses) for the current method, or null for unassigned. */
   baseScores() {
-    const a = this.state.abilities;
+    const a = this.cmState.abilities;
     const out = {};
     for ( const k of ABILITY_KEYS ) {
       if ( a.method === "pointbuy" ) out[k] = a.pointBuy[k];
@@ -738,18 +738,18 @@ export class Charactermancer extends ApplicationV2 {
 
   #pointsSpent() {
     const pb = this.cm.pointBuy ?? POINT_BUY;
-    return ABILITY_KEYS.reduce((sum, k) => sum + (pb.cost[this.state.abilities.pointBuy[k]] ?? 0), 0);
+    return ABILITY_KEYS.reduce((sum, k) => sum + (pb.cost[this.cmState.abilities.pointBuy[k]] ?? 0), 0);
   }
 
   #abilitiesValid() {
-    const a = this.state.abilities;
+    const a = this.cmState.abilities;
     if ( a.method === "pointbuy" ) return this.#pointsSpent() <= (this.cm.pointBuy ?? POINT_BUY).budget;
     if ( a.method === "roll" && a.rolls.length < 6 ) return false;
     return Object.values(this.baseScores()).every(v => v !== null);
   }
 
   #abilitiesHTML() {
-    const a = this.state.abilities;
+    const a = this.cmState.abilities;
     const pb = this.cm.pointBuy ?? POINT_BUY;
     const base = this.baseScores();
     const { fixed, points } = this.#fixedBonuses();
@@ -851,10 +851,10 @@ export class Charactermancer extends ApplicationV2 {
     // Roll fixed wealth amounts once, so the money is known.
     for ( const { id, doc } of this.#equipmentSources() ) {
       const formula = doc.system?.wealth;
-      if ( !formula || (this.state.equipment.wealth[id] !== undefined) ) continue;
+      if ( !formula || (this.cmState.equipment.wealth[id] !== undefined) ) continue;
       const n = Number(formula);
-      if ( Number.isFinite(n) ) this.state.equipment.wealth[id] = n;
-      else this.state.equipment.wealth[id] = null;
+      if ( Number.isFinite(n) ) this.cmState.equipment.wealth[id] = n;
+      else this.cmState.equipment.wealth[id] = null;
     }
   }
 
@@ -869,7 +869,7 @@ export class Charactermancer extends ApplicationV2 {
     const hasGear = this.#topEntries(doc).length > 0;
     if ( !hasGear ) return false;
     if ( !doc.system?.wealth ) return true;
-    return !this.state.equipment.takeWealth[id];
+    return !this.cmState.equipment.takeWealth[id];
   }
 
   /** Items that match a category entry (any martial weapon, any armor...). */
@@ -888,7 +888,7 @@ export class Charactermancer extends ApplicationV2 {
   }
 
   #entryHTML(entry, sourceId, depth = 0) {
-    const eq = this.state.equipment;
+    const eq = this.cmState.equipment;
     switch ( entry.type ) {
       case "AND":
         return `<div class="cm-eq-and">${entry.children.map(c => this.#entryHTML(c, sourceId, depth + 1)).join("")}</div>`;
@@ -914,7 +914,7 @@ export class Charactermancer extends ApplicationV2 {
 
   /** Walk the chosen starting equipment: items to add and money to give. */
   #collectEquipment() {
-    const eq = this.state.equipment;
+    const eq = this.cmState.equipment;
     const items = [];
     const money = {};
     const walk = entry => {
@@ -948,17 +948,17 @@ export class Charactermancer extends ApplicationV2 {
   }
 
   #collectEquipmentMoneyOnly() {
-    const saved = this.state.equipment.cart;
-    this.state.equipment.cart = [];
-    try { return this.#collectEquipment(); } finally { this.state.equipment.cart = saved; }
+    const saved = this.cmState.equipment.cart;
+    this.cmState.equipment.cart = [];
+    try { return this.#collectEquipment(); } finally { this.cmState.equipment.cart = saved; }
   }
 
   #cartTotal() {
-    return this.state.equipment.cart.reduce((sum, c) => sum + (c.price * c.qty), 0);
+    return this.cmState.equipment.cart.reduce((sum, c) => sum + (c.price * c.qty), 0);
   }
 
   #equipmentHTML() {
-    const eq = this.state.equipment;
+    const eq = this.cmState.equipment;
     const cur = this.#currencyLabel();
     const sources = this.#equipmentSources();
     const blocks = sources.map(({ id, doc }) => {
@@ -1007,7 +1007,7 @@ export class Charactermancer extends ApplicationV2 {
   /* -------------------------------------------- */
 
   #storyHTML() {
-    const s = this.state.story;
+    const s = this.cmState.story;
     const area = (key, label, rows = 3) => `<label class="cm-field cm-area"><span>${esc(label)}</span>
       <textarea rows="${rows}" data-cm-field="story.${key}">${esc(s[key])}</textarea></label>`;
     const prompts = this.cm.storyPrompts ? `<p class="cm-hint">${esc(this.cm.storyPrompts)}</p>` : "";
@@ -1017,7 +1017,7 @@ export class Charactermancer extends ApplicationV2 {
   }
 
   #reviewHTML() {
-    const s = this.state;
+    const s = this.cmState;
     const base = this.baseScores();
     const { fixed } = this.#fixedBonuses();
     const missing = this.#missing();
@@ -1051,7 +1051,7 @@ export class Charactermancer extends ApplicationV2 {
   #buildingHTML() {
     const log = (this.buildLog ?? []).map(l => `<li class="${l.cls ?? ""}">${l.html}</li>`).join("");
     return `<div class="cm-building"><i class="fa-solid fa-gear fa-spin"></i>
-      <h2>${esc(this.t("Building", { name: this.state.name }))}</h2><ul class="cm-log">${log}</ul></div>`;
+      <h2>${esc(this.t("Building", { name: this.cmState.name }))}</h2><ul class="cm-log">${log}</ul></div>`;
   }
 
   #log(html, cls) {
@@ -1103,7 +1103,7 @@ export class Charactermancer extends ApplicationV2 {
   }
 
   async build() {
-    const s = this.state;
+    const s = this.cmState;
     this.phase = "building";
     this.buildLog = [];
     await this.render({ force: true });
@@ -1278,10 +1278,10 @@ export class Charactermancer extends ApplicationV2 {
     }
     const label = this.t("StepPowers");
     const sections = [...byLevel].map(([lvl, list]) => `<section class="cm-spell-level"><h3>${esc(lvl ? this.t("LevelN", { n: lvl }) : this.t("Cantrips"))}</h3>
-      <ul class="cm-spell-grid">${list.map(s => `<li class="cm-spell ${this.state.spells.has(s.uuid) ? "selected" : ""}" data-action="cmToggleSpell" data-uuid="${esc(s.uuid)}"
+      <ul class="cm-spell-grid">${list.map(s => `<li class="cm-spell ${this.cmState.spells.has(s.uuid) ? "selected" : ""}" data-action="cmToggleSpell" data-uuid="${esc(s.uuid)}"
         data-search="${esc(s.name.toLowerCase())}"><img src="${esc(s.img)}" alt=""><span>${esc(s.name)}</span></li>`).join("")}</ul></section>`).join("");
     const counts = new Map();
-    for ( const u of this.state.spells ) {
+    for ( const u of this.cmState.spells ) {
       const s = this.spellChoices.find(x => x.uuid === u);
       if ( s ) counts.set(s.level, (counts.get(s.level) ?? 0) + 1);
     }
@@ -1291,7 +1291,7 @@ export class Charactermancer extends ApplicationV2 {
         ${this.spellGuide?.length ? `<p class="cm-guide">${esc(this.t("PowersGuide", { list: this.spellGuide.join(", ") }))}</p>` : ""}
         <div class="cm-list-tools"><input type="search" placeholder="${esc(this.t("Search"))}" data-cm-search="spells" value="${esc(this.filters.search.spells ?? "")}">
         <label class="cm-check"><input type="checkbox" data-cm-field="showAllSpellLevels" ${this.showAllSpellLevels ? "checked" : ""}> ${esc(this.t("ShowAllLevels"))}</label>
-        <span class="cm-chip">${esc(this.t("PowersPicked", { n: this.state.spells.size }))}${counts.size ? ` (${[...counts].sort((a, b) => a[0] - b[0]).map(([l, n]) => `${l ? l : "C"}: ${n}`).join(", ")})` : ""}</span></div>
+        <span class="cm-chip">${esc(this.t("PowersPicked", { n: this.cmState.spells.size }))}${counts.size ? ` (${[...counts].sort((a, b) => a[0] - b[0]).map(([l, n]) => `${l ? l : "C"}: ${n}`).join(", ")})` : ""}</span></div>
       </header>
       <div class="cm-spell-body cm-list" data-cm-list="spells" data-cm-scroll="spells">${sections || `<p class="cm-hint">${esc(this.t("NoSpellList"))}</p>`}</div>
       <footer class="cm-footer"><div class="cm-summary"></div><div class="cm-nav">
@@ -1350,7 +1350,7 @@ export class Charactermancer extends ApplicationV2 {
 
     // Add a class: the class list and detail, as in the builder.
     const step = this.#classStep();
-    const picked = this.state.picks.class ? await this.loadDoc(this.state.picks.class) : null;
+    const picked = this.cmState.picks.class ? await this.loadDoc(this.cmState.picks.class) : null;
     const addHTML = await this.#pickHTML(step);
     return `<div class="cm-levelup">
       <header class="cm-lu-head"><img src="${esc(actor.img)}" alt="">
@@ -1433,7 +1433,7 @@ export class Charactermancer extends ApplicationV2 {
   }
 
   static async #onAddClass() {
-    const uuid = this.state.picks.class;
+    const uuid = this.cmState.picks.class;
     if ( !uuid ) return;
     const data = await this.#itemData(uuid);
     if ( !data ) return;
@@ -1457,7 +1457,7 @@ export class Charactermancer extends ApplicationV2 {
     this.#unhookWaiting();
     this.phase = "powers";
     this.spellChoices = null;
-    this.state.spells = new Set();
+    this.cmState.spells = new Set();
     await this.#preparePowers();
     if ( !this.spellChoices?.length ) return this.#done();
     return this.render({ force: true });
@@ -1466,7 +1466,7 @@ export class Charactermancer extends ApplicationV2 {
   static #onBackToLevelUp() {
     this.#unhookWaiting();
     this.phase = "levelup";
-    delete this.state.picks.class;
+    delete this.cmState.picks.class;
     return this.render({ force: true });
   }
 
@@ -1502,7 +1502,7 @@ export class Charactermancer extends ApplicationV2 {
     if ( path.startsWith("equipment.takeWealth.") ) value = !!value;
     if ( path.startsWith("details.") || path.startsWith("story.") || (path === "tokenImg") ) rerender = false;
     if ( path === "name" ) rerender = false;
-    foundry.utils.setProperty(this.state, path, value);
+    foundry.utils.setProperty(this.cmState, path, value);
     if ( path === "name" ) this.#refreshNav();
     if ( rerender ) this.render();
   }
@@ -1512,7 +1512,7 @@ export class Charactermancer extends ApplicationV2 {
     const next = this.element.querySelector("[data-action=cmNext]");
     if ( next ) next.disabled = !this.#stepValid(this.step);
     const name = this.element.querySelector(".cm-chip-name");
-    if ( name ) name.textContent = this.state.name;
+    if ( name ) name.textContent = this.cmState.name;
   }
 
   /** Pull the values of every text field into state before moving away from a step. */
@@ -1521,7 +1521,7 @@ export class Charactermancer extends ApplicationV2 {
       if ( input.type === "radio" && !input.checked ) continue;
       const path = input.dataset.cmField;
       if ( !(input.type === "text" || input.tagName === "TEXTAREA") ) continue;
-      foundry.utils.setProperty(this.state, path, input.value);
+      foundry.utils.setProperty(this.cmState, path, input.value);
     }
   }
 
@@ -1549,17 +1549,17 @@ export class Charactermancer extends ApplicationV2 {
     const { step, uuid } = target.dataset;
     this.#harvest();
     if ( uuid ) await this.loadDoc(uuid);
-    if ( this.state.picks[step] !== (uuid || undefined) ) {
+    if ( this.cmState.picks[step] !== (uuid || undefined) ) {
       // New class or background: their equipment choices no longer apply.
       if ( ["class", "background"].includes(step) ) {
-        this.state.equipment.choice = {};
-        this.state.equipment.item = {};
-        delete this.state.equipment.wealth[step];
-        delete this.state.equipment.takeWealth[step];
+        this.cmState.equipment.choice = {};
+        this.cmState.equipment.item = {};
+        delete this.cmState.equipment.wealth[step];
+        delete this.cmState.equipment.takeWealth[step];
       }
     }
-    if ( uuid ) this.state.picks[step] = uuid;
-    else delete this.state.picks[step];
+    if ( uuid ) this.cmState.picks[step] = uuid;
+    else delete this.cmState.picks[step];
     return this.render();
   }
 
@@ -1569,9 +1569,9 @@ export class Charactermancer extends ApplicationV2 {
     const FP = foundry.applications.apps.FilePicker.implementation;
     new FP({
       type: "image",
-      current: this.state[key] || "",
+      current: this.cmState[key] || "",
       callback: path => {
-        this.state[key] = path;
+        this.cmState[key] = path;
         this.render();
       }
     }).render({ force: true });
@@ -1585,7 +1585,7 @@ export class Charactermancer extends ApplicationV2 {
       const draw = await table.draw({ displayChat: false });
       const text = (draw?.results ?? []).map(r => r.name || r.text || r.description).filter(_ => _).join(" ");
       if ( text ) {
-        this.state.name = text.replace(/<[^>]+>/g, "").trim();
+        this.cmState.name = text.replace(/<[^>]+>/g, "").trim();
         return this.render();
       }
     }
@@ -1599,15 +1599,15 @@ export class Charactermancer extends ApplicationV2 {
   }
 
   static #onMethod(event, target) {
-    this.state.abilities.method = target.dataset.method;
+    this.cmState.abilities.method = target.dataset.method;
     return this.render();
   }
 
   static #onPointBuy(event, target) {
     const pb = this.cm.pointBuy ?? POINT_BUY;
     const k = target.dataset.ability;
-    const v = Math.clamp(this.state.abilities.pointBuy[k] + Number(target.dataset.delta), pb.min, pb.max);
-    this.state.abilities.pointBuy[k] = v;
+    const v = Math.clamp(this.cmState.abilities.pointBuy[k] + Number(target.dataset.delta), pb.min, pb.max);
+    this.cmState.abilities.pointBuy[k] = v;
     return this.render();
   }
 
@@ -1618,11 +1618,11 @@ export class Charactermancer extends ApplicationV2 {
       const dice = roll.dice[0]?.results.map(r => (r.discarded || !r.active ? `(${r.result})` : String(r.result))) ?? [];
       rolls.push({ total: roll.total, dice });
     }
-    this.state.abilities.rolls = rolls;
-    this.state.abilities.assign = Object.fromEntries(ABILITY_KEYS.map(k => [k, null]));
+    this.cmState.abilities.rolls = rolls;
+    this.cmState.abilities.assign = Object.fromEntries(ABILITY_KEYS.map(k => [k, null]));
     if ( this.cm.postRollsToChat !== false ) {
       ChatMessage.implementation.create({
-        speaker: ChatMessage.implementation.getSpeaker({ alias: this.state.name || this.t("Title") }),
+        speaker: ChatMessage.implementation.getSpeaker({ alias: this.cmState.name || this.t("Title") }),
         content: `<p><strong>${esc(this.t("Title"))}</strong>: ${esc(this.t("MethodRoll"))}</p><p>${rolls.map(r => `<strong>${r.total}</strong> <small>[${esc(r.dice.join(", "))}]</small>`).join(" &middot; ")}</p>`
       });
     }
@@ -1634,7 +1634,7 @@ export class Charactermancer extends ApplicationV2 {
     const doc = this.picked(id);
     if ( !doc?.system?.wealth ) return;
     const roll = await new Roll(String(doc.system.wealth)).evaluate();
-    this.state.equipment.wealth[id] = roll.total;
+    this.cmState.equipment.wealth[id] = roll.total;
     return this.render();
   }
 
@@ -1643,14 +1643,14 @@ export class Charactermancer extends ApplicationV2 {
     if ( !item ) return;
     const left = this.#moneyTotal() - this.#cartTotal();
     if ( item.price > left && !game.user.isGM ) return ui.notifications.warn(this.t("Overspent"));
-    const existing = this.state.equipment.cart.find(c => c.uuid === item.uuid);
+    const existing = this.cmState.equipment.cart.find(c => c.uuid === item.uuid);
     if ( existing ) existing.qty += 1;
-    else this.state.equipment.cart.push({ uuid: item.uuid, name: item.name, price: item.price, qty: 1 });
+    else this.cmState.equipment.cart.push({ uuid: item.uuid, name: item.name, price: item.price, qty: 1 });
     return this.render();
   }
 
   static #onUnbuy(event, target) {
-    const cart = this.state.equipment.cart;
+    const cart = this.cmState.equipment.cart;
     const c = cart[Number(target.dataset.index)];
     if ( !c ) return;
     if ( c.qty > 1 ) c.qty -= 1;
@@ -1666,17 +1666,17 @@ export class Charactermancer extends ApplicationV2 {
 
   static #onToggleSpell(event, target) {
     const uuid = target.dataset.uuid;
-    if ( this.state.spells.has(uuid) ) this.state.spells.delete(uuid);
-    else this.state.spells.add(uuid);
-    target.classList.toggle("selected", this.state.spells.has(uuid));
+    if ( this.cmState.spells.has(uuid) ) this.cmState.spells.delete(uuid);
+    else this.cmState.spells.add(uuid);
+    target.classList.toggle("selected", this.cmState.spells.has(uuid));
     const chip = this.element.querySelector(".cm-powers .cm-chip");
-    if ( chip ) chip.textContent = this.t("PowersPicked", { n: this.state.spells.size });
+    if ( chip ) chip.textContent = this.t("PowersPicked", { n: this.cmState.spells.size });
   }
 
   static async #onFinish(event, target) {
-    if ( !target.dataset.skip && this.state.spells.size ) {
+    if ( !target.dataset.skip && this.cmState.spells.size ) {
       const toCreate = [];
-      for ( const uuid of this.state.spells ) {
+      for ( const uuid of this.cmState.spells ) {
         const data = await this.#itemData(uuid);
         if ( !data ) continue;
         const cls = this.spellChoices?.find(s => s.uuid === uuid)?.cls ?? this.spellClass;
