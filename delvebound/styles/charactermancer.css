@@ -49,7 +49,7 @@
   margin: 0 0 0.4rem;
 }
 
-.charactermancer button {
+.charactermancer :where(.window-content) button {
   font-family: var(--cm-font);
   color: var(--cm-text);
   background: var(--cm-panel-2);
@@ -61,17 +61,17 @@
   cursor: pointer;
 }
 
-.charactermancer button:hover:not(:disabled) {
+.charactermancer :where(.window-content) button:hover:not(:disabled) {
   border-color: var(--cm-accent);
   box-shadow: 0 0 6px color-mix(in srgb, var(--cm-accent) 45%, transparent);
 }
 
-.charactermancer button:disabled {
+.charactermancer :where(.window-content) button:disabled {
   opacity: 0.45;
   cursor: default;
 }
 
-.charactermancer button.cm-primary,
+.charactermancer :where(.window-content) button.cm-primary,
 .charactermancer .cm-methods button.active {
   background: var(--cm-accent);
   border-color: var(--cm-accent);
@@ -123,7 +123,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  flex: 1 1 0;
+  flex: 1 1 auto;
   justify-content: center;
   min-width: 0;
   padding: 4px 6px;
