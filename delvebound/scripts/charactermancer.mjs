@@ -139,6 +139,8 @@ export const CM_STRINGS = {
   KnownCount: "{n} known",
   PreparedCount: "{n} prepared",
   CantripCount: "{n} cantrips",
+  CantripLimit: "Your class allows {n} new cantrips here. Unselect one to pick another.",
+  KnownLimit: "Your class allows {n} new levelled spells here. Unselect one to pick another.",
   PowersPicked: "{n} picked",
   ShowAllLevels: "Show every level",
   NoSpellList: "This class has no list to pick from.",
@@ -1207,6 +1209,14 @@ export class Charactermancer extends ApplicationV2 {
     const classes = actor?.items.filter(i => i.type === "class") ?? [];
     // On a level up, the class that just levelled goes first.
     if ( this.levelledClassId ) classes.sort((a, b) => (b.id === this.levelledClassId) - (a.id === this.levelledClassId));
+    // A class (or subclass) that picks its spells through an Item Choice advancement already asked for them in
+    // dnd5e's advancement windows, so the Charactermancer must not offer that class's list again.
+    const picksByAdvancement = item => (item?.advancement?.byType?.ItemChoice ?? Object.values(item?.system?.advancement ?? {})
+      .filter(a => a?.type === "ItemChoice")).some(a => (a.configuration?.type ?? a.type) === "spell");
+    const subsOf = c => actor.items.filter(i => (i.type === "subclass") && (i.system?.classIdentifier === c.identifier));
+    for ( let i = classes.length - 1; i >= 0; i-- ) {
+      if ( picksByAdvancement(classes[i]) || subsOf(classes[i]).some(picksByAdvancement) ) classes.splice(i, 1);
+    }
     const cls = classes[0];
     if ( !cls ) { this.spellChoices = []; return; }
     const registry = dnd5e.registry?.spellLists;
@@ -1248,8 +1258,19 @@ export class Charactermancer extends ApplicationV2 {
       if ( (k === "pact") && v.max > 0 ) max = Math.max(max, v.level ?? 0);
     }
     const guide = [];
+    // How many more cantrips and levelled spells the remaining classes allow, from their scale values.
+    let cantripCap = null;
+    let knownCap = null;
+    const ownedOf = (c, cantrip) => actor.items.filter(i => (i.type === "spell") && ((Number(i.system?.level) || 0) === 0) === cantrip
+      && (!i.system?.sourceClass || i.system.sourceClass === c.identifier)).length;
     for ( const c of classes ) {
       const parts = [];
+      for ( const [k, v] of Object.entries(sys.scale?.[c.identifier] ?? {}) ) {
+        const value = Number(v?.value ?? v);
+        if ( !Number.isFinite(value) ) continue;
+        if ( /cantrip/.test(k) ) cantripCap = (cantripCap ?? 0) + Math.max(0, value - ownedOf(c, true));
+        else if ( /known/.test(k) ) knownCap = (knownCap ?? 0) + Math.max(0, value - ownedOf(c, false));
+      }
       for ( const [k, v] of Object.entries(sys.scale?.[c.identifier] ?? {}) ) {
         const value = Number(v?.value ?? v);
         if ( !Number.isFinite(value) || !value ) continue;
@@ -1263,7 +1284,10 @@ export class Charactermancer extends ApplicationV2 {
     }
     this.cm.spellLimits?.(actor, { max, guide }, this);
     this.spellMax = max;
+    this.spellCaps = { cantrips: cantripCap, known: knownCap };
     this.spellGuide = guide;
+    // Nothing left to pick: no offer at all.
+    if ( (cantripCap === 0) && (knownCap === 0) ) { this.spellChoices = []; return; }
     this.spellClass = cls;
     this.spellChoices = spells;
     this.showAllSpellLevels ??= false;
@@ -1667,7 +1691,18 @@ export class Charactermancer extends ApplicationV2 {
   static #onToggleSpell(event, target) {
     const uuid = target.dataset.uuid;
     if ( this.cmState.spells.has(uuid) ) this.cmState.spells.delete(uuid);
-    else this.cmState.spells.add(uuid);
+    else {
+      const level = this.spellChoices?.find(s => s.uuid === uuid)?.level ?? 0;
+      const cap = level ? this.spellCaps?.known : this.spellCaps?.cantrips;
+      if ( cap != null ) {
+        const picked = [...this.cmState.spells].filter(u => !(this.spellChoices?.find(s => s.uuid === u)?.level ?? 0) === !level).length;
+        if ( picked >= cap ) {
+          ui.notifications.warn(this.t(level ? "KnownLimit" : "CantripLimit", { n: cap }));
+          return;
+        }
+      }
+      this.cmState.spells.add(uuid);
+    }
     target.classList.toggle("selected", this.cmState.spells.has(uuid));
     const chip = this.element.querySelector(".cm-powers .cm-chip");
     if ( chip ) chip.textContent = this.t("PowersPicked", { n: this.cmState.spells.size });
